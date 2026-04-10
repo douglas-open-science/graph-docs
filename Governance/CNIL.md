@@ -15,6 +15,23 @@ parent_org: French State (independent administrative authority)
 tags:
 dg-publish: true
 ---
+---
+name: Commission Nationale de l'Informatique et des Libertés
+aliases:
+  - CNIL
+website: https://www.cnil.fr
+type: policy
+scope: french
+domain:
+  - clinical
+  - health
+  - genomics
+status: active
+founded: 1978
+parent_org: French State (independent administrative authority)
+tags:
+dg-publish: true
+---
 
 # CNIL — Commission Nationale de l'Informatique et des Libertés
 
@@ -26,24 +43,19 @@ CNIL occupies a central position in the French research data ecosystem: virtuall
 
 ## Role in Health and Research Data
 
-Health data is a special category under GDPR (Article 9) and requires explicit legal basis and, in France, specific CNIL oversight. CNIL has developed a set of reference methodologies (Méthodologies de Référence, MR) that define standard conditions under which research involving personal health data may proceed without individual authorisation, provided the study conforms strictly to the methodology:
+Health data is a special category under GDPR (Article 9) and requires explicit legal basis and, in France, specific CNIL oversight. CNIL has developed a set of reference methodologies (Méthodologies de Référence, MR) that define standard conditions under which research involving personal health data may proceed without individual authorisation, provided the study conforms strictly to the methodology.
 
-- **MR-001** — non-interventional research using data collected during routine care
-- **MR-002** — research using biological samples and associated health data
-- **MR-003** — research using data from the [[SNDS]] (Système National des Données de Santé)
-- **MR-004** — research involving genetic data
-- **MR-005** — research using health data outside the SNDS for epidemiological studies
-- **MR-006** — performance studies for AI-based medical devices
+> TODO: verify current MR numbering, scope and descriptions directly from https://www.cnil.fr and add verified reference methodology list here.
 
 Studies that do not conform to a reference methodology require an individual CNIL authorisation, which involves a formal dossier and review process, and in some cases a prior opinion from the CESREES (Comité Ethique et Scientifique pour les Recherches, les Etudes et les Evaluations dans le domaine de la Santé).
 
 ## Relationship to Health Data Hub and SNDS
 
-Access to the [[SNDS]] (via the [[Health Data Hub]]) is conditional on CNIL authorisation or conformity to MR-003. The [[Health Data Hub]] operates under a CNIL-approved framework and acts as a trusted intermediary, but individual research projects accessing SNDS data through the platform must still obtain their own CNIL clearance. CNIL audits [[Health Data Hub]] operations and has previously issued formal notices regarding data hosting arrangements.
+Access to the [[SNDS]] via the [[Health Data Hub]] is conditional on CNIL authorisation or conformity to the relevant reference methodology for SNDS-based research. The [[Health Data Hub]] operates under a CNIL-approved framework and acts as a trusted intermediary, but individual research projects accessing [[SNDS]] data through the platform must still obtain their own CNIL clearance. CNIL audits [[Health Data Hub]] operations and has previously issued formal notices regarding data hosting arrangements.
 
 ## Relationship to Biobanks and Genomics
 
-[[Banque ADN et Cellules]] and all French biobanks operating under the [[Code de la Sante Publique]] must comply with CNIL requirements for the collection, storage and reuse of biological samples and associated personal data. Genomic data, as a special subcategory of health data, is subject to MR-004 or individual authorisation. Data transfers to international repositories such as [[EGA]] or [[dbGaP]] require additional CNIL consideration under GDPR Chapter V provisions on international data transfers.
+[[Banque ADN et Cellules]] and all French biobanks operating under the [[Code de la Sante Publique]] must comply with CNIL requirements for the collection, storage and reuse of biological samples and associated personal data. Genomic data, as a special subcategory of health data, is subject to specific reference methodology requirements or individual authorisation. Data transfers to international repositories such as [[EGA]] or [[dbGaP]] require additional CNIL consideration under GDPR Chapter V provisions on international data transfers.
 
 ## Relationship to GDPR and EHDS
 
@@ -56,7 +68,7 @@ CNIL works in close coordination with [[ANS]] on health IT standardisation and d
 ## Connections
 
 - Oversees: [[Health Data Hub]], [[SNDS]], [[Banque ADN et Cellules]], all French health research data processing
-- GDPR supervisory authority for: [[EGA]] data transfers, [[dbGaP]] data transfers, [[OMOP CDM]] deployments at [[AP-HP]]
+- GDPR supervisory authority relevant to: [[EGA]] data transfers, [[dbGaP]] data transfers, [[OMOP CDM]] deployments at [[AP-HP]]
 - Coordinates with: [[ANS]], [[Health Data Hub]], CESREES, CPP (Comités de Protection des Personnes)
 - Legislative basis: [[Code de la Sante Publique]], Loi Informatique et Libertés, GDPR
 - European coordination: European Data Protection Board (EDPB)
@@ -65,5 +77,3 @@ CNIL works in close coordination with [[ANS]] on health IT standardisation and d
 ## Resources
 
 - https://www.cnil.fr
-- Reference methodologies: https://www.cnil.fr/fr/les-methodologies-de-reference
-- GDPR text: https://eur-lex.europa.eu/eli/reg/2016/679
