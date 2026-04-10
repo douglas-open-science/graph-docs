@@ -35,9 +35,9 @@ This index covers all governance bodies, national and European research infrastr
 
 - [[ANS]] — Agence du Numerique en Sante; French health IT standardisation; [[SNOMED CT]] NRC; [[HL7 FHIR]] French profiles
 - [[AP-HP]] — Assistance Publique Hopitaux de Paris; EDS AP-HP ([[OMOP CDM]]); ICM partner via Pitie-Salpetriere
+- [[CNIL]] — Commission Nationale de l'Informatique et des Libertés; French independent data protection authority; issues authorisations and reference methodologies for health and genomic research data; GDPR supervisory authority; oversight of [[Health Data Hub]], [[SNDS]], [[Banque ADN et Cellules]] and all French health research data processing
 - [[Code de la Sante Publique]] — French public health law; governs health data access, biobanking, clinical research
 - [[Health Data Hub]] — French national health data platform; [[SNDS]]; [[OMOP CDM]]; [[EHDS]] national HDAB candidate
-
 ## Healthcare Interoperability
 
 - [[IHE]] — Integrating the Healthcare Enterprise; international initiative producing implementation profiles on top of [[HL7 FHIR]], [[DICOM]] and [[SNOMED CT]]; IHE France coordinated via [[ANS]]; foundational to [[EHDS]] technical compliance and [[AP-HP]] clinical IT architecture
