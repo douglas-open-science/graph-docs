@@ -43,11 +43,7 @@ CNIL occupies a central position in the French research data ecosystem: virtuall
 
 ## Role in Health and Research Data
 
-Health data is a special category under GDPR (Article 9) and requires explicit legal basis and, in France, specific CNIL oversight. CNIL has developed a set of reference methodologies (Méthodologies de Référence, MR) that define standard conditions under which research involving personal health data may proceed without individual authorisation, provided the study conforms strictly to the methodology.
-
-> TODO: verify current MR numbering, scope and descriptions directly from https://www.cnil.fr and add verified reference methodology list here.
-
-Studies that do not conform to a reference methodology require an individual CNIL authorisation, which involves a formal dossier and review process, and in some cases a prior opinion from the CESREES (Comité Ethique et Scientifique pour les Recherches, les Etudes et les Evaluations dans le domaine de la Santé).
+Health data is a special category under GDPR (Article 9) and requires explicit legal basis and, in France, specific CNIL oversight. CNIL has developed a set of reference methodologies (Méthodologies de Référence, MR) that define standard conditions under which research involving personal health data may proceed without individual authorisation, provided the study conforms strictly to the methodology. Studies that do not conform to a reference methodology require an individual CNIL authorisation, which involves a formal dossier and review process, and in some cases a prior opinion from the CESREES (Comité Ethique et Scientifique pour les Recherches, les Etudes et les Evaluations dans le domaine de la Santé).
 
 ## Relationship to Health Data Hub and SNDS
 
