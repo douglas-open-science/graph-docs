@@ -11,7 +11,6 @@ domain:
 status: active
 founded: 2005
 tags:
-  - icm/participates
 dg-publish: true
 icon: https://summerofcode.withgoogle.com/media/org/incf/gnryoa8kunjogh9a-360.png
 ---
@@ -41,7 +40,7 @@ INCF coordinates neuroscience data standards and neuroinformatics infrastructure
 
 ## Connections
 - Standards governed: [[BIDS]], [[NWB]], [[HED]], [[NIDM]]
-- French national node: coordinated via the French INCF node consortium (includes CNRS and affiliated institutions including [[Paris Brain Institute]])
+- French national node: coordinated via the French INCF node consortium (includes CNRS and affiliated institutions)
 - Partners: [[OHBM Open Science SIG]], [[RDA]], [[GO FAIR]], [[EBRAINS]], [[ReproNim]], [[GA4GH]]
 
 ## Resources

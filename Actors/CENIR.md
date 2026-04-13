@@ -49,7 +49,7 @@ All CENIR data is processed through [[CATI]] pipelines:
 - Data management: [[CATI]] (all data flows through CATI pipelines; DICOM → NIfTI → BIDS)
 - Part of: [[France Life Imaging]] (FLI primary neuroimaging node at ICM)
 - External access: [[NeurATRIS]] (clinical neuroimaging for Phase I/II trial endpoints)
-- Standards: [[BIDS]], [[NIfTI]], [[DICOM]]
+- Standards: [[BIDS]], [[NIfTI]], [[DICOM]], [[EDF]] (clinical EEG and SEEG recordings), [[BrainVision]] (research EEG)
 - Cohorts: MEMENTO, INSIGHT-preAD, iShare (multisite longitudinal via CATI)
 - Molecular imaging: PET tracers for amyloid, tau, dopamine (Alzheimer's, Parkinson's)
 

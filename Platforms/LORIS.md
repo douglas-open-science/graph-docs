@@ -24,7 +24,7 @@ LORIS is an open-source web-based data management system for neuroimaging and cl
 
 ## Connections
 - Standards: [[BIDS]], [[DICOM]], [[CDISC]]
-- Used by: [[ADNI]], [[CONP]], [[CATI]], [[EBRAINS]], [[TOSI]]
+- Used by: [[ADNI]], [[CONP]], [[EBRAINS]], [[TOSI]]
 - Related: [[XNAT]], [[OpenNeuro]]
 
 ## Resources

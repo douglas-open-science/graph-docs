@@ -34,7 +34,7 @@ CATI is the French national neuroimaging data centre, hosted at [[Paris Brain In
 - Clinical annotation: [[ICD-10]] (diagnostic coding), [[LOINC]] (biomarker results)
 - Cognitive annotation: [[Cognitive Atlas]] (task metadata in BIDS datasets)
 - Tools: [[OME]] (OMERO for image management)
-- Collaborates: [[INCF]], [[EBRAINS]], [[OpenNeuro]], [[LORIS]], [[AP-HP]], [[ENIGMA Consortium]], [[ADNI]]
+- Collaborates: [[INCF]], [[EBRAINS]], [[OpenNeuro]], [[AP-HP]], [[ENIGMA Consortium]], [[ADNI]]
 
 ## Resources
 - https://cati-neuroimaging.com

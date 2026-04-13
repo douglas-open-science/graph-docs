@@ -51,7 +51,3 @@ In open science perhaps more than anywhere else, this quote by W.B. Yeats rings 
 
 > *There are no strangers here, just friends you haven't met yet*
 
----
-## TODO
-
-- Resolve OBI name collision: `Actors/OBI.md` (Ontario Brain Institute) and `Standards/OBI.md` (Ontology for Biomedical Investigations) will produce ambiguous links in Obsidian; consider renaming one

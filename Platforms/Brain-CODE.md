@@ -20,7 +20,7 @@ dg-publish: true
 # Brain-CODE
 
 ## Overview
-Brain-CODE is the large-scale neuroinformatics platform of the **[[Actors/OBI]]** (Ontario Brain Institute), developed since 2012 for the collection, curation, federation, sharing, and analysis of multimodal neuroscience data across brain disorders. It serves 240+ researchers at 40+ institutions across Canada, storing data from OBI's five Integrated Discovery Programs (IDPs) alongside data from other research teams.
+Brain-CODE is the large-scale neuroinformatics platform of the **[[Ontario Brain Institute]]** (OBI), developed since 2012 for the collection, curation, federation, sharing, and analysis of multimodal neuroscience data across brain disorders. It serves 240+ researchers at 40+ institutions across Canada, storing data from OBI's five Integrated Discovery Programs (IDPs) alongside data from other research teams.
 
 Brain-CODE is one of the three primary data platforms integrated into the **[[CONP]]** (Canadian Open Neuroscience Platform) portal — alongside [[LORIS]] and [[XNAT]] — and has been a pioneer of **[[FAIR Principles]]** implementation in clinical neuroscience since its inception.
 
@@ -58,7 +58,7 @@ Datasets are described using a customised DATS (Data Tags Suite) metadata model 
 - Brain-CODE Governance Policy publicly available
 
 ## Connections
-- Operated by: [[Actors/OBI]] (Ontario Brain Institute)
+- Operated by: [[Ontario Brain Institute]] (OBI)
 - Canadian federation: [[CONP]] (all data releases registered; OBI/Rotman is CONP sponsor)
 - Platform interoperability: [[LORIS]] (McGill; federated neuroimaging exchange), [[XNAT]] (imaging integration), [[OSF]], [[Zenodo]] (CONP data sources)
 - International: [[EBRAINS]], [[OpenNeuro]] (CONP developing interoperability)

@@ -33,7 +33,7 @@ VCF is the universal file format for storing genomic variant data — single nuc
 
 ## Connections
 - Governed by: [[GA4GH]]
-- Companion formats: SAM/BAM/CRAM (sequence alignments, also GA4GH-maintained)
+- Companion formats: [[SAM-BAM-CRAM]] (aligned reads that VCF is derived from; also GA4GH-maintained)
 - Used in conjunction with: [[Phenopackets]] (links variants to phenotype)
 - Relevant data resources: [[UK Biobank]] (whole-exome/genome data), [[BBMRI-ERIC]] (biobank genomics), [[ADNI]] (genetics)
 - Mandated for: [[EHDS]] secondary use of genomic data (from March 2031)

@@ -21,7 +21,7 @@ GA4GH is the international standards-setting body for genomics and health-relate
 ## Standards Governed
 - [[VCF]] — Variant Call Format; the universal standard for genomic variant data
 - [[Phenopackets]] — computable phenotype + genomic data exchange standard (ISO approved)
-- SAM/BAM/CRAM — sequence alignment formats for raw and aligned sequencing reads
+- [[SAM-BAM-CRAM]] — sequence alignment formats for raw and aligned sequencing reads
 - Data Use Ontology (DUO) — machine-readable consent and data access conditions
 - Beacon API — protocol for querying variant presence across federated datasets
 - Variation Representation Specification (VRS) — unambiguous computational representation of genomic variants
@@ -39,7 +39,7 @@ The **GA4GH Neuroscience Community** (https://www.ga4gh.org/community/neuroscien
 - Relevant to [[Paris Brain Institute]] through neurogenomics programmes and [[iGENSEQ]] data deposition
 
 ## Connections
-- Standards produced: [[VCF]], [[Phenopackets]]
+- Standards produced: [[VCF]], [[Phenopackets]], [[SAM-BAM-CRAM]]
 - Ontologies used: [[HPO]] (Human Phenotype Ontology, integrated in Phenopackets)
 - Interoperates with: [[HL7 FHIR]], [[OMOP CDM]], [[SNOMED CT]]
 - Adopted by: [[BBMRI-ERIC]], [[ELIXIR]], [[UK Biobank]], [[Health Data Hub]]

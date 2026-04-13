@@ -50,8 +50,7 @@ HDR UK implements [[FAIR Principles]] across its programmes:
 - UK counterpart to: [[Health Data Hub]] (France), [[EHDS]] (EU framework)
 - Key datasets: [[UK Biobank]], NHS Digital, SAIL Databank
 - Standards: [[OMOP CDM]], [[HL7 FHIR]], [[DCAT]], [[FAIR Principles]]
-- Consortia: [[UK DRI]] (UK Health Data Research Alliance member)
-- CURE-ND: participant in 2026 CURE-ND AI/ML workshop on health data + neurodegeneration
+- Consortia: [[UK DRI]] (UK Health Data Research Alliance member); [[CURE-ND]] (invited participant in 2026 AI/ML workshop on health data and neurodegeneration)
 - International: [[EOSC]], [[GA4GH]], [[RDA]]
 - French parallel: [[Health Data Hub]] (equivalent national health data institute)
 

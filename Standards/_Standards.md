@@ -10,8 +10,6 @@ dg-publish: true
 
 This index covers all data format standards, metadata frameworks, terminologies, and ontologies in the graph. Sections follow the data lifecycle from acquisition format through to research data management.
 
-> Note: `OBI.md` exists in both `Actors` (Ontario Brain Institute) and this directory (Ontology for Biomedical Investigations). Obsidian will flag ambiguous links; consider renaming one.
-
 ---
 
 ## Neuroimaging
@@ -27,6 +25,8 @@ This index covers all data format standards, metadata frameworks, terminologies,
 
 ## Neurophysiology
 
+- [[BrainVision]] — Brain Products three-file EEG format (.vhdr/.vmrk/.eeg); dominant research EEG format; BIDS-accepted
+- [[EDF]] — European Data Format; universal clinical EEG, iEEG, and polysomnography format; EDF+ adds annotations
 - [[HED]] — Hierarchical Event Descriptors; structured event annotation integrated into [[BIDS]]/[[NWB]]
 - [[NWB]] — Neurodata Without Borders; community standard for electrophysiology and calcium imaging
 - [[SPARC SDS]] — SPARC Data Structure; NIH SPARC programme standard for peripheral nervous system data
@@ -47,6 +47,7 @@ This index covers all data format standards, metadata frameworks, terminologies,
 - [[ClinVar]] — NCBI authoritative database of clinical variant interpretations; pathogenicity classifications
 - [[GO]] — Gene Ontology; biological process, molecular function, cellular component; used in transcriptomics
 - [[Phenopackets]] — [[GA4GH]] standard linking clinical phenotypes ([[HPO]]) to genomic data (ISO/TS 5435)
+- [[SAM-BAM-CRAM]] — universal aligned sequencing read formats; pipeline backbone between FASTQ and [[VCF]]/[[AnnData]]
 - [[VCF]] — Variant Call Format; universal format for genomic variant data
 
 ## Clinical Data Models and Interoperability

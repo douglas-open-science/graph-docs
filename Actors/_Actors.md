@@ -10,8 +10,6 @@ dg-publish: true
 
 This index covers all organisational nodes in the graph: research institutes, international consortia, funding bodies, genomics organisations, bioimaging bodies, and ICM's own internal platforms and core facilities. The central node of the entire graph is [[Paris Brain Institute]] (ICM), whose platforms and affiliations drive much of the network's topology.
 
-> Note: `OBI.md` exists in both this directory (Ontario Brain Institute) and in `Standards` (Ontology for Biomedical Investigations). Obsidian will flag ambiguous links; consider renaming one.
-
 ---
 
 ## ICM — Paris Brain Institute and Core Facilities
@@ -24,6 +22,7 @@ This index covers all organisational nodes in the graph: research institutes, in
 
 ## Paris and French Peer Institutions
 
+- [[CEA]] — French national research organisation; coordinates [[NeurATRIS]]; operates MIRCen (preclinical NHP/gene therapy), SHFJ (PET tracers), and NeuroSpin (ultra-high-field MRI)
 - [[Institut Curie]] — PICT-IBiSA imaging platform; [[France BioImaging]] node; [[QUAREP-LiMi]] participation
 - [[Institut de Myologie]] — international reference centre for neuromuscular diseases; co-located at Pitie-Salpetriere; founding [[NeurATRIS]] node
 - [[Institut Pasteur]] — founding [[France BioImaging]] node; Icy software; strong open science policy (90% OA)
@@ -49,7 +48,7 @@ This index covers all organisational nodes in the graph: research institutes, in
 - [[INCF]] — International Neuroinformatics Coordinating Facility; governs [[BIDS]], endorses [[NWB]]/[[HED]]/[[NIDM]]
 - [[Mount Sinai Neuroscience]] — Friedman Brain Institute / Nash Family Dept; CommonMind + PsychENCODE lead site; [[ENIGMA Consortium]]
 - [[NIH BRAIN Initiative]] — primary US funder of open neuroscience data infrastructure ([[DANDI Archive]], [[NWB]] mandate)
-- [[OBI]] — Ontario Brain Institute; FAIR neuroinformatics platform [[Brain-CODE]]; [[CONP]] founding sponsor
+- [[Ontario Brain Institute]] — FAIR neuroinformatics platform [[Brain-CODE]]; [[CONP]] founding sponsor
 - [[ReproNim]] — reproducibility tools ([[NIDM]], ReproIn, DataLad); NIH-funded
 - [[The Florey]] — largest brain research institute in southern hemisphere (Melbourne); [[ENIGMA Consortium]]-Epilepsy; [[ARDC]] ecosystem
 - [[TOSI]] — Tanenbaum Open Science Institute (Montreal); first institute to adopt open science as core value
