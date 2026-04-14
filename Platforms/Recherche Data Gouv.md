@@ -12,7 +12,6 @@ status: active
 founded: 2021
 parent_org: Ministere de l'Enseignement Superieur et de la Recherche (MESR)
 tags:
-  - icm/uses
 icon: https://www.recherche.data.gouv.fr/favicon.ico
 dg-publish: true
 ---
@@ -28,11 +27,11 @@ Recherche Data Gouv fills a gap in the French research data landscape: distinct 
 
 ### Repository Features
 - **DOI assignment** — every deposited dataset receives a persistent DOI
-- **FAIR-compliant metadata** — structured metadata schema based on [[DCAT]] / DCAT-AP (EU profile) and [[Dublin Core]] (base layer)
+- **FAIR-compliant metadata** — structured metadata schema based on [[DCAT]] / DCAT-AP (EU profile) and [[Dublin Core]] (base layer) _to be confirmed_
 - **Version management** — datasets can be updated with new versions while preserving access to previous versions
 - **Embargo** — datasets can be deposited with an embargo period (data accessible only after a specified date)
 - **Restricted access** — datasets can require access request approval (relevant for sensitive but non-health research data)
-- **Large file support** — up to several TB per dataset
+- **Large file support** — up to several TB per dataset _to be confirmed_
 - **Open licences** — CC0, CC-BY, Etalab Licence Ouverte
 
 ### Disciplinary Nodes
@@ -49,7 +48,7 @@ Recherche Data Gouv is tightly integrated with [[OPIDoR]]: **DMP OPIDoR** links 
 ## Depositing from Paris Brain Institute
 For [[Paris Brain Institute]] researchers, Recherche Data Gouv is the appropriate repository for non-sensitive research data not covered by domain-specific repositories (e.g. behavioural data, quantitative microscopy, electrophysiology where [[DANDI Archive]] or [[OpenNeuro]] are not appropriate), software and analysis code (alongside or instead of [[Software Heritage]]), supplementary data associated with publications in [[HAL]], and data that must satisfy ANR or Horizon Europe deposit mandates but lacks a domain-specific FAIR repository.
 
-Neuroimaging data should prefer [[OpenNeuro]] ([[BIDS]]-organised); genomics data should prefer [[NCBI GEO]] (open) or [[EGA]] (controlled access); electrophysiology data should prefer [[DANDI Archive]] ([[NWB]]-formatted).
+Neuroimaging data should prefer [[OpenNeuro]] ([[BIDS]]-organised); genomics data should prefer [[NCBI GEO]] (open but US based) or [[EGA]] (controlled access, EU); electrophysiology data should prefer [[DANDI Archive]] ([[NWB]]-formatted).
 
 ## Connections
 - Part of: [[data.gouv.fr]] ecosystem, [[Ouvrir la Science]]

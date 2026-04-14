@@ -41,7 +41,7 @@ The French national partner is **F-CRIN** (French Clinical Research Infrastructu
 ECRIN is part of the ESFRI Health Research Infrastructure cluster with [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], and [[Euro-BioImaging]].
 
 ## Connections
-- French partner: F-CRIN / [[AP-HP]] CIC Neurosciences (Pitié-Salpêtrière)
+- French partner: F-CRIN / [[AP-HP]] / [[CIC Neurosciences]] (Pitié-Salpêtrière)
 - ESFRI cluster: [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[Euro-BioImaging]]
 - Standards: [[CDISC]] (trial data), [[OMOP CDM]] (observational), [[HL7 FHIR]]
 - Registry: [[ClinicalTrials.gov]], EudraCT / CTIS

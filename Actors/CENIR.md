@@ -39,14 +39,16 @@ CENIR is the primary neuroimaging node for:
 - Cognitive neuroscience (fMRI, MEG, EEG combined protocols)
 
 ## Data Management
-All CENIR data is processed through [[CATI]] pipelines:
+For multisite cohort studies, CENIR data is processed through [[CATI]] pipelines:
 - Raw DICOM → [[NIfTI]] conversion and [[BIDS]] organisation via CATIconv
 - Multi-site MRI harmonisation and automated QC
 - Data deposited on [[OpenNeuro]] (open datasets) or secure platforms for controlled-access cohorts
 
+For individual research projects outside the CATI framework, data management is handled directly by the research teams.
+
 ## Connections
 - Hosted at: [[Paris Brain Institute]]
-- Data management: [[CATI]] (all data flows through CATI pipelines; DICOM → NIfTI → BIDS)
+- Data management: [[CATI]] (multisite cohort data; DICOM → NIfTI → BIDS); individual research projects managed independently
 - Part of: [[France Life Imaging]] (FLI primary neuroimaging node at ICM)
 - External access: [[NeurATRIS]] (clinical neuroimaging for Phase I/II trial endpoints)
 - Standards: [[BIDS]], [[NIfTI]], [[DICOM]], [[EDF]] (clinical EEG and SEEG recordings), [[BrainVision]] (research EEG)

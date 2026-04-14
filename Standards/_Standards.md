@@ -91,6 +91,8 @@ This index covers all data format standards, metadata frameworks, terminologies,
 - [[Dublin Core]] — 15-element base metadata standard; present in all repositories ([[Zenodo]], [[HAL]])
 - [[OBI]] — Ontology for Biomedical Investigations; formal study protocol description
 - [[PROV-O]] — W3C Provenance Ontology; foundation for [[NIDM]] and DataLad provenance tracking
+- [[RRID]] — Research Resource Identifiers; persistent IDs for reagents, software, and core facilities; governed by [[NIF]]
+- [[ROR]] — Research Organization Registry; persistent identifiers for research institutions
 
 ---
 

@@ -51,3 +51,5 @@ In open science perhaps more than anywhere else, this quote by W.B. Yeats rings 
 
 > *There are no strangers here, just friends you haven't met yet*
 
+## TODO
+Groupement d'Intérêt Scientifique IFB (It's a kind of structure like UMR, UAR, GDR...)

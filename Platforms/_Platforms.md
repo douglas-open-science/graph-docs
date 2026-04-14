@@ -22,7 +22,7 @@ This index covers all data platforms, repositories, and data capture systems in 
 ## Neuroimaging Data Management
 
 - [[BrainLife.io]] — cloud platform for [[BIDS]]/[[NWB]] analysis with provenance tracking
-- [[LORIS]] — open-source data management for multisite neuroimaging studies ([[ADNI]], [[CONP]], [[CATI]])
+- [[LORIS]] — open-source multisite neuroimaging data management; developed at McGill/MNI; used by [[ADNI]], [[CONP]], [[TOSI]], [[Ontario Brain Institute]]
 - [[Neurobagel]] — federated participant-level cohort search across [[BIDS]] datasets; DataLad backend
 - [[XNAT]] — [[DICOM]] management and pipeline platform; used at [[EBRAINS]] member sites
 

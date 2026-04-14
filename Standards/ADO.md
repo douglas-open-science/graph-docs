@@ -12,7 +12,6 @@ status: active
 founded: 2016
 parent_org: University of Michigan / BioPortal community
 tags:
-  - icm/uses
 dg-publish: true
 ---
 

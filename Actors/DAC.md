@@ -67,7 +67,7 @@ DAC activities run on ICM IT-managed high-performance computing equipment:
 
 ## Open Science Role
 The DAC is ICM's primary interface with the French and European open science infrastructure:
-- **[[IFB]]** — DAC is a member of [[IFB]] and participates in the [[MUDIS4LS]] initiative (managed by IFB)
+- **[[IFB]]** — DAC is a member of [[IFB]] and participates in the [[MUDIS4LS]] initiative (managed by IFB); IFB computing resources are planned for future use
 - Working groups — DAC participates in workgroups including [[GT-GeDeM]],  [[INCF Working Groups]] and [[GFRN]]
 - **[[OPIDoR]]** — DAC provides DMP training and support using [[OPIDoR]] tools
 - **[[FAIR Principles]]** — the Data Management division implements FAIR data management across ICM through databases, data models, and policy development
@@ -89,3 +89,4 @@ The DAC is ICM's primary interface with the French and European open science inf
 - https://dac.institutducerveau.org/services/ (full services catalogue)
 - https://dac.institutducerveau.org/service/omics/ (omics analysis division)
 - https://dac.institutducerveau.org/service/training/ (training programme)
+- https://scicrunch.org/resolver/SCR_026138 (RRID:SCR_026138)

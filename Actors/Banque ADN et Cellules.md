@@ -38,7 +38,6 @@ The Banque ADN et Cellules is [[Paris Brain Institute]]'s biological resource ce
 
 ## Connections to Open Science Ecosystem
 - **[[BBMRI-ERIC]]** — French biobanks are integrated into the BBMRI-ERIC federated biobank catalogue; Banque ADN samples are discoverable via BBMRI
-- **[[HPO]]** and **[[ORDO]]** — phenotypic annotation of donors uses Human Phenotype Ontology and Orphanet disease codes for rare neurological diseases
 - **[[iGENSEQ]]** — primary downstream user for genomic sequencing of banked DNA
 - **[[CATI]]** — imaging-biobank linkage for multimodal cohorts (MEMENTO, INSIGHT-preAD)
 - **[[Institut de Myologie]]** — Myobank-AFM is the analogous neuromuscular biobank at the same Pitié-Salpêtrière campus
@@ -47,7 +46,6 @@ The Banque ADN et Cellules is [[Paris Brain Institute]]'s biological resource ce
 - Hosted at: [[Paris Brain Institute]]
 - Regulatory framework: [[Code de la Sante Publique]], CNIL
 - Biobank network: [[BBMRI-ERIC]] (federated European biobank catalogue)
-- Phenotyping: [[HPO]], [[ORDO]], [[MONDO]]
 - Downstream platforms: [[iGENSEQ]], [[CATI]]
 - Analogous resource: Myobank-AFM at [[Institut de Myologie]]
 - Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]]

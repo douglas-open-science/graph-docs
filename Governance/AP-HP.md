@@ -24,7 +24,7 @@ AP-HP is the largest hospital system in Europe (39 hospitals, 100,000+ staff) an
 - CDW-AP-HP — [[i2b2]]-based clinical data warehouse
 - Biological resource centres (biobanks)
 - REDCap network for clinical trial data collection
-- CIC Neurosciences (at [[Paris Brain Institute]])
+- CIC Neurosciences (at [[Paris Brain Institute]]) — see [[CIC Neurosciences]]
 
 ## Standards Used
 - [[OMOP CDM]], [[HL7 FHIR]], [[DICOM]], [[SNOMED CT]], [[i2b2]], [[CDISC]]
