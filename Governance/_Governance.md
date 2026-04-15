@@ -100,6 +100,7 @@ This index covers all governance bodies, national and European research infrastr
 - [[INCF Working Groups]] — [[INCF]] task forces producing [[BIDS]], [[NWB]], [[HED]], [[NIDM]], [[NeuroML]]
 - [[NIF]] — Neuroscience Information Framework; RRID identifiers for research resources; repository registry
 - [[NWB Working Group]] — governs [[NWB]] specification and NDX extensions (under [[INCF]])
+- [[OBO Foundry]] — Open Biological and Biomedical Ontology Foundry; governing consortium for interoperable biomedical ontologies ([[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], [[Cell Ontology]])
 - [[OHBM Open Science SIG]] — promotes open science within OHBM; organises Brainhack
 - [[QUAREP-LiMi]] — Quality Assessment and Reproducibility for light microscopy; 590+ members; ISO standards
 - [[RDA Neuroscience IG]] — bridges [[RDA]] data management community with neuroscience standards

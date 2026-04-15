@@ -15,7 +15,6 @@ status: active
 founded: 2013
 parent_org: Human Connectome Project / WU-Minn HCP Consortium
 tags:
-  - icm/uses
 dg-publish: true
 ---
 
@@ -49,7 +48,7 @@ fMRI/dMRI acquisition → DICOM → NIfTI (volumetric)
 - Built on: [[NIfTI]] (uses NIfTI-2 as container format)
 - Used with: [[BIDS]] (BIDS has a CIFTI derivatives BEP)
 - Related formats: [[NIfTI]] (volumetric), GIfTI (surface geometry), [[OME File Formats]] (microscopy equivalent)
-- Relevant to: [[Paris Brain Institute]], [[CATI]], [[Donders Institute]], [[ENIGMA Consortium]]
+- Relevant to: [[Human Connectome Project]], [[Donders Institute]], [[ENIGMA Consortium]]
 
 ## Resources
 - https://www.nitrc.org/projects/cifti/

@@ -12,7 +12,6 @@ status: active
 founded: 2020
 parent_org: EBRAINS / Human Brain Project
 tags:
-  - icm/uses
 icon: https://openminds.ebrains.eu/favicon.ico
 dg-publish: true
 ---
@@ -20,7 +19,7 @@ dg-publish: true
 # openMINDS — Open Metadata Initiative for Neuroscience Data Structures
 
 ## Overview
-openMINDS is the metadata framework developed by [[EBRAINS]] for describing neuroscience research products — datasets, models, software, and workflows — with rich, FAIR-compliant, machine-readable schemas. It is the metadata infrastructure that powers EBRAINS Data and Knowledge: every dataset, model, and software tool shared on the EBRAINS platform is described using openMINDS schemas. For [[Paris Brain Institute]] as an EBRAINS member institution, openMINDS is the required metadata standard when depositing any data on the EBRAINS platform.
+openMINDS is the metadata framework developed by [[EBRAINS]] for describing neuroscience research products — datasets, models, software, and workflows — with rich, FAIR-compliant, machine-readable schemas. It is the metadata infrastructure that powers EBRAINS Data and Knowledge: every dataset, model, and software tool shared on the EBRAINS platform is described using openMINDS schemas. Institutions depositing data on EBRAINS use openMINDS schemas as part of the curation process.
 
 ## Schema Collections
 openMINDS is organised into domain-specific schema collections:
@@ -41,7 +40,7 @@ openMINDS schemas are designed to fulfil the FAIR principles:
 - Required for: [[EBRAINS]] data and model sharing
 - Uses: [[UBERON]] (brain region annotation), [[BIDS]] (dataset organisation), [[NWB]] (electrophysiology data format)
 - Complements: [[REMBI]] (microscopy metadata), [[BIDS]] (neuroimaging organisation)
-- Relevant to: [[Paris Brain Institute]] (EBRAINS data deposit), [[Donders Institute]], [[Human Brain Project]]
+- Relevant to: [[EBRAINS]] member institutions, [[Donders Institute]], [[Human Brain Project]]
 
 ## Resources
 - https://openminds.ebrains.eu

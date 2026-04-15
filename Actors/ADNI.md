@@ -25,7 +25,7 @@ ADNI is a longitudinal multicenter study tracking MRI, PET, biomarkers, clinical
 
 ## Connections
 - Platforms: LONI IDA, [[LORIS]], [[OpenNeuro]] (some BIDS-derived derivatives only; primary data on LONI IDA)
-- Standards: [[DICOM]], [[BIDS]], [[CDISC]], [[OMOP CDM]]
+- Standards: [[DICOM]], [[BIDS]], [[CDISC]]
 - Related: [[ENIGMA Consortium]], [[CATI]]
 
 ## Resources

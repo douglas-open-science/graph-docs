@@ -95,7 +95,7 @@ BAM/CRAM files are the primary submission format for controlled-access human gen
 
 ## Connections
 - Governed by: [[GA4GH]] (hts-specs)
-- Upstream format: FASTQ (raw reads from sequencer)
+- Upstream format: [[FASTQ]] (raw reads from sequencer)
 - Downstream formats: [[VCF]] (variant calling), [[AnnData]] (expression quantification)
 - Deposited in: [[EGA]], [[dbGaP]], [[NCBI GEO]] / SRA, [[EVA]] (via ENA)
 - Encryption: Crypt4GH ([[GA4GH]] standard for controlled-access submissions)

@@ -49,7 +49,7 @@ The locations where a gene product is active. Examples: synapse, mitochondrion, 
 - Hosted at: EBI (QuickGO browser), Gene Ontology Consortium (AmiGO browser)
 - Used by: [[IFB]] (bioinformatics pipelines), [[iGENSEQ]] (RNA-seq analysis)
 - Complements: [[HPO]] (phenotype), [[MONDO]] (disease), [[ChEBI]] (chemical entities)
-- Part of: OBO Foundry (https://obofoundry.org)
+- Part of: [[OBO Foundry]] (https://obofoundry.org)
 - Relevant to: [[Paris Brain Institute]] (neurogenomics, transcriptomics)
 
 ## Resources

@@ -30,7 +30,7 @@ For [[Paris Brain Institute]], OBI is relevant for formally describing MRI acqui
 - `OBI:0000299` — datum (a piece of data)
 
 ## Connections
-- Part of: OBO Foundry (with [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]])
+- Part of: [[OBO Foundry]] (with [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]])
 - Integrates with: [[BIDS]] (protocol metadata extensions)
 - Complements: [[Cognitive Atlas]] (cognitive tasks), [[UBERON]] (anatomy)
 - Used in: biobank metadata ([[BBMRI-ERIC]]), [[FAIR Principles]] R1.3 compliance

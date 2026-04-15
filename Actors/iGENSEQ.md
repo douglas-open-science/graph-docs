@@ -44,7 +44,7 @@ iGENSEQ is [[Paris Brain Institute]]'s next-generation sequencing (NGS) platform
 - Computing: [[IFB]] (NNCR / [[MUDIS4LS]] — planned for future use)
 - Data deposit (open): [[NCBI GEO]], [[EVA]]
 - Data deposit (controlled): [[EGA]], [[dbGaP]]
-- Standards: [[VCF]], [[SAM-BAM-CRAM]], [[GA4GH]], [[GO]], [[HPO]]
+- Standards: [[VCF]], [[FASTQ]], [[SAM-BAM-CRAM]], [[GA4GH]], [[GO]], [[HPO]]
 - French policy: [[ANR Open Science Policy]], [[Ouvrir la Science]]
 
 ## Resources

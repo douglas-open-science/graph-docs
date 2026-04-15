@@ -61,7 +61,6 @@ Applied and clinical research infrastructure comprising:
 - ERN: ERN-NMD (European Reference Network for Neuromuscular Diseases)
 - Phenotyping: [[HPO]], [[ORDO]], [[MONDO]]
 - Clinical data: [[CDISC]], [[OMOP CDM]] (clinical trial and registry data)
-- Standards: [[BIDS]] (neuroimaging at NMR lab), [[NWB]] (electrophysiology)
 - French policy: [[Ouvrir la Science]], [[ANR Open Science Policy]]
 
 ## Resources

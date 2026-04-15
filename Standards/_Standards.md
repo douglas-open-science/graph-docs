@@ -45,6 +45,7 @@ This index covers all data format standards, metadata frameworks, terminologies,
 - [[AnnData]] — de facto standard format (h5ad) for single-cell genomics data; Scanpy/scverse ecosystem
 - [[Cell Ontology]] — OBO Foundry ontology for cell types; required for single-cell data annotation (CELLxGENE, [[BICAN]])
 - [[ClinVar]] — NCBI authoritative database of clinical variant interpretations; pathogenicity classifications
+- [[FASTQ]] — universal raw sequencing read format; primary output of all NGS instruments
 - [[GO]] — Gene Ontology; biological process, molecular function, cellular component; used in transcriptomics
 - [[Phenopackets]] — [[GA4GH]] standard linking clinical phenotypes ([[HPO]]) to genomic data (ISO/TS 5435)
 - [[SAM-BAM-CRAM]] — universal aligned sequencing read formats; pipeline backbone between FASTQ and [[VCF]]/[[AnnData]]

@@ -32,7 +32,7 @@ The Allen Institute produces large-scale open-access neuroscience datasets and t
 ## Connections
 - Co-founded: [[NWB]]
 - Data archived on: [[DANDI Archive]]
-- Partners: [[INCF]], [[EBRAINS]]
+- Partners: [[INCF]]
 
 ## Resources
 - https://alleninstitute.org/division/brain-science/

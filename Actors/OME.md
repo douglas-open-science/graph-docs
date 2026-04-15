@@ -10,7 +10,7 @@ domain:
   - bioimaging
 status: active
 founded: 2001
-parent_org: University of Dundee / German BioImaging (coordinating)
+parent_org: University of Dundee (core development team)
 dg-publish: true
 ---
 

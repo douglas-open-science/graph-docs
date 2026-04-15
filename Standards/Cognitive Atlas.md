@@ -12,7 +12,6 @@ status: active
 founded: 2011
 parent_org: Poldrack Lab / Stanford University
 tags:
-  - icm/uses
 dg-publish: true
 ---
 
@@ -35,7 +34,7 @@ The ontology has two main branches:
 ## Connections
 - Used with: [[BIDS]] (task annotation), [[NeuroVault]] (required annotation), [[OpenNeuro]] (fMRI datasets)
 - Complements: [[HED]] (event-level annotation), [[UBERON]] (brain region annotation)
-- Relevant to: [[Paris Brain Institute]] (fMRI studies, cognitive neuroscience)
+- Relevant to: [[Paris Brain Institute]] (fMRI studies and BIDS dataset annotation where Cognitive Atlas task terms are used)
 
 ## Resources
 - https://www.cognitiveatlas.org

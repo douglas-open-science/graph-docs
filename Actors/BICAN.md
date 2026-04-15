@@ -54,7 +54,7 @@ BICAN provides foundational reference data for:
 - Parent programme: [[NIH BRAIN Initiative]]
 - Data archives: NeMO Archive, DANDI ([[NWB]]), BIL, AWS Open Data
 - Standards: [[NWB]], [[BIDS]], [[UBERON]], Cell Ontology, [[GA4GH]]
-- Annotation: [[GO]] (gene function), [[HPO]] (human disease variants)
+- Annotation: [[GO]] (gene function)
 - Related: Allen Institute for Brain Science ([[Allen Institute for Brain Science]]) (predecessor atlases), Human Cell Atlas
 - Relevant to: [[Paris Brain Institute]] (reference cell atlas for disease studies)
 

@@ -53,7 +53,7 @@ ORDO organises rare diseases using ORPHA codes (e.g. ORPHA:411 for Parkinson's d
 - Complements: [[HPO]] (phenotype description alongside ORPHA disease codes)
 - Integrated in: [[Health Data Hub]] (rare disease), [[BBMRI-ERIC]] (biobank coding)
 - French parent: INSERM (→ [[Inserm Open Science]])
-- Part of: OBO Foundry ecosystem
+- Part of: [[OBO Foundry]] ecosystem
 - Relevant to: [[Paris Brain Institute]] (rare neurological disease research, CRMR)
 
 ## Resources

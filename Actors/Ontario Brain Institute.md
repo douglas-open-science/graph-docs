@@ -55,7 +55,7 @@ Brain-CODE was designed with Privacy-by-Design principles, including advanced Pr
 - Canadian federation: [[CONP]] (founding sponsor; all data releases registered)
 - Platform integration: [[LORIS]] (federated data exchange), [[XNAT]] (integrated)
 - Open science: [[FAIR Principles]], [[BIDS]] (neuroimaging data)
-- International: [[EBRAINS]] (CONP developing interoperability), [[OpenNeuro]]
+- International: [[OpenNeuro]] (CONP developing interoperability)
 - Canadian context: Brain Canada (funder of CONP), Rotman Research Institute
 
 ## Resources

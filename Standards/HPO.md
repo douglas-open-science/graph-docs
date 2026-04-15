@@ -42,7 +42,7 @@ HPO's neurological and psychiatric sub-ontologies are among the most detailed, c
 - Maps to: [[SNOMED CT]], [[OMOP CDM]] (via concept mapping)
 - Complements: [[MONDO]] (disease-level), [[ORDO]] (rare disease specifics)
 - Relevant to: [[Paris Brain Institute]] (rare neurological disease research)
-- Related terminologies: MONDO (disease ontology), [[UBERON]] (anatomy ontology)
+- Part of: [[OBO Foundry]] (https://obofoundry.org/ontology/hp.html)
 
 ## Resources
 - https://hpo.jax.org

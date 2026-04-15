@@ -81,7 +81,7 @@ The DAC is ICM's primary interface with the French and European open science inf
 - DMP tools: [[OPIDoR]]
 - Affiliated to: Sorbonne Université Omics network (Réseau Omique)
 - Upstream platforms: [[iGENSEQ]] (omics data production), [[CENIR]] (neuroimaging)
-- Standards: [[VCF]], [[FAIR Principles]], [[BIDS]]
+- Standards: [[VCF]], [[FAIR Principles]], [[BIDS]], [[FASTQ]]
 - Policy: [[ANR Open Science Policy]], [[Ouvrir la Science]]
 
 ## Resources
