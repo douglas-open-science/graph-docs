@@ -6,6 +6,7 @@ A relational knowledge graph of the open science ecosystem for neuroscience, bui
 ## Contributing
 
 Corrections, additions and suggestions are welcome via an issue on this repository or by [email](mailto:stephen.whitmarsh@icm-institute.org).
+See the ``_templates`` directory for information about how to make new nodes. 
 
 ---
 ## Author
