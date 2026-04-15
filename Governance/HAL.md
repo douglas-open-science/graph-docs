@@ -27,12 +27,11 @@ HAL accepts preprints, postprints (author accepted manuscripts), and full-text p
 
 ## Institutional Portals
 HAL operates institutional portals for major French research organisations, each with their own branding and collection, while sharing the same underlying infrastructure:
+- **HAL-ICM** — https://hal.science/ICM (Paris Brain Institute ICM portal)
 - **HAL-CNRS** — https://hal.science/CNRS (CNRS institutional portal)
 - **HAL-Inserm** — https://hal.inserm.fr (Inserm institutional portal)
 - **HAL-Sorbonne Université** — https://hal.sorbonne-universite.fr
-- **HAL-ICM** — https://hal.science/ICM (Paris Brain Institute ICM portal)
 - **HAL-Pasteur** — https://hal.pasteur.fr (Institut Pasteur)
-- **HAL-AP-HP** — Assistance Publique Hôpitaux de Paris portal
 
 ## Open Access Mandates Driving HAL Deposits
 - **[[Ouvrir la Science]]** — mandates open access to publications via HAL for all French publicly funded research (2018, updated 2021)
@@ -51,12 +50,10 @@ HAL is the publication layer of the French open science stack:
 ## Connections
 - Operated by: CCSD / CNRS
 - Implements: [[Ouvrir la Science]], [[ANR Open Science Policy]]
-- Institutional users: [[CNRS Open Science]], [[Inserm Open Science]],
-  [[Paris Brain Institute]], [[Institut Pasteur]], [[AP-HP]]
+- Institutional users: [[CNRS Open Science]], [[Inserm Open Science]], [[Paris Brain Institute]], [[Institut Pasteur]]
 - European integration: [[OpenAIRE]] (HAL metadata harvested for EU OA compliance)
 - Part of: [[data.gouv.fr]] ecosystem (publications layer)
-- Relevant to: [[Paris Brain Institute]] (mandatory deposit for all ANR and
-  CNRS-funded publications; HAL-ICM portal)
+- Relevant to: [[Paris Brain Institute]] (mandatory deposit for all ANR and CNRS-funded publications; HAL-ICM portal)
 
 ## Resources
 - https://hal.science

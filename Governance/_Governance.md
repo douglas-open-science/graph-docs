@@ -81,7 +81,6 @@ This index covers all governance bodies, national and European research infrastr
 
 - [[ARDC]] — Australian Research Data Commons; national FAIR/RDM infrastructure; [[EOSC]] counterpart; [[RDA]] partner
 - [[FAIR Principles]] — 15 Findable/Accessible/Interoperable/Reusable principles (Wilkinson et al. 2016)
-- [[FORCE11]] — co-authored [[FAIR Principles]]; scholarly communications reform
 - [[GFRN]] — Global Federation of Reproducibility Networks; includes French RFRR network
 - [[GO FAIR]] — international initiative for [[FAIR Principles|FAIR]] implementation; Three-Point FAIRification Framework
 - [[HDR UK]] — Health Data Research UK; UK national health data science institute; [[FAIR Principles|FAIR]]; [[OMOP CDM]]; [[HL7 FHIR]]; [[CURE-ND]] AI/ML workshop participant

@@ -21,7 +21,7 @@ dg-publish: true
 # IFB - Institut Français de Bioinformatique (ELIXIR-FR)
 
 ## Overview
-The Institut Français de Bioinformatique is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). Founded in 2012 under the Investissements d'Avenir programme, IFB federates 20+ bioinformatics platforms across France, providing computing resources, data management tools, training, and FAIR data support to the life sciences research community. For [[Paris Brain Institute]], IFB is the primary French infrastructure for genomics and bioinformatics pipelines, DMP tools, and FAIR compliance support  particularly relevant for neurogenomics research, multi-omics integration, and compliance with [[ANR Open Science Policy]] and [[EHDS]] data mandates.
+The Institut Français de Bioinformatique is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). Founded in 2012 under the Investissements d'Avenir programme, IFB federates 20+ bioinformatics platforms across France, providing computing resources, data management tools, training, and FAIR data support to the life sciences research community. For [[Paris Brain Institute]], IFB is the primary French infrastructure for genomics and bioinformatics pipelines, DMP tools, and FAIR compliance support  particularly relevant for neurogenomics research, multi-omics integration, and compliance with [[ANR Open Science Policy]] and [[EHDS]] data mandates. [[DAC]] is member platform (https://www.ifb-elixir.fr/ifb-elixir-fr/nos-plateformes/dac/)
 
 ## Key Services and Tools
 
@@ -53,6 +53,7 @@ IFB is the operational life sciences bioinformatics node sitting between the pol
 - Partners: [[France BioImaging]], [[France Life Imaging]], [[GA4GH]] (genomics standards adoption)
 - Develops FAIR tools: FAIR-Checker (automated [[FAIR Principles]] assessment), [[OPIDoR]] DMP tooling, usegalaxy.fr reproducible workflows
 - Relevant to: [[Paris Brain Institute]] (bioinformatics, genomics, DMP support, FAIR compliance)
+
 
 ## Resources
 - https://www.france-bioinformatique.fr
