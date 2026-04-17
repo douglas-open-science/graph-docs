@@ -21,7 +21,7 @@ dg-publish: true
 # DAC — Data Analysis Core
 
 ## Overview
-The Data Analysis Core (DAC) is [[Paris Brain Institute]]'s bioinformatics and statistical analysis support platform, one of [[Paris Brain Institute|ICM]]'s 10 core technological platforms. It provides computational expertise, analysis pipelines, training, and consultation to [[Paris Brain Institute|ICM]] research teams and external collaborators, bridging the gap between data production (at platforms like [[iGENSEQ]], [[CENIR]], and [[Banque ADN et Cellules]]) and publication-ready scientific outputs.
+The Data Analysis Core (DAC) is [[Paris Brain Institute]] (ICM)'s bioinformatics and statistical analysis support platform, one of [[Paris Brain Institute|ICM]]'s 10 core technological platforms. It provides computational expertise, analysis pipelines, training, and consultation to [[Paris Brain Institute|ICM]] research teams and external collaborators, bridging the gap between data production (at platforms like [[iGENSEQ]], [[CENIR]], and [[Banque ADN et Cellules]]) and publication-ready scientific outputs.
 
 The DAC is staffed by bioinformaticians, statisticians, and data scientists who work embedded in or in close collaboration with [[Paris Brain Institute|ICM]] research teams. It implements [[FAIR Principles]] in [[Paris Brain Institute|ICM]] data management workflows and serves as the primary interface between [[Paris Brain Institute|ICM]] and national infrastructure providers [[IFB]] and [[OPIDoR]].
 
