@@ -69,7 +69,7 @@ The **Datalab** is a secure private workspace for data analysis, providing up to
 - Terminologies: [[ICD-10]], [[LOINC]], [[ATC]], [[SNOMED CT]], [[CCAM]]
 - Part of: [[Health Data Hub]] ecosystem (SNDS linkage for national health data access)
 - National standardisation: EDS France 2030 common data model initiative ([[OMOP CDM]], coordinated by [[Health Data Hub]])
-- Relevant to: [[Paris Brain Institute]] (neurological disease real-world data; Pitié-Salpêtrière patient population; linkage with ICM research cohorts via [[iCRIN]] and [[CIC Neurosciences]])
+- Relevant to: [[Paris Brain Institute]] (neurological disease real-world data; Pitié-Salpêtrière patient population; linkage with [[Paris Brain Institute|ICM]] research cohorts via [[iCRIN]] and [[CIC Neurosciences]])
 
 ## Resources
 - https://eds.aphp.fr

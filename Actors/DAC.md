@@ -59,7 +59,7 @@ Processing and visualisation of high-throughput sequencing (NGS) data from [[iGE
 - Recent catalogue (Jan–Mar 2026): survival analysis, MRI segmentation, single-cell workshops, REDCap training, spatial transcriptomics focus groups
 
 ## Computing Infrastructure
-DAC activities run on ICM IT-managed high-performance computing equipment:
+DAC activities run on [[Paris Brain Institute|ICM]] IT-managed high-performance computing equipment:
 - Illumina DRAGEN Bio-IT Platform
 - 800-core compute cluster
 - High-performance storage and database servers

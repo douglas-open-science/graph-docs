@@ -60,7 +60,7 @@ REDCap is free to non-profit institutions that join the REDCap consortium (https
 - **[[OMOP CDM]]** — REDCap data can be mapped to OMOP CDM via ETL pipelines
 
 ## Connections
-- Support at ICM: [[DAC]] (REDCap training, helpdesk, instance management)
+- Support at [[Paris Brain Institute|ICM]]: [[DAC]] (REDCap training, helpdesk, instance management)
 - Deployed at: [[AP-HP]], [[ECRIN]] (multinational trials instance)
 - Standards: [[CDISC]] (ODM XML export), [[HL7 FHIR]] (CDIS module)
 - Complements: [[OMOP CDM]] (downstream ETL from REDCap to OMOP)

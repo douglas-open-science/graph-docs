@@ -8,7 +8,6 @@ tags:
 dg-publish: true
 dg-home: true
 ---
----
 
 # Map of Content
 
@@ -31,8 +30,6 @@ A few structural axes orient the graph:
 **International neuroscience community.** [[INCF]] coordinates standards governance across [[BIDS Steering Group]], [[NWB Working Group]], and [[INCF Working Groups]]. [[Paris Brain Institute|ICM]] participates in [[ENIGMA Consortium]] for federated neuroimaging meta-analysis and in [[CURE-ND]] and [[JPND]] for European neurodegeneration research alliances, with counterpart institutes including [[DZNE]], [[UK DRI]], and [[Human Brain Project]]/[[EBRAINS]].
 
 
----
-
 ## Index
 
 The graph is organised across four directories, each with a dedicated sub-MOC with a full alphabetical index of its nodes.
@@ -41,8 +38,6 @@ The graph is organised across four directories, each with a dedicated sub-MOC wi
 - [[_Standards]] — data format standards, terminologies, ontologies and metadata frameworks
 - [[_Platforms]] — repositories, data platforms and clinical data capture systems
 - [[_Governance]] — national and European infrastructures, policies, working groups and frameworks
-
----
 
 ## Frontmatter Schema
 
@@ -56,7 +51,6 @@ Every node uses a lean, non-redundant YAML frontmatter schema. The following fie
 | `tags: icm/uses`         | ICM operationally uses this standard, platform or tool                                                                                                            |
 | `tags: icm/participates` | ICM is an active member or participant in this body                                                                                                               |
 
----
 ## Contributing
 
 The graph is built as an [Obsidian](https://obsidian.md/) vault, published [here](https://publish.obsidian.md/openscience), and openly available in the [git repository](https://gitlab.com/icm-institute/dac/opensciencegraph). Contributions, corrections and suggestions are welcome — open an issue or pull request there, or [email me](mailto:stephen.whitmarsh@icm-institute.org) directly. In open science perhaps more than anywhere else, this quote by W.B. Yeats rings true:

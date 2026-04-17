@@ -49,7 +49,7 @@ Two [[Paris Brain Institute]] core platforms hold the IBiSA label:
 - Type: GIS (Groupement d'Intérêt Scientifique)
 - Member institutions: CNRS, INSERM, INRAE, CEA, INRIA, INCa, France Universités, MESR
 - Umbrella: [[INBS]] (coordinates between IBiSA-labelled platforms and the INBS tier)
-- Labelled ICM platforms: [[CENIR]], [[iGENSEQ]]
+- Labelled [[Paris Brain Institute|ICM]] platforms: [[CENIR]], [[iGENSEQ]]
 - Related infrastructures: [[France BioImaging]], [[France Life Imaging]], [[IFB]]
 - Policy alignment: [[ANR Open Science Policy]], [[Ouvrir la Science]], [[CNRS Open Science]]
 

@@ -10,12 +10,10 @@ dg-publish: true
 
 This index covers all data platforms, repositories, and data capture systems in the graph. Sections are organised by data domain and research phase, from primary data deposition through to clinical trial infrastructure and general-purpose research data sharing.
 
----
-
 ## Neuroimaging Repositories
 
 - [[DANDI Archive]] — [[NIH BRAIN Initiative]] archive for neurophysiology ([[NWB]] required)
-- [[EBRAINS]] — EU brain research infrastructure; [[BIDS]] + [[NWB]] + [[openMINDS]]; ICM is member
+- [[EBRAINS]] — EU brain research infrastructure; [[BIDS]] + [[NWB]] + [[openMINDS]]; [[Paris Brain Institute|ICM]] is member
 - [[NeuroVault]] — unthresholded statistical maps, parcellations, atlases; meta-analysis via Neurosynth
 - [[OpenNeuro]] — leading open [[BIDS]] repository (MRI, EEG, MEG, iEEG, PET); CC0/PDDL; DataLad
 
@@ -36,6 +34,7 @@ This index covers all data platforms, repositories, and data capture systems in 
 - [[dbGaP]] — NIH controlled-access repository for GWAS and human genotype-phenotype data
 - [[DDBJ]] — Japanese national sequence database; INSDC partner (mirrors NCBI/ENA)
 - [[EGA]] — [[EMBL]]-EBI/CRG controlled-access repository for human genomics and phenotypic data
+- [[ENA]] — [[EMBL]]-EBI open-access raw sequence archive; INSDC partner (mirrors NCBI SRA/[[DDBJ]])
 - [[EVA]] — [[EMBL]]-EBI open-access variant archive; short variants and structural variants
 - [[NCBI GEO]] — primary open-access repository for gene expression and functional genomics data
 - [[NeMO Archive]] — primary [[NIH BRAIN Initiative]] / [[BICAN]] multi-omics repository; single-cell brain atlas data
@@ -52,7 +51,7 @@ This index covers all data platforms, repositories, and data capture systems in 
 - [[EDS AP-HP]] — AP-HP clinical data warehouse; 19M patients; [[OMOP CDM]] + [[HL7 FHIR]]; Cohort360; CNIL-authorised since 2017
 - [[Health Data Hub]] — French national health data platform; SNDS (67M people); secure Datalab; [[OMOP CDM]]; [[EHDS]] national HDAB candidate
 - [[i2b2]] — clinical data warehousing platform; deployed at [[AP-HP]] alongside [[OMOP CDM]]
-- [[REDCap]] — secure web-based eCRF and clinical data capture platform; supported at ICM by [[DAC]]
+- [[REDCap]] — secure web-based eCRF and clinical data capture platform; supported at [[Paris Brain Institute|ICM]] by [[DAC]]
 - [[SNDS]] — Systeme National des Donnees de Sante; French national health data system; managed by [[Health Data Hub]]; core resource for epidemiological and health economics research
 - [[VIVLI]] — global clinical trial individual patient data sharing platform; controlled access enclave
 
@@ -71,8 +70,6 @@ This index covers all data platforms, repositories, and data capture systems in 
 - [[Recherche Data Gouv]] — national multidisciplinary research data repository; recommended by [[ANR Open Science Policy|ANR]], [[CNRS Open Science|CNRS]], [[Inserm Open Science|Inserm]]
 - [[Software Heritage]] — universal software source code archive; SWHIDs; French open science mandate for code deposit; [[HAL]] integration
 - [[Zenodo]] — CERN/[[OpenAIRE]] general-purpose repository; DOIs; recommended for EU-funded projects
-
----
 
 ## Filtering
 

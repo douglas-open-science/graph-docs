@@ -55,7 +55,7 @@ Plain text; human-inspectable with standard tools (`head`, `grep`); used as inte
 The working standard. BGZF (Blocked GNU Zip Format) compression enables random access via `.bai` index files — a key property for variant calling and genome browsers. Tools: **samtools**, **Picard**, **GATK**, **IGV**. Typical size: 10–100 GB per whole-genome sample.
 
 ### CRAM
-Reference-based compression: instead of storing the full sequence, CRAM stores only differences from the reference genome, achieving 30–60% size reduction over BAM with no information loss (lossless) or minor approximation (lossy, for archiving). Requires access to the reference genome for decoding. Increasingly the archival standard — [[EGA]], SRA, and [[EMBL]]-EBI's ENA all accept CRAM. Governed by [[GA4GH]]; encrypted CRAM via Crypt4GH is the recommended format for controlled-access human genomic data submission.
+Reference-based compression: instead of storing the full sequence, CRAM stores only differences from the reference genome, achieving 30–60% size reduction over BAM with no information loss (lossless) or minor approximation (lossy, for archiving). Requires access to the reference genome for decoding. Increasingly the archival standard — [[EGA]], SRA, and [[EMBL]]-EBI's [[ENA]] all accept CRAM. Governed by [[GA4GH]]; encrypted CRAM via Crypt4GH is the recommended format for controlled-access human genomic data submission.
 
 ## Position in the NGS Pipeline
 
@@ -84,7 +84,7 @@ BAM/CRAM files are the primary submission format for controlled-access human gen
 - **[[EGA]]** (European Genome-phenome Archive) — CRAM recommended for all human WGS/WES submissions; Crypt4GH encryption required
 - **[[dbGaP]]** — BAM/CRAM for GWAS and WGS controlled-access submissions
 - **[[NCBI GEO]]** / SRA — BAM for aligned RNA-seq, ATAC-seq, ChIP-seq data
-- **[[EVA]]** — accepts VCF derived from BAM/CRAM processing; raw reads via ENA
+- **[[EVA]]** — accepts VCF derived from BAM/CRAM processing; raw reads via [[ENA]]
 
 ## GA4GH Standards Integration
 [[GA4GH]] governs SAM/BAM/CRAM through the hts-specs repository and has built additional standards on top:
@@ -97,7 +97,7 @@ BAM/CRAM files are the primary submission format for controlled-access human gen
 - Governed by: [[GA4GH]] (hts-specs)
 - Upstream format: [[FASTQ]] (raw reads from sequencer)
 - Downstream formats: [[VCF]] (variant calling), [[AnnData]] (expression quantification)
-- Deposited in: [[EGA]], [[dbGaP]], [[NCBI GEO]] / SRA, [[EVA]] (via ENA)
+- Deposited in: [[EGA]], [[dbGaP]], [[NCBI GEO]] / SRA, [[EVA]] (via [[ENA]])
 - Encryption: Crypt4GH ([[GA4GH]] standard for controlled-access submissions)
 - Relevant to: [[iGENSEQ]] (primary output of all WGS, WES, RNA-seq, ATAC-seq pipelines); [[DAC]] (analysis pipelines operating on BAM/CRAM); [[Banque ADN et Cellules]] (downstream of banked DNA)
 

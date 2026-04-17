@@ -10,31 +10,29 @@ dg-publish: true
 
 This index covers all governance bodies, national and European research infrastructures, open science policies, working groups, and overarching frameworks in the graph. Sections move from French national scope outward to European and international levels, ending with thematic working groups that cut across scopes.
 
----
-
 ## French Open Science Policy and Mandates
 
 - [[ANR Open Science Policy]] — mandates DMP, open access, [[FAIR Principles|FAIR]] deposit for all ANR-funded projects
 - [[Barometre Science Ouverte]] — French Open Science Monitor; tracks OA rates and [[FAIR Principles|FAIR]] data compliance
-- [[CNRS Open Science]] — CNRS institutional open science policy; ICM parent org
-- [[CoSO]] — Comite pour la Science Ouverte; coordinates [[Ouvrir la Science]] implementation; ICM participates
-- [[Inserm Open Science]] — Inserm institutional open science policy; ICM parent org
+- [[CNRS Open Science]] — CNRS institutional open science policy; [[Paris Brain Institute|ICM]] parent org
+- [[CoSO]] — Comite pour la Science Ouverte; coordinates [[Ouvrir la Science]] implementation; [[Paris Brain Institute|ICM]] participates
+- [[Inserm Open Science]] — Inserm institutional open science policy; [[Paris Brain Institute|ICM]] parent org
 - [[Ouvrir la Science]] — French national open science plan (publications, data, software, skills)
 
 ## French Research Infrastructures
 
-- [[France BioImaging]] — national cellular imaging infrastructure; French node of [[Euro-BioImaging]]; ICM participates
-- [[France Life Imaging]] — national in vivo imaging infrastructure; [[CATI]] is its neuroimaging data node; ICM participates
+- [[France BioImaging]] — national cellular imaging infrastructure; French node of [[Euro-BioImaging]]; [[Paris Brain Institute|ICM]] participates
+- [[France Life Imaging]] — national in vivo imaging infrastructure; [[CATI]] is its neuroimaging data node; [[Paris Brain Institute|ICM]] participates
 - [[IBiSA]] — GIS for labelling and funding of technological platforms and CRBs in biology, health and agronomy; labels [[CENIR]] and [[iGENSEQ]]
 - [[IFB]] — Institut Francais de Bioinformatique ([[ELIXIR]]-FR); FAIR-Checker; usegalaxy.fr; HPC
 - [[INBS]] — umbrella for all French national biology/health infrastructures ([[France BioImaging]], [[France Life Imaging]], [[IFB]], BIOBANQUES)
-- [[MUDIS4LS]] — [[IFB]]-coordinated FAIR digital infrastructure for French life sciences; multi-omics + imaging integration; ICM participates
-- [[NeurATRIS]] — French translational neuroscience infrastructure; French node of [[EATRIS]]; ICM is core member; ICM participates
+- [[MUDIS4LS]] — [[IFB]]-coordinated FAIR digital infrastructure for French life sciences; multi-omics + imaging integration; [[Paris Brain Institute|ICM]] participates
+- [[NeurATRIS]] — French translational neuroscience infrastructure; French node of [[EATRIS]]; [[Paris Brain Institute|ICM]] is core member; [[Paris Brain Institute|ICM]] participates
 
 ## French Health Data and Legal Framework
 
 - [[ANS]] — Agence du Numerique en Sante; French health IT standardisation; [[SNOMED CT]] NRC; [[HL7 FHIR]] French profiles
-- [[AP-HP]] — Assistance Publique Hopitaux de Paris; [[EDS AP-HP]] ([[OMOP CDM]]); ICM partner via Pitie-Salpetriere
+- [[AP-HP]] — Assistance Publique Hopitaux de Paris; [[EDS AP-HP]] ([[OMOP CDM]]); [[Paris Brain Institute|ICM]] partner via Pitie-Salpetriere
 - [[CNIL]] — Commission Nationale de l'Informatique et des Libertés; French independent data protection authority; issues authorisations and reference methodologies for health and genomic research data; GDPR supervisory authority; oversight of [[Health Data Hub]], [[SNDS]], [[Banque ADN et Cellules]] and all French health research data processing
 - [[Code de la Sante Publique]] — French public health law; governs health data access, biobanking, clinical research
 
@@ -64,8 +62,8 @@ This index covers all governance bodies, national and European research infrastr
 
 ## European Neuroscience Alliances
 
-- [[CURE-ND]] — [[DZNE]] / ICM / [[Mission Lucidity]] / [[UK DRI]] alliance for neurodegeneration; ICM founding member; ICM participates
-- [[JPND]] — Joint Programme Neurodegenerative Disease Research; transnational funding; links [[DZNE]], [[UK DRI]], ICM
+- [[CURE-ND]] — [[DZNE]] / [[Paris Brain Institute|ICM]] / [[Mission Lucidity]] / [[UK DRI]] alliance for neurodegeneration; [[Paris Brain Institute|ICM]] founding member; [[Paris Brain Institute|ICM]] participates
+- [[JPND]] — Joint Programme Neurodegenerative Disease Research; transnational funding; links [[DZNE]], [[UK DRI]], [[Paris Brain Institute|ICM]]
 - [[LifeTime Initiative]] — single-cell technologies for disease interception; multi-omics + imaging
 
 ## International Frameworks and Principles
@@ -85,7 +83,7 @@ This index covers all governance bodies, national and European research infrastr
 ## Working Groups
 
 - [[BIDS Steering Group]] — governs [[BIDS]] specification and BEP extension process (under [[INCF]])
-- [[GT-GeDeM]] — [[RTmfm]]/CNRS working group on microscopy data management; ICM participates
+- [[GT-GeDeM]] — [[RTmfm]]/CNRS working group on microscopy data management; [[Paris Brain Institute|ICM]] participates
 - [[INCF Working Groups]] — [[INCF]] task forces producing [[BIDS]], [[NWB]], [[HED]], [[NIDM]], [[NeuroML]]
 - [[NWB Working Group]] — governs [[NWB]] specification and NDX extensions (under [[INCF]])
 - [[OBO Foundry]] — Open Biological and Biomedical Ontology Foundry; governing consortium for interoperable biomedical ontologies ([[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], [[Cell Ontology]])
@@ -93,8 +91,6 @@ This index covers all governance bodies, national and European research infrastr
 - [[QUAREP-LiMi]] — Quality Assessment and Reproducibility for light microscopy; 590+ members; ISO standards
 - [[RDA Neuroscience IG]] — bridges [[RDA]] data management community with neuroscience standards
 - [[RTmfm]] — CNRS thematic network for functional multi-scale microscopy; parent body of [[GT-GeDeM]]; coordinates with [[France BioImaging]] and [[QUAREP-LiMi]]
-
----
 
 ## Filtering
 

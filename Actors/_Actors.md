@@ -10,8 +10,6 @@ dg-publish: true
 
 This index covers all organisational nodes in the graph: research institutes, international consortia, funding bodies, genomics organisations, bioimaging bodies, and [[Paris Brain Institute|ICM]]'s own internal platforms and core facilities. The central node of the entire graph is [[Paris Brain Institute]] (ICM), whose platforms and affiliations drive much of the network's topology.
 
----
-
 ## ICM — Paris Brain Institute and Core Facilities
 
 - [[Banque ADN et Cellules]] — [[Paris Brain Institute|ICM]] DNA and cell biobank; [[IBiSA]]-labelled; [[BBMRI-ERIC]] partner; upstream source for [[iGENSEQ]]
@@ -67,8 +65,6 @@ This index covers all organisational nodes in the graph: research institutes, in
 
 - [[EMBL]] — European Molecular Biology Laboratory; operates EMBL-EBI ([[EGA]], [[EVA]], [[IDR]], ENA, Ensembl)
 - [[OME]] — Open Microscopy Environment; produces [[OME File Formats]] (OME-TIFF, OME-NGFF), Bio-Formats, [[OMERO]]
-
----
 
 ## Filtering
 

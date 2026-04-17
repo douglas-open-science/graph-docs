@@ -3,6 +3,8 @@ name: European Molecular Biology Laboratory
 aliases:
   - EMBL
   - EMBL-EBI
+  - European Bioinformatics Institute
+  - EBI
 website: https://www.embl.org
 type: institute
 scope: european
@@ -36,7 +38,7 @@ EMBL-EBI operates the core European data infrastructure for life sciences, inclu
 - **[[EGA]]** — European Genome-phenome Archive (controlled-access genomics)
 - **[[EVA]]** — European Variation Archive (open-access variant data)
 - **[[IDR]]** — Image Data Resource (reference microscopy/imaging datasets)
-- **ENA** — European Nucleotide Archive (INSDC partner; raw sequences)
+- **[[ENA]]** — European Nucleotide Archive (INSDC partner; raw sequences)
 - **UniProt** — protein sequence and function database
 - **ChEMBL** — bioactive molecules and drug data
 - **ArrayExpress** / **BioStudies** — functional genomics data
@@ -44,20 +46,19 @@ EMBL-EBI operates the core European data infrastructure for life sciences, inclu
 - **Ensembl** — genome browser and annotation (human, mouse, and others)
 - **PDBe** — Protein Data Bank in Europe (macromolecular structures)
 
-## Relevance to Neuroscience
-EMBL's direct relevance to [[Paris Brain Institute]] includes:
+## Neuroscience Relevance
+EMBL's key contributions to neuroscience include:
 - **EMBL Grenoble** — structural biology resources at ESRF (French synchrotron), relevant to structural neuroscience and drug target characterisation
-- **EMBL-EBI databases** — EGA (genomics data deposition/access), EVA (variant data), IDR (microscopy data), ENA (sequencing data) are all primary deposition and access points for ICM research outputs
-- **EMBL Barcelona** — single-cell and tissue biology directly relevant to BICAN and neurological disease cell type characterisation
+- **EMBL-EBI databases** — [[EGA]] (genomics data deposition/access), [[EVA]] (variant data), [[IDR]] (microscopy data), [[ENA]] (sequencing data) are all primary deposition and access points for [[Paris Brain Institute|ICM]] research outputs
+- **EMBL Barcelona** — single-cell and tissue biology directly relevant to [[BICAN]] and neurological disease cell type characterisation
 
 ## Connections
-- Operates: [[EGA]], [[EVA]], [[IDR]], ENA, UniProt, ChEMBL, Ensembl, BioImage Archive
+- Operates: [[EGA]], [[EVA]], [[IDR]], [[ENA]], UniProt, ChEMBL, Ensembl, BioImage Archive
 - Part of: [[ELIXIR]] (EMBL-EBI is the ELIXIR Hub)
 - Hosts: Bio-Hub of [[Euro-BioImaging]] (Heidelberg)
 - Partners: [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]] (ESFRI cluster)
 - French node: EMBL Grenoble (ESRF beamlines); IFB = [[IFB]] (French ELIXIR node)
 - Standards: [[GA4GH]] (EMBL-EBI co-leads several GA4GH workstreams)
-- Relevant to: [[Paris Brain Institute]] (data deposition in EGA/EVA/IDR; ELIXIR hub services via IFB)
 
 ## Resources
 - https://www.embl.org

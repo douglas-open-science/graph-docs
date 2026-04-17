@@ -44,19 +44,12 @@ BICAN spans several complementary projects:
 - Cell type taxonomy: [[Cell Ontology]] (CL) — OBO Foundry
 - Multi-omics integration aligned with [[GA4GH]] standards
 
-## Relevance to Paris Brain Institute
-BICAN provides foundational reference data for:
-- Neurological disease research at [[Paris Brain Institute]] — cell type context for patient genomics and transcriptomics from [[iGENSEQ]]
-- Comparative analysis with human brain cell type atlases in Alzheimer's, Parkinson's, and ALS research programmes
-- Electrophysiology annotation at ePHYS platform — BICAN NHP ephys data provides reference cell-type firing properties
-
 ## Connections
 - Parent programme: [[NIH BRAIN Initiative]]
 - Data archives: [[NeMO Archive]], [[DANDI Archive]] ([[NWB]]), BIL, AWS Open Data
 - Standards: [[NWB]], [[BIDS]], [[UBERON]], [[Cell Ontology]], [[GA4GH]], [[AnnData]]
 - Annotation: [[GO]] (gene function)
 - Related: [[Allen Institute for Brain Science]] (predecessor atlases), Human Cell Atlas
-- Relevant to: [[Paris Brain Institute]] (reference cell atlas for disease studies)
 
 ## Resources
 - https://braininitiative.nih.gov/brain-programs/cell-atlas

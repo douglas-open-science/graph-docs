@@ -73,7 +73,6 @@ OMOP CDM's key innovation is enabling **federated distributed network studies**:
 - Maps to: [[HL7 FHIR]] (bidirectional ETL; OMOP-on-FHIR mapping), [[CDISC]] (OMOP↔SDTM mapping for trial data)
 - Vocabularies: [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]], [[CCAM]], [[RxNorm]], [[MeSH]], [[HPO]], [[MONDO]], [[ORDO]]
 - Mandated by: [[EHDS]] (secondary use standardisation for European health data)
-- Relevant to: [[Paris Brain Institute]] ([[EDS AP-HP]] clinical data access for neurological disease research; [[Health Data Hub]] population neurology studies)
 
 ## Resources
 - https://ohdsi.org

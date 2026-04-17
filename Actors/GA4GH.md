@@ -36,7 +36,6 @@ The **GA4GH Neuroscience Community** (https://www.ga4gh.org/community/neuroscien
 - Adapting [[Phenopackets]] and [[VCF]] for neurological disease genomics
 - Connecting brain disease genomics with clinical phenotype data ([[HPO]], [[ORDO]])
 - Interoperability between genomics repositories ([[EGA]], [[dbGaP]]) and neuroscience data archives ([[DANDI Archive]], [[OpenNeuro]])
-- Relevant to [[Paris Brain Institute]] through neurogenomics programmes and [[iGENSEQ]] data deposition
 
 ## Connections
 - Standards produced: [[VCF]], [[Phenopackets]], [[SAM-BAM-CRAM]]

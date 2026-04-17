@@ -10,8 +10,6 @@ dg-publish: true
 
 This index covers all data format standards, metadata frameworks, terminologies, and ontologies in the graph. Sections follow the data lifecycle from acquisition format through to research data management.
 
----
-
 ## Neuroimaging
 
 - [[BIDS]] — Brain Imaging Data Structure; de facto community standard for neuroimaging datasets
@@ -94,8 +92,6 @@ This index covers all data format standards, metadata frameworks, terminologies,
 - [[PROV-O]] — W3C Provenance Ontology; foundation for [[NIDM]] and DataLad provenance tracking
 - [[RRID]] — Research Resource Identifiers; persistent IDs for reagents, software, and core facilities; governed by [[NIF]]
 - [[ROR]] — Research Organization Registry; persistent identifiers for research institutions
-
----
 
 ## Filtering
 

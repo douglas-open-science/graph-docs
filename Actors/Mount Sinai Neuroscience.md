@@ -47,7 +47,6 @@ Large-scale multi-ethnic genomic studies using population biobanks:
 - Open data platforms: [[Synapse AMP-AD]] (CommonMind, PsychENCODE data); [[dbGaP]], [[NCBI GEO]], [[EGA]] (controlled access genomics)
 - Consortia: [[ENIGMA Consortium]], CommonMind Consortium, PsychENCODE
 - Data formats: [[AnnData]], [[VCF]], [[NCBI GEO]] formats
-- Relevant to ICM: [[iGENSEQ]] (RNA-seq / scRNA-seq data); [[DAC]] (analysis pipelines)
 - Cohorts: [[UK Biobank]]
 - CURE-ND peers: [[Paris Brain Institute]], [[DZNE]], [[UK DRI]] (neurodegeneration overlap)
 

@@ -81,7 +81,7 @@ For single-cell RNA-seq (10x Genomics), FASTQ files contain cell barcodes and UM
 ## Data Deposition
 FASTQ files are the preferred raw data submission format for sequence archives:
 - **NCBI SRA** (Sequence Read Archive) — primary US raw read archive; cross-linked with [[NCBI GEO]]
-- **ENA** (European Nucleotide Archive, EMBL-EBI) — primary European raw read archive; INSDC partner
+- **ENA** ([[ENA]], European Nucleotide Archive, EMBL-EBI) — primary European raw read archive; INSDC partner
 - **DDBJ** — Japanese national sequence archive; INSDC partner
 - **[[EGA]]** — controlled-access human FASTQ; Crypt4GH encryption required for sensitive data
 
@@ -90,7 +90,7 @@ Raw FASTQ deposition is increasingly mandated by journals and funders (NIH DMS P
 ## Connections
 - Produced by: [[iGENSEQ]] (all sequencing modalities: WGS, WES, RNA-seq, scRNA-seq, ATAC-seq)
 - Downstream format: [[SAM-BAM-CRAM]] (after alignment); [[AnnData]] (after single-cell counting)
-- Deposited in: NCBI SRA / ENA (open), [[EGA]] (controlled access human data)
+- Deposited in: NCBI SRA / [[ENA]] (open), [[EGA]] (controlled access human data)
 - Governed by: [[GA4GH]] (hts-specs; FASTQ informally part of the broader sequencing standards ecosystem)
 - Analysis: [[DAC]] (quality control pipelines; FastQC, MultiQC, fastp; alignment workflows)
 - Related formats: FASTA (sequence only, no quality; used for reference genomes and assemblies)

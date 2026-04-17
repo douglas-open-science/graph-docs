@@ -40,7 +40,6 @@ The International Brain Laboratory is a global consortium of ~20 experimental an
 - Coordinated by: Flatiron Institute (Center for Computational Neuroscience)
 - Funders: Simons Foundation, Wellcome Trust
 - Related: [[Allen Institute for Brain Science]] (complementary large-scale atlas)
-- Relevant to: [[Paris Brain Institute]] (model for multi-lab open collaboration)
 
 ## Resources
 - https://www.internationalbrainlab.com

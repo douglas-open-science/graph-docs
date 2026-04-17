@@ -51,7 +51,6 @@ ICD-10 is the WHO standard classification of diseases, health conditions, and ca
 - Used in: [[Health Data Hub]] (SNDS), [[AP-HP]] (PMSI billing), [[OMOP CDM]] (source vocabulary)
 - Maps to: [[SNOMED CT]], [[MONDO]], [[ORDO]] (for rare diseases), [[ICD-11]] (successor)
 - Related terminologies: [[CCAM]] (procedures), [[LOINC]] (labs), [[MedDRA]] (adverse events)
-- Relevant to: [[Paris Brain Institute]] (any study using French health data)
 
 ## Resources
 - https://www.who.int/classifications/icd

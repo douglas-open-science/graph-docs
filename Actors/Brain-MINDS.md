@@ -49,7 +49,6 @@ The programme explicitly adopts **open data principles**: all datasets are publi
 - Data sharing: [[OpenNeuro]] (SRPBS dataset confirmed); [[DANDI Archive]] (potential future electrophysiology; not yet confirmed as active Brain/MINDS deposit point)
 - Lead institutions: RIKEN Center for Brain Science, Kyoto University, ATR, University of Tokyo
 - International alignment: [[Human Connectome Project]] (comparable human imaging goals), [[EBRAINS]] (European brain atlas counterpart), [[NIH BRAIN Initiative]] (US counterpart)
-- Relevant to [[Paris Brain Institute]]: shared non-human primate neuroscience expertise; complementary brain atlas datasets; INCF standards alignment
 
 ## Resources
 - https://brainminds.jp/en/ (programme overview)
