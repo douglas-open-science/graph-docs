@@ -46,7 +46,7 @@ All ICM platforms are registered in the SciCrunch Registry and should be cited u
 
 ## How to Cite
 The standard citation format is the resource name followed by the RRID in parentheses, e.g.:
-> *"Data analysis was performed using the Paris Brain Institute Data Analysis Core Facility (RRID:SCR_026138)."*
+> *"Data analysis was performed by the Paris Brain Institute Data Analysis Core Facility (RRID:SCR_026138)."*
 
 ## Connections
 - Produced by: [[NIF]] (Neuroscience Information Framework / SciCrunch)
