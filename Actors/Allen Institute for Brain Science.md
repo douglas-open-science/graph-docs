@@ -21,7 +21,7 @@ dg-publish: true
 The Allen Institute produces large-scale open-access neuroscience datasets and tools. It co-founded [[NWB]] and is known for the Allen Brain Atlas series, the Allen Cell Types Database, and large-scale Neuropixels electrophysiology datasets archived on [[DANDI Archive]].
 
 ## Standards Co-Created
-- [[NWB]] — co-founded with INCF
+- [[NWB]] — co-founded with [[INCF]]
 
 ## Key Outputs
 - Allen Brain Atlas (mouse and human gene expression)

@@ -58,8 +58,3 @@ The standard citation format is the resource name followed by the RRID in parent
 - https://www.rrids.org (RRID initiative)
 - https://scicrunch.org (SciCrunch Registry — RRID resolver)
 - https://coremarketplace.org (CoreMarketplace — core facility RRIDs)
-- https://scicrunch.org/resolver/SCR_026379 (Paris Brain Institute)
-- https://scicrunch.org/resolver/SCR_026138 (DAC)
-- https://scicrunch.org/resolver/SCR_026393 (ICM Quant)
-- https://scicrunch.org/resolver/SCR_026412 (ePHYS)
-- https://scicrunch.org/resolver/SCR_026394 (PRISME)
