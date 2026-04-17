@@ -26,6 +26,7 @@ This index covers all governance bodies, national and European research infrastr
 - [[CATI]] — Centre d'Acquisition et de Traitement des Images; hosted at ICM; [[France Life Imaging]] neuroimaging node
 - [[France BioImaging]] — national cellular imaging infrastructure; French node of [[Euro-BioImaging]]; ICM participates
 - [[France Life Imaging]] — national in vivo imaging infrastructure; [[CATI]] is its neuroimaging data node; ICM participates
+- [[IBiSA]] — GIS for labelling and funding of technological platforms and CRBs in biology, health and agronomy; labels [[CENIR]] and [[iGENSEQ]]
 - [[IFB]] — Institut Francais de Bioinformatique ([[ELIXIR]]-FR); FAIR-Checker; usegalaxy.fr; HPC
 - [[INBS]] — umbrella for all French national biology/health infrastructures ([[France BioImaging]], [[France Life Imaging]], [[IFB]], BIOBANQUES)
 - [[MUDIS4LS]] — [[IFB]]-coordinated FAIR digital infrastructure for French life sciences; multi-omics + imaging integration; ICM participates
@@ -82,7 +83,6 @@ This index covers all governance bodies, national and European research infrastr
 - [[ARDC]] — Australian Research Data Commons; national FAIR/RDM infrastructure; [[EOSC]] counterpart; [[RDA]] partner
 - [[FAIR Principles]] — 15 Findable/Accessible/Interoperable/Reusable principles (Wilkinson et al. 2016)
 - [[GFRN]] — Global Federation of Reproducibility Networks; includes French RFRR network
-- [[GO FAIR]] — international initiative for [[FAIR Principles|FAIR]] implementation; Three-Point FAIRification Framework
 - [[HDR UK]] — Health Data Research UK; UK national health data science institute; [[FAIR Principles|FAIR]]; [[OMOP CDM]]; [[HL7 FHIR]]; [[CURE-ND]] AI/ML workshop participant
 - [[RDA]] — Research Data Alliance; FAIR Data Maturity Model; 120+ working groups
 - [[UNESCO Open Science Recommendation]] — 2021 global framework for open science policy

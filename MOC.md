@@ -45,13 +45,7 @@ Every node uses a lean, non-redundant YAML frontmatter schema. The following fie
 ---
 ## Contributing
 
-The graph is built as an [Obsidian](https://obsidian.md/) vault and openly available in the [git repository](https://gitlab.com/icm-institute/dac/opensciencegraph). Contributions, corrections and suggestions are welcome — open an issue or pull request there, or [email me](mailto:stephen.whitmarsh@icm-institute.org) directly.
-
-In open science perhaps more than anywhere else, this quote by W.B. Yeats rings true:
+The graph is built as an [Obsidian](https://obsidian.md/) vault and openly available in the [git repository](https://gitlab.com/icm-institute/dac/opensciencegraph). Contributions, corrections and suggestions are welcome — open an issue or pull request there, or [email me](mailto:stephen.whitmarsh@icm-institute.org) directly. In open science perhaps more than anywhere else, this quote by W.B. Yeats rings true:
 
 > *There are no strangers here, just friends you haven't met yet*
 
-## TODO
-add node for https://dbgap.ncbi.nlm.nih.gov/home/ and clarify its requirement for human data (controlled access) in [[NCBI GEO]]
-Remove [[GO FAIR]] - inactive
-Look for Groupement d'Intérêt Scientifique of IFB (It's a kind of structure like UMR, UAR, GDR...)

@@ -41,7 +41,7 @@ INCF coordinates neuroscience data standards and neuroinformatics infrastructure
 ## Connections
 - Standards governed: [[BIDS]], [[NWB]], [[HED]], [[NIDM]]
 - French national node: coordinated via the French INCF node consortium (includes CNRS and affiliated institutions)
-- Partners: [[OHBM Open Science SIG]], [[RDA]], [[GO FAIR]], [[EBRAINS]], [[ReproNim]], [[GA4GH]]
+- Partners: [[OHBM Open Science SIG]], [[RDA]], [[EBRAINS]], [[ReproNim]], [[GA4GH]]
 
 ## Resources
 - https://incf.org

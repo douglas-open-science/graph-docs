@@ -37,7 +37,7 @@ The **National Fund for Open Science** (https://www.ouvrirlascience.fr/national-
 ## Connections
 - Implemented by: [[CoSO]], [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]]
 - Infrastructure: [[Recherche Data Gouv]], [[HAL]], Software Heritage, [[OPIDoR]]
-- European alignment: [[EOSC]], [[OpenAIRE]], [[GO FAIR]], [[UNESCO Open Science Recommendation]]
+- European alignment: [[EOSC]], [[OpenAIRE]], [[UNESCO Open Science Recommendation]]
 - Relevant to: [[Paris Brain Institute]] (DMP mandates, open data requirements)
 
 ## Resources

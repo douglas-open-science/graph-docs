@@ -29,7 +29,7 @@ RDA builds social and technical infrastructure for open data sharing through com
 
 ## Connections
 - Implements: [[FAIR Principles]]
-- Partners: [[GO FAIR]], [[FORCE11]], [[EOSC]], [[OpenAIRE]], [[INCF]]
+- Partners: [[FORCE11]], [[EOSC]], [[OpenAIRE]], [[INCF]]
 - French node: [[CNRS Open Science]]
 
 ## Resources

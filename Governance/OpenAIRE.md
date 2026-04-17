@@ -56,7 +56,7 @@ All Horizon Europe projects are required to:
 - Operates: [[Zenodo]] (general-purpose repository)
 - Part of: [[EOSC]] (key service provider and governance member)
 - Harvests: [[HAL]], [[Recherche Data Gouv]], [[EGA]], [[OpenNeuro]], 900+ repositories
-- Partners: [[RDA]], [[GO FAIR]], [[ELIXIR]]
+- Partners: [[RDA]], [[ELIXIR]]
 - Monitors: Horizon Europe OA compliance, French OA rates (via [[HAL]] metadata)
 - Standards: [[DCAT]] (dataset metadata), [[Dublin Core]] (base metadata), [[FAIR Principles]] (R1.1 licence, F1 PID)
 - French alignment: [[Ouvrir la Science]], [[ANR Open Science Policy]], [[HAL]]

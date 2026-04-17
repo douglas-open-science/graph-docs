@@ -65,7 +65,7 @@ The Recommendation provides the internationally agreed definition of open scienc
 ## Connections
 - Aligns with: [[FAIR Principles]], [[Ouvrir la Science]], [[EC Open Science Policy]]
 - French implementation: [[CoSO]], [[Ouvrir la Science]], [[Barometre Science Ouverte]]
-- Partners: [[GO FAIR]], [[EOSC]], [[OpenAIRE]], [[RDA]]
+- Partners: [[EOSC]], [[OpenAIRE]], [[RDA]]
 - Relevant to: [[Paris Brain Institute]] (provides normative framework for ICM open science commitments; referenced in CNRS/Inserm open science policies)
 
 ## Resources

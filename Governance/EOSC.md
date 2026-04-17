@@ -23,7 +23,7 @@ EOSC is the EU's flagship open science infrastructure providing a federated ecos
 - Integrated: [[EBRAINS]], [[OpenAIRE]], [[ELIXIR]], [[Zenodo]]
 - Implements: [[FAIR Principles]]
 - French alignment: [[Ouvrir la Science]], [[Recherche Data Gouv]], [[ANR Open Science Policy]]
-- Partners: [[RDA]], [[GO FAIR]]
+- Partners: [[RDA]]
 - Related regulation: [[EHDS]] (health sector data space, aligned with EOSC)
 
 ## Resources

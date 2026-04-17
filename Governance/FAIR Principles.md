@@ -3,7 +3,7 @@ name: FAIR Principles
 aliases:
   - FAIR
   - Findable Accessible Interoperable Reusable
-website: https://www.go-fair.org/fair-principles/
+website: https://www.fairprinciples.org
 type: framework
 scope: international
 domain:
@@ -71,12 +71,10 @@ and infrastructures. This distinction matters for the vault:
 
 ## Created By
 - [[FORCE11]] — co-authored the original 2016 Wilkinson et al. paper
-- [[GO FAIR]] — developed the Three-Point FAIRification Framework
 - [[RDA]] — produced the FAIR Data Maturity Model (RDA WG output, 2020)
 
 ## Actively Promoted / Measured By
 These bodies have FAIR as a core operational mandate — not just alignment:
-- [[GO FAIR]] — FAIRification framework and Implementation Networks
 - [[RDA]] — FAIR Data Maturity Model, working group outputs
 - [[EOSC]] — mandates FAIR for all EU-funded research data
 - [[INCF]] — FAIR neuroscience as explicit mission; FAIR-Checker tool

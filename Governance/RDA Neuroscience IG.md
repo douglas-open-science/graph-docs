@@ -22,7 +22,7 @@ provenance, data citation, FAIR) and the neuroscience standards bodies — prima
 
 ## Role and Activities
 - **Standards advocacy** — promotes adoption of [[BIDS]], [[NWB]], and [[FAIR Principles]] within the RDA community; ensures neuroscience use cases are represented in RDA working group outputs (e.g. FAIR Data Maturity Model, Persistent Identifiers WG)
-- **Community bridge** — connects the open data management community ([[RDA]], [[FORCE11]], [[GO FAIR]]) with neuroscience data standards bodies ([[INCF]], [[OHBM Open Science SIG]], [[ENIGMA Consortium]])
+- **Community bridge** — connects the open data management community ([[RDA]], [[FORCE11]]) with neuroscience data standards bodies ([[INCF]], [[OHBM Open Science SIG]], [[ENIGMA Consortium]])
 - **FAIR neuroscience** — develops guidance on FAIR implementation specifically for neuroimaging and neurophysiology data, contributing to [[RDMkit]] neuroscience content
 - **Plenary outputs** — presents at RDA plenaries to disseminate neuroscience open data practices to the broader research data management community
 
@@ -36,7 +36,7 @@ provenance, data citation, FAIR) and the neuroscience standards bodies — prima
 - Part of: [[RDA]]
 - Connects: [[INCF]], [[BIDS]], [[NWB]], [[EBRAINS]], [[OHBM Open Science SIG]]
 - Contributes to: [[RDMkit]] (neuroscience content), [[FAIR Principles]] implementation
-- Related: [[INCF Working Groups]] (overlapping community), [[GO FAIR]] Neuroscience IN
+- Related: [[INCF Working Groups]] (overlapping community)
 
 ## Resources
 - https://www.rd-alliance.org/groups/neuroscience-ig
