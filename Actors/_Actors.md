@@ -15,8 +15,11 @@ This index covers all organisational nodes in the graph: research institutes, in
 ## ICM — Paris Brain Institute and Core Facilities
 
 - [[Banque ADN et Cellules]] — ICM DNA and cell biobank; [[IBiSA]]-labelled; [[BBMRI-ERIC]] partner; upstream source for [[iGENSEQ]]
+- [[CATI]] — ICM neuroimaging data centre; multi-site MRI harmonisation, BIDS conversion, QC pipelines; [[France Life Imaging]] node
 - [[CENIR]] — ICM neuroimaging centre; 3T MRI x2, PET-MRI, MEG; [[France Life Imaging]] node; data via [[CATI]]
+- [[CIC Neurosciences]] — INSERM CIC-1422; Inserm/[[AP-HP]] clinical trial platform at Pitié-Salpêtrière; ~80 studies/year; [[ECRIN]] node via F-CRIN
 - [[DAC]] — ICM Data Analysis Core; bioinformatics, statistics, FAIR workflows; [[IFB]]/[[OPIDoR]] interface
+- [[iCRIN]] — ICM translational clinical research programme; 13 disease-area themes; backed by [[CIC Neurosciences]]
 - [[iGENSEQ]] — ICM NGS platform; RNA-seq, scRNA-seq, WGS/WES; data to [[NCBI GEO]] / [[EGA]] / [[EVA]]
 - [[Paris Brain Institute]] — ICM; central node of this graph; hosts [[CENIR]], [[CATI]], [[iGENSEQ]], [[DAC]], [[Banque ADN et Cellules]] and 5 other platforms
 
@@ -43,6 +46,7 @@ This index covers all organisational nodes in the graph: research institutes, in
 - [[CONP]] — Canadian Open Neuroscience Platform; federated [[BIDS]] portal; DataLad backend
 - [[Donders Institute]] — European open-data pioneer; FieldTrip toolbox; mandatory data sharing policy
 - [[ENIGMA Consortium]] — federated meta-analysis across 45+ working groups; ICM participates
+- [[Human Brain Project]] — EU Horizon Flagship (2013–2023); created [[EBRAINS]]; Julich Brain Atlas; [[openMINDS]]; ICM participant
 - [[Human Connectome Project]] — landmark open MRI dataset; produced [[CIFTI]] format
 - [[IBL]] — International Brain Laboratory; fully open data/code model; Brain Wide Map on [[DANDI Archive]]
 - [[INCF]] — International Neuroinformatics Coordinating Facility; governs [[BIDS]], endorses [[NWB]]/[[HED]]/[[NIDM]]
@@ -56,7 +60,7 @@ This index covers all organisational nodes in the graph: research institutes, in
 ## Genomics, Health Data and Informatics
 
 - [[GA4GH]] — Global Alliance for Genomics and Health; governs [[VCF]], [[Phenopackets]], Beacon, DRS, DUO
-- [[OHDSI]] — Observational Health Data Sciences and Informatics; maintains [[OMOP CDM]]; ATLAS, ACHILLES, HADES tools; 700M+ patient records globally
+- [[OHDSI]] — Observational Health Data Sciences and Informatics; maintains [[OMOP CDM]]; ATLAS, ACHILLES, HADES tools; 700M+ patient records globally; used by [[EDS AP-HP]] and [[Health Data Hub]]
 - [[UK Biobank]] — 500,000 participants; 50,000+ brain MRI; genomics; RAP cloud platform
 
 ## Molecular Biology and Bioimaging

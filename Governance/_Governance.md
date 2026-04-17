@@ -23,7 +23,6 @@ This index covers all governance bodies, national and European research infrastr
 
 ## French Research Infrastructures
 
-- [[CATI]] — Centre d'Acquisition et de Traitement des Images; hosted at ICM; [[France Life Imaging]] neuroimaging node
 - [[France BioImaging]] — national cellular imaging infrastructure; French node of [[Euro-BioImaging]]; ICM participates
 - [[France Life Imaging]] — national in vivo imaging infrastructure; [[CATI]] is its neuroimaging data node; ICM participates
 - [[IBiSA]] — GIS for labelling and funding of technological platforms and CRBs in biology, health and agronomy; labels [[CENIR]] and [[iGENSEQ]]
@@ -35,29 +34,19 @@ This index covers all governance bodies, national and European research infrastr
 ## French Health Data and Legal Framework
 
 - [[ANS]] — Agence du Numerique en Sante; French health IT standardisation; [[SNOMED CT]] NRC; [[HL7 FHIR]] French profiles
-- [[AP-HP]] — Assistance Publique Hopitaux de Paris; EDS AP-HP ([[OMOP CDM]]); ICM partner via Pitie-Salpetriere
+- [[AP-HP]] — Assistance Publique Hopitaux de Paris; [[EDS AP-HP]] ([[OMOP CDM]]); ICM partner via Pitie-Salpetriere
 - [[CNIL]] — Commission Nationale de l'Informatique et des Libertés; French independent data protection authority; issues authorisations and reference methodologies for health and genomic research data; GDPR supervisory authority; oversight of [[Health Data Hub]], [[SNDS]], [[Banque ADN et Cellules]] and all French health research data processing
 - [[Code de la Sante Publique]] — French public health law; governs health data access, biobanking, clinical research
-- [[Health Data Hub]] — French national health data platform; [[SNDS]]; [[OMOP CDM]]; [[EHDS]] national HDAB candidate
-
-## French Clinical Research Infrastructure
-
-- [[CIC Neurosciences]] — INSERM CIC-1422; Inserm/[[AP-HP]] clinical trial platform at Pitié-Salpêtrière; operational backbone for ICM trial conduct; [[ECRIN]] node via F-CRIN
-- [[iCRIN]] — ICM's translational clinical research programme; 13 disease-area themes bridging basic research and AP-HP clinical services; backed by [[CIC Neurosciences]]
 
 ## Healthcare Interoperability
 
 - [[IHE]] — Integrating the Healthcare Enterprise; international initiative producing implementation profiles on top of [[HL7 FHIR]], [[DICOM]] and [[SNOMED CT]]; IHE France coordinated via [[ANS]]; foundational to [[EHDS]] technical compliance and [[AP-HP]] clinical IT architecture
 
-## French Research Data and Publication Infrastructure
-
-- [[Huma-Num]] — French national digital humanities infrastructure; DARIAH and CLARIN French node
-
-## Research Identifiers and Open Publishing
+## Research Data, Publishing and Open Science Infrastructure
 
 - [[cOAlition S]] — international funder consortium behind Plan S; mandates immediate open access for publicly funded research; ANR and ERC are members; Rights Retention Strategy; [[Zenodo]], [[HAL]] and [[OpenAIRE]] are compliant routes
-- [[DataCite]] — international DOI registration agency for research data and software; persistent identifier infrastructure underlying [[Zenodo]], [[DANDI Archive]], [[OpenNeuro]] and [[Recherche Data Gouv]]; aligned with [[DCAT]] and [[Dublin Core]]; [[ORCID]] integration
-- [[ORCID]] — persistent digital identifier for researchers; embedded across all repositories, funders and publishers in the graph; Rights Retention Strategy and [[ANR Open Science Policy]] mandates require ORCID; French coordination via INIST-CNRS
+- [[Huma-Num]] — French national digital humanities infrastructure; DARIAH and CLARIN French node
+
 ## European Research Infrastructures
 
 - [[BBMRI-ERIC]] — European biobanking infrastructure; [[OMOP CDM]], [[VCF]], [[Phenopackets]]
@@ -67,7 +56,6 @@ This index covers all governance bodies, national and European research infrastr
 - [[EOSC]] — European Open Science Cloud; mandates [[FAIR Principles|FAIR]] for EU-funded research
 - [[EOSC-Life]] — Horizon 2020 consortium of 13 ESFRI life science infrastructures; produced WorkflowHub, LS Login and [[RDMkit]]; key participants include [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[ELIXIR]], [[EMBL]], [[Euro-BioImaging]]
 - [[Euro-BioImaging]] — European bioimaging infrastructure; French node = [[France BioImaging]]
-- [[Human Brain Project]] — EU Horizon Flagship (2013-2023); created [[EBRAINS]]
 
 ## European Policy and Regulation
 

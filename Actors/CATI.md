@@ -4,7 +4,7 @@ aliases:
   - CATI
   - CATI Neuroimaging
 website: https://cati-neuroimaging.com
-type: infrastructure
+type: facility
 scope: french
 domain:
   - neuroimaging
@@ -16,7 +16,7 @@ tags:
 dg-publish: true
 ---
 
-# CATI - Centre d'Acquisition et de Traitement des Images
+# CATI — Centre d'Acquisition et de Traitement des Images
 
 ## Overview
 CATI is the French national neuroimaging data centre. Its headquarters are hosted at [[CEA]] NeuroSpin (Saclay), with a node also hosted at [[Paris Brain Institute]] where it manages neuroimaging data for ICM-led multisite cohort studies. It provides multi-site MRI harmonisation, automated quality control, [[BIDS]] conversion (CATIconv pipeline), and data management for multicenter longitudinal studies including MEMENTO, INSIGHT-preAD, and iShare.

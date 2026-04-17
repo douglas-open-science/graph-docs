@@ -4,7 +4,7 @@ aliases:
   - HDH
   - Plateforme des donnees de sante
 website: https://www.health-data-hub.fr
-type: infrastructure
+type: platform
 scope: french
 domain:
   - clinical
@@ -45,4 +45,3 @@ The Health Data Hub is the French national platform for health data, providing a
 
 ## Resources
 - https://www.health-data-hub.fr
-

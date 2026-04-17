@@ -49,8 +49,7 @@ The HBP established FAIR data sharing practices in neuroscience at a European sc
 
 ## Timeline
 - **2013** — HBP launched; 135 partner institutions; Chris Markram (EPFL) as director
-- **2015** — Major restructuring following open letter from 800+ neuroscientists
-  criticising original plan; focus shifted to infrastructure
+- **2015** — Major restructuring following open letter from 800+ neuroscientists criticising original plan; focus shifted to infrastructure
 - **2016–2020** — Infrastructure consolidation; EBRAINS pilot services; atlas development
 - **2020** — EBRAINS officially launched as successor infrastructure
 - **2023** — HBP project concluded; EBRAINS continues as independent ERIC candidate

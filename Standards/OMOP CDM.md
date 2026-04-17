@@ -63,17 +63,17 @@ OMOP CDM's key innovation is enabling **federated distributed network studies**:
 
 ## OMOP CDM in France
 - **[[Health Data Hub]]** — all SNDS data accessible via HDH Datalab is in OMOP CDM v5.4
-- **[[AP-HP]] EDS** — AP-HP's Entrepôt de Données de Santé is OMOP CDM-based; covers 8M+ patients from 39 AP-HP hospitals
+- **[[AP-HP]] [[EDS AP-HP|EDS]]** — AP-HP's Entrepôt de Données de Santé is [[OMOP CDM]]-based; covers 19M patients from 38 AP-HP hospitals
 - **i2b2 → OMOP migration** — many French hospitals are migrating from [[i2b2]] to OMOP CDM for better international interoperability
 - **[[ECRIN]]** — uses OMOP CDM for observational study data standardisation
 - **[[BBMRI-ERIC]]** — promotes OMOP CDM for biobank-linked clinical data
 
 ## Connections
-- Adopted by: [[Health Data Hub]], [[AP-HP]], [[ECRIN]], [[BBMRI-ERIC]], [[i2b2]]
+- Adopted by: [[Health Data Hub]], [[AP-HP]] ([[EDS AP-HP]]), [[ECRIN]], [[BBMRI-ERIC]], [[i2b2]]
 - Maps to: [[HL7 FHIR]] (bidirectional ETL; OMOP-on-FHIR mapping), [[CDISC]] (OMOP↔SDTM mapping for trial data)
 - Vocabularies: [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]], [[CCAM]], [[RxNorm]], [[MeSH]], [[HPO]], [[MONDO]], [[ORDO]]
 - Mandated by: [[EHDS]] (secondary use standardisation for European health data)
-- Relevant to: [[Paris Brain Institute]] (AP-HP EDS clinical data access for neurological disease research; Health Data Hub population neurology studies)
+- Relevant to: [[Paris Brain Institute]] ([[EDS AP-HP]] clinical data access for neurological disease research; [[Health Data Hub]] population neurology studies)
 
 ## Resources
 - https://ohdsi.org

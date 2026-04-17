@@ -49,6 +49,8 @@ This index covers all data platforms, repositories, and data capture systems in 
 
 - [[CleanWEB]] — Telemedicine Technologies eClinical suite; [[AP-HP]] institutional eCRF platform since 2003; regulatory-grade clinical trials
 - [[ClinicalTrials.gov]] — world's largest clinical trial registry and results database (NLM/NIH)
+- [[EDS AP-HP]] — AP-HP clinical data warehouse; 19M patients; [[OMOP CDM]] + [[HL7 FHIR]]; Cohort360; CNIL-authorised since 2017
+- [[Health Data Hub]] — French national health data platform; SNDS (67M people); secure Datalab; [[OMOP CDM]]; [[EHDS]] national HDAB candidate
 - [[i2b2]] — clinical data warehousing platform; deployed at [[AP-HP]] alongside [[OMOP CDM]]
 - [[REDCap]] — secure web-based eCRF and clinical data capture platform; supported at ICM by [[DAC]]
 - [[SNDS]] — Systeme National des Donnees de Sante; French national health data system; managed by [[Health Data Hub]]; core resource for epidemiological and health economics research
@@ -57,11 +59,13 @@ This index covers all data platforms, repositories, and data capture systems in 
 ## General Research Data and Publications
 
 - [[data.gouv.fr]] — French government open data portal; umbrella for [[Recherche Data Gouv]] and [[Health Data Hub]]; operated by Etalab/DINUM
+- [[DataCite]] — international DOI registration agency for research data and software; persistent identifier infrastructure underlying [[Zenodo]], [[OpenNeuro]], [[DANDI Archive]] and [[Recherche Data Gouv]]
 - [[HAL]] — French national open access publication archive; mandatory deposit under [[ANR Open Science Policy|ANR]], [[CNRS Open Science|CNRS]], [[Inserm Open Science|Inserm]] mandates; CCSD/CNRS operated
 - [[NIF]] — Neuroscience Information Framework; RRID identifiers for research resources; neuroscience repository registry
 - [[OpenAIRE]] — EU open science infrastructure; operates [[Zenodo]]; harvests 900+ repositories; Horizon Europe OA compliance monitoring
 - [[OPIDoR]] — French national RDM tools suite; DMP OPIDoR, Cat OPIDoR, DORANum, JurisDoR; INIST-CNRS operated
 - [[OSF]] — Open Science Framework / Center for Open Science; pre-registration, data/code sharing, preprints
+- [[ORCID]] — persistent digital identifier for researchers; embedded across all repositories, funders and publishers in the graph
 - [[Preprint Servers]] — bioRxiv (life sciences) and medRxiv (clinical research); open access by default; DOI; ORCID
 - [[RDMkit]] — [[ELIXIR]] research data management toolkit; life sciences FAIR guidance; French resources via [[IFB]]
 - [[Recherche Data Gouv]] — national multidisciplinary research data repository; recommended by [[ANR Open Science Policy|ANR]], [[CNRS Open Science|CNRS]], [[Inserm Open Science|Inserm]]
