@@ -19,12 +19,12 @@ dg-publish: true
 # iCRIN — Infrastructure for Clinical Research in Neurosciences
 
 ## Overview
-iCRIN (Infrastructure for Clinical Research in Neurosciences) is [[Paris Brain Institute]]'s translational clinical research programme, designed to bridge ICM's basic research teams with the clinical neurology and psychiatry services of the AP-HP DMU (Département Médico-Universitaire) Neurosciences at Pitié-Salpêtrière Hospital. Launched in 2019 with 13 thematic projects selected by ICM's Scientific Advisory Board, iCRIN serves as an accelerator for clinical research at the interface of basic neuroscience and patient care — building cohorts, developing biomarkers, and designing proof-of-concept studies across all major neurological and psychiatric disease areas treated at Pitié-Salpêtrière.
+iCRIN (Infrastructure for Clinical Research in Neurosciences) is [[Paris Brain Institute]]'s translational clinical research programme, designed to bridge [[Paris Brain Institute|ICM]]'s basic research teams with the clinical neurology and psychiatry services of the AP-HP DMU (Département Médico-Universitaire) Neurosciences at Pitié-Salpêtrière Hospital. Launched in 2019 with 13 thematic projects selected by [[Paris Brain Institute|ICM]]'s Scientific Advisory Board, iCRIN serves as an accelerator for clinical research at the interface of basic neuroscience and patient care — building cohorts, developing biomarkers, and designing proof-of-concept studies across all major neurological and psychiatric disease areas treated at Pitié-Salpêtrière.
 
-iCRIN is distinct from the [[CIC Neurosciences]] (CIC-1422), which provides the formal Inserm/AP-HP regulatory and operational infrastructure for clinical trials. iCRIN uses the CIC as its operational backbone while organising research activity thematically across disease areas and connecting clinical teams with ICM researchers.
+iCRIN is distinct from the [[CIC Neurosciences]] (CIC-1422), which provides the formal Inserm/AP-HP regulatory and operational infrastructure for clinical trials. iCRIN uses the CIC as its operational backbone while organising research activity thematically across disease areas and connecting clinical teams with [[Paris Brain Institute|ICM]] researchers.
 
 ## Structure and Thematic Projects
-iCRIN is organised around 13 disease-area themes, each a collaboration between an AP-HP clinical service and one or more ICM research teams:
+iCRIN is organised around 13 disease-area themes, each a collaboration between an AP-HP clinical service and one or more [[Paris Brain Institute|ICM]] research teams:
 
 - **Alzheimer's disease** — in collaboration with IM2A (Institut de la Mémoire et de la Maladie d'Alzheimer); cohort building, cognitive markers, biomarker-enriched early-phase trials
 - **Parkinson's disease** — familial forms cohort, prodromal biomarkers (CSF, imaging, biofluids), genetic risk
@@ -39,7 +39,7 @@ iCRIN is organised around 13 disease-area themes, each a collaboration between a
 - Additional themes covering movement disorders, pain, and neuroinflammation
 
 ## Role in the Clinical Research Ecosystem
-iCRIN integrates several ICM infrastructures:
+iCRIN integrates several [[Paris Brain Institute|ICM]] infrastructures:
 - **[[CIC Neurosciences]]** (CIC-1422) — operational backbone for trial conduct, regulatory submissions, patient recruitment
 - **[[CENIR]]** — neuroimaging endpoints (MRI, PET-MRI, MEG) for iCRIN studies
 - **[[Banque ADN et Cellules]]** — biobanking of cohort samples (DNA, CSF, plasma, cells)

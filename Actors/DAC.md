@@ -17,17 +17,17 @@ tags:
   - icm/uses
 dg-publish: true
 ---
-![[DAC_FR.png|400]]
+![[DAC.png|400]]
 # DAC — Data Analysis Core
 
 ## Overview
-The Data Analysis Core (DAC) is [[Paris Brain Institute]]'s bioinformatics and statistical analysis support platform, one of ICM's 10 core technological platforms. It provides computational expertise, analysis pipelines, training, and consultation to ICM research teams and external collaborators, bridging the gap between data production (at platforms like [[iGENSEQ]], [[CENIR]], and [[Banque ADN et Cellules]]) and publication-ready scientific outputs.
+The Data Analysis Core (DAC) is [[Paris Brain Institute]]'s bioinformatics and statistical analysis support platform, one of [[Paris Brain Institute|ICM]]'s 10 core technological platforms. It provides computational expertise, analysis pipelines, training, and consultation to [[Paris Brain Institute|ICM]] research teams and external collaborators, bridging the gap between data production (at platforms like [[iGENSEQ]], [[CENIR]], and [[Banque ADN et Cellules]]) and publication-ready scientific outputs.
 
-The DAC is staffed by bioinformaticians, statisticians, and data scientists who work embedded in or in close collaboration with ICM research teams. It implements [[FAIR Principles]] in ICM data management workflows and serves as the primary interface between ICM and national infrastructure providers [[IFB]] and [[OPIDoR]].
+The DAC is staffed by bioinformaticians, statisticians, and data scientists who work embedded in or in close collaboration with [[Paris Brain Institute|ICM]] research teams. It implements [[FAIR Principles]] in [[Paris Brain Institute|ICM]] data management workflows and serves as the primary interface between [[Paris Brain Institute|ICM]] and national infrastructure providers [[IFB]] and [[OPIDoR]].
 
 ## Divisions and Services
 
-The DAC is organised into four divisions serving both internal ICM teams and external biomedical research projects, on a fee-for-service.
+The DAC is organised into four divisions serving both internal [[Paris Brain Institute|ICM]] teams and external biomedical research projects, on a fee-for-service.
 
 ### Omics Analysis
 Processing and visualisation of high-throughput sequencing (NGS) data from [[iGENSEQ]]:
@@ -37,7 +37,7 @@ Processing and visualisation of high-throughput sequencing (NGS) data from [[iGE
 - **Epigenomics** — DNA methylation, ATAC-seq (chromatin accessibility), ChIP-seq
 - **Long-read sequencing** — Oxford Nanopore (ONT)
 - Pipelines built with Snakemake and Conda for reproducibility and portability
-- **DEJAVU** — ICM-internal tool aggregating exome/genome short variants from ~3,000 ICM project samples
+- **DEJAVU** — [[Paris Brain Institute|ICM]]-internal tool aggregating exome/genome short variants from ~3,000 [[Paris Brain Institute|ICM]] project samples
 - **QUBY** — [web interface](https://quby.icm-institute.org/) for researchers to self-explore RNA-seq, scRNA-seq, and WES data analysed by DAC
 
 ### Biostatistics
@@ -47,7 +47,7 @@ Processing and visualisation of high-throughput sequencing (NGS) data from [[iGE
 
 ### Data Management
 - FAIR data management: databases and secure web interfaces aligned with shared data models
-- Develops and implements ICM's data management policy
+- Develops and implements [[Paris Brain Institute|ICM]]'s data management policy
 - Data Management Plans in collaboration with CDO, legal, data protection, and integrity officers, and the innovation office
 
 ### Training and Outreach
@@ -66,11 +66,11 @@ DAC activities run on ICM IT-managed high-performance computing equipment:
 - Application servers
 
 ## Open Science Role
-The DAC is ICM's primary interface with the French and European open science infrastructure:
+The DAC is [[Paris Brain Institute|ICM]]'s primary interface with the French and European open science infrastructure:
 - [[IFB]] — DAC is a member of [[IFB]] and participates in the [[MUDIS4LS]] initiative (managed by IFB); IFB computing resources are planned for future use
 - Working groups — DAC participates in workgroups including [[GT-GeDeM]],  [[INCF Working Groups]] and [[GFRN]]
 - [[OPIDoR]] — DAC provides DMP training and support using [[OPIDoR]] tools
-- [[FAIR Principles]] — the Data Management division implements FAIR data management across ICM through databases, data models, and policy development
+- [[FAIR Principles]] — the Data Management division implements FAIR data management across [[Paris Brain Institute|ICM]] through databases, data models, and policy development
 - **Reproducibility** — omics pipelines use Snakemake, Conda and open-source tools
 
 ## Connections

@@ -46,9 +46,9 @@ Cross-node thematic communities focusing on specific research areas: **Human Dat
 The ELIXIR Authentication and Authorisation Infrastructure (ELIXIR AAI) provides federated identity (researchers log in once using their institutional account via eduGAIN and access all ELIXIR services), group and permission management for controlled-access data (e.g. [[EGA]] access), and the basis for the European Genome-phenome Archive DAC access workflow.
 
 ## Relevance to Paris Brain Institute
-- **[[IFB]]** (ELIXIR-FR) provides ICM with NNCR computing, FAIR-Checker, DMP tools, and usegalaxy.fr — all ELIXIR-delivered services
+- **[[IFB]]** (ELIXIR-FR) provides [[Paris Brain Institute|ICM]] with NNCR computing, FAIR-Checker, DMP tools, and usegalaxy.fr — all ELIXIR-delivered services
 - **[[RDMkit]]** is an ELIXIR product providing research data management guidance including a France-specific page maintained by IFB
-- **[[EGA]]** and **[[EVA]]** (ELIXIR Core Data Resources at EMBL-EBI) are the primary controlled-access and open-access genomics repositories for ICM's [[iGENSEQ]] sequencing data
+- **[[EGA]]** and **[[EVA]]** (ELIXIR Core Data Resources at EMBL-EBI) are the primary controlled-access and open-access genomics repositories for [[Paris Brain Institute|ICM]]'s [[iGENSEQ]] sequencing data
 - **[[MUDIS4LS]]** is the French national infrastructure project built on IFB (ELIXIR-FR) to advance FAIR data management aligned with ELIXIR standards
 
 ## Connections

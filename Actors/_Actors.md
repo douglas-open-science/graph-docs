@@ -8,19 +8,19 @@ dg-publish: true
 
 *[[MOC]]*
 
-This index covers all organisational nodes in the graph: research institutes, international consortia, funding bodies, genomics organisations, bioimaging bodies, and ICM's own internal platforms and core facilities. The central node of the entire graph is [[Paris Brain Institute]] (ICM), whose platforms and affiliations drive much of the network's topology.
+This index covers all organisational nodes in the graph: research institutes, international consortia, funding bodies, genomics organisations, bioimaging bodies, and [[Paris Brain Institute|ICM]]'s own internal platforms and core facilities. The central node of the entire graph is [[Paris Brain Institute]] (ICM), whose platforms and affiliations drive much of the network's topology.
 
 ---
 
 ## ICM — Paris Brain Institute and Core Facilities
 
-- [[Banque ADN et Cellules]] — ICM DNA and cell biobank; [[IBiSA]]-labelled; [[BBMRI-ERIC]] partner; upstream source for [[iGENSEQ]]
-- [[CATI]] — ICM neuroimaging data centre; multi-site MRI harmonisation, BIDS conversion, QC pipelines; [[France Life Imaging]] node
-- [[CENIR]] — ICM neuroimaging centre; 3T MRI x2, PET-MRI, MEG; [[France Life Imaging]] node; data via [[CATI]]
+- [[Banque ADN et Cellules]] — [[Paris Brain Institute|ICM]] DNA and cell biobank; [[IBiSA]]-labelled; [[BBMRI-ERIC]] partner; upstream source for [[iGENSEQ]]
+- [[CATI]] — [[Paris Brain Institute|ICM]] neuroimaging data centre; multi-site MRI harmonisation, BIDS conversion, QC pipelines; [[France Life Imaging]] node
+- [[CENIR]] — [[Paris Brain Institute|ICM]] neuroimaging centre; 3T MRI x2, PET-MRI, MEG; [[France Life Imaging]] node; data via [[CATI]]
 - [[CIC Neurosciences]] — INSERM CIC-1422; Inserm/[[AP-HP]] clinical trial platform at Pitié-Salpêtrière; ~80 studies/year; [[ECRIN]] node via F-CRIN
-- [[DAC]] — ICM Data Analysis Core; bioinformatics, statistics, FAIR workflows; [[IFB]]/[[OPIDoR]] interface
-- [[iCRIN]] — ICM translational clinical research programme; 13 disease-area themes; backed by [[CIC Neurosciences]]
-- [[iGENSEQ]] — ICM NGS platform; RNA-seq, scRNA-seq, WGS/WES; data to [[NCBI GEO]] / [[EGA]] / [[EVA]]
+- [[DAC]] — [[Paris Brain Institute|ICM]] Data Analysis Core; bioinformatics, statistics, FAIR workflows; [[IFB]]/[[OPIDoR]] interface
+- [[iCRIN]] — [[Paris Brain Institute|ICM]] translational clinical research programme; 13 disease-area themes; backed by [[CIC Neurosciences]]
+- [[iGENSEQ]] — [[Paris Brain Institute|ICM]] NGS platform; RNA-seq, scRNA-seq, WGS/WES; data to [[NCBI GEO]] / [[EGA]] / [[EVA]]
 - [[Paris Brain Institute]] — ICM; central node of this graph; hosts [[CENIR]], [[CATI]], [[iGENSEQ]], [[DAC]], [[Banque ADN et Cellules]] and 5 other platforms
 
 ## Paris and French Peer Institutions
@@ -29,7 +29,7 @@ This index covers all organisational nodes in the graph: research institutes, in
 - [[Institut Curie]] — PICT-IBiSA imaging platform; [[France BioImaging]] node; [[QUAREP-LiMi]] participation
 - [[Institut de Myologie]] — international reference centre for neuromuscular diseases; co-located at Pitie-Salpetriere; founding [[NeurATRIS]] node
 - [[Institut Pasteur]] — founding [[France BioImaging]] node; Icy software; strong open science policy (90% OA)
-- [[Sorbonne Universite]] — founding governing member of ICM; Faculty of Medicine at Pitie-Salpetriere; strong open science policy
+- [[Sorbonne Universite]] — founding governing member of [[Paris Brain Institute|ICM]]; Faculty of Medicine at Pitie-Salpetriere; strong open science policy
 
 ## CURE-ND Alliance Partners
 
@@ -45,8 +45,8 @@ This index covers all organisational nodes in the graph: research institutes, in
 - [[Brain-MINDS]] — Japan's AMED-funded brain mapping programme; open marmoset atlas; SRPBS dataset on [[OpenNeuro]]
 - [[CONP]] — Canadian Open Neuroscience Platform; federated [[BIDS]] portal; DataLad backend
 - [[Donders Institute]] — European open-data pioneer; FieldTrip toolbox; mandatory data sharing policy
-- [[ENIGMA Consortium]] — federated meta-analysis across 45+ working groups; ICM participates
-- [[Human Brain Project]] — EU Horizon Flagship (2013–2023); created [[EBRAINS]]; Julich Brain Atlas; [[openMINDS]]; ICM participant
+- [[ENIGMA Consortium]] — federated meta-analysis across 45+ working groups; [[Paris Brain Institute|ICM]] participates
+- [[Human Brain Project]] — EU Horizon Flagship (2013–2023); created [[EBRAINS]]; Julich Brain Atlas; [[openMINDS]]; [[Paris Brain Institute|ICM]] participant
 - [[Human Connectome Project]] — landmark open MRI dataset; produced [[CIFTI]] format
 - [[IBL]] — International Brain Laboratory; fully open data/code model; Brain Wide Map on [[DANDI Archive]]
 - [[INCF]] — International Neuroinformatics Coordinating Facility; governs [[BIDS]], endorses [[NWB]]/[[HED]]/[[NIDM]]

@@ -57,7 +57,7 @@ EBRAINS is one of the flagship neuroscience services within [[EOSC]]: EBRAINS da
 - Partners: [[INCF]], [[ELIXIR]], [[ECRIN]], [[Paris Brain Institute]], [[Donders Institute]], [[GA4GH]]
 - Atlases: Julich Brain Atlas, Allen CCF ([[UBERON]] annotation)
 - Simulation: SpiNNaker, BrainScaleS, NEST, NEURON
-- Relevant to: [[Paris Brain Institute]] (ICM participates; data sharing; atlas-linked research; [[openMINDS]] metadata for BIDS/NWB datasets)
+- Relevant to: [[Paris Brain Institute]] ([[Paris Brain Institute|ICM]] participates; data sharing; atlas-linked research; [[openMINDS]] metadata for BIDS/NWB datasets)
 
 ## Resources
 - https://ebrains.eu

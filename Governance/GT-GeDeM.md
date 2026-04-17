@@ -41,7 +41,7 @@ RTmfm partners with [[France BioImaging]] and GDR Imabio for the annual "Assises
 
 ## Connections
 - Parent network: RTmfm / CNRS MITI
-- Member: [[Paris Brain Institute]] (ICM participates in this group)
+- Member: [[Paris Brain Institute]] ([[Paris Brain Institute|ICM]] participates in this group)
 - Related working group: [[QUAREP-LiMi]] (RTmfm GT-3M is active in QUAREP-LiMi)
 - Standards alignment: [[OME File Formats]], [[FAIR Principles]] (F and R pillars)
 - Tools: [[OME]] (OMERO recommended for platform data management)

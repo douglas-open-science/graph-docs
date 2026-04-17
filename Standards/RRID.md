@@ -31,8 +31,8 @@ Each resource type is managed by a dedicated authority database:
 | Software / tools / databases | `RRID:SCR_` | SciCrunch Registry |
 | Core facilities | `RRID:SCR_` | SciCrunch Registry / CoreMarketplace |
 
-## RRIDs for ICM Core Facilities
-All ICM platforms are registered in the SciCrunch Registry and should be cited using their RRID in publications that use their services:
+## RRIDs for [[Paris Brain Institute|ICM]] Core Facilities
+All [[Paris Brain Institute|ICM]] platforms are registered in the SciCrunch Registry and should be cited using their RRID in publications that use their services:
 
 | Platform | RRID | SciCrunch record |
 |---|---|---|

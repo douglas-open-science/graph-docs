@@ -21,7 +21,7 @@ dg-publish: true
 # CENIR — Centre de NeuroImagerie de Recherche
 
 ## Overview
-CENIR (Centre de NeuroImagerie de Recherche) is [[Paris Brain Institute]]'s human neuroimaging research centre, one of ICM's 10 core technological platforms. Located at Pitié-Salpêtrière Hospital, it provides state-of-the-art multimodal human neuroimaging for research and translational studies, serving ICM research teams, [[NeurATRIS]] external users, and academic and industrial collaborators.
+CENIR (Centre de NeuroImagerie de Recherche) is [[Paris Brain Institute]]'s human neuroimaging research centre, one of [[Paris Brain Institute|ICM]]'s 10 core technological platforms. Located at Pitié-Salpêtrière Hospital, it provides state-of-the-art multimodal human neuroimaging for research and translational studies, serving [[Paris Brain Institute|ICM]] research teams, [[NeurATRIS]] external users, and academic and industrial collaborators.
 
 ## Equipment
 - **3T MRI × 2** — structural, functional (fMRI), diffusion, spectroscopy
@@ -49,7 +49,7 @@ For individual research projects outside the CATI framework, data management is 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]
 - Data management: [[CATI]] (multisite cohort data; DICOM → NIfTI → BIDS); individual research projects managed independently
-- Part of: [[France Life Imaging]] (FLI primary neuroimaging node at ICM)
+- Part of: [[France Life Imaging]] (FLI primary neuroimaging node at [[Paris Brain Institute|ICM]])
 - Labelled by: [[IBiSA]] (national platform quality label)
 - External access: [[NeurATRIS]] (clinical neuroimaging for Phase I/II trial endpoints)
 - Standards: [[BIDS]], [[NIfTI]], [[DICOM]], [[EDF]] (clinical EEG and SEEG recordings), [[BrainVision]] (research EEG)

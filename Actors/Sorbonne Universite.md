@@ -19,7 +19,7 @@ dg-publish: true
 # Sorbonne Université
 
 ## Overview
-Sorbonne Université is one of France's leading research-intensive universities, formed in 2018 through the merger of Paris-Sorbonne (Paris IV) and Pierre et Marie Curie University (UPMC / Paris VI). It is a founding and governing member of [[Paris Brain Institute]], alongside [[CNRS Open Science]], [[Inserm Open Science]], and [[AP-HP]]. Sorbonne Université hosts the Faculty of Medicine (Pitié-Salpêtrière) and the Faculty of Science and Engineering, making it central to the clinical and scientific ecosystem within which ICM operates.
+Sorbonne Université is one of France's leading research-intensive universities, formed in 2018 through the merger of Paris-Sorbonne (Paris IV) and Pierre et Marie Curie University (UPMC / Paris VI). It is a founding and governing member of [[Paris Brain Institute]], alongside [[CNRS Open Science]], [[Inserm Open Science]], and [[AP-HP]]. Sorbonne Université hosts the Faculty of Medicine (Pitié-Salpêtrière) and the Faculty of Science and Engineering, making it central to the clinical and scientific ecosystem within which [[Paris Brain Institute|ICM]] operates.
 
 With 55,000+ students, 6,000+ researchers, and 100+ laboratories, Sorbonne Université is France's largest university by research output and a major European research institution. It holds a strong open science policy commitment formalised in its strategic plan.
 
@@ -33,11 +33,11 @@ Sorbonne Université has formally committed to open science across four pillars:
 Full policy: https://www.sorbonne-universite.fr/recherche-et-innovation/lengagement-pour-la-science-ouverte
 
 ## Relationship to Paris Brain Institute
-Sorbonne Université is one of ICM's five founding and supervising institutions:
-- Provides academic affiliation for all ICM research staff
-- Co-governs ICM alongside CNRS, Inserm, AP-HP, and the ICM Foundation
-- Faculty of Medicine (Saint-Antoine and Pitié-Salpêtrière campuses) provides the hospital partnership base for clinical research at ICM
-- Masters and doctoral programmes in neuroscience and clinical research train ICM's next generation of researchers
+Sorbonne Université is one of [[Paris Brain Institute|ICM]]'s five founding and supervising institutions:
+- Provides academic affiliation for all [[Paris Brain Institute|ICM]] research staff
+- Co-governs [[Paris Brain Institute|ICM]] alongside CNRS, Inserm, AP-HP, and the ICM Foundation
+- Faculty of Medicine (Saint-Antoine and Pitié-Salpêtrière campuses) provides the hospital partnership base for clinical research at [[Paris Brain Institute|ICM]]
+- Masters and doctoral programmes in neuroscience and clinical research train [[Paris Brain Institute|ICM]]'s next generation of researchers
 
 ## Key Research Structures
 - **Institut du Cerveau (ICM)** — [[Paris Brain Institute]] (brain and spine)

@@ -45,7 +45,7 @@ across all member infrastructures.
 - Member infrastructures: [[France BioImaging]], [[France Life Imaging]], [[IFB]]
 - European integration: [[ELIXIR]], [[Euro-BioImaging]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[EOSC]]
 - Policy alignment: [[ANR Open Science Policy]], [[Ouvrir la Science]]
-- Relevant to: [[Paris Brain Institute]] (FBI, FLI, IFB are all ICM-adjacent)
+- Relevant to: [[Paris Brain Institute]] (FBI, FLI, IFB are all [[Paris Brain Institute|ICM]]-adjacent)
 
 ## Resources
 - https://www.insb.cnrs.fr/fr/infrastructures-nationales

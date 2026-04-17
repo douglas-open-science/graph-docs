@@ -19,7 +19,7 @@ dg-publish: true
 # CEA — Commissariat à l'énergie atomique et aux énergies alternatives
 
 ## Overview
-The CEA (Commissariat à l'énergie atomique et aux énergies alternatives) is France's national research organisation for energy, defence, information technologies, and life sciences. Founded in 1945, it is one of the largest public research bodies in France and Europe. For neuroscience and the open science ecosystem, CEA's most relevant division is **CEA-NeuroSpin / CEA Paris-Saclay**, which houses two major research facilities directly connected to ICM and the French translational neuroscience infrastructure.
+The CEA (Commissariat à l'énergie atomique et aux énergies alternatives) is France's national research organisation for energy, defence, information technologies, and life sciences. Founded in 1945, it is one of the largest public research bodies in France and Europe. For neuroscience and the open science ecosystem, CEA's most relevant division is **CEA-NeuroSpin / CEA Paris-Saclay**, which houses two major research facilities directly connected to [[Paris Brain Institute|ICM]] and the French translational neuroscience infrastructure.
 
 CEA coordinates [[NeurATRIS]], the French national translational neuroscience infrastructure and French component of [[EATRIS]]-ERIC.
 
@@ -48,7 +48,7 @@ CEA's ultra-high-field MRI centre, one of the most powerful in Europe:
 ## Connections
 - Coordinates: [[NeurATRIS]] (CEA is the umbrella coordinator and funder)
 - Part of: [[France Life Imaging]] (via NeuroSpin and SHFJ)
-- Partner: [[Paris Brain Institute]] (NeurATRIS shared services; CENIR/ICM ↔ SHFJ/MIRCen translational continuum)
+- Partner: [[Paris Brain Institute]] (NeurATRIS shared services; CENIR/[[Paris Brain Institute|ICM]] ↔ SHFJ/MIRCen translational continuum)
 - Partner: [[Institut de Myologie]] (NeurATRIS node)
 - European parent: [[EATRIS]] (NeurATRIS is the French EATRIS neuroscience node)
 - Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]]

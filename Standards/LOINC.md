@@ -22,7 +22,7 @@ dg-publish: true
 ## Overview
 LOINC is the universal standard for identifying medical laboratory tests, clinical observations, outcomes measures, imaging studies, and clinical documents. Developed by the Regenstrief Institute (Indiana University), LOINC provides a common language for exchanging clinical results between systems — meaning a serum amyloid-beta measurement at Pitié-Salpêtrière can be unambiguously identified and compared with one from any other institution worldwide. For [[Paris Brain Institute]], LOINC is the key standard for coding biomarker data (CSF amyloid, tau, NfL), imaging reports, and clinical assessment scales.
 
-## Key Uses for ICM
+## Key Uses for [[Paris Brain Institute|ICM]]
 - **CSF and blood biomarkers** — amyloid-β 42/40, phospho-tau 181, NfL (neurofilament light chain) used in Alzheimer's and neurodegeneration research
 - **Imaging reports** — MRI and PET report coding
 - **Clinical scales** — MMSE (Mini-Mental State Examination), MoCA (Montreal Cognitive Assessment), UPDRS (Parkinson's rating scale)

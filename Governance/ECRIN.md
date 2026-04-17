@@ -18,7 +18,7 @@ dg-publish: true
 ## Overview
 ECRIN (European Clinical Research Infrastructure Network) is a European research infrastructure that supports the conduct of multinational, non-commercial clinical trials and other clinical research studies across Europe. Established in 2004 and becoming an ERIC in 2013, ECRIN provides regulatory expertise, data management support, and a network of national partner organisations that facilitate the practical aspects of running clinical studies across multiple European countries — from regulatory submissions and ethics approvals to data collection and monitoring.
 
-For [[Paris Brain Institute]], ECRIN is directly relevant through [[AP-HP]] as the French national partner, and through ICM's participation in multinational neurological disease trials that require pan-European site coordination.
+For [[Paris Brain Institute]], ECRIN is directly relevant through [[AP-HP]] as the French national partner, and through [[Paris Brain Institute|ICM]]'s participation in multinational neurological disease trials that require pan-European site coordination.
 
 ## What ECRIN Does
 

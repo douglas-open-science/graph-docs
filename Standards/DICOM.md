@@ -34,9 +34,9 @@ DICOM defines **Service-Object Pair (SOP) Classes** for each imaging modality an
 
 | SOP Class | Description | ICM relevance |
 |---|---|---|
-| MR Image Storage | Structural/functional MRI | CENIR 3T MRI ×2 |
-| Enhanced MR Image | Multi-frame MRI (fMRI, diffusion) | CENIR fMRI/dMRI |
-| PET Image Storage | PET molecular imaging | CENIR PET-MRI |
+| MR Image Storage | Structural/functional MRI | [[Paris Brain Institute|ICM]] CENIR 3T MRI ×2 |
+| Enhanced MR Image | Multi-frame MRI (fMRI, diffusion) | [[Paris Brain Institute|ICM]] CENIR fMRI/dMRI |
+| PET Image Storage | PET molecular imaging | [[Paris Brain Institute|ICM]] CENIR PET-MRI |
 | Secondary Capture | Screenshots, processed images | QC images |
 | CT Image Storage | Computed tomography | AP-HP clinical scans |
 | Digital X-Ray | Radiography | AP-HP |

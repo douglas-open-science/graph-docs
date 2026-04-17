@@ -12,9 +12,23 @@ dg-home: true
 
 # Map of Content
 
-This page maps the **open science** ecosystem for neuroscience: the frameworks, data standards, platforms, infrastructure and working groups that together make up the field. The aim is to make the landscape navigable by making explicit the dependencies and convergences between its many actors. The graph is anchored at the [[Paris Brain Institute]] and its French and European research infrastructure context, but extends outward to cover the broader international open neuroscience ecosystem and is open to further expansion.
+This page maps the **open science** ecosystem for neuroscience: the frameworks, data standards, platforms, infrastructure, initiatives and working groups that together make up the field. The aim is to make the landscape navigable by making explicit the dependencies and convergences between its many nodes. The graph is anchored at the [[Paris Brain Institute]] and its French and European research infrastructure context, but extends outward to cover the broader international open neuroscience ecosystem and is open to further expansion.
 
-A few structural axes orient the graph: [[Paris Brain Institute]] sits within a set of French national infrastructures ([[France Life Imaging]], [[France BioImaging]], [[IFB]], [[NeurATRIS]]) that connect upward to their European counterparts ([[Euro-BioImaging]], [[ELIXIR]], [[EATRIS]], [[EOSC]]). On the standards side, [[BIDS]] and [[NWB]] form the spine of open neuroimaging and neurophysiology data, implemented across repositories such as [[OpenNeuro]], [[DANDI Archive]] and [[EBRAINS]]. In the clinical domain, [[OMOP CDM]], [[HL7 FHIR]] and [[SNOMED CT]] are the interoperability standards connecting [[AP-HP]] and the [[EDS AP-HP]], the [[Health Data Hub]] and the [[EHDS]].
+A few structural axes orient the graph:
+
+**French-to-European infrastructure.** [[Paris Brain Institute]] sits within a set of French national infrastructures ([[France Life Imaging]], [[France BioImaging]], [[IFB]], [[NeurATRIS]]) that connect upward to their European counterparts ([[Euro-BioImaging]], [[ELIXIR]], [[EATRIS]], [[EOSC]]). The labelling and quality framework for [[Paris Brain Institute|ICM]]'s own platforms ([[CENIR]], [[iGENSEQ]], [[Banque ADN et Cellules]]) runs through [[IBiSA]], which feeds into the [[INBS]] umbrella.
+
+**Neuroimaging and neurophysiology standards.** [[BIDS]] and [[NWB]] form the spine of open neuroimaging and neurophysiology data, governed by [[INCF]] and implemented across repositories such as [[OpenNeuro]], [[DANDI Archive]], and [[EBRAINS]]. [[CATI]] handles multisite MRI harmonisation for [[Paris Brain Institute|ICM]]-associated cohorts such as MEMENTO, INSIGHT-preAD and iShare, with [[CENIR]] as [[Paris Brain Institute|ICM]]'s acquisition platform.
+
+**Clinical data and health interoperability.** [[OMOP CDM]], [[HL7 FHIR]], and [[SNOMED CT]] are the interoperability standards connecting [[AP-HP]] and the [[EDS AP-HP]], the [[Health Data Hub]], the [[SNDS]], and the [[EHDS]]. The OMOP vocabulary draws on [[ICD-10]], [[LOINC]], [[RxNorm]], and [[CCAM]] as source terminologies.
+
+**Genomics and single-cell data.** [[iGENSEQ]] produces sequencing data deposited in [[NCBI GEO]] (open) or [[EGA]]/[[dbGaP]] (controlled access), governed by [[GA4GH]] standards for data access and interoperability. Single-cell data aligns with [[AnnData]] and [[Cell Ontology]], with [[BICAN]] providing the international cell atlas reference.
+
+**Open science policy.** [[Ouvrir la Science]] drives French open science mandates, implemented through [[ANR Open Science Policy]], [[CNRS Open Science]], and [[Inserm Open Science]], directing deposits to [[HAL]] (publications), [[Recherche Data Gouv]] (data), and [[Software Heritage]] (code), with [[OPIDoR]] providing the DMP infrastructure. These align upward to [[EOSC]] and [[OpenAIRE]] at the European level.
+
+**Rare disease and phenotyping.** [[HPO]] and [[ORDO]] are the primary phenotyping standards for rare neurological disease. [[HPO]] is used for phenotype annotation in controlled-access genomic repositories ([[EGA]], [[dbGaP]]) and linked through [[Phenopackets]] for genotype-phenotype association. [[MONDO]] harmonises disease classifications across [[ICD-10]], [[OMIM]], and [[ORDO]] into a single hierarchy. [[BBMRI-ERIC]] promotes [[Phenopackets]] and [[OMOP CDM]] for cross-biobank discoverability, a network in which [[Paris Brain Institute|ICM]]'s [[Banque ADN et Cellules]] participates as a CRB (Centre de Ressources Biologiques, biological resource centre).
+
+**International neuroscience community.** [[INCF]] coordinates standards governance across [[BIDS Steering Group]], [[NWB Working Group]], and [[INCF Working Groups]]. [[Paris Brain Institute|ICM]] participates in [[ENIGMA Consortium]] for federated neuroimaging meta-analysis and in [[CURE-ND]] and [[JPND]] for European neurodegeneration research alliances, with counterpart institutes including [[DZNE]], [[UK DRI]], and [[Human Brain Project]]/[[EBRAINS]].
 
 
 ---

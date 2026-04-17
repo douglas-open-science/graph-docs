@@ -22,7 +22,7 @@ dg-publish: true
 ## Overview
 BBMRI-ERIC (Biobanking and Biomolecular Resources Research Infrastructure — European Research Infrastructure Consortium) is the European research infrastructure for biobanking, connecting national biobank networks across 20+ member countries to enable standardised biological sample and data sharing for biomedical research. Established as an ERIC in 2013 under ESFRI coordination, BBMRI-ERIC provides the governance, standards, and IT infrastructure that allow researchers to discover, access, and use biological samples and associated data from biobanks across Europe.
 
-For [[Paris Brain Institute]], BBMRI-ERIC is directly relevant through the [[Banque ADN et Cellules]] — ICM's biobank which operates within the French BIOBANQUES node of BBMRI-ERIC — and through [[Institut de Myologie]]'s Myobank-AFM, which also participates in the BBMRI-ERIC network.
+For [[Paris Brain Institute]], BBMRI-ERIC is directly relevant through the [[Banque ADN et Cellules]] — [[Paris Brain Institute|ICM]]'s biobank which operates within the French BIOBANQUES node of BBMRI-ERIC — and through [[Institut de Myologie]]'s Myobank-AFM, which also participates in the BBMRI-ERIC network.
 
 ## Structure
 
@@ -42,7 +42,7 @@ BBMRI-ERIC is part of the ESFRI Health and Food Research Infrastructure cluster 
 
 ## Connections
 - French node: BIOBANQUES (federates French biobanks including [[Banque ADN et Cellules]])
-- ICM connection: [[Banque ADN et Cellules]] (neurology biobank), [[Institut de Myologie]] (Myobank-AFM — neuromuscular biobank)
+- [[Paris Brain Institute|ICM]] connection: [[Banque ADN et Cellules]] (neurology biobank), [[Institut de Myologie]] (Myobank-AFM — neuromuscular biobank)
 - ESFRI cluster: [[ELIXIR]], [[EATRIS]], [[ECRIN]], [[Euro-BioImaging]]
 - Standards: [[OMOP CDM]], [[HL7 FHIR]], [[VCF]], [[Phenopackets]], MIABIS
 - Access governance: [[GA4GH]] DUO (Data Use Ontology) for consent term machine-reading

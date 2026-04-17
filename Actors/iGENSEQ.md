@@ -19,7 +19,7 @@ dg-publish: true
 # iGENSEQ — Genomics and Sequencing Platform
 
 ## Overview
-iGENSEQ is [[Paris Brain Institute]]'s next-generation sequencing (NGS) platform, one of ICM's 10 core technological platforms. It provides a full suite of genomic sequencing services to ICM research teams and external academic and industrial collaborators, covering bulk transcriptomics, single-cell genomics, whole-genome and whole-exome sequencing, and targeted panels.
+iGENSEQ is [[Paris Brain Institute]]'s next-generation sequencing (NGS) platform, one of [[Paris Brain Institute|ICM]]'s 10 core technological platforms. It provides a full suite of genomic sequencing services to [[Paris Brain Institute|ICM]] research teams and external academic and industrial collaborators, covering bulk transcriptomics, single-cell genomics, whole-genome and whole-exome sequencing, and targeted panels.
 
 ## Services
 - **RNA-seq** — bulk, stranded, total or polyA-selected
@@ -33,7 +33,7 @@ iGENSEQ is [[Paris Brain Institute]]'s next-generation sequencing (NGS) platform
 ## Open Science Connections
 - **Data deposition** — sequencing data from publications deposited in [[NCBI GEO]] (open) or [[EGA]] (controlled access for human data)
 - **Variant data** — variant calls in [[VCF]] format; deposited in [[EVA]] or [[dbGaP]] depending on consent conditions
-- **Standards** — data aligned with [[GA4GH]] standards; [[GO]] term enrichment for transcriptomics; [[HPO]]/[[ORDO]] phenotype annotation for rare disease genomics
+- **Standards** — data aligned with [[GA4GH]] standards; [[GO]] term enrichment for transcriptomics; [[HPO]] phenotype annotation for rare disease genomics
 - **Biobank link** — primary downstream user of [[Banque ADN et Cellules]] DNA and RNA stocks
 - **Bioinformatics** — analysis pipelines run via [[IFB]] computing resources (MUDIS4LS/NNCR); [[DAC]] provides bioinformatics support
 

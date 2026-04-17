@@ -25,7 +25,7 @@ JPND connects the key institutes that are also [[CURE-ND]] alliance members:
 [[CNRS Open Science]] and [[Inserm Open Science]] as participating funders).
 
 ## Structure and Funding Mechanism
-JPND operates through transnational joint calls (JTC — Joint Transnational Calls), in which national funding agencies co-fund multi-country consortia addressing shared research priorities. Research groups from ICM/Paris can access JPND funding through ANR (Agence Nationale de la Recherche) as France's JPND national
+JPND operates through transnational joint calls (JTC — Joint Transnational Calls), in which national funding agencies co-fund multi-country consortia addressing shared research priorities. Research groups from [[Paris Brain Institute|ICM]]/Paris can access JPND funding through ANR (Agence Nationale de la Recherche) as France's JPND national
 funding body.
 
 Key funding categories:
@@ -44,8 +44,8 @@ JPND has established an **Ethics Board** addressing open data and responsible co
 JPND is also one of the members of the **EBRA (European Brain Research Area)** project, which coordinated European and global brain initiatives including HBP/EBRAINS, ERA-Net NEURON, and [[ENIGMA Consortium]].
 
 ## Connections
-- Key national participants: [[DZNE]] (Germany), [[UK DRI]] (UK), ICM/CNRS/Inserm (France), plus 27+ other national research agencies
-- Alliance overlap: [[CURE-ND]] (DZNE, UK DRI, ICM are all JPND and CURE-ND members)
+- Key national participants: [[DZNE]] (Germany), [[UK DRI]] (UK), [[Paris Brain Institute|ICM]]/CNRS/Inserm (France), plus 27+ other national research agencies
+- Alliance overlap: [[CURE-ND]] ([[DZNE]], [[UK DRI]], [[Paris Brain Institute|ICM]] are all JPND and CURE-ND members)
 - Infrastructure: [[EBRAINS]], [[EOSC]], [[BBMRI-ERIC]]
 - Consortia: [[ENIGMA Consortium]] (EBRA coordination)
 - Policy: [[EC Open Science Policy]], [[ANR Open Science Policy]]

@@ -27,19 +27,19 @@ dg-publish: true
 ## Overview
 The Paris Brain Institute (Institut du Cerveau — ICM) is a world-leading neuroscience research centre located at Pitié-Salpêtrière Hospital, Paris. It unites basic science, clinical neurology, and translational research under one roof, co-governed by [[CNRS Open Science]], [[Inserm Open Science]], [[AP-HP]], and [[Sorbonne Universite]].
 
-ICM operates 10 core technological platforms and participates in the major French and European open science infrastructures. It is a member node of [[NeurATRIS]] (French translational neuroscience infrastructure, French component of [[EATRIS]]), a participant in [[MUDIS4LS]] (IFB-led FAIR data infrastructure), and active in [[EBRAINS]], [[ENIGMA Consortium]], and [[France BioImaging]] through its platforms [[CATI]] ([[France Life Imaging]]) and ICM Quant. Data management and bioinformatics are centralised through [[CATI]] (neuroimaging) and [[DAC]] (genomics and multi-omics), with open science compliance implemented through [[OPIDoR]] and [[HAL]].
+[[Paris Brain Institute|ICM]] operates 10 core technological platforms and participates in the major French and European open science infrastructures. It is a member node of [[NeurATRIS]] (French translational neuroscience infrastructure, French component of [[EATRIS]]), a participant in [[MUDIS4LS]] (IFB-led FAIR data infrastructure), and active in [[EBRAINS]], [[ENIGMA Consortium]], and [[France BioImaging]] through its platforms [[CATI]] ([[France Life Imaging]]) and [[Paris Brain Institute|ICM]] Quant. Data management and bioinformatics are centralised through [[CATI]] (neuroimaging) and [[DAC]] (genomics and multi-omics), with open science compliance implemented through [[OPIDoR]] and [[HAL]].
 
 ## Core Facilities
 
-ICM operates 10 technological platforms accessible to internal and external researchers via https://plateforme.institutducerveau.org.
+[[Paris Brain Institute|ICM]] operates 10 technological platforms accessible to internal and external researchers via https://plateforme.institutducerveau.org.
 
 ### CENIR — Centre de NeuroImagerie de Recherche
 https://cenir.institutducerveau.org — Human neuroimaging research centre. Equipment: 3T MRI (×2), simultaneous PET-MRI (Siemens Biograph mMR), MEG (Elekta Neuromag), EEG, TMS, eye-tracking. Supports structural, functional, diffusion, spectroscopy, and molecular imaging. Data managed via [[CATI]] pipelines; primary site for MEMENTO, INSIGHT-preAD, and iShare cohorts.
 
 ### CATI — Centre d'Acquisition et de Traitement des Images
-https://cati-neuroimaging.com — French national neuroimaging data management centre. HQ at [[CEA]] NeuroSpin; also hosted at ICM. Manages neuroimaging data for ICM-led multisite cohort studies. See [[CATI]].
+https://cati-neuroimaging.com — French national neuroimaging data management centre. HQ at [[CEA]] NeuroSpin; also hosted at [[Paris Brain Institute|ICM]]. Manages neuroimaging data for [[Paris Brain Institute|ICM]]-associated multisite cohort studies. See [[CATI]].
 
-### ICM Quant — Quantitative Microscopy
+### [[Paris Brain Institute|ICM]] Quant — Quantitative Microscopy
 https://quant.institutducerveau.org — Advanced light microscopy; [[France BioImaging]] node. Confocal, multiphoton, super-resolution (STED, STORM/PALM), light-sheet, FLIM. FAIR image data management via [[OME]] (OMERO); connected to [[Euro-BioImaging]] open access programme.
 
 ### HISTOMICS — Histology and Neuropathology
@@ -64,7 +64,7 @@ https://prisme.institutducerveau.org — Human behavioural and cognitive laborat
 https://dac.institutducerveau.org — Bioinformatics and statistical analysis support: RNA-seq, genomics, imaging pipelines, training, consultation. Implements [[FAIR Principles]]; interfaces with [[IFB]] and [[OPIDoR]] infrastructure.
 
 ### RnD Unit — F.P.Journe Charity Fund
-https://rndunit.institutducerveau.org — Custom scientific instrumentation design and fabrication; open library of ICM-developed devices available to the research community.
+https://rndunit.institutducerveau.org — Custom scientific instrumentation design and fabrication; open library of [[Paris Brain Institute|ICM]]-developed devices available to the research community.
 
 ## Institutional Affiliations
 - [[CNRS Open Science]]
@@ -92,9 +92,9 @@ https://rndunit.institutducerveau.org — Custom scientific instrumentation desi
 - [[ECRIN]] - via [[AP-HP]] / [[CIC Neurosciences]]
 - [[GT-GeDeM]] - RTmfm working group on microscopy data management (DAC participates)
 - [[IFB]] - via DAC
-- [[France BioImaging]] — via ICM Quant microscopy platform
-- [[CIC Neurosciences]] — Inserm/AP-HP clinical investigation centre hosted at ICM; Phase I–III neurological trials
-- [[iCRIN]] — ICM translational clinical research programme; 13 disease-area projects bridging AP-HP clinical services and ICM research teams
+- [[France BioImaging]] — via [[Paris Brain Institute|ICM]] Quant microscopy platform
+- [[CIC Neurosciences]] — Inserm/AP-HP clinical investigation centre hosted at [[Paris Brain Institute|ICM]]; Phase I–III neurological trials
+- [[iCRIN]] — [[Paris Brain Institute|ICM]] translational clinical research programme; 13 disease-area projects bridging AP-HP clinical services and [[Paris Brain Institute|ICM]] research teams
 
 ## French Policy Context
 - [[Ouvrir la Science]]
@@ -114,7 +114,7 @@ See the MOC Paris Peer Institutions section for a full list. Key co-located part
 - https://ror.org/050gn5214 (ROR ID — [[ROR]])
 - https://scicrunch.org/resolver/SCR_026379 (RRID:SCR_026379 — institution [[RRID]])
 - https://scicrunch.org/resolver/SCR_026138 (RRID:SCR_026138 — DAC)
-- https://scicrunch.org/resolver/SCR_026393 (RRID:SCR_026393 — ICM Quant)
+- https://scicrunch.org/resolver/SCR_026393 (RRID:SCR_026393 — [[Paris Brain Institute|ICM]] Quant)
 - https://scicrunch.org/resolver/SCR_026412 (RRID:SCR_026412 — ePHYS)
 - https://scicrunch.org/resolver/SCR_026394 (RRID:SCR_026394 — PRISME)
 - https://scicrunch.org/resolver/SCR_028275 (RRID:SCR_028275 — HISTOMICS)

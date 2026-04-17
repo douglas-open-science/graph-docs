@@ -40,7 +40,7 @@ IBiSA carries out four main types of activity:
 ## Relationship to INBS
 All platforms within the [[INBS]] ecosystem are typically IBiSA-labelled. IBiSA thus operates one level below the INBS tier: where INBS are the federated national infrastructures (e.g. [[France BioImaging]], [[France Life Imaging]], [[IFB]]), IBiSA is the body that individually labels and funds the constituent platforms that make up those infrastructures. This layered relationship means IBiSA's label is effectively the entry point into the national infrastructure system.
 
-## ICM-Labelled Platforms
+## [[Paris Brain Institute|ICM]]-Labelled Platforms
 Two [[Paris Brain Institute]] core platforms hold the IBiSA label:
 - **[[CENIR]]** — multimodal human neuroimaging (MRI, PET-MRI, MEG, EEG, TMS); IBiSA-labelled platform within [[France Life Imaging]]
 - **[[iGENSEQ]]** — next-generation sequencing; IBiSA-labelled platform for genomics
