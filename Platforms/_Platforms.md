@@ -56,8 +56,14 @@ This index covers all data platforms, repositories, and data capture systems in 
 
 ## General Research Data and Publications
 
+- [[data.gouv.fr]] — French government open data portal; umbrella for [[Recherche Data Gouv]] and [[Health Data Hub]]; operated by Etalab/DINUM
+- [[HAL]] — French national open access publication archive; mandatory deposit under [[ANR Open Science Policy|ANR]], [[CNRS Open Science|CNRS]], [[Inserm Open Science|Inserm]] mandates; CCSD/CNRS operated
+- [[NIF]] — Neuroscience Information Framework; RRID identifiers for research resources; neuroscience repository registry
+- [[OpenAIRE]] — EU open science infrastructure; operates [[Zenodo]]; harvests 900+ repositories; Horizon Europe OA compliance monitoring
+- [[OPIDoR]] — French national RDM tools suite; DMP OPIDoR, Cat OPIDoR, DORANum, JurisDoR; INIST-CNRS operated
 - [[OSF]] — Open Science Framework / Center for Open Science; pre-registration, data/code sharing, preprints
 - [[Preprint Servers]] — bioRxiv (life sciences) and medRxiv (clinical research); open access by default; DOI; ORCID
+- [[RDMkit]] — [[ELIXIR]] research data management toolkit; life sciences FAIR guidance; French resources via [[IFB]]
 - [[Recherche Data Gouv]] — national multidisciplinary research data repository; recommended by [[ANR Open Science Policy|ANR]], [[CNRS Open Science|CNRS]], [[Inserm Open Science|Inserm]]
 - [[Software Heritage]] — universal software source code archive; SWHIDs; French open science mandate for code deposit; [[HAL]] integration
 - [[Zenodo]] — CERN/[[OpenAIRE]] general-purpose repository; DOIs; recommended for EU-funded projects

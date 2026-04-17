@@ -51,10 +51,7 @@ This index covers all governance bodies, national and European research infrastr
 
 ## French Research Data and Publication Infrastructure
 
-- [[data.gouv.fr]] — general French government open data portal; umbrella for [[Recherche Data Gouv]] and [[Health Data Hub]]
-- [[HAL]] — French national open access publication archive; mandatory deposit under [[ANR Open Science Policy|ANR]], [[CNRS Open Science|CNRS]], [[Inserm Open Science|Inserm]] mandates
 - [[Huma-Num]] — French national digital humanities infrastructure; DARIAH and CLARIN French node
-- [[OPIDoR]] — DMP OPIDoR, Cat OPIDoR, DORANum, JurisDoR; national RDM tools suite
 
 ## Research Identifiers and Open Publishing
 
@@ -71,7 +68,6 @@ This index covers all governance bodies, national and European research infrastr
 - [[EOSC-Life]] — Horizon 2020 consortium of 13 ESFRI life science infrastructures; produced WorkflowHub, LS Login and [[RDMkit]]; key participants include [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[ELIXIR]], [[EMBL]], [[Euro-BioImaging]]
 - [[Euro-BioImaging]] — European bioimaging infrastructure; French node = [[France BioImaging]]
 - [[Human Brain Project]] — EU Horizon Flagship (2013-2023); created [[EBRAINS]]
-- [[OpenAIRE]] — EU open science and open access infrastructure; hosts [[Zenodo]]
 
 ## European Policy and Regulation
 
@@ -103,13 +99,11 @@ This index covers all governance bodies, national and European research infrastr
 - [[BIDS Steering Group]] — governs [[BIDS]] specification and BEP extension process (under [[INCF]])
 - [[GT-GeDeM]] — [[RTmfm]]/CNRS working group on microscopy data management; ICM participates
 - [[INCF Working Groups]] — [[INCF]] task forces producing [[BIDS]], [[NWB]], [[HED]], [[NIDM]], [[NeuroML]]
-- [[NIF]] — Neuroscience Information Framework; RRID identifiers for research resources; repository registry
 - [[NWB Working Group]] — governs [[NWB]] specification and NDX extensions (under [[INCF]])
 - [[OBO Foundry]] — Open Biological and Biomedical Ontology Foundry; governing consortium for interoperable biomedical ontologies ([[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], [[Cell Ontology]])
 - [[OHBM Open Science SIG]] — promotes open science within OHBM; organises Brainhack
 - [[QUAREP-LiMi]] — Quality Assessment and Reproducibility for light microscopy; 590+ members; ISO standards
 - [[RDA Neuroscience IG]] — bridges [[RDA]] data management community with neuroscience standards
-- [[RDMkit]] — [[ELIXIR]] research data management toolkit; produced by [[EOSC-Life]]; life sciences FAIR guidance; French resources via [[IFB]]
 - [[RTmfm]] — CNRS thematic network for functional multi-scale microscopy; parent body of [[GT-GeDeM]]; coordinates with [[France BioImaging]] and [[QUAREP-LiMi]]
 
 ---

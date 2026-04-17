@@ -24,7 +24,7 @@ data.gouv.fr is the official French government open data portal, launched in 201
 data.gouv.fr is a **government open data portal**, not a disciplinary research repository. Researchers at [[Paris Brain Institute]] would not deposit neuroimaging or neuroscience datasets here directly. The correct deposit destinations within the ecosystem are: **[[Recherche Data Gouv]]** — for research outputs from publicly funded projects (ANR, CNRS, Inserm mandates); and **[[Health Data Hub]]** — for health data reuse and access to the SNDS national health data system.
 
 ## Etalab's Role
-Etalab (a department of DINUM) does more than run data.gouv.fr. It also coordinates French government open data policy across all ministries, develops schema.data.gouv.fr — a catalogue of open data schemas promoting structured, interoperable public datasets, runs the Entrepreneurs d'Intérêt Général programme (civic tech fellowship), advises on responsible use of algorithms and AI in public services, and coordinates with the European EOSC and open government data initiatives.
+Etalab (a department of DINUM) does more than run data.gouv.fr. It also coordinates French government open data policy across all ministries, develops schema.data.gouv.fr (https://schema.data.gouv.fr) — a catalogue of open data schemas promoting structured, interoperable public datasets, runs the Entrepreneurs d'Intérêt Général programme (civic tech fellowship), advises on responsible use of algorithms and AI in public services, and coordinates with the European EOSC and open government data initiatives.
 
 ## The French Open Data Ecosystem (simplified)
 ```

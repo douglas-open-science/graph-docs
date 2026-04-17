@@ -43,9 +43,9 @@ HAL operates institutional portals for major French research organisations, each
 ## HAL and the French Open Science Infrastructure
 HAL is the publication layer of the French open science stack:
 - Publications → HAL (open access mandate)
-- Research data → Recherche Data Gouv (data mandate)
-- Software code → Software Heritage (software mandate)
-- DMPs → OPIDoR (DMP mandate)
+- Research data → [[Recherche Data Gouv]] (data mandate)
+- Software code → [[Software Heritage]] (software mandate)
+- DMPs → [[OPIDoR]] (DMP mandate)
 
 ## Connections
 - Operated by: CCSD / CNRS

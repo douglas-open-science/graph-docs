@@ -18,8 +18,7 @@ dg-publish: true
 # RDMkit — ELIXIR Research Data Management Toolkit
 
 ## Overview
-RDMkit is [[ELIXIR]]'s open online resource providing guidance, best practices, and tool recommendations for research data management (RDM) in the life sciences. Launched in 2021 and maintained by the ELIXIR community with contributions from all national nodes (including [[IFB]] for the French context), RDMkit is organised
-around the data lifecycle and covers every stage from planning and collecting through to preserving and reusing research data.
+RDMkit is [[ELIXIR]]'s open online resource providing guidance, best practices, and tool recommendations for research data management (RDM) in the life sciences. Launched in 2021 and maintained by the ELIXIR community with contributions from all national nodes (including [[IFB]] for the French context), RDMkit is organised around the data lifecycle and covers every stage from planning and collecting through to preserving and reusing research data.
 
 RDMkit serves as the practical implementation guide for [[FAIR Principles]] in life sciences research — translating abstract FAIR requirements into concrete tool recommendations, workflow descriptions, and domain-specific guidance.
 
@@ -42,8 +41,7 @@ Domain-specific pages provide guidance for particular life science communities:
 
 ### By Country
 National pages provide country-specific guidance, tools, and contacts:
-- **France** — [[IFB]] tools (FAIR-Checker, DMP OPIDoR), [[OPIDoR]], [[HAL]],
-  [[Recherche Data Gouv]], [[Health Data Hub]] for health data
+- **France** — [[IFB]] tools (FAIR-Checker, DMP OPIDoR), [[OPIDoR]], [[HAL]], [[Recherche Data Gouv]], [[Health Data Hub]] for health data
 
 ### Tool Assembly
 RDMkit's **Tool Assembly** pages describe complete RDM workflows for specific contexts — e.g. the IFB Tool Assembly describes the complete French life sciences RDM stack from data production to archive.

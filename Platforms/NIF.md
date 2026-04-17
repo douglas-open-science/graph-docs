@@ -19,7 +19,7 @@ dg-publish: true
 ## Overview
 The Neuroscience Information Framework (NIF) is a US NIH-funded resource for discovering and accessing neuroscience data, tools, and materials. Developed at UCSD (University of California San Diego) under the NIH Blueprint for Neuroscience Research, NIF provides a comprehensive registry of neuroscience resources — databases, software tools, data repositories, model organisms, antibodies, and more — with unique identifiers (RRID — Research Resource Identifiers) that enable unambiguous citation of research resources in scientific publications.
 
-NIF's most widely used product is the **RRID** (Research Resource Identifier) system, which is now mandated by hundreds of journals for citing antibodies, mcell lines, model organisms, software tools, and databases in Methods sections.
+NIF's most widely used product is the **RRID** (Research Resource Identifier) system, which is now mandated by hundreds of journals for citing antibodies, cell lines, model organisms, software tools, and databases in Methods sections.
 
 ## Key Products
 
