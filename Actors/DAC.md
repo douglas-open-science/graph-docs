@@ -17,7 +17,7 @@ tags:
   - icm/uses
 dg-publish: true
 ---
-
+![[DAC_FR.png|400]]
 # DAC — Data Analysis Core
 
 ## Overview
