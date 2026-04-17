@@ -14,7 +14,7 @@ This index covers all organisational nodes in the graph: research institutes, in
 
 ## ICM — Paris Brain Institute and Core Facilities
 
-- [[Banque ADN et Cellules]] — ICM DNA and cell biobank; [[BBMRI-ERIC]]; [[HPO]]/[[ORDO]] phenotyping; links to [[iGENSEQ]] and [[CATI]]
+- [[Banque ADN et Cellules]] — ICM DNA and cell biobank; [[IBiSA]]-labelled; [[BBMRI-ERIC]] partner; upstream source for [[iGENSEQ]]
 - [[CENIR]] — ICM neuroimaging centre; 3T MRI x2, PET-MRI, MEG; [[France Life Imaging]] node; data via [[CATI]]
 - [[DAC]] — ICM Data Analysis Core; bioinformatics, statistics, FAIR workflows; [[IFB]]/[[OPIDoR]] interface
 - [[iGENSEQ]] — ICM NGS platform; RNA-seq, scRNA-seq, WGS/WES; data to [[NCBI GEO]] / [[EGA]] / [[EVA]]

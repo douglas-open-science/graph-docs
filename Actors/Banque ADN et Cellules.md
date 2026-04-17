@@ -35,18 +35,22 @@ The Banque ADN et Cellules is [[Paris Brain Institute]]'s biological resource ce
 ## Quality and Certification
 - Operates under French biobank regulatory framework ([[Code de la Sante Publique]] Articles L. 1243-3 ff.)
 - CNIL-authorised for biological sample collection and data management
+- **ISO 20387** certified — international standard for biobanking quality management
+- **[[IBiSA]]** labelled — national platform quality label for French biology/health infrastructure
 
 ## Connections to Open Science Ecosystem
-- **[[BBMRI-ERIC]]** — French biobanks are integrated into the BBMRI-ERIC federated biobank catalogue; Banque ADN samples are discoverable via BBMRI
-- **[[iGENSEQ]]** — primary downstream user for genomic sequencing of banked DNA
-- **[[CATI]]** — imaging-biobank linkage for multimodal cohorts (MEMENTO, INSIGHT-preAD)
+- **[[BBMRI-ERIC]]** — CRB partner of the BBMRI-ERIC federated European biobank catalogue; samples discoverable via BBMRI
+- **3C-R** — member of the French national biological resource centre network since 2006
+- **[[IBiSA]]** — IBiSA-labelled platform
+- **[[iGENSEQ]]** — primary downstream user for genomic sequencing of banked DNA; joint identito-vigilance genotyping set up with iGENSEQ in 2020
 - **[[Institut de Myologie]]** — Myobank-AFM is the analogous neuromuscular biobank at the same Pitié-Salpêtrière campus
 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]
 - Regulatory framework: [[Code de la Sante Publique]], CNIL
-- Biobank network: [[BBMRI-ERIC]] (federated European biobank catalogue)
-- Downstream platforms: [[iGENSEQ]], [[CATI]]
+- Biobank networks: [[BBMRI-ERIC]] (federated European biobank catalogue), 3C-R (French national CRB network, member since 2006)
+- Labelled by: [[IBiSA]]
+- Downstream platform: [[iGENSEQ]]
 - Analogous resource: Myobank-AFM at [[Institut de Myologie]]
 - Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]]
 

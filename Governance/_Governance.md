@@ -39,6 +39,12 @@ This index covers all governance bodies, national and European research infrastr
 - [[CNIL]] — Commission Nationale de l'Informatique et des Libertés; French independent data protection authority; issues authorisations and reference methodologies for health and genomic research data; GDPR supervisory authority; oversight of [[Health Data Hub]], [[SNDS]], [[Banque ADN et Cellules]] and all French health research data processing
 - [[Code de la Sante Publique]] — French public health law; governs health data access, biobanking, clinical research
 - [[Health Data Hub]] — French national health data platform; [[SNDS]]; [[OMOP CDM]]; [[EHDS]] national HDAB candidate
+
+## French Clinical Research Infrastructure
+
+- [[CIC Neurosciences]] — INSERM CIC-1422; Inserm/[[AP-HP]] clinical trial platform at Pitié-Salpêtrière; operational backbone for ICM trial conduct; [[ECRIN]] node via F-CRIN
+- [[iCRIN]] — ICM's translational clinical research programme; 13 disease-area themes bridging basic research and AP-HP clinical services; backed by [[CIC Neurosciences]]
+
 ## Healthcare Interoperability
 
 - [[IHE]] — Integrating the Healthcare Enterprise; international initiative producing implementation profiles on top of [[HL7 FHIR]], [[DICOM]] and [[SNOMED CT]]; IHE France coordinated via [[ANS]]; foundational to [[EHDS]] technical compliance and [[AP-HP]] clinical IT architecture
