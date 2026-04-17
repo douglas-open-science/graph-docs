@@ -52,8 +52,7 @@ The French network (https://www.recherche-reproductible.fr) focuses on:
 - Policy alignment: [[Ouvrir la Science]], [[FAIR Principles]]
 - Tool ecosystem: [[OSF]] (preregistration), [[ReproNim]] (neuroimaging reproducibility)
 - Related: [[OHBM Open Science SIG]] (neuroscience-specific open science community)
-- Relevant to: [[Paris Brain Institute]] (reproducibility training,
-  pre-registration culture, open code practices)
+- Relevant to: [[Paris Brain Institute]] (reproducibility training, pre-registration culture, open code practices)
 
 ## Resources
 - https://www.reproducibilitynetwork.com (GFRN)
