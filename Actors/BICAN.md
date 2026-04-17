@@ -24,9 +24,9 @@ BICAN is the successor to the BRAIN Initiative Cell Census Network (BICCN), whic
 
 ## Key Outputs and Data
 BICAN data is deposited in multiple specialised archives:
-- **NeMO Archive** (https://nemoarchive.org) — primary BICAN multi-omics repository; single-cell and spatial genomics data
+- **[[NeMO Archive]]** (https://nemoarchive.org) — primary BICAN multi-omics repository; single-cell and spatial genomics data
 - **Brain Image Library (BIL)** — large-scale volumetric microscopy (cleared tissue, EM)
-- **DANDI Archive** — electrophysiology data in [[NWB]] format
+- **[[DANDI Archive]]** — electrophysiology data in [[NWB]] format
 - **AWS Open Data** — large-scale BICAN datasets via cloud access
 
 ## Scientific Scope
@@ -38,10 +38,10 @@ BICAN spans several complementary projects:
 - **Connectomics** — electron microscopy volumetric reconstructions at synaptic resolution
 
 ## Data Standards and Integration
-- Single-cell data: [[NWB]] (electrophysiology), AnnData/h5ad (scRNA-seq)
+- Single-cell data: [[NWB]] (electrophysiology), [[AnnData]]/h5ad (scRNA-seq)
 - Spatial data: [[BIDS]] Microscopy extension
-- Anatomical reference: Allen Brain Atlas / [[UBERON]] for brain region annotation
-- Cell type taxonomy: Cell Ontology (CL) — OBO Foundry
+- Anatomical reference: [[Allen Institute for Brain Science|Allen Brain Atlas]] / [[UBERON]] for brain region annotation
+- Cell type taxonomy: [[Cell Ontology]] (CL) — OBO Foundry
 - Multi-omics integration aligned with [[GA4GH]] standards
 
 ## Relevance to Paris Brain Institute
@@ -52,10 +52,10 @@ BICAN provides foundational reference data for:
 
 ## Connections
 - Parent programme: [[NIH BRAIN Initiative]]
-- Data archives: NeMO Archive, DANDI ([[NWB]]), BIL, AWS Open Data
-- Standards: [[NWB]], [[BIDS]], [[UBERON]], Cell Ontology, [[GA4GH]]
+- Data archives: [[NeMO Archive]], [[DANDI Archive]] ([[NWB]]), BIL, AWS Open Data
+- Standards: [[NWB]], [[BIDS]], [[UBERON]], [[Cell Ontology]], [[GA4GH]], [[AnnData]]
 - Annotation: [[GO]] (gene function)
-- Related: Allen Institute for Brain Science ([[Allen Institute for Brain Science]]) (predecessor atlases), Human Cell Atlas
+- Related: [[Allen Institute for Brain Science]] (predecessor atlases), Human Cell Atlas
 - Relevant to: [[Paris Brain Institute]] (reference cell atlas for disease studies)
 
 ## Resources

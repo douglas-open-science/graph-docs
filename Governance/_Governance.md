@@ -55,7 +55,7 @@ This index covers all governance bodies, national and European research infrastr
 - [[HAL]] — French national open access publication archive; mandatory deposit under [[ANR Open Science Policy|ANR]], [[CNRS Open Science|CNRS]], [[Inserm Open Science|Inserm]] mandates
 - [[Huma-Num]] — French national digital humanities infrastructure; DARIAH and CLARIN French node
 - [[OPIDoR]] — DMP OPIDoR, Cat OPIDoR, DORANum, JurisDoR; national RDM tools suite
-- [[Software Heritage]] — universal software source code archive; French open science mandate for code deposit
+
 ## Research Identifiers and Open Publishing
 
 - [[cOAlition S]] — international funder consortium behind Plan S; mandates immediate open access for publicly funded research; ANR and ERC are members; Rights Retention Strategy; [[Zenodo]], [[HAL]] and [[OpenAIRE]] are compliant routes

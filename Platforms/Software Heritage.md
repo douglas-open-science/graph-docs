@@ -48,7 +48,7 @@ Software Heritage enables the **FORCE11 Software Citation Principles** and
 - Implements: [[Ouvrir la Science]] software pillar, FORCE11 Software Citation Principles
 - Standards: SWHID (persistent identifier), CITATION.cff, CodeMeta (metadata)
 - Referenced by: [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]]
-- Relevant to: [[Paris Brain Institute]] (archiving [[DAC]] analysis pipelines, [[CATI]] software, ICM research code under open science mandates)
+- Relevant to: [[Paris Brain Institute]] (archiving ICM research code and analysis pipelines under open science mandates)
 
 ## Resources
 - https://www.softwareheritage.org

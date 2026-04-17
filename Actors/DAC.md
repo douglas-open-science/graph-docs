@@ -67,10 +67,10 @@ DAC activities run on ICM IT-managed high-performance computing equipment:
 
 ## Open Science Role
 The DAC is ICM's primary interface with the French and European open science infrastructure:
-- **[[IFB]]** — DAC is a member of [[IFB]] and participates in the [[MUDIS4LS]] initiative (managed by IFB); IFB computing resources are planned for future use
+- [[IFB]] — DAC is a member of [[IFB]] and participates in the [[MUDIS4LS]] initiative (managed by IFB); IFB computing resources are planned for future use
 - Working groups — DAC participates in workgroups including [[GT-GeDeM]],  [[INCF Working Groups]] and [[GFRN]]
-- **[[OPIDoR]]** — DAC provides DMP training and support using [[OPIDoR]] tools
-- **[[FAIR Principles]]** — the Data Management division implements FAIR data management across ICM through databases, data models, and policy development
+- [[OPIDoR]] — DAC provides DMP training and support using [[OPIDoR]] tools
+- [[FAIR Principles]] — the Data Management division implements FAIR data management across ICM through databases, data models, and policy development
 - **Reproducibility** — omics pipelines use Snakemake, Conda and open-source tools
 
 ## Connections
