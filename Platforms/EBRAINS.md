@@ -27,22 +27,22 @@ EBRAINS is currently on the path to becoming an **ERIC** (European Research Infr
 ## Key Services
 
 ### EBRAINS Data and Knowledge
-- **Dataset sharing** — FAIR dataset deposit using [[openMINDS]] metadata framework; datasets receive DOIs and are discoverable via the EBRAINS Knowledge Graph
-- **openMINDS** ([[openMINDS]]) — the required metadata framework for EBRAINS data; describes experimental metadata, data provenance, file formats, and linked entities
-- Supports [[BIDS]] (neuroimaging) and [[NWB]] (neurophysiology) datasets alongside custom modalities
-- **EBRAINS Knowledge Graph** — semantic graph database linking datasets, models, software, publications, and researchers; queryable via API
+- **Dataset sharing** uses the [[openMINDS]] metadata framework; datasets receive DOIs and are discoverable via the EBRAINS Knowledge Graph.
+- [[openMINDS]] is the required metadata framework for EBRAINS data, describing experimental metadata, data provenance, file formats, and linked entities.
+- [[BIDS]] (neuroimaging) and [[NWB]] (neurophysiology) datasets are supported alongside custom modalities.
+- The **EBRAINS Knowledge Graph** is a semantic graph database linking datasets, models, software, publications, and researchers, queryable via API.
 
 ### Brain Atlases
-- **Human Brain Atlas** — multi-scale probabilistic atlas of the human brain; includes the Julich Brain Atlas (cytoarchitectonic maps of 200+ brain areas)
-- **Mouse Brain Atlas** — Allen Common Coordinate Framework integration
-- **Multi-species atlases** — rat, macaque, and other species
-- Brain region annotations use [[UBERON]] for cross-species interoperability
-- **Interactive Atlas Viewer** — web-based 3D brain atlas viewer
+- The **Human Brain Atlas** is a multi-scale probabilistic atlas including the Julich Brain Atlas with cytoarchitectonic maps of 200+ brain areas.
+- A **Mouse Brain Atlas** integrates the Allen Common Coordinate Framework.
+- **Multi-species atlases** cover rat, macaque, and other species.
+- Brain region annotations use [[UBERON]] for cross-species interoperability.
+- The **Interactive Atlas Viewer** provides web-based 3D brain atlas visualisation.
 
 ### Simulation and HPC
-- **Neuromorphic Computing** — SpiNNaker (Manchester) and BrainScaleS (Heidelberg) neuromorphic hardware platforms for energy-efficient neural simulation
-- **HPC access** — FENIX Research Infrastructure connects EBRAINS to European Tier-0/Tier-1 supercomputing centres (CSCS, JSC, CINECA)
-- **NEST, NEURON, TVB** — simulation engines available via EBRAINS Lab
+- **Neuromorphic Computing** provides access to SpiNNaker (Manchester) and BrainScaleS (Heidelberg) neuromorphic hardware platforms for energy-efficient neural simulation.
+- **HPC access** via the FENIX Research Infrastructure connects EBRAINS to European Tier-0 and Tier-1 supercomputing centres (CSCS, JSC, CINECA).
+- **NEST, NEURON, and TVB** are simulation engines available via EBRAINS Lab.
 
 ### Live Papers
 **Live Papers** — interactive, reproducible scientific publications that embed data, code, and simulations directly in the paper; readers can re-execute analyses; built on EBRAINS infrastructure.

@@ -26,30 +26,30 @@ At [[Paris Brain Institute]], REDCap is used for clinical data management and is
 ## Key Features
 
 ### Data Collection
-- **eCRF design** — drag-and-drop form builder with 18+ field types (text, numbers, dates, dropdowns, calculated fields, file uploads)
-- **Branching logic** — conditional field display based on responses
-- **Validation** — built-in range checks, date formats, regex patterns
-- **Surveys** — public-facing survey mode for participant self-report
-- **Repeating instruments** — longitudinal data collection with multiple visits
+- **eCRF design** uses a drag-and-drop form builder with 18+ field types including text, numbers, dates, dropdowns, calculated fields, and file uploads.
+- **Branching logic** enables conditional field display based on responses.
+- **Validation** provides built-in range checks, date formats, and regex patterns.
+- **Surveys** offer a public-facing mode for participant self-report.
+- **Repeating instruments** support longitudinal data collection across multiple visits.
 
 ### Data Management
-- **Audit trail** — complete change history for regulatory compliance
-- **Data access groups** — role-based access control for multi-site studies
-- **Field-level permissions** — granular read/edit rights per user
-- **Data locking** — record locking for completed CRFs
-- **e-Consent** — electronic informed consent module
+- An **audit trail** captures the complete change history for regulatory compliance.
+- **Data access groups** provide role-based access control for multi-site studies.
+- **Field-level permissions** allow granular read and edit rights per user.
+- **Data locking** enables record locking for completed CRFs.
+- An **e-Consent** module supports electronic informed consent.
 
 ### Import / Export
-- Export to CSV, Excel, SPSS, SAS, Stata, R, CDISC ODM XML
-- Import from Excel/CSV templates
-- REDCap API — REST API for programmatic data access and integration
-- FHIR endpoint (REDCap on FHIR) for [[HL7 FHIR]] interoperability
+- Exports to CSV, Excel, SPSS, SAS, Stata, R, and CDISC ODM XML are supported.
+- Imports are available from Excel and CSV templates.
+- The **REDCap API** is a REST API for programmatic data access and integration.
+- A **FHIR endpoint** (REDCap on FHIR) enables [[HL7 FHIR]] interoperability.
 
 ### Clinical Research Tools
-- **Randomisation** — built-in randomisation module for clinical trials
-- **Scheduling** — appointment tracking and visit management
-- **Clinical Data Interoperability Services (CDIS)** — pulls data from EHR systems via HL7 FHIR
-- **External modules** — community-developed extensions (500+)
+- A **Randomisation** module is built in for clinical trials.
+- **Scheduling** supports appointment tracking and visit management.
+- **Clinical Data Interoperability Services (CDIS)** pulls data from EHR systems via HL7 FHIR.
+- Over 500 community-developed **external modules** extend the platform's functionality.
 
 ## REDCap Consortium and Deployment
 REDCap is free to non-profit institutions that join the REDCap consortium (https://www.project-redcap.org). Each institution hosts its own REDCap server; the consortium provides software updates, documentation, and community support. In France: [[AP-HP]] operates REDCap instances for clinical data collection across its hospitals; [[ECRIN]] operates a GDPR-compliant REDCap instance available to ECRIN-supported multinational clinical studies; [[Paris Brain Institute]] / [[DAC]] runs an institutional REDCap instance supporting [[Paris Brain Institute|ICM]] research teams.

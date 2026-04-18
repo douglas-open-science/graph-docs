@@ -38,19 +38,16 @@ AnnData object
 
 ## Ecosystem: Scanpy and Scverse
 AnnData is the core data structure of **Scanpy** and the broader **scverse** ecosystem:
-- **Scanpy** — single-cell analysis toolkit (equivalent of Seurat for Python)
-- **scverse** — umbrella organisation for interoperable single-cell Python tools: Scanpy, scvi-tools (deep learning), squidpy (spatial), muon (multi-omics), scirpy (TCR/BCR), cellrank (trajectory analysis)
+- **Scanpy** is the single-cell analysis toolkit for Python, equivalent to Seurat in R.
+- **scverse** is the umbrella organisation for interoperable single-cell Python tools, including Scanpy, scvi-tools (deep learning), squidpy (spatial), muon (multi-omics), scirpy (TCR/BCR), and cellrank (trajectory analysis).
 
 ## Spatial Transcriptomics
-AnnData is also used for spatial transcriptomics data (10x Visium, Slide-seq, MERFISH, Xenium):
-- Spatial coordinates stored in `.obsm["spatial"]`
-- High-resolution tissue image stored in `.uns["spatial"]`
-- [[BIDS]] Microscopy extension (BEP031) is developing alignment with AnnData for BIDS-compatible spatial transcriptomics datasets
+AnnData is also used for spatial transcriptomics data (10x Visium, Slide-seq, MERFISH, Xenium). Spatial coordinates are stored in `.obsm["spatial"]` and high-resolution tissue images in `.uns["spatial"]`. The [[BIDS]] Microscopy extension (BEP031) is developing alignment with AnnData for BIDS-compatible spatial transcriptomics datasets.
 
 ## CELLxGENE and [[BICAN]] Alignment
-- **CELLxGENE Data Portal** (https://cellxgene.cziscience.com) — the largest public single-cell dataset collection; all datasets in h5ad format with standardised [[Cell Ontology]] (CL) and [[UBERON]] annotations
-- **[[BICAN]]** — BRAIN Initiative cell atlas data distributed in h5ad via NeMO Archive and AWS Open Data
-- **Human Cell Atlas** — primary data exchange format is h5ad
+- The **CELLxGENE Data Portal** (https://cellxgene.cziscience.com) is the largest public single-cell dataset collection. All datasets are in h5ad format with standardised [[Cell Ontology]] and [[UBERON]] annotations.
+- **[[BICAN]]** distributes BRAIN Initiative cell atlas data in h5ad via NeMO Archive and AWS Open Data.
+- The **Human Cell Atlas** uses h5ad as its primary data exchange format.
 
 ## Connections
 - Developed by: Theislab / Helmholtz Munich, Broad Institute

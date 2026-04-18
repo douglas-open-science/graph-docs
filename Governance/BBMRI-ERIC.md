@@ -25,15 +25,15 @@ BBMRI-ERIC (Biobanking and Biomolecular Resources Research Infrastructure — Eu
 ## Structure
 
 ### National Nodes
-BBMRI-ERIC operates through national nodes in each member country: **BBMRI-ERIC.fr (BIOBANQUES)** — French national node; federates French biobanks including AP-HP biological resource centres and research biobanks; **BBMRI-ERIC.nl** — Netherlands; includes population biobanks (Lifelines, Netherlands Twin Register); **BBMRI-ERIC.de** — Germany; German Biobank Alliance; **BBMRI-ERIC.uk** — UK; includes UK Biobank; **BBMRI-ERIC.se** — Sweden (coordinating country and HQ in Graz, Austria).
+BBMRI-ERIC operates through national nodes in each member country. **BBMRI-ERIC.fr (BIOBANQUES)** is the French national node and federates French biobanks including AP-HP biological resource centres and research biobanks. **BBMRI-ERIC.nl** (Netherlands) includes population biobanks such as Lifelines and the Netherlands Twin Register. **BBMRI-ERIC.de** (Germany) coordinates the German Biobank Alliance. **BBMRI-ERIC.uk** (UK) includes UK Biobank. **BBMRI-ERIC.se** (Sweden) is the coordinating country, with HQ in Graz, Austria.
 
 ### Key Services and Tools
-- **BBMRI-ERIC Directory** — federated catalogue of European biobanks and collections; searchable via https://directory.bbmri-eric.eu; enables researchers to find samples matching their inclusion criteria
-- **BBMRI-ERIC Negotiator** — access negotiation platform connecting researchers with biobank data access committees; implements [[GA4GH]] DUO for consent terms
-- **GBA (Generic Biobank Application)** — open-source biobank LIMS (Laboratory Information Management System) for sample tracking and management
+- The **BBMRI-ERIC Directory** is a federated catalogue of European biobanks and collections, searchable at https://directory.bbmri-eric.eu, enabling researchers to find samples matching their inclusion criteria.
+- The **BBMRI-ERIC Negotiator** is an access negotiation platform connecting researchers with biobank data access committees. It implements [[GA4GH]] DUO for consent terms.
+- The **GBA** (Generic Biobank Application) is an open-source biobank LIMS for sample tracking and management.
 
 ## Data and Metadata Standards
-BBMRI-ERIC promotes standardised metadata and data models across its network: **MIABIS (Minimum Information About BIobank data Sharing)** — the BBMRI-ERIC metadata standard for describing biobanks, sample collections, and study designs; **[[OMOP CDM]]** — recommended common data model for clinical/phenotypic data associated with biobank samples; **[[HL7 FHIR]]** — used for clinical data exchange between biobanks and EHR systems; **[[VCF]]** — for genomic variant data; **[[Phenopackets]]** (GA4GH) — for structured phenotype-genotype descriptions.
+BBMRI-ERIC promotes standardised metadata and data models across its network. **MIABIS** (Minimum Information About BIobank data Sharing) is the BBMRI-ERIC metadata standard for describing biobanks, sample collections, and study designs. [[OMOP CDM]] is the recommended common data model for clinical and phenotypic data associated with biobank samples. [[HL7 FHIR]] is used for clinical data exchange between biobanks and EHR systems. [[VCF]] is the standard for genomic variant data, and [[Phenopackets]] (GA4GH) is used for structured phenotype-genotype descriptions.
 
 ## ESFRI Cluster
 BBMRI-ERIC is part of the ESFRI Health and Food Research Infrastructure cluster together with [[ELIXIR]], [[EATRIS]], [[ECRIN]], and [[Euro-BioImaging]]. These five ERICs collaborate on integrated life science research infrastructure for translational medicine.

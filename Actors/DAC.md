@@ -31,47 +31,34 @@ The DAC is organised into four divisions serving both internal [[Paris Brain Ins
 
 ### Omics Analysis
 Processing and visualisation of high-throughput sequencing (NGS) data from [[iGENSEQ]]:
-- **Genomics** — gene panel, whole-exome sequencing (WES), whole-genome sequencing (WGS)
-- **Transcriptomics** — bulk RNA-seq, non-coding RNA, small RNA, splice variants
-- **Single-cell RNA-seq** and spatial transcriptomics
-- **Epigenomics** — DNA methylation, ATAC-seq (chromatin accessibility), ChIP-seq
-- **Long-read sequencing** — Oxford Nanopore (ONT)
-- Pipelines built with Snakemake and Conda for reproducibility and portability
-- **DEJAVU** — [[Paris Brain Institute|ICM]]-internal tool aggregating exome/genome short variants from ~3,000 [[Paris Brain Institute|ICM]] project samples
-- **QUBY** — [web interface](https://quby.icm-institute.org/) for researchers to self-explore RNA-seq, scRNA-seq, and WES data analysed by DAC
+- **Genomics** covers gene panels, whole-exome sequencing (WES), and whole-genome sequencing (WGS).
+- **Transcriptomics** covers bulk RNA-seq, non-coding RNA, small RNA, and splice variants.
+- **Single-cell RNA-seq** and spatial transcriptomics are supported as primary workflows.
+- **Epigenomics** covers DNA methylation, ATAC-seq (chromatin accessibility), and ChIP-seq.
+- **Long-read sequencing** using Oxford Nanopore (ONT) is available for selected applications.
+- Pipelines are built with Snakemake and Conda for reproducibility and portability.
+- **DEJAVU** is an [[Paris Brain Institute|ICM]]-internal tool aggregating exome and genome short variants from approximately 3,000 [[Paris Brain Institute|ICM]] project samples.
+- **QUBY** is a [web interface](https://quby.icm-institute.org/) allowing researchers to self-explore RNA-seq, scRNA-seq, and WES data analysed by DAC.
 
 ### Biostatistics
-- Expert statistical support from study design through to data interpretation
-- Responsive helpdesk for researchers at any stage of their project
-- Advanced statistical methods for high-dimensional and multimodal data: omics, electrophysiology, cell imaging, neuroimaging, and clinical data
+The Biostatistics division provides expert statistical support from study design through to data interpretation, including a responsive helpdesk for researchers at any stage of their project. It covers advanced statistical methods for high-dimensional and multimodal data across omics, electrophysiology, cell imaging, neuroimaging, and clinical domains.
 
 ### Data Management
-- FAIR data management: databases and secure web interfaces aligned with shared data models
-- Develops and implements [[Paris Brain Institute|ICM]]'s data management policy
-- Data Management Plans in collaboration with CDO, legal, data protection, and integrity officers, and the innovation office
+The Data Management division handles FAIR data management through databases and secure web interfaces aligned with shared data models. It develops and implements [[Paris Brain Institute|ICM]]'s data management policy and produces Data Management Plans in collaboration with the CDO, legal, data protection, and integrity officers, and the innovation office.
 
 ### Training and Outreach
-- Regular training programme spanning bioinformatics, biostatistics, and RDM
-- Tools covered: Git, OMERO+, [[REDCap]], Tumorotek, [[OPIDoR]]
-- DMP writing sessions (mandatory for ANR/Horizon Europe projects)
-- Statistics helpdesk every 1st and 3rd Friday
-- Custom sessions for research teams available on request
-- Recent catalogue (Jan–Mar 2026): survival analysis, MRI segmentation, single-cell workshops, REDCap training, spatial transcriptomics focus groups
+The Training division runs a regular programme spanning bioinformatics, biostatistics, and RDM. Tools covered include Git, OMERO+, [[REDCap]], Tumorotek, and [[OPIDoR]]. DMP writing sessions are mandatory for ANR and Horizon Europe projects. A statistics helpdesk runs every 1st and 3rd Friday, and custom sessions for research teams are available on request. The recent catalogue (Jan–Mar 2026) included survival analysis, MRI segmentation, single-cell workshops, REDCap training, and spatial transcriptomics focus groups.
 
 ## Computing Infrastructure
-DAC activities run on [[Paris Brain Institute|ICM]] IT-managed high-performance computing equipment:
-- Illumina DRAGEN Bio-IT Platform
-- 800-core compute cluster
-- High-performance storage and database servers
-- Application servers
+DAC activities run on [[Paris Brain Institute|ICM]] IT-managed high-performance computing equipment including an Illumina DRAGEN Bio-IT Platform, an 800-core compute cluster, high-performance storage and database servers, and application servers.
 
 ## Open Science Role
 The DAC is [[Paris Brain Institute|ICM]]'s primary interface with the French and European open science infrastructure:
-- [[IFB]] — DAC is a member of [[IFB]] and participates in the [[MUDIS4LS]] initiative (managed by IFB); IFB computing resources are planned for future use
-- Working groups — DAC participates in workgroups including [[GT-GeDeM]],  [[INCF Working Groups]] and [[GFRN]]
-- [[OPIDoR]] — DAC provides DMP training and support using [[OPIDoR]] tools
-- [[FAIR Principles]] — the Data Management division implements FAIR data management across [[Paris Brain Institute|ICM]] through databases, data models, and policy development
-- **Reproducibility** — omics pipelines use Snakemake, Conda and open-source tools
+- [[IFB]] — DAC is a member of [[IFB]] and participates in the [[MUDIS4LS]] initiative managed by IFB. IFB computing resources are planned for future use.
+- Working groups — DAC participates in [[GT-GeDeM]], [[INCF Working Groups]], and [[GFRN]].
+- [[OPIDoR]] — DAC provides DMP training and support using [[OPIDoR]] tools.
+- [[FAIR Principles]] — the Data Management division implements FAIR data management across [[Paris Brain Institute|ICM]] through databases, data models, and policy development.
+- **Reproducibility** — omics pipelines use Snakemake, Conda, and open-source tools throughout.
 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]

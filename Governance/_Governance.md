@@ -75,9 +75,12 @@ This index covers all governance bodies, national and European research infrastr
 - [[RDA]] (Research Data Alliance) produces the FAIR Data Maturity Model and coordinates over 120 working groups on open research data.
 - [[UNESCO Open Science Recommendation]] is the 2021 global framework providing internationally agreed principles and definitions for open science policy.
 
-## Health Data Standards Bodies
+## Data Standards Bodies
 
+- [[GA4GH]] (Global Alliance for Genomics and Health) is the international standards-setting body for genomic data sharing. It governs [[VCF]], [[Phenopackets]], [[SAM-BAM-CRAM]], Beacon, DRS, DUO, and Crypt4GH, and co-leads the Neuroscience Community with [[INCF]].
+- [[INCF]] (International Neuroinformatics Coordinating Facility) governs [[BIDS]] and endorses [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]]. It coordinates national nodes and working groups across the neuroscience data standards ecosystem.
 - [[OHDSI]] (Observational Health Data Sciences and Informatics) maintains [[OMOP CDM]] and provides the ATLAS, ACHILLES, and HADES analytical tools across a global network of 700 million patient records. Both [[EDS AP-HP]] and [[Health Data Hub]] use OHDSI infrastructure.
+- [[OME]] (Open Microscopy Environment) is the central community body for biological microscopy data standards and software. It produces [[OME File Formats]] (OME-TIFF and OME-Zarr), Bio-Formats, and [[OMERO]], underpinning the data infrastructure of [[Euro-BioImaging]] and [[France BioImaging]].
 
 ## Clinical Research Infrastructure
 

@@ -20,11 +20,11 @@ dg-publish: true
 CDISC is the global standards body for clinical research data, developing and maintaining the data standards required for regulatory submissions to the FDA and EMA. It is widely adopted in pharmaceutical clinical trials and increasingly in academic clinical neuroscience, including studies conducted through [[ECRIN]] and at academic hospital centres such as [[AP-HP]]. Its standards ensure that clinical trial data is structured, traceable, and reusable across studies and regulatory jurisdictions.
 
 ## Key Standards
-- **SDTM** (Study Data Tabulation Model) — standard structure for submitting tabulated clinical trial data to regulators
-- **ADaM** (Analysis Data Model) — standard for analysis-ready datasets and documentation of analysis decisions
-- **CDASH** (Clinical Data Acquisition Standards Harmonisation) — standard for data collection (CRF design)
-- **Define-XML** — machine-readable metadata specification linking datasets to their definitions
-- **COSMOS** (Controlled Terminology) — shared controlled vocabulary for clinical concepts
+- **SDTM** (Study Data Tabulation Model) defines the standard structure for submitting tabulated clinical trial data to regulators.
+- **ADaM** (Analysis Data Model) defines the standard for analysis-ready datasets and documentation of analysis decisions.
+- **CDASH** (Clinical Data Acquisition Standards Harmonisation) defines the standard for data collection and CRF design.
+- **Define-XML** is a machine-readable metadata specification linking datasets to their definitions.
+- **COSMOS** (Controlled Terminology) provides a shared controlled vocabulary for clinical concepts.
 
 ## Neuroscience Relevance
 CDISC standards are required for regulatory submissions in neurological disease trials and are used in studies conducted through [[ECRIN]] and at [[NeurATRIS]] clinical platforms. The CDISC Therapeutic Area Data Standards for Alzheimer's Disease and Parkinson's Disease provide domain-specific extensions.

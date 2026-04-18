@@ -28,10 +28,10 @@ The International Brain Laboratory is a global consortium of ~20 experimental an
 - Brain Wide Map dataset: Neuropixels recordings from 547 brain regions across ~200 sessions, freely available
 
 ## Key Outputs
-- IBL Brain Wide Map (2023) — brain-wide electrophysiology atlas, released on DANDI
-- Standardised IBL task protocol (freely available)
-- PyBpod and ONE (Open Neurophysiology Environment) — open data access API
-- Reproducibility study: replicated a single experiment across 9 labs to quantify inter-lab variability
+- The **IBL Brain Wide Map** (2023) is a brain-wide electrophysiology atlas released on DANDI, covering Neuropixels recordings from 547 brain regions.
+- The **standardised IBL task protocol** is freely available for adoption by other labs.
+- **PyBpod and ONE** (Open Neurophysiology Environment) provide an open data access API.
+- The IBL conducted a **reproducibility study** that replicated a single experiment across 9 labs to quantify inter-lab variability.
 
 ## Connections
 - Data archived on: [[DANDI Archive]]

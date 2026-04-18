@@ -47,7 +47,6 @@ This index covers all organisational nodes in the graph: research institutes, in
 - [[Human Brain Project]] was the EU Horizon Flagship project (2013–2023) that created [[EBRAINS]], the Julich Brain Atlas, and [[openMINDS]]. [[Paris Brain Institute]] was a participant.
 - [[Human Connectome Project]] produced a landmark open MRI dataset and developed the [[CIFTI]] format.
 - [[IBL]] (International Brain Laboratory) operates a fully open data and code model, with its Brain Wide Map dataset archived on [[DANDI Archive]].
-- [[INCF]] (International Neuroinformatics Coordinating Facility) governs [[BIDS]] and endorses [[NWB]], [[HED]], and [[NIDM]].
 - [[Mount Sinai Neuroscience]] (Friedman Brain Institute) is the lead site for CommonMind and PsychENCODE and a major contributor to [[ENIGMA Consortium]].
 - [[NIH BRAIN Initiative]] is the primary US funder of open neuroscience data infrastructure, including [[DANDI Archive]] and the [[NWB]] data sharing mandate.
 - [[Ontario Brain Institute]] operates the FAIR neuroinformatics platform [[Brain-CODE]] and is a founding sponsor of [[CONP]].
@@ -57,13 +56,11 @@ This index covers all organisational nodes in the graph: research institutes, in
 
 ## Genomics, Health Data and Informatics
 
-- [[GA4GH]] (Global Alliance for Genomics and Health) governs [[VCF]], [[Phenopackets]], Beacon, DRS, and DUO.
 - [[UK Biobank]] provides data from 500,000 participants including brain MRI for over 50,000, genomics, and linked NHS records, accessible via the Research Analysis Platform.
 
-## Molecular Biology and Bioimaging
+## Molecular Biology
 
 - [[EMBL]] (European Molecular Biology Laboratory) operates EMBL-EBI, which hosts [[EGA]], [[EVA]], [[IDR]], ENA, and Ensembl.
-- [[OME]] (Open Microscopy Environment) produces [[OME File Formats]] (OME-TIFF and OME-NGFF), Bio-Formats, and [[OMERO]].
 
 ## Filtering
 

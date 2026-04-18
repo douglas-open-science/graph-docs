@@ -24,12 +24,12 @@ The NCI Thesaurus (NCIt) is a reference terminology produced by the US National 
 For [[Paris Brain Institute]], NCIt is relevant through clinical trial data management ([[CDISC]] SDTM uses NCIt as a controlled terminology source), neuro-oncology research, and its broad coverage of clinical research concepts that bridge oncology and neurology (brain tumours, neuroendocrine tumours, paraneoplastic syndromes).
 
 ## Key Concept Areas
-- **Disease and conditions** — cancer diagnoses, benign tumours, syndromes; brain and CNS tumours covered in depth (WHO CNS tumour classification aligned)
-- **Anatomy** — anatomical structures, organs, tumour sites
-- **Drugs and agents** — chemotherapy agents, targeted therapies, biologics, radiopharmaceuticals; overlaps with [[ChEBI]] and [[RxNorm]]
-- **Clinical trial concepts** — study design, endpoints, adverse event grades (CTCAE — Common Terminology Criteria for Adverse Events)
-- **Genes and molecular targets** — gene names, biomarkers, molecular pathways
-- **Procedures and interventions** — surgical procedures, imaging procedures
+- **Disease and conditions** covers cancer diagnoses, benign tumours, and syndromes. Brain and CNS tumours are covered in depth, aligned with the WHO CNS tumour classification.
+- **Anatomy** covers anatomical structures, organs, and tumour sites.
+- **Drugs and agents** covers chemotherapy agents, targeted therapies, biologics, and radiopharmaceuticals, overlapping with [[ChEBI]] and [[RxNorm]].
+- **Clinical trial concepts** cover study design, endpoints, and adverse event grades via CTCAE (Common Terminology Criteria for Adverse Events).
+- **Genes and molecular targets** cover gene names, biomarkers, and molecular pathways.
+- **Procedures and interventions** cover surgical procedures and imaging procedures.
 
 ## Role in Clinical Data Standards
 - **[[CDISC]]** — NCIt is the primary controlled terminology source for CDISC SDTM (Study Data Tabulation Model) and CDASH; clinical trial submissions to FDA/EMA use NCIt codes for intervention, indication, and adverse event coding

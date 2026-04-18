@@ -23,10 +23,10 @@ openMINDS is the metadata framework developed by [[EBRAINS]] for describing neur
 
 ## Schema Collections
 openMINDS is organised into domain-specific schema collections:
-- **core** — fundamental research product metadata: datasets, persons, organisations, licenses, protocols, subjects, specimens, digital identifiers
-- **SANDS** (Spatial Anchoring in Neuroscience Data Structures) — spatial anchoring of data to brain atlases; uses [[UBERON]] for cross-species region terms and maps to specific atlas versions (Allen CCF, BigBrain, MNI)
-- **computation** — computational models, simulations, workflows; relevant for EBRAINS neuromorphic computing and modelling datasets
-- **controlled terms** — the controlled vocabulary library for openMINDS, covering brain regions, species, techniques, licenses, etc.
+- **core** covers fundamental research product metadata including datasets, persons, organisations, licences, protocols, subjects, specimens, and digital identifiers.
+- **SANDS** (Spatial Anchoring in Neuroscience Data Structures) handles spatial anchoring of data to brain atlases, using [[UBERON]] for cross-species region terms and mapping to specific atlas versions such as Allen CCF, BigBrain, and MNI.
+- **computation** covers computational models, simulations, and workflows, relevant for EBRAINS neuromorphic computing and modelling datasets.
+- **controlled terms** is the controlled vocabulary library for openMINDS, covering brain regions, species, techniques, licences, and more.
 
 ## FAIR Integration
 openMINDS schemas are designed to fulfil the FAIR principles:

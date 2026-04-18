@@ -47,11 +47,11 @@ DICOM defines **Service-Object Pair (SOP) Classes** for each imaging modality an
 
 ## DICOM Services (Network)
 Beyond file storage, DICOM defines network services for clinical workflow:
-- **C-STORE** — send images from modality to PACS
-- **C-FIND** — query/retrieve metadata from PACS
-- **C-MOVE** — retrieve images from remote PACS
-- **C-GET** — retrieve images directly
-- **WADO-RS** (Web Access to DICOM Objects) — modern RESTful image retrieval; used by [[HL7 FHIR]] ImagingStudy resource
+- **C-STORE** sends images from a modality to a PACS system.
+- **C-FIND** queries and retrieves metadata from a PACS.
+- **C-MOVE** retrieves images from a remote PACS.
+- **C-GET** retrieves images directly to the requesting system.
+- **WADO-RS** (Web Access to DICOM Objects) is the modern RESTful image retrieval protocol used by the [[HL7 FHIR]] ImagingStudy resource.
 
 ## DICOM to Research Pipeline
 At [[CENIR]] and research sites managed by [[CATI]], DICOM files are converted to research formats via standardised pipelines:
@@ -62,10 +62,10 @@ Scanner → DICOM (raw) → dcm2niix → NIfTI + JSON sidecar → BIDS
 ```
 
 Key tools:
-- **dcm2niix** — primary DICOM-to-NIfTI converter; produced by Chris Rorden (MRIcroGL); used by [[CATI]] CATIconv pipeline and most BIDS converters
-- **heudiconv** — flexible DICOM organiser for automated [[BIDS]] conversion; used in [[ReproNim]] workflows
-- **Orthanc** — open-source DICOM server for local PACS and research DICOM management
-- **XNAT** ([[XNAT]]) — imaging data management platform built on DICOM
+- **dcm2niix** is the primary DICOM-to-NIfTI converter, produced by Chris Rorden (MRIcroGL) and used by the [[CATI]] CATIconv pipeline and most BIDS converters.
+- **heudiconv** is a flexible DICOM organiser for automated [[BIDS]] conversion, used in [[ReproNim]] workflows.
+- **Orthanc** is an open-source DICOM server for local PACS and research DICOM management.
+- **[[XNAT]]** is an imaging data management platform built on DICOM.
 
 ## DICOM Structured Reports (SR)
 DICOM SR allows machine-readable, coded clinical findings to be embedded directly in the DICOM object alongside images. Used for radiology reports with coded measurements, AI/CAD findings (lesion measurements, segmentation results), and [[HL7 FHIR]] DiagnosticReport which can link to DICOM SR objects via WADO-RS.

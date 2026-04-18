@@ -25,9 +25,9 @@ dg-publish: true
 SAM (Sequence Alignment Map), BAM (Binary Alignment Map), and CRAM are the universal formats for storing raw and aligned sequencing reads — the primary output of every next-generation sequencing (NGS) pipeline. Developed originally by Heng Li and colleagues at the Wellcome Sanger Institute in 2009 and now governed by [[GA4GH]] through the hts-specs community, these formats form the backbone of all genomics data processing: every sample sequenced at [[iGENSEQ]] passes through SAM/BAM/CRAM before reaching the endpoint formats ([[VCF]] for variants, [[AnnData]] for single-cell expression counts).
 
 The three formats are tightly related:
-- **SAM** — human-readable tab-delimited text; the reference specification
-- **BAM** — BGZF-compressed binary equivalent of SAM; the standard working format
-- **CRAM** — reference-based compression; smaller than BAM (30–60% reduction); the archival standard
+- **SAM** is a human-readable tab-delimited text format and the reference specification.
+- **BAM** is the BGZF-compressed binary equivalent of SAM and the standard working format.
+- **CRAM** uses reference-based compression, achieving 30–60% size reduction over BAM, and is the archival standard.
 
 ## What These Formats Store
 A SAM/BAM/CRAM file stores every sequencing read alongside its alignment to a reference genome:
@@ -73,25 +73,25 @@ BAM/CRAM is the format that sits between raw sequencing and all downstream analy
 
 ## Key Tools (htslib ecosystem)
 The **htslib** C library underpins all major tools operating on these formats:
-- **samtools** — universal toolkit: view, sort, index, merge, flagstat, idxstats, depth, mpileup
-- **Picard** — Java toolkit: mark duplicates, collect metrics, fix mate pairs, add read groups
-- **GATK** — Broad Institute variant calling pipeline; operates on BAM/CRAM
-- **IGV** (Integrative Genomics Viewer) — interactive BAM visualisation; used at [[DAC]] and [[iGENSEQ]]
-- **DeepVariant** — Google's deep-learning variant caller; BAM/CRAM input
+- **samtools** is the universal toolkit for viewing, sorting, indexing, merging, and gathering statistics on SAM/BAM/CRAM files.
+- **Picard** is a Java toolkit for marking duplicates, collecting metrics, fixing mate pairs, and adding read groups.
+- **GATK** is the Broad Institute variant calling pipeline and operates on BAM/CRAM.
+- **IGV** (Integrative Genomics Viewer) provides interactive BAM visualisation and is used at [[DAC]] and [[iGENSEQ]].
+- **DeepVariant** is Google's deep-learning variant caller and takes BAM/CRAM as input.
 
 ## Data Deposition
 BAM/CRAM files are the primary submission format for controlled-access human genomics repositories:
-- **[[EGA]]** (European Genome-phenome Archive) — CRAM recommended for all human WGS/WES submissions; Crypt4GH encryption required
-- **[[dbGaP]]** — BAM/CRAM for GWAS and WGS controlled-access submissions
-- **[[NCBI GEO]]** / SRA — BAM for aligned RNA-seq, ATAC-seq, ChIP-seq data
-- **[[EVA]]** — accepts VCF derived from BAM/CRAM processing; raw reads via [[ENA]]
+- **[[EGA]]** (European Genome-phenome Archive) recommends CRAM for all human WGS/WES submissions and requires Crypt4GH encryption.
+- **[[dbGaP]]** accepts BAM/CRAM for GWAS and WGS controlled-access submissions.
+- **[[NCBI GEO]]** / SRA accepts BAM for aligned RNA-seq, ATAC-seq, and ChIP-seq data.
+- **[[EVA]]** accepts VCF derived from BAM/CRAM processing, with raw reads submitted via [[ENA]].
 
 ## GA4GH Standards Integration
 [[GA4GH]] governs SAM/BAM/CRAM through the hts-specs repository and has built additional standards on top:
-- **Crypt4GH** — encryption standard wrapping BAM/CRAM for secure federated access
-- **htsget** — streaming protocol for retrieving subsets of BAM/CRAM over HTTP
-- **DRS** (Data Repository Service) — cloud-native URL scheme for referencing BAM/CRAM files in federated analyses
-- **WES** (Workflow Execution Service) — runs analysis pipelines on remote BAM/CRAM without data transfer
+- **Crypt4GH** is an encryption standard that wraps BAM/CRAM files for secure federated access.
+- **htsget** is a streaming protocol for retrieving subsets of BAM/CRAM over HTTP.
+- **DRS** (Data Repository Service) is a cloud-native URL scheme for referencing BAM/CRAM files in federated analyses.
+- **WES** (Workflow Execution Service) runs analysis pipelines on remote BAM/CRAM without data transfer.
 
 ## Connections
 - Governed by: [[GA4GH]] (hts-specs)

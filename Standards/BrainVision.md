@@ -36,12 +36,12 @@ The BrainVision format is a three-file set — all three files must be present t
 This separation of header, events, and data is the key structural difference from [[EDF]], which stores everything in a single file. The plain-text `.vhdr` and `.vmrk` files make the metadata human-readable and easy to parse without specialist libraries.
 
 ## Key Properties
-- **Open specification** — Brain Products publishes the Core Data Format specification openly; no licence required to read or write the format
-- **High-density EEG support** — naturally handles 32–256+ channel systems with individual channel metadata
-- **Flexible data precision** — supports 16-bit integer, 32-bit integer, and 32-bit float sample storage; float format avoids the quantisation precision limitations of [[EDF]]'s fixed-range integer encoding
-- **Rich event marking** — `.vmrk` stores stimulus and response codes, boundary markers (recording breaks), and custom annotations with type/description fields
-- **Reference electrode metadata** — explicit reference channel information in the header, important for EEG re-referencing in analysis
-- **No built-in compression** — `.eeg` files are uncompressed binary; large for high-density long recordings
+- The format uses an **open specification** — Brain Products publishes the Core Data Format specification openly with no licence required to read or write it.
+- It provides **high-density EEG support**, naturally handling 32 to 256+ channel systems with individual channel metadata.
+- **Flexible data precision** supports 16-bit integer, 32-bit integer, and 32-bit float sample storage; the float format avoids the quantisation limitations of [[EDF]]'s fixed-range integer encoding.
+- **Rich event marking** via the `.vmrk` file stores stimulus and response codes, boundary markers, and custom annotations with type and description fields.
+- **Reference electrode metadata** is stored explicitly in the header, important for EEG re-referencing in analysis.
+- The format has **no built-in compression**; `.eeg` files are uncompressed binary and can be large for high-density long recordings.
 
 ## BrainVision in the Open Neuroscience Ecosystem
 

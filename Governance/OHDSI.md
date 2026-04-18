@@ -41,10 +41,7 @@ OHDSI develops and maintains the **HADES** (Health Analytics Data-to-Evidence Su
 | **Rabbit in a Hat**          | Visual ETL mapping tool                                                                                        |
 
 ### Network Studies
-OHDSI coordinates multi-database **network studies** — analytical studies that run identical code across all participating databases, generating site-level results that are meta-analysed centrally:
-- The **OHDSI COVID-19 Studies** (2020) characterised 34,000+ hospitalised patients across 34 databases in 13 countries within 3 weeks of the pandemic
-- **LEGEND-T2DM** — comparative safety of second-line type 2 diabetes treatments across 11 databases and 1.5M patients
-- Neurological disease network studies on dementia, epilepsy, and Parkinson's disease incidence and treatment patterns
+OHDSI coordinates multi-database **network studies** — analytical studies that run identical code across all participating databases, generating site-level results that are meta-analysed centrally. The **OHDSI COVID-19 Studies** (2020) characterised 34,000+ hospitalised patients across 34 databases in 13 countries within 3 weeks of the pandemic. **LEGEND-T2DM** compared the safety of second-line type 2 diabetes treatments across 11 databases and 1.5 million patients. OHDSI also runs neurological disease network studies covering dementia, epilepsy, and Parkinson's disease incidence and treatment patterns.
 
 ### Phenotype Library
 OHDSI maintains an open **Phenotype Library** of validated ATLAS cohort definitions for hundreds of clinical conditions, enabling researchers to reuse rigorously validated phenotype algorithms for disease cohorts.

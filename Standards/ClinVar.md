@@ -20,11 +20,11 @@ dg-publish: true
 ClinVar is the authoritative public database for clinical interpretations of genomic variants, operated by NCBI/NIH. It aggregates variant-phenotype relationships submitted by clinical laboratories, research groups, and expert panels worldwide, and assigns each variant a **clinical significance classification** based on submitted evidence. ClinVar is the primary reference for variant interpretation in clinical genetics and is directly referenced by [[OMIM]], [[VCF]] annotation pipelines, and [[Phenopackets]].
 
 ## What ClinVar Contains
-- **Variants** — single nucleotide variants (SNVs), indels, copy number variants, structural variants; identified by chromosomal position and HGVS notation
-- **Clinical significance** — five-tier classification: Pathogenic / Likely pathogenic / Uncertain significance (VUS) / Likely benign / Benign
-- **Conditions** — diseases associated with each variant, coded with [[OMIM]] MIM numbers, MedGen identifiers, [[MONDO]] and [[HPO]] terms
-- **Evidence** — PubMed citations, functional studies, population data (gnomAD)
-- **Submitters** — laboratories, expert panels (ClinGen), and research groups
+- **Variants** include single nucleotide variants (SNVs), indels, copy number variants, and structural variants, identified by chromosomal position and HGVS notation.
+- **Clinical significance** uses a five-tier classification: Pathogenic, Likely pathogenic, Uncertain significance (VUS), Likely benign, and Benign.
+- **Conditions** associate each variant with diseases coded using [[OMIM]] MIM numbers, MedGen identifiers, [[MONDO]], and [[HPO]] terms.
+- **Evidence** includes PubMed citations, functional studies, and population data from gnomAD.
+- **Submitters** include clinical laboratories, expert panels (ClinGen), and research groups.
 
 ## ClinVar and ClinGen
 **ClinGen** (Clinical Genome Resource, https://clinicalgenome.org) is a complementary NIH-funded resource that provides expert panel curation of variant pathogenicity and gene-disease validity:

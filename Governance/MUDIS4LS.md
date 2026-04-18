@@ -28,8 +28,7 @@ MUDIS4LS is the next-generation evolution of IFB's National Network of Computing
 ## Key Objectives
 
 ### Data Flow Orchestration
-A central goal is enabling scientists to control biological data flows throughout their lifecycle: from origin at national data-producing infrastructures (France Génomique, France BioImaging, France Life Imaging, etc.) through
-intermediate analysis phases to public release in repositories such as [[Recherche Data Gouv]], [[EBRAINS]], [[OpenNeuro]], or international archives (EGA, NCBI GEO, ENA).
+A central goal is enabling scientists to control biological data flows throughout their lifecycle: from origin at national data-producing infrastructures (France Génomique, [[France BioImaging]], [[France Life Imaging]], etc.) through intermediate analysis phases to public release in repositories such as [[Recherche Data Gouv]], [[EBRAINS]], [[OpenNeuro]], or international archives (EGA, NCBI GEO, ENA).
 
 ### Shared Computing Infrastructure
 Builds on and extends the NNCR: mutualized HPC and cloud resources across IFB's 21 member platforms in 9 regions of France. Provides hosting, computing, and storage services under a shared governance model with permanent staff from platforms contributing to operations.

@@ -20,9 +20,9 @@ TransCelerate BioPharma is a non-profit industry consortium of major pharmaceuti
 ## Key Programmes
 
 ### Data Standards and Interoperability
-- **Common Protocol Template (CPT)** — standardised clinical trial protocol structure based on [[CDISC]] CDASH/SDTM; reduces protocol development time and variability
-- **Data Exchange Standards** — promotes [[CDISC]] SDTM/ADaM for regulatory submissions; facilitates data sharing between sponsors and CROs
-- **Digital Data Flow** — initiative to enable end-to-end digital, standards-based data flow from protocol through to regulatory submission
+- The **Common Protocol Template (CPT)** is a standardised clinical trial protocol structure based on [[CDISC]] CDASH/SDTM that reduces protocol development time and variability.
+- **Data Exchange Standards** promote [[CDISC]] SDTM/ADaM for regulatory submissions and facilitate data sharing between sponsors and CROs.
+- **Digital Data Flow** is an initiative to enable end-to-end digital, standards-based data flow from protocol through to regulatory submission.
 
 ### myTrials (Site Portal)
 **myTrials** is TransCelerate's shared investigator site portal providing a single interface for site staff to access documentation, training, and regulatory information across multiple sponsor companies — reducing the administrative burden on clinical trial sites.

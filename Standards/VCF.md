@@ -25,11 +25,11 @@ VCF is the universal file format for storing genomic variant data — single nuc
 - 1000 Genomes Project — original development (2010)
 
 ## Key Features
-- Tab-delimited text format with structured header and data sections
-- Supports multi-sample genotyping across cohorts of any size
-- Encodes genotype quality scores, read depths, and filter flags
-- BCF binary equivalent for efficient storage and random access
-- Widely supported by all major genomics tools (GATK, bcftools, Plink, etc.)
+- VCF is a tab-delimited text format with a structured header and data sections.
+- It supports multi-sample genotyping across cohorts of any size.
+- It encodes genotype quality scores, read depths, and filter flags.
+- BCF is its compressed binary equivalent, enabling efficient storage and random access.
+- It is widely supported by all major genomics tools including GATK, bcftools, and Plink.
 
 ## Connections
 - Governed by: [[GA4GH]]

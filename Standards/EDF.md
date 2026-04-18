@@ -36,11 +36,11 @@ EDF+ adds:
 - **Reserved field usage** — clarifies header field interpretation for clinical applications
 
 ## Key Properties
-- **Simplicity** — 256-byte header per signal, integer sample storage; readable by any language without a library
-- **Universal support** — native export from every major clinical EEG system (Natus, Nicolet, Micromed, Brain Products, BioSemi, Compumedics, Nihon Kohden)
-- **Clinical annotations** — EDF+ annotations channel carries IEC 60601-compliant event codes and free-text labels
-- **Precision limitations** — integer storage with fixed physical range means precision is limited by resolution = (physical max − min) / 2^bits; 16-bit storage is standard; 24-bit extensions exist but are non-standard
-- **No built-in metadata model** — EDF header fields are minimal; extended metadata (electrode coordinates, subject demographics, task structure) must be stored separately in sidecar files
+- **Simplicity** — EDF uses a 256-byte header per signal with integer sample storage, making it readable by any language without a specialist library.
+- **Universal support** — EDF is the native export format of every major clinical EEG system including Natus, Nicolet, Micromed, Brain Products, BioSemi, Compumedics, and Nihon Kohden.
+- **Clinical annotations** — the EDF+ annotations channel carries IEC 60601-compliant event codes and free-text labels.
+- **Precision limitations** — integer storage with a fixed physical range means precision is limited by the resolution formula (physical max − min) / 2^bits. Sixteen-bit storage is standard, with 24-bit extensions that exist but are non-standard.
+- **No built-in metadata model** — EDF header fields are minimal. Extended metadata such as electrode coordinates, subject demographics, and task structure must be stored separately in sidecar files.
 
 ## EDF in the Open Neuroscience Ecosystem
 

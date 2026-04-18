@@ -26,32 +26,28 @@ SNOMED CT is the world's most comprehensive and widely used clinical healthcare 
 SNOMED CT is the core clinical terminology for [[OMOP CDM]], [[HL7 FHIR]], and [[openEHR]], making it the foundational vocabulary layer for health data interoperability globally. France joined SNOMED International in 2023, enabling French health organisations including [[AP-HP]] to use SNOMED CT under the international licence — directly relevant to the [[Health Data Hub]] and [[EHDS]] ecosystem.
 
 ## History
-- **1965** — SNOMED precursor (SNOP) created by the College of American Pathologists
-- **1999** — SNOMED CT created by merger of SNOMED RT (College of American Pathologists) and Clinical Terms Version 3 (NHS UK)
-- **2007** — SNOMED International (then IHTSDO) established as international governing body
-- **2010+** — Adopted as mandatory terminology in UK, US, Australia, Canada, Nordic countries
-- **2023** — France joins SNOMED International; ANS coordinates French National Release Centre
+- **1965**: SNOMED precursor (SNOP) created by the College of American Pathologists
+- **1999**: SNOMED CT created by merger of SNOMED RT (College of American Pathologists) and Clinical Terms Version 3 (NHS UK)
+- **2007**: SNOMED International (then IHTSDO) established as international governing body
+- **2010+**: Adopted as mandatory terminology in UK, US, Australia, Canada, Nordic countries
+- **2023**: France joins SNOMED International; ANS coordinates French National Release Centre
 
 ## Concept Model
-SNOMED CT uses a **description logic** model in which every concept is formally defined by its relationships to other concepts:
-
-- **Concepts** — uniquely identified by a SCTID (e.g. `73211009` = Diabetes mellitus)
-- **Descriptions** — human-readable names for concepts (Fully Specified Name, Preferred Term, Synonyms)
-- **Relationships** — typed semantic links between concepts (IS-A for hierarchy, attribute relationships for clinical meaning)
+SNOMED CT uses a **description logic** model in which every concept is formally defined by its relationships to other concepts. **Concepts** are uniquely identified by a SCTID (e.g. `73211009` = Diabetes mellitus). **Descriptions** provide human-readable names for concepts including the Fully Specified Name, Preferred Term, and Synonyms. **Relationships** are typed semantic links between concepts (IS-A for hierarchy, attribute relationships for clinical meaning).
 
 Key concept hierarchies relevant to neuroscience:
-- **Clinical finding** (404684003) — diseases, symptoms, signs; includes all neurological disorders
-- **Procedure** (71388002) — clinical procedures including neuroimaging, EEG, surgery
-- **Body structure** (123037004) — anatomy including brain regions, cranial nerves
-- **Substance** (105590001) — drugs, neurotransmitters, biomarkers
-- **Observable entity** (363787002) — lab tests, measurements, cognitive assessments
+- **Clinical finding** (404684003) covers diseases, symptoms, and signs including all neurological disorders.
+- **Procedure** (71388002) covers clinical procedures including neuroimaging, EEG, and surgery.
+- **Body structure** (123037004) covers anatomy including brain regions and cranial nerves.
+- **Substance** (105590001) covers drugs, neurotransmitters, and biomarkers.
+- **Observable entity** (363787002) covers lab tests, measurements, and cognitive assessments.
 
 ## SNOMED CT in France
-- **ANS (Agence du Numérique en Santé)** manages the French National Release Centre (NRC)
-- French National Release provides French-language translations and France-specific extensions
-- Mandated for use in French EHR systems under the ANS interoperability framework
-- [[AP-HP]] EDS (Entrepôt de Données de Santé) maps clinical data to SNOMED CT
-- [[OMOP CDM]] deployments at [[Health Data Hub]] use SNOMED CT as the primary condition and procedure vocabulary (via Athena)
+- **ANS (Agence du Numérique en Santé)** manages the French National Release Centre (NRC).
+- The French National Release provides French-language translations and France-specific extensions.
+- SNOMED CT is mandated for use in French EHR systems under the ANS interoperability framework.
+- [[AP-HP]] EDS (Entrepôt de Données de Santé) maps clinical data to SNOMED CT.
+- [[OMOP CDM]] deployments at [[Health Data Hub]] use SNOMED CT as the primary condition and procedure vocabulary via Athena.
 
 ## Role in the Data Ecosystem
 

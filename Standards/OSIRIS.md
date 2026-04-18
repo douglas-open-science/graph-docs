@@ -39,11 +39,11 @@ OSIRIS relies on international standards throughout:
 - Interoperability: [[i2b2]] CDM (ETL demonstrated in proof-of-concept)
 
 ## Key Features
-- Modular and extensible — core oncology model can be extended to specific cancer types
-- Supports retrospective and prospective data from EHRs, eCRFs, data warehouses, and cancer registries
-- FHIR Implementation Guide v1.1.0 published at ig-osiris.cancer.fr
-- GDPR-compliant by design; reviewed by CNIL
-- Proof-of-concept demonstrated on 300-patient cohort across multiple French cancer centres
+- The model is modular and extensible: the core oncology model can be extended to specific cancer types.
+- It supports retrospective and prospective data from EHRs, eCRFs, data warehouses, and cancer registries.
+- A FHIR Implementation Guide (v1.1.0) is published at ig-osiris.cancer.fr.
+- The model is GDPR-compliant by design and has been reviewed by CNIL.
+- A proof-of-concept was demonstrated on a 300-patient cohort across multiple French cancer centres.
 
 ## Connections
 - Funded by: INCa (Institut National du Cancer)

@@ -24,18 +24,18 @@ BICAN is the successor to the BRAIN Initiative Cell Census Network (BICCN), whic
 
 ## Key Outputs and Data
 BICAN data is deposited in multiple specialised archives:
-- **[[NeMO Archive]]** (https://nemoarchive.org) — primary BICAN multi-omics repository; single-cell and spatial genomics data
-- **Brain Image Library (BIL)** — large-scale volumetric microscopy (cleared tissue, EM)
-- **[[DANDI Archive]]** — electrophysiology data in [[NWB]] format
-- **AWS Open Data** — large-scale BICAN datasets via cloud access
+- **[[NeMO Archive]]** (https://nemoarchive.org) is the primary BICAN multi-omics repository for single-cell and spatial genomics data.
+- The **Brain Image Library (BIL)** hosts large-scale volumetric microscopy including cleared tissue and EM data.
+- **[[DANDI Archive]]** holds electrophysiology data in [[NWB]] format.
+- **AWS Open Data** provides cloud access to large-scale BICAN datasets.
 
 ## Scientific Scope
 BICAN spans several complementary projects:
-- **Human Cell Atlas (brain component)** — human single-cell transcriptomics and epigenomics
-- **Non-human primate (NHP) atlases** — macaque, marmoset brain atlases
-- **Mouse brain atlas** — continuation and expansion of BICCN
-- **Spatial transcriptomics** — mapping cell types to anatomical locations using MERFISH, Slide-seq, Visium and related technologies
-- **Connectomics** — electron microscopy volumetric reconstructions at synaptic resolution
+- The **Human Cell Atlas (brain component)** generates human single-cell transcriptomics and epigenomics.
+- **Non-human primate (NHP) atlases** cover macaque and marmoset brains.
+- The **Mouse brain atlas** continues and expands the prior BICCN work.
+- **Spatial transcriptomics** maps cell types to anatomical locations using MERFISH, Slide-seq, Visium, and related technologies.
+- **Connectomics** produces electron microscopy volumetric reconstructions at synaptic resolution.
 
 ## Data Standards and Integration
 - Single-cell data: [[NWB]] (electrophysiology), [[AnnData]]/h5ad (scRNA-seq)

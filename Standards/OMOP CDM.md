@@ -45,28 +45,24 @@ The OMOP CDM organises clinical data into standardised **domain tables**:
 All clinical concepts are mapped to the **OMOP Standard Vocabulary** — a harmonised vocabulary space where source codes ([[ICD-10]], [[CCAM]], [[MedDRA]], local codes) are mapped to standard concepts primarily drawn from [[SNOMED CT]], [[LOINC]], [[RxNorm]], and [[MedDRA]].
 
 ## OHDSI Vocabulary (Athena)
-The OMOP vocabulary system is managed via **Athena** (https://athena.ohdsi.org):
-- Browse and download all OMOP standard vocabularies
-- Map local codes (ICD-10, CCAM, MedDRA, local lab codes) to OMOP standard concepts
-- Free, open access; updated regularly
-- Vocabularies include: [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]], [[RxNorm]], [[CCAM]], [[MeSH]], [[HPO]], [[MONDO]], [[ORDO]], NDC
+The OMOP vocabulary system is managed via **Athena** (https://athena.ohdsi.org). Athena allows users to browse and download all OMOP standard vocabularies and map local codes (ICD-10, CCAM, MedDRA, local lab codes) to OMOP standard concepts. It is freely available with regular updates. Vocabularies include [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]], [[RxNorm]], [[CCAM]], [[MeSH]], [[HPO]], [[MONDO]], [[ORDO]], and NDC.
 
 ## OHDSI Tools
 The OHDSI community develops open-source analytical tools that run on OMOP CDM:
-- **ATLAS** — web-based cohort definition, characterisation, and analysis tool; no coding required; creates reproducible phenotype algorithms
-- **ACHILLES** — automated data quality and characterisation: generates statistics on the CDM contents to identify data quality issues
-- **HADES** — R package library for epidemiology, population-level estimation, and patient-level prediction on OMOP data
-- **White Rabbit / Rabbit in a Hat** — ETL design tools: profile source data and design source-to-CDM mapping
+- **ATLAS** is a web-based cohort definition, characterisation, and analysis tool requiring no coding. It creates reproducible phenotype algorithms.
+- **ACHILLES** provides automated data quality characterisation, generating statistics on the CDM contents to identify data quality issues.
+- **HADES** is an R package library for epidemiology, population-level estimation, and patient-level prediction on OMOP data.
+- **White Rabbit and Rabbit in a Hat** are ETL design tools for profiling source data and designing source-to-CDM mappings.
 
 ## Federated Network Analysis
-OMOP CDM's key innovation is enabling **federated distributed network studies**: each site runs the same analytical code locally on their OMOP database; only aggregate results (counts, summary statistics) are shared — no raw data transfer; enables enormous effective sample sizes (OHDSI network studies routinely include 100M+ patients across 20+ databases); EHDS mandates OMOP CDM for secondary use of European health data under the European Health Data Space regulation.
+OMOP CDM's key innovation is enabling **federated distributed network studies**: each site runs the same analytical code locally on their OMOP database, and only aggregate results (counts and summary statistics) are shared — no raw patient data is transferred. This enables enormous effective sample sizes; OHDSI network studies routinely include 100 million patients across 20+ databases. [[EHDS]] mandates OMOP CDM for secondary use of European health data.
 
 ## OMOP CDM in France
-- **[[Health Data Hub]]** — all SNDS data accessible via HDH Datalab is in OMOP CDM v5.4
-- **[[AP-HP]] [[EDS AP-HP|EDS]]** — AP-HP's Entrepôt de Données de Santé is [[OMOP CDM]]-based; covers 19M patients from 38 AP-HP hospitals
-- **i2b2 → OMOP migration** — many French hospitals are migrating from [[i2b2]] to OMOP CDM for better international interoperability
-- **[[ECRIN]]** — uses OMOP CDM for observational study data standardisation
-- **[[BBMRI-ERIC]]** — promotes OMOP CDM for biobank-linked clinical data
+- **[[Health Data Hub]]** — all SNDS data accessible via the HDH Datalab is in OMOP CDM v5.4.
+- **[[AP-HP]] [[EDS AP-HP|EDS]]** — AP-HP's Entrepôt de Données de Santé is [[OMOP CDM]]-based and covers 19 million patients from 38 AP-HP hospitals.
+- **i2b2 to OMOP migration** — many French hospitals are migrating from [[i2b2]] to OMOP CDM for better international interoperability.
+- **[[ECRIN]]** uses OMOP CDM for observational study data standardisation.
+- **[[BBMRI-ERIC]]** promotes OMOP CDM for biobank-linked clinical data.
 
 ## Connections
 - Adopted by: [[Health Data Hub]], [[AP-HP]] ([[EDS AP-HP]]), [[ECRIN]], [[BBMRI-ERIC]], [[i2b2]]

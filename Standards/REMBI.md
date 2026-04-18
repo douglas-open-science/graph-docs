@@ -25,14 +25,14 @@ REMBI is a community-developed metadata framework for biological image data, pub
 - [[QUAREP-LiMi]] — QC metadata alignment
 
 ## Key Metadata Sections
-- **Study** — experimental context, funding, publication links
-- **Study Component** — individual imaging experiments within a study
-- **Biosample** — organism, tissue, cell type, genetic background
-- **Specimen** — sample preparation, labelling, fixation
-- **Image Acquisition** — instrument, imaging modality, acquisition parameters
-- **Image Data** — file format, dimensions, pixel size, coordinate systems
-- **Image Correlation** — for correlative (CLEM) imaging studies
-- **Image Analysis** — analysis software, algorithms, output types
+- **Study** covers experimental context, funding, and publication links.
+- **Study Component** describes individual imaging experiments within a study.
+- **Biosample** covers the organism, tissue, cell type, and genetic background.
+- **Specimen** describes sample preparation, labelling, and fixation.
+- **Image Acquisition** covers the instrument, imaging modality, and acquisition parameters.
+- **Image Data** describes the file format, dimensions, pixel size, and coordinate systems.
+- **Image Correlation** applies to correlative (CLEM) imaging studies.
+- **Image Analysis** covers analysis software, algorithms, and output types.
 
 ## Connections
 - Adopted by: BioImage Archive (EMBL-EBI), [[Euro-BioImaging]]

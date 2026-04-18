@@ -28,6 +28,9 @@
 
 ### Actors → Governance (moved):
 - `Actors/OHDSI.md`
+- `Actors/OME.md`
+- `Actors/GA4GH.md`
+- `Actors/INCF.md`
 
 ### Platforms — OneDrive sync artefact:
 - `Platforms/Recherche Data Gouv-DESKTOP-PBEUQ0K.md`

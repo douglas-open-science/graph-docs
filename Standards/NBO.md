@@ -22,11 +22,11 @@ The Neurobehavior Ontology is an OBO Foundry ontology providing a controlled voc
 For [[Paris Brain Institute]], NBO is relevant to the behavioural phenotyping work conducted at the **PRISME** platform and to the annotation of cognitive and behavioural assessments in clinical cohorts such as MEMENTO and INSIGHT-preAD.
 
 ## Key Concept Areas
-- **Motor behaviours** — locomotion, gait, balance, tremor, coordination
-- **Cognitive behaviours** — learning, memory, attention, executive function
-- **Sensory behaviours** — pain sensitivity, olfaction, vision, audition
-- **Social and affective behaviours** — anxiety, depression-like behaviour, social interaction, aggression, reward and addiction
-- **Sleep and circadian behaviours** — sleep architecture, circadian rhythm
+- **Motor behaviours** include locomotion, gait, balance, tremor, and coordination.
+- **Cognitive behaviours** include learning, memory, attention, and executive function.
+- **Sensory behaviours** cover pain sensitivity, olfaction, vision, and audition.
+- **Social and affective behaviours** include anxiety, depression-like behaviour, social interaction, aggression, and reward and addiction responses.
+- **Sleep and circadian behaviours** cover sleep architecture and circadian rhythm.
 
 ## Usage in Neuroscience
 - **Preclinical phenotyping** — annotation of mouse model behavioural data at platforms like PRISME; NBO terms link behavioural readouts to disease models

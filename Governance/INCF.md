@@ -21,17 +21,14 @@ icon: https://summerofcode.withgoogle.com/media/org/incf/gnryoa8kunjogh9a-360.pn
 INCF coordinates neuroscience data standards and neuroinformatics infrastructure globally. It governs [[BIDS]], endorses [[NWB]], [[HED]], and [[NIDM]], runs a network of national nodes (including a French node via [[CNRS Open Science]]), and provides the INCF TrainingSpace open neuroscience training catalog.
 
 ## Key Outputs
-- Governance of [[BIDS]]
-- Endorsement of [[NWB]], [[HED]], [[NIDM]]
-- INCF TrainingSpace - open neuroscience training
-- INCF Standards and Best Practices collection
+INCF governs [[BIDS]] as its primary governing body, and endorses [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]]. It provides the INCF TrainingSpace open neuroscience training catalogue and maintains the INCF Standards and Best Practices collection.
 
 ## Standards Governed
-- [[BIDS]] — primary governing body
-- [[NWB]] — endorsing organisation
-- [[HED]] — endorsing organisation
-- [[NIDM]] — endorsing organisation via NIDASH working group
-- [[NeuroML]] — endorsing organisation via multiscale modeling program
+- [[BIDS]] is the standard for which INCF is the primary governing body.
+- [[NWB]] is endorsed by INCF.
+- [[HED]] is endorsed by INCF.
+- [[NIDM]] is endorsed by INCF via the NIDASH working group.
+- [[NeuroML]] is endorsed by INCF via the multiscale modeling program.
 
 ## Working Groups
 - [[BIDS Steering Group]]

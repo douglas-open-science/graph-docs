@@ -26,19 +26,19 @@ NIDM extends [[BIDS]] at the semantic layer: while BIDS organises the file struc
 
 ### NIDM-Experiment
 Describes the experimental design and dataset metadata in a machine-readable graph:
-- Subject demographics (age, sex, diagnosis — using [[SNOMED CT]] / [[HPO]] terms)
-- Acquisition parameters (MRI scanner, sequence — linking to [[DICOM]] metadata)
-- Study design (tasks, stimuli — linking to [[Cognitive Atlas]] terms)
-- Links to [[BIDS]] dataset files via persistent identifiers
+- Subject demographics (age, sex, diagnosis) are described using [[SNOMED CT]] and [[HPO]] terms.
+- Acquisition parameters (MRI scanner and sequence) link to [[DICOM]] metadata.
+- Study design (tasks and stimuli) links to [[Cognitive Atlas]] terms.
+- Dataset files are referenced via persistent identifiers linked to [[BIDS]] structure.
 
-NIDM-Experiment files are typically stored as `.ttl` (Turtle RDF) alongside a BIDS dataset and enable federated queries across multiple studies — the foundation for tools like the NIDM Query Tool used in multi-site neuroimaging meta-analyses.
+NIDM-Experiment files are typically stored as `.ttl` (Turtle RDF) alongside a BIDS dataset and enable federated queries across multiple studies, forming the foundation for tools like the NIDM Query Tool used in multi-site neuroimaging meta-analyses.
 
 ### NIDM-Results
 Packages neuroimaging statistical analysis results with complete provenance:
-- Statistical maps (z-scores, t-scores, p-values) as [[NIfTI]] files with metadata
-- Complete description of the analysis pipeline (software, parameters, contrasts)
-- Provenance chain from raw data to results using [[PROV-O]] Activity/Entity/Agent model
-- Export format supported by FSL, SPM, and AFNI — the three major neuroimaging analysis packages
+- Statistical maps (z-scores, t-scores, p-values) are stored as [[NIfTI]] files with metadata.
+- The complete analysis pipeline (software, parameters, contrasts) is fully described.
+- A provenance chain from raw data to results uses the [[PROV-O]] Activity/Entity/Agent model.
+- Export is supported by FSL, SPM, and AFNI.
 
 NIDM-Results files are accepted by [[NeuroVault]] for open sharing of statistical maps with full methodological context, directly enabling reproducibility and meta-analysis.
 

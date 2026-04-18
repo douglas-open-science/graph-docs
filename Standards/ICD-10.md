@@ -36,16 +36,16 @@ ICD-10 is the WHO standard classification of diseases, health conditions, and ca
 | G10–G13 | Hereditary and degenerative diseases of the nervous system |
 
 ## French Health System Context
-- **SNDS** (Système National des Données de Santé) at [[Health Data Hub]] uses CIM-10 for all diagnostic coding
-- **PMSI** (Programme de Médicalisation des Systèmes d'Information) — French hospital activity coding uses CIM-10
-- **[[AP-HP]] billing data** — all hospital discharge summaries coded in CIM-10
-- The transition to [[ICD-11]] is underway but CIM-10 remains the operational standard in France
+- The **SNDS** (Système National des Données de Santé) at [[Health Data Hub]] uses CIM-10 for all diagnostic coding.
+- The **PMSI** (Programme de Médicalisation des Systèmes d'Information) uses CIM-10 for French hospital activity coding.
+- All [[AP-HP]] hospital discharge summaries are coded in CIM-10.
+- The transition to [[ICD-11]] is underway but CIM-10 remains the operational standard in France.
 
 ## Relationship to Other Terminologies
-- **[[SNOMED CT]]** — more granular clinical terminology; ICD-10 is used for billing/admin, SNOMED for clinical detail
-- **[[MONDO]]** — disease ontology that harmonises ICD-10 with research databases (OMIM, ORDO)
-- **[[OMOP CDM]]** — maps CIM-10/ICD-10 codes to standard OMOP concepts via OHDSI Athena vocabulary
-- **[[HL7 FHIR]]** — uses ICD-10 as a standard coding system for Condition resources
+- **[[SNOMED CT]]** is a more granular clinical terminology. ICD-10 is used for billing and administration, while SNOMED is used for clinical detail.
+- **[[MONDO]]** is a disease ontology that harmonises ICD-10 with research databases such as OMIM and ORDO.
+- **[[OMOP CDM]]** maps CIM-10 and ICD-10 codes to standard OMOP concepts via the OHDSI Athena vocabulary.
+- **[[HL7 FHIR]]** uses ICD-10 as a standard coding system for Condition resources.
 
 ## Connections
 - Used in: [[Health Data Hub]] (SNDS), [[AP-HP]] (PMSI billing), [[OMOP CDM]] (source vocabulary)

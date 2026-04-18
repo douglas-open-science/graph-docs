@@ -25,12 +25,12 @@ The GA4GH Phenopacket Schema is a community standard for the computable exchange
 - ISO approved as ISO/TS 5435:2022
 
 ## Key Features
-- Links phenotypic descriptions (using [[HPO]]) to genomic variant data ([[VCF]]/VRS)
-- Supports rare disease, complex disease, and cancer use cases
-- Integrates pedigree data (family history) for Mendelian disease analysis
-- Modular design: compatible with any ontology or terminology
-- Interoperable with [[HL7 FHIR]] (FHIR implementation guide published)
-- Interoperable with [[OMOP CDM]] for EHR-linked cohorts
+- Phenopackets links phenotypic descriptions (using [[HPO]]) to genomic variant data ([[VCF]] and VRS).
+- It supports rare disease, complex disease, and cancer use cases.
+- It integrates pedigree data for Mendelian disease analysis.
+- Its modular design makes it compatible with any ontology or terminology.
+- It is interoperable with [[HL7 FHIR]] via a published FHIR implementation guide.
+- It is interoperable with [[OMOP CDM]] for EHR-linked cohorts.
 
 ## Use Cases in Neuroscience
 - Rare neurological disease diagnostics (e.g. rare epilepsies, rare dementias)

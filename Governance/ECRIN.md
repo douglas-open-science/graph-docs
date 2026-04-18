@@ -21,10 +21,10 @@ ECRIN (European Clinical Research Infrastructure Network) is a European research
 ## What ECRIN Does
 
 ### Multinational Trial Support
-ECRIN's core service is enabling non-commercial (academic) clinical trials to recruit patients across multiple European countries simultaneously: **regulatory support** — navigating different national competent authorities (ANSM in France, MHRA in UK, BfArM in Germany, etc.) for multinational CTA submissions; **ethics coordination** — supporting parallel ethics (CPP) submissions across countries; **national partner network** — ECRIN's national partners (NCPs) are embedded in national clinical research networks and handle local logistics.
+ECRIN's core service is enabling non-commercial (academic) clinical trials to recruit patients across multiple European countries simultaneously. **Regulatory support** covers navigating different national competent authorities (ANSM in France, MHRA in UK, BfArM in Germany, etc.) for multinational CTA submissions. **Ethics coordination** supports parallel ethics (CPP) submissions across countries. The **national partner network** of ECRIN NCPs is embedded in national clinical research networks and handles local logistics.
 
 ### Data Management and Standards
-ECRIN promotes harmonised clinical trial data standards: **[[CDISC]]** — ECRIN endorses CDISC SDTM/ADaM/CDASH for trial data structure; **[[OMOP CDM]]** — ECRIN uses OMOP for harmonising observational data across studies; **[[HL7 FHIR]]** — ECRIN contributes to FHIR-based clinical trial interoperability; **[[ClinicalTrials.gov]]** and **EudraCT/CTIS** — registration support.
+ECRIN promotes harmonised clinical trial data standards. It endorses **[[CDISC]]** SDTM/ADaM/CDASH for trial data structure, uses **[[OMOP CDM]]** for harmonising observational data across studies, and contributes to **[[HL7 FHIR]]**-based clinical trial interoperability. It supports registration on **[[ClinicalTrials.gov]]** and **EudraCT/CTIS**.
 
 ### CTIS and EudraCT
 Under the EU Clinical Trials Regulation (EU 536/2014), ECRIN is a key actor in the transition to **CTIS** (Clinical Trials Information System): EudraCT is being phased out (fully replaced by CTIS from January 2025); ECRIN provides training and support for sponsors navigating the CTIS submission process; CTIS is a single EU-wide portal for clinical trial applications, replacing national submissions to each member state separately.

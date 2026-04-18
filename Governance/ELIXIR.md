@@ -40,7 +40,7 @@ ELIXIR organises its services into five platforms:
 | **Training** | Life science training coordination | TeSS training portal, Software Carpentry |
 
 ### ELIXIR Communities
-Cross-node thematic communities focusing on specific research areas: **Human Data Community** — GDPR-compliant sharing of sensitive human genomic/health data; directly relevant to [[EGA]], [[EHDS]], and [[Health Data Hub]] integration; **Rare Diseases Community** — rare disease data standards ([[ORDO]], [[HPO]], [[Phenopackets]]); aligned with [[ERN Vocabularies]] and ELIXIR-RD; **Marine Metagenomics**, **Plant Sciences**, **Metabolomics**, **Proteomics**.
+Cross-node thematic communities focus on specific research areas. The **Human Data Community** handles GDPR-compliant sharing of sensitive human genomic and health data, directly relevant to [[EGA]], [[EHDS]], and [[Health Data Hub]] integration. The **Rare Diseases Community** covers rare disease data standards including [[ORDO]], [[HPO]], and [[Phenopackets]], aligned with [[ERN Vocabularies]] and ELIXIR-RD. Other communities cover Marine Metagenomics, Plant Sciences, Metabolomics, and Proteomics.
 
 ## ELIXIR AAI
 The ELIXIR Authentication and Authorisation Infrastructure (ELIXIR AAI) provides federated identity (researchers log in once using their institutional account via eduGAIN and access all ELIXIR services), group and permission management for controlled-access data (e.g. [[EGA]] access), and the basis for the European Genome-phenome Archive DAC access workflow.

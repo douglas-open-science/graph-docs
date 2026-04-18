@@ -24,16 +24,18 @@ dg-publish: true
 The Système National des Données de Santé (SNDS) is the French national health data system, covering virtually the entire French population (67+ million people). It consolidates claims data from health insurance (SNIIRAM), hospital discharge summaries (PMSI), causes of death (CépiDC), and disability data. It is the primary resource for large-scale epidemiological, pharmacological, and clinical research in France, and is governed and made accessible via the [[Health Data Hub]].
 
 ## Scope and Coverage
-- **Population**: ~99% of French residents; longitudinal follow-up possible since 2003
-- **SNIIRAM** — health insurance reimbursement data: consultations, prescriptions, medical acts, devices; covers ambulatory care
-- **PMSI** — Programme de Médicalisation des Systèmes d'Information; hospital stay records (diagnosis, procedures, DRGs) from all French hospitals
-- **CépiDC** — cause-of-death data from INSERM's epidemiology centre
-- **MDPH/CNSA** — disability compensation and care data (partial linkage)
+- The **population** covers approximately 99% of French residents with longitudinal follow-up possible since 2003.
+- **SNIIRAM** covers health insurance reimbursement data including consultations, prescriptions, medical acts, and devices for ambulatory care.
+- **PMSI** (Programme de Médicalisation des Systèmes d'Information) provides hospital stay records covering diagnosis, procedures, and DRGs from all French hospitals.
+- **CépiDC** provides cause-of-death data from INSERM's epidemiology centre.
+- **MDPH/CNSA** provides disability compensation and care data with partial linkage.
 
 ## Data Access
-- **Authorized research access** via the [[Health Data Hub]] Datalab (secure processing environment; no data export)
-- Access tiers: **Permanent access** (CNAM-approved standing committees, e.g. EPI-PHARE); **Project access** (requires CNIL authorisation + CESREES opinion for sensitive projects; INDS pathway); **Simplified access** for pre-approved uses (public health agencies, HAS)
-- Data is pseudonymised (not anonymised); individual-level re-identification is prohibited
+- **Authorised research access** is provided via the [[Health Data Hub]] Datalab, a secure processing environment with no data export.
+- **Permanent access** is available to CNAM-approved standing committees such as EPI-PHARE.
+- **Project access** requires CNIL authorisation and a CESREES opinion for sensitive projects via the INDS pathway.
+- **Simplified access** applies to pre-approved uses by public health agencies and HAS.
+- Data is pseudonymised but not anonymised. Individual-level re-identification is prohibited.
 
 ## Coding and Terminologies
 - Diagnostic coding: [[ICD-10]] / CIM-10 (PMSI and causes of death)

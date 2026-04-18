@@ -22,12 +22,12 @@ LORIS (Longitudinal Online Research and Imaging System) is an open-source web-ba
 LORIS is primarily a Canadian platform but has an international user community spanning 4 continents and 400+ research sites. Its deployment model is self-hosted: institutions download and operate their own LORIS instance, with the MCIN core team providing development, governance, and community support.
 
 ## Key Features
-- DICOM ingestion, automated QC, and [[BIDS]] conversion pipelines
-- Longitudinal and multisite study management with role-based access control
-- RESTful API for integration with processing pipelines and external platforms
-- Federated data sharing via [[CONP]] portal integration
-- [[CDISC]]-compatible data export for regulatory submissions
-- Interfaces with [[XNAT]] (imaging data exchange) and [[Neurobagel]] (federated cohort search)
+- LORIS provides DICOM ingestion, automated QC, and [[BIDS]] conversion pipelines.
+- It supports longitudinal and multisite study management with role-based access control.
+- A RESTful API enables integration with processing pipelines and external platforms.
+- Federated data sharing is available via [[CONP]] portal integration.
+- It supports [[CDISC]]-compatible data export for regulatory submissions.
+- It interfaces with [[XNAT]] for imaging data exchange and [[Neurobagel]] for federated cohort search.
 
 ## Confirmed Institutional Users and Projects
 

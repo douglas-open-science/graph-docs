@@ -26,16 +26,16 @@ dg-publish: true
 NIfTI (.nii / .nii.gz) is the universal file format for storing processed neuroimaging data — structural MRI, functional MRI, diffusion MRI, and PET volumes. Developed in 2004 by a NIH-convened working group to replace the fragmented ANALYZE 7.5 format, NIfTI is as foundational to neuroimaging as [[DICOM]] is to clinical imaging and [[VCF]] is to genomics. It sits at the centre of the neuroimaging pipeline: [[DICOM]] files from scanners are converted to NIfTI (via tools such as dcm2niix), NIfTI files are then organised into [[BIDS]] datasets, and NIfTI is the input/output format for virtually every neuroimaging analysis tool (FSL, FreeSurfer, SPM, ANTs, nilearn, MRtrix3, etc.).
 
 ## Created / Governed By
-- NIfTI Data Format Working Group — NIH/NIMH-convened committee (2003–2004)
-- Neuroimaging community — de facto governance through widespread adoption
-- NIfTI-2 (2011) extended to 64-bit dimensions for large datasets
+- The NIfTI Data Format Working Group was a NIH/NIMH-convened committee that developed the original format in 2003–2004.
+- Governance since then has been de facto through widespread adoption by the neuroimaging community.
+- NIfTI-2 (2011) extended the format to 64-bit dimensions for large datasets.
 
 ## Key Features
-- Single-file (.nii) or dual-file (.hdr/.img) format; gzip-compressed (.nii.gz) widely used
-- Stores 3D/4D image arrays with a rich header encoding voxel dimensions, orientation (qform/sform affine matrices), data type, and acquisition parameters
-- NIfTI-2 supports array dimensions > 32,767 voxels (required for high-resolution and high-temporal-resolution data)
-- Carries spatial coordinate system information essential for cross-study alignment to standard brain spaces (MNI152, Talairach)
-- Lightweight and widely readable; no proprietary dependencies
+- NIfTI uses a single-file (.nii) or dual-file (.hdr/.img) format, with gzip compression (.nii.gz) widely used in practice.
+- It stores 3D/4D image arrays with a rich header encoding voxel dimensions, orientation (qform/sform affine matrices), data type, and acquisition parameters.
+- NIfTI-2 (2011) extended the format to support array dimensions above 32,767 voxels, required for high-resolution and high-temporal-resolution data.
+- It carries spatial coordinate system information essential for cross-study alignment to standard brain spaces (MNI152, Talairach).
+- It is lightweight and widely readable with no proprietary dependencies.
 
 ## Position in the Neuroimaging Pipeline
 ```

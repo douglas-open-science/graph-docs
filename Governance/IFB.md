@@ -26,15 +26,15 @@ The Institut Français de Bioinformatique is the French national bioinformatics 
 ## Key Services and Tools
 
 ### Data Management and FAIR
-- **DSW@IFB** (https://dsw.france-bioinformatique.fr) — IFB's own Data Stewardship Wizard instance, an ELIXIR Recommended Interoperability Resource. IFB uses DSW primarily for **collaborative development of thematic DMP templates** for French life sciences infrastructures (France BioImaging, France Génomique, ProFI, MetaboHUB, etc.) and to build machine-actionable DMPs for infrastructure platforms. Free for academic users. Distinct from DMP OPIDoR (see below).
-- **DMP OPIDoR** — IFB **recommends** DMP OPIDoR (https://dmp.opidor.fr), which is hosted and operated by INIST-CNRS (not by IFB), as the primary DMP tool for French researchers writing project DMPs for ANR and other funders. IFB's maDMP4LS project has developed programmatic integration between DSW@IFB and DMP OPIDoR so that DMP data can flow between the two systems.
-- **FAIR-Checker** (https://fair-checker.france-bioinformatique.fr) — automated FAIR assessment tool for digital resources; developed by IFB, contributing to [[ELIXIR]] FAIR services
-- **Cat OPIDoR** — IFB's services are listed in Cat OPIDoR (the national RDM service catalogue operated by INIST-CNRS via [[OPIDoR]])
+- **DSW@IFB** (https://dsw.france-bioinformatique.fr) is IFB's own Data Stewardship Wizard instance, an ELIXIR Recommended Interoperability Resource. IFB uses it primarily for collaborative development of thematic DMP templates for French life sciences infrastructures (France BioImaging, France Génomique, ProFI, MetaboHUB, etc.) and to build machine-actionable DMPs for infrastructure platforms. It is free for academic users and is distinct from DMP OPIDoR.
+- **DMP OPIDoR** — IFB recommends DMP OPIDoR (https://dmp.opidor.fr), hosted and operated by INIST-CNRS, as the primary DMP tool for French researchers writing project DMPs for ANR and other funders. IFB's maDMP4LS project has developed programmatic integration between DSW@IFB and DMP OPIDoR so that DMP data can flow between the two systems.
+- **FAIR-Checker** (https://fair-checker.france-bioinformatique.fr) is an automated FAIR assessment tool for digital resources, developed by IFB and contributing to [[ELIXIR]] FAIR services.
+- **Cat OPIDoR** — IFB's services are listed in Cat OPIDoR, the national RDM service catalogue operated by INIST-CNRS via [[OPIDoR]].
 
 ### Computing Infrastructure
-- **National Network of Computing Resources (NNCR)** — distributed HPC infrastructure: IFB-core cloud (Lyon) and cluster (Orsay) plus 9 regional HPC platforms; open to French and international life sciences research
-- **usegalaxy.fr** — French instance of the Galaxy open analysis platform, providing FAIR, reproducible bioinformatics workflows
-- **MADBOT** — web dashboard for research data and metadata management
+- The **National Network of Computing Resources (NNCR)** is a distributed HPC infrastructure comprising the IFB-core cloud (Lyon) and cluster (Orsay) plus 9 regional HPC platforms, open to French and international life sciences research.
+- **usegalaxy.fr** is the French instance of the Galaxy open analysis platform, providing FAIR and reproducible bioinformatics workflows.
+- **MADBOT** is a web dashboard for research data and metadata management.
 
 ### Training
 - Active training programme in bioinformatics, RDM, and FAIR principles;

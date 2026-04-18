@@ -22,10 +22,10 @@ QUAREP-LiMi (Quality Assessment and Reproducibility for Instruments & Images in 
 Key areas include instrument QC, metadata standards, image quality metrics, fluorescent reference standards, publication guidelines, and AI-compatible data mining. Outputs are being formalised into ISO standards (ISO 172/SC 5 Microscopes and Endoscopes).
 
 ## Key Outputs
-- Standard Operating Procedures for widefield and confocal QC
-- MIAME-compliant metadata guidelines for light microscopy experiments
-- Guidelines working towards ISO standard formalisation
-- Community resources at forum.image.sc (open discussion platform)
+- QUAREP-LiMi produces Standard Operating Procedures for widefield and confocal QC.
+- It publishes MIAME-compliant metadata guidelines for light microscopy experiments.
+- Its guidelines are being formalised into ISO standards (ISO 172/SC 5 Microscopes and Endoscopes).
+- Community resources are hosted at forum.image.sc, an open discussion platform.
 
 ## Connections
 - Collaborates with: [[OME]] (metadata model integration, OME-TIFF/NGFF), [[Euro-BioImaging]] (node QC implementation)

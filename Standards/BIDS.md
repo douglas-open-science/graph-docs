@@ -29,43 +29,36 @@ BIDS is governed by [[INCF]] and the [[BIDS Steering Group]] via an open, commun
 
 ## What BIDS Defines
 BIDS specifies:
-- **Directory structure** — how to organise `sub-`, `ses-`, `task-`, `run-` folders
-- **File naming conventions** — deterministic file names from key-value pairs (e.g. `sub-01_ses-01_task-rest_bold.nii.gz`)
-- **Sidecar JSON metadata** — standardised fields describing acquisition parameters alongside each data file
-- **Dataset description** — `dataset_description.json`, `participants.tsv`, `README`, `CHANGES` at the root level
-- **Derivatives** — a separate conventions layer for processed data (preprocessed, segmentations, statistical maps)
+- **Directory structure** organises files into `sub-`, `ses-`, `task-`, and `run-` folders.
+- **File naming conventions** use deterministic key-value pairs (e.g. `sub-01_ses-01_task-rest_bold.nii.gz`).
+- **Sidecar JSON metadata** provides standardised fields describing acquisition parameters alongside each data file.
+- **Dataset description** files (`dataset_description.json`, `participants.tsv`, `README`, `CHANGES`) sit at the root level.
+- **Derivatives** are processed outputs stored under `derivatives/` with provenance metadata using the BIDS Derivatives convention.
 
 ## Covered Modalities
 The core BIDS specification and its extensions (BEPs) cover:
-- **MRI** — structural (T1w, T2w, FLAIR), functional (BOLD), diffusion (DWI), perfusion (ASL), quantitative MRI
-- **PET** — PET brain imaging with blood input function metadata
-- **EEG** — scalp electroencephalography
-- **MEG** — magnetoencephalography
-- **iEEG** — intracranial EEG (stereo-EEG, ECoG)
-- **Microscopy** — histology and optical microscopy (BEP031)
-- **MRS** — magnetic resonance spectroscopy (BEP038)
-- **Genetics** — genomics data associated with imaging participants (BEP018)
-- **Motion** — body motion capture data (BEP029)
+- **MRI** including structural (T1w, T2w, FLAIR), functional (BOLD), diffusion (DWI), perfusion (ASL), and quantitative MRI.
+- **PET** brain imaging with blood input function metadata.
+- **EEG** (scalp electroencephalography), **MEG** (magnetoencephalography), and **iEEG** (stereo-EEG and ECoG).
+- **Microscopy** — histology and optical microscopy (BEP031).
+- **MRS** — magnetic resonance spectroscopy (BEP038).
+- **Genetics** — genomics data associated with imaging participants (BEP018).
+- **Motion** — body motion capture data (BEP029).
 
 ## BEP Extension Process
-New modalities and data types are added via **BIDS Extension Proposals (BEPs)** — a community-driven RFC-style process where anyone can propose, discuss, and implement extensions:
-- BEPs are tracked on GitHub with open discussion
-- Accepted BEPs are merged into the official BIDS specification
-- The [[BIDS Steering Group]] governs the process and ratifies proposals
+New modalities and data types are added via **BIDS Extension Proposals (BEPs)**, a community-driven RFC-style process where anyone can propose, discuss, and implement extensions. BEPs are tracked on GitHub with open discussion. Accepted BEPs are merged into the official specification, and the [[BIDS Steering Group]] governs the process and ratifies proposals.
 
 ## BIDS Apps
 **BIDS Apps** is an ecosystem of containerised (Docker/Singularity) data analysis pipelines that accept BIDS-organised datasets as input and produce BIDS derivatives:
-- **fMRIPrep** — robust fMRI preprocessing (used by [[OpenNeuro]] automated processing)
-- **dMRIPrep** — diffusion MRI preprocessing
-- **MRIQC** — automated MRI quality metrics and reports
-- **HCP Pipelines** — Human Connectome Project minimal preprocessing
-- **FreeSurfer** (via fMRIPrep) — cortical surface reconstruction
-- **BIDS Validator** — checks dataset compliance with the BIDS specification
+- **fMRIPrep** provides robust fMRI preprocessing and is used by [[OpenNeuro]] for automated processing.
+- **dMRIPrep** handles diffusion MRI preprocessing.
+- **MRIQC** generates automated MRI quality metrics and reports.
+- **HCP Pipelines** implement the Human Connectome Project minimal preprocessing.
+- **FreeSurfer** (via fMRIPrep) performs cortical surface reconstruction.
+- **BIDS Validator** checks dataset compliance with the specification.
 
 ## BIDS Raw vs Derivatives
-BIDS distinguishes two dataset layers:
-- **Raw BIDS** — unprocessed data as acquired; the standard BIDS structure
-- **BIDS Derivatives** — processed outputs stored under `derivatives/` with provenance metadata (which pipeline, which version, which parameters) using the BIDS Derivatives convention
+BIDS distinguishes two dataset layers. **Raw BIDS** is unprocessed data as acquired in the standard structure. **BIDS Derivatives** are processed outputs stored under `derivatives/` with provenance metadata recording which pipeline, version, and parameters were used.
 
 ## Connections
 - Governed by: [[INCF]], [[BIDS Steering Group]]

@@ -26,11 +26,11 @@ The Human Phenotype Ontology is the standard controlled vocabulary for describin
 - Endorsed by: [[GA4GH]] (integrated into [[Phenopackets]])
 
 ## Key Features
-- 18,000+ terms organised in a directed acyclic graph (DAG) hierarchy
-- Covers all organ systems; neurology/psychiatry terms are especially rich (e.g. seizure types, cognitive phenotypes, movement disorders, dementia)
-- Linked to OMIM, Orphanet, ClinVar, and DECIPHER disease databases
-- Available in OWL and OBO formats for computational use
-- Updated monthly; versioned releases with stable term identifiers (HP:XXXXXXX)
+- HPO contains over 18,000 terms organised in a directed acyclic graph (DAG) hierarchy.
+- It covers all organ systems, with especially rich coverage of neurology and psychiatry including seizure types, cognitive phenotypes, movement disorders, and dementia.
+- Terms are linked to OMIM, Orphanet, ClinVar, and DECIPHER disease databases.
+- It is available in OWL and OBO formats for computational use.
+- Releases are monthly with stable versioned term identifiers in the format HP:XXXXXXX.
 
 ## Neuroscience Relevance
 HPO's neurological and psychiatric sub-ontologies are among the most detailed, covering terms for epilepsy, intellectual disability, autism spectrum, cerebellar ataxia, movement disorders, dementia, white matter abnormalities, and more. These terms are essential for phenotype-driven gene discovery and patient stratification in rare neurology.

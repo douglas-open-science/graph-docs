@@ -29,21 +29,21 @@ The OME file formats are the open standards for storing and sharing biological m
 
 ## OME-TIFF
 The established standard, combining the widely-supported TIFF image format with embedded OME-XML metadata in the image header. Key features:
-- Embeds rich structured metadata (acquisition parameters, instrument, channels, specimen, experimenter) directly within the TIFF file
-- Supports multi-dimensional data: Z-stacks, time series, multichannel, and tiled large images
-- Pyramidal multi-resolution support for whole-slide imaging
-- Produced from proprietary formats via **Bio-Formats** (the [[OME]] conversion library, analogous to dcm2niix for DICOM→NIfTI)
-- Required format for deposition to the BioImage Archive and IDR (Image Data Resource at EMBL-EBI)
-- Widely supported by ImageJ/Fiji, QuPath, CellProfiler, OMERO, napari
+- It embeds rich structured metadata (acquisition parameters, instrument, channels, specimen, experimenter) directly within the TIFF file.
+- It supports multi-dimensional data including Z-stacks, time series, multichannel images, and tiled large images.
+- Pyramidal multi-resolution support enables whole-slide imaging.
+- It is produced from proprietary formats via **Bio-Formats**, the [[OME]] conversion library analogous to dcm2niix for DICOM-to-NIfTI.
+- It is the required format for deposition to the BioImage Archive and IDR (Image Data Resource at EMBL-EBI).
+- It is widely supported by ImageJ/Fiji, QuPath, CellProfiler, OMERO, and napari.
 
 ## OME-NGFF (OME-Zarr)
-The next-generation format, designed for cloud storage, streaming access, and very large multidimensional datasets (terabyte-scale light-sheet, expansion microscopy, whole-brain imaging):
-- Based on **Zarr** — a chunked, compressed array format enabling random access to any region without downloading the full file
-- Cloud-native: reads directly from S3, Google Cloud Storage, or HTTP
-- Supports multi-resolution pyramids for progressive rendering
-- Separate community metadata specification (OME-NGFF spec, versioned openly)
-- Increasingly adopted by [[Euro-BioImaging]] nodes and the BioImage Archive
-- The OME 2024 NGFF Challenge deposited 422+ TB of public bioimage data in OME-Zarr format
+The next-generation format, designed for cloud storage, streaming access, and very large multidimensional datasets (terabyte-scale light-sheet, expansion microscopy, and whole-brain imaging):
+- It is based on **Zarr**, a chunked and compressed array format enabling random access to any region without downloading the full file.
+- It is cloud-native, reading directly from S3, Google Cloud Storage, or HTTP.
+- It supports multi-resolution pyramids for progressive rendering.
+- It uses a separate community metadata specification (the OME-NGFF spec, versioned openly).
+- It is increasingly adopted by [[Euro-BioImaging]] nodes and the BioImage Archive.
+- The OME 2024 NGFF Challenge deposited over 422 TB of public bioimage data in OME-Zarr format.
 
 ## Position in the Microscopy Pipeline
 ```

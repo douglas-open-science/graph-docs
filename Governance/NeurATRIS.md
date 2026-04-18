@@ -42,21 +42,21 @@ NeurATRIS federates 7 hospitals and public research institutes:
 NeurATRIS provides a one-stop access model for academic and industrial researchers:
 
 ### Preclinical Services
-- Large animal models (NHP) for neurological disease at MIRCen
-- Rodent pharmacology and behavioural models
-- AAV and lentiviral vector production and quality control
-- In vivo preclinical PET and MRI at SHFJ and MIRCen
+- Large animal models (NHP) for neurological disease are available at MIRCen.
+- Rodent pharmacology and behavioural models are provided across sites.
+- AAV and lentiviral vector production and quality control are offered at MIRCen.
+- In vivo preclinical PET and MRI are available at SHFJ and MIRCen.
 
 ### Clinical Services
-- Phase I/II clinical trials in neurological diseases
-- Clinical neuroimaging (3T MRI, PET-MRI, MEG) at CENIR/[[Paris Brain Institute|ICM]]
-- Pharmacokinetics and pharmacodynamics studies
-- Outcome measure development (NeuPEL, Institut de Myologie)
+- Phase I/II clinical trials in neurological diseases are conducted through the network.
+- Clinical neuroimaging (3T MRI, PET-MRI, MEG) is available at CENIR and [[Paris Brain Institute]].
+- Pharmacokinetics and pharmacodynamics studies are supported by SHFJ.
+- Outcome measure development is led by NeuPEL at the Institut de Myologie.
 
 ### Biotherapy and Gene Therapy
-- Cell therapy and gene therapy translational support
-- AAV vector design through clinical-grade production
-- iPSC derivation and neural differentiation
+- Cell therapy and gene therapy translational support are provided across NeurATRIS nodes.
+- AAV vector design through clinical-grade production is available at MIRCen.
+- iPSC derivation and neural differentiation are supported at multiple sites.
 
 ## Connections
 - European parent: [[EATRIS]] (French neuroscience node)
