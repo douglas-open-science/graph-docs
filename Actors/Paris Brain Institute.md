@@ -32,37 +32,37 @@ The Paris Brain Institute (Institut du Cerveau — ICM) is a world-leading neuro
 ## Core Facilities
 
 ### CENIR — Centre de NeuroImagerie de Recherche
-https://cenir.institutducerveau.org — Human neuroimaging research centre. Equipment: 3T MRI (×2), simultaneous PET-MRI (Siemens Biograph mMR), MEG (Elekta Neuromag), EEG, TMS, eye-tracking. Supports structural, functional, diffusion, spectroscopy, and molecular imaging. Data managed via [[CATI]] pipelines; primary site for MEMENTO, INSIGHT-preAD, and iShare cohorts.
+Human neuroimaging research centre. Equipment: 3T MRI (×2), simultaneous PET-MRI (Siemens Biograph mMR), MEG (Elekta Neuromag), EEG, TMS, eye-tracking. Supports structural, functional, diffusion, spectroscopy, and molecular imaging. Raw DICOM data is managed internally via [[XNAT]]; multisite cohort data is processed through [[CATI]] pipelines. Primary site for MEMENTO, INSIGHT-preAD, and iShare cohorts. [Info](https://cenir.institutducerveau.org)
 
-### CATI — Centre d'Acquisition et de Traitement des Images
-https://cati-neuroimaging.com — French national neuroimaging data management centre. HQ at [[CEA]] NeuroSpin; also hosted at [[Paris Brain Institute|ICM]]. Manages neuroimaging data for [[Paris Brain Institute|ICM]]-associated multisite cohort studies. See [[CATI]].
+### [[CATI]] — Centre d'Acquisition et de Traitement des Images
+French national neuroimaging data management centre. HQ at [[CEA]] NeuroSpin; also hosted at [[Paris Brain Institute|ICM]]. Manages neuroimaging data for [[Paris Brain Institute|ICM]]-associated multisite cohort studies. [Info](https://cati-neuroimaging.com)
 
-## ICM.Quant — Quantitative Microscopy
-https://quant.institutducerveau.org — Advanced light microscopy; [[France BioImaging]] node. Confocal, multiphoton, super-resolution (STED, STORM/PALM), light-sheet, FLIM. FAIR image data management via [[OME]] (OMERO); connected to [[Euro-BioImaging]] open access programme.
+### ICM.Quant — Quantitative Microscopy
+Advanced light microscopy; [[France BioImaging]] node. Confocal, multiphoton, super-resolution (STED, STORM/PALM), light-sheet, FLIM. FAIR image data management via [[OME]] (OMERO); connected to [[Euro-BioImaging]] open access programme. [Info](https://quant.institutducerveau.org)
 
 ### HISTOMICS — Histology and Neuropathology
-https://histomics.institutducerveau.org — Tissue sectioning, immunohistochemistry, immunofluorescence, in situ hybridisation, digital slide scanning, spatial transcriptomics (10x Visium, 10x Xenium, Slide-seq).
+Tissue sectioning, immunohistochemistry, immunofluorescence, in situ hybridisation, digital slide scanning, spatial transcriptomics (10x Visium, 10x Xenium, Slide-seq). [Info](https://histomics.institutducerveau.org)
 
-### iGENSEQ — Genomics and Sequencing
-https://igenseq.institutducerveau.org — Next-generation sequencing: RNA-seq, whole-exome, whole-genome, targeted panels, single-cell RNA-seq. Data aligned with [[VCF]] and [[GA4GH]] standards.
+### [[iGENSEQ]] — Genomics and Sequencing
+Next-generation sequencing: RNA-seq, whole-exome, whole-genome, targeted panels, single-cell RNA-seq. Data aligned with [[VCF]] and [[GA4GH]] standards. [Info](https://igenseq.institutducerveau.org)
 
 ### Banque ADN et Cellules — Biobank
-https://banqueadn.institutducerveau.org — Neurological disease biobank: DNA, RNA, cells, CSF, and plasma from neurological patient cohorts. Aligned with [[BBMRI-ERIC]] standards.
+Neurological disease biobank: DNA, RNA, cells, CSF, and plasma from neurological patient cohorts. Aligned with [[BBMRI-ERIC]] standards. [Info](https://banqueadn.institutducerveau.org)
 
 ### ICV — Ingénierie Cellulaire et Vectorologie
-https://icv.institutducerveau.org — Two sub-units: **CELIS** (cell culture, iPSC generation and differentiation) and **Vectorology** (AAV, lentivirus, adenovirus production for gene therapy and circuit tracing).
+Two sub-units: **CELIS** (cell culture, iPSC generation and differentiation) and **Vectorology** (AAV, lentivirus, adenovirus production for gene therapy and circuit tracing). [Info](https://icv.institutducerveau.org)
 
 ### ePHYS — Electrophysiology
-https://ephys.institutducerveau.org — Preclinical electrophysiology: in vitro and ex vivo patch-clamp, in vivo recording (Neuropixels, tetrodes), multi-electrode array (MEA), high-density MEA. Data output compatible with [[NWB]].
+Preclinical electrophysiology: in vitro and ex vivo patch-clamp, in vivo recording (Neuropixels, tetrodes), multi-electrode array (MEA), high-density MEA. [Info](https://ephys.institutducerveau.org)
 
 ### PRISME — Behavioural Phenotyping
-https://prisme.institutducerveau.org — Human behavioural and cognitive laboratory.
+Human behavioural and cognitive laboratory. [Info](https://prisme.institutducerveau.org)
 
-### DAC — Data Analysis Core
-https://dac.institutducerveau.org — Bioinformatics, data management and statistical analysis support: RNA-seq, genomics, imaging pipelines, training, consultation. Implements [[FAIR Principles]], and interfaces with [[IFB]] and [[OPIDoR]] infrastructure.
+### [[DAC]] — Data Analysis Core
+Bioinformatics, data management and statistical analysis support: RNA-seq, genomics, imaging pipelines, training, consultation. Implements [[FAIR Principles]], and interfaces with [[IFB]] and [[OPIDoR]] infrastructure. [Info](https://dac.institutducerveau.org)
 
 ### RnD Unit — F.P.Journe Charity Fund
-https://rndunit.institutducerveau.org — Custom scientific instrumentation design and fabrication; open library of ICM-developed devices available to the research community.
+Custom scientific instrumentation design and fabrication; open library of devices available to the research community. [Info](https://rndunit.institutducerveau.org)
 
 ## Institutional Affiliations
 - [[CNRS Open Science]]
@@ -81,6 +81,7 @@ https://rndunit.institutducerveau.org — Custom scientific instrumentation desi
 - [[Recherche Data Gouv]]
 - [[OPIDoR]]
 - [[OMERO]]
+- [[XNAT]]
 
 ## Networks and Consortia
 - [[INCF]] - via [[CNRS Open Science]] French national node
@@ -90,9 +91,9 @@ https://rndunit.institutducerveau.org — Custom scientific instrumentation desi
 - [[ECRIN]] - via [[AP-HP]] / [[CIC Neurosciences]]
 - [[GT-GeDeM]] - RTmfm working group on microscopy data management (DAC participates)
 - [[IFB]] - via [[DAC]]
-- [[France BioImaging]] - via [[Paris Brain Institute|ICM]] Quant microscopy platform
-- [[CIC Neurosciences]] - Inserm/AP-HP clinical investigation centre hosted at [[Paris Brain Institute|ICM]]; Phase I–III neurological trials
-- [[iCRIN]] — [[Paris Brain Institute|ICM]] translational clinical research programme; 13 disease-area projects bridging AP-HP clinical services and [[Paris Brain Institute|ICM]] research teams
+- [[France BioImaging]] - via ICM.Quant microscopy platform
+- [[CIC Neurosciences]] - Inserm/AP-HP clinical investigation centre hosted at [[Paris Brain Institute|ICM]] for Phase I–III neurological trials
+- [[iCRIN]] — Translational clinical research program bridging [[AP-HP]] clinical services and [[Paris Brain Institute|ICM]] research teams
 
 ## French Policy Context
 - [[Ouvrir la Science]]

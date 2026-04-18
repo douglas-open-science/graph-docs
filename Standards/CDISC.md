@@ -33,7 +33,6 @@ CDISC standards underpin clinical trial data in neurological disease areas at [[
 - Maps to: [[OMOP CDM]], [[HL7 FHIR]], [[SNOMED CT]]
 - Adopted by: [[ECRIN]], [[VIVLI]], [[YODA Project]], [[TransCelerate]], [[AP-HP]]
 - Regulatory context: FDA, EMA submission requirements
-- Relevant to: [[Paris Brain Institute]] (clinical trial data standardisation)
 
 ## Resources
 - https://www.cdisc.org

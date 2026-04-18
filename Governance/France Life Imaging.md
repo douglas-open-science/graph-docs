@@ -32,9 +32,6 @@ FLI is organised into **10 regional hubs** and **one transverse hub**:
 ### Transverse hub: IAM (Information Analysis and Management)
 The IAM hub is FLI's data management infrastructure, coordinated by **INRIA** (Rennes). It integrates four pre-existing national data management solutions: **CATI** (CEA/Paris-Sud), SHANOIR (INRIA/Rennes), MediBase (CNRS/Strasbourg), and Archimed (INSERM/Nancy), alongside image processing tools VIP, MedInria, and BrainVisa.
 
-## Relevance to Paris Brain Institute
-[[CENIR]] ([[Paris Brain Institute|ICM]]'s human neuroimaging centre) is a confirmed platform member of FLI's **Paris Centre hub**, listed on the FLI website under the Paris Centre node. [[CATI]], while closely associated with [[Paris Brain Institute|ICM]], is attributed within FLI to the **CEA/Paris-Sud** node rather than to Paris Brain Institute.
-
 ## Connections
 - ICM platform member: [[CENIR]] (Paris Centre hub)
 - CATI within FLI: [[CATI]] (listed under CEA/Paris-Sud node; IAM transverse hub)

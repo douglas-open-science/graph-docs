@@ -75,7 +75,6 @@ DICOM SR allows machine-readable, coded clinical findings to be embedded directl
 - Used by: [[CATI]] (CATIconv pipeline), [[XNAT]], [[LORIS]], [[AP-HP]]
 - Compatible with: [[HL7 FHIR]] (ImagingStudy and DiagnosticReport resources)
 - Tools: dcm2niix, heudiconv, Orthanc, [[XNAT]]
-- Relevant to: [[Paris Brain Institute]] (all CENIR acquisitions; primary source format for all MRI, PET-MRI, and MEG-linked MRI data)
 
 ## Resources
 - https://www.dicomstandard.org

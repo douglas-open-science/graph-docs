@@ -53,7 +53,6 @@ HAL is the publication layer of the French open science stack:
 - Institutional users: [[CNRS Open Science]], [[Inserm Open Science]], [[Paris Brain Institute]], [[Institut Pasteur]]
 - European integration: [[OpenAIRE]] (HAL metadata harvested for EU OA compliance)
 - Part of: [[data.gouv.fr]] ecosystem (publications layer)
-- Relevant to: [[Paris Brain Institute]] (mandatory deposit for all ANR and CNRS-funded publications; HAL-ICM portal)
 
 ## Resources
 - https://hal.science

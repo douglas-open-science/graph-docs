@@ -51,7 +51,6 @@ CNIL works in close coordination with [[ANS]] on health IT standardisation and d
 - Coordinates with: [[ANS]], [[Health Data Hub]], CESREES, CPP (Comités de Protection des Personnes)
 - Legislative basis: [[Code de la Sante Publique]], Loi Informatique et Libertés, GDPR
 - European coordination: European Data Protection Board (EDPB)
-- Relevant to: [[EHDS]], [[iGENSEQ]], [[Banque ADN et Cellules]], [[DAC]]
 
 ## Resources
 

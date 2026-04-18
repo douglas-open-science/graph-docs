@@ -65,7 +65,6 @@ NWB and [[BIDS]] serve complementary roles and are designed to interoperate:
 - Compatible with: [[BIDS]] (BEP032), [[HED]] (event annotation)
 - Governed by: [[NWB Working Group]]
 - Adopted by: [[EBRAINS]], [[IBL]], [[Allen Institute for Brain Science]], [[BICAN]]
-- Relevant to: [[Paris Brain Institute]] (ePHYS platform electrophysiology data; DANDI deposit for open neurophysiology datasets)
 
 ## Resources
 - https://www.nwb.org

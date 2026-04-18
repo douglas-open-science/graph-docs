@@ -43,7 +43,6 @@ CleanWEB is a French electronic clinical trial management platform developed by 
 - Comparable tools: [[REDCap]] (research/academic), CleanWEB (regulatory-grade trials)
 - French governance: [[Code de la Sante Publique]], CNIL, [[ANS]]
 - Relevant to [[Paris Brain Institute]]: used widely across AP-HP-sponsored clinical trials; context for understanding the French clinical research eCRF ecosystem alongside [[REDCap]]
-
 ## Resources
 - https://tentelemed.com/clinical-research/
 - https://tentelemed.com/cleanweb/ (French)

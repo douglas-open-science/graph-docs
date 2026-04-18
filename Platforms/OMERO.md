@@ -34,7 +34,6 @@ OMERO is the client-server image data management platform produced by the [[OME]
 - Deployed at: [[Euro-BioImaging]] (all nodes), [[France BioImaging]], [[Institut Pasteur]], [[Institut Curie]]
 - Metadata alignment: [[REMBI]], [[QUAREP-LiMi]]
 - Related platforms: [[LORIS]] (neuroimaging equivalent), [[XNAT]] (neuroimaging equivalent)
-- Relevant to: [[Paris Brain Institute]] (microscopy data management)
 
 ## Resources
 - https://www.openmicroscopy.org/omero/

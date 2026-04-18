@@ -42,6 +42,5 @@ The Health Data Hub is the French national platform for health data, providing a
 - French: [[Ouvrir la Science]], [[ANR Open Science Policy]], [[AP-HP]], [[Inserm Open Science]]
 - European: [[ECRIN]], [[BBMRI-ERIC]], [[EOSC]], [[ELIXIR]], [[EHDS]] (national HDAB candidate)
 - Relevant to [[Paris Brain Institute]]: population-scale neurology data, AP-HP linkage
-
 ## Resources
 - https://www.health-data-hub.fr

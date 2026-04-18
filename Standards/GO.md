@@ -20,8 +20,6 @@ dg-publish: true
 ## Overview
 The Gene Ontology is the world's largest source of information on the functions of genes and gene products. Developed by the Gene Ontology Consortium since 1998, GO provides a structured, precisely defined, common controlled vocabulary for describing gene product attributes across all organisms. It is organised into three independent ontologies: **Biological Process** (BP), **Molecular Function** (MF), and **Cellular Component** (CC). GO terms are used to annotate gene products in databases worldwide, enabling systematic, cross-species functional analysis of genomic and transcriptomic data.
 
-For [[Paris Brain Institute]], GO is directly relevant to neurogenomics and transcriptomics analyses — RNA-seq and single-cell RNA-seq pipelines at [[iGENSEQ]] produce gene expression data that is interpreted using GO term enrichment analysis.
-
 ## Three Ontology Domains
 
 ### Biological Process (BP)
@@ -50,7 +48,6 @@ The locations where a gene product is active. Examples: synapse, mitochondrion, 
 - Used by: [[IFB]] (bioinformatics pipelines), [[iGENSEQ]] (RNA-seq analysis)
 - Complements: [[HPO]] (phenotype), [[MONDO]] (disease), [[ChEBI]] (chemical entities)
 - Part of: [[OBO Foundry]] (https://obofoundry.org)
-- Relevant to: [[Paris Brain Institute]] (neurogenomics, transcriptomics)
 
 ## Resources
 - https://geneontology.org

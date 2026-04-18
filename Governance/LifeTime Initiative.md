@@ -43,7 +43,6 @@ The LifeTime data infrastructure aligns with [[EBRAINS]] (brain data), [[BBMRI-E
 - Data standards: [[VCF]], [[OMOP CDM]], AnnData/h5ad (scRNA-seq)
 - Related: [[BICAN]] (US brain cell atlas — complementary single-cell effort)
 - Reference: Rajewsky et al. (2020) *Nature* doi:10.1038/s41586-020-2715-9
-- Relevant to: [[Paris Brain Institute]] (single-cell genomics at [[iGENSEQ]]; neurological disease cell atlas reference data)
 
 ## Resources
 - https://lifetime-initiative.eu

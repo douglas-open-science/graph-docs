@@ -19,7 +19,7 @@ dg-publish: true
 # EATRIS — European Advanced Translational Research Infrastructure
 
 ## Overview
-EATRIS is a European Research Infrastructure Consortium (ERIC) that provides researchers and companies with access to expertise and technologies for translational medicine — the process of taking discoveries from bench to bedside. It bridges basic research and clinical applications by offering services in biomarker development, imaging, drug delivery, advanced therapies, and omics. Part of the ESFRI RI cluster with [[ELIXIR]], [[BBMRI-ERIC]], and [[ECRIN]], it is directly relevant to [[Paris Brain Institute]] through its focus on neurological disease biomarkers, imaging endpoints for clinical trials, and its collaboration with [[ECRIN]] for multinational clinical study infrastructure.
+EATRIS is a European Research Infrastructure Consortium (ERIC) that provides researchers and companies with access to expertise and technologies for translational medicine — the process of taking discoveries from bench to bedside. It bridges basic research and clinical applications by offering services in biomarker development, imaging, drug delivery, advanced therapies, and omics.
 
 ## Key Services Relevant to Neuroscience
 - **Biomarker development** — validated biomarker assays for neurological diseases (e.g. CSF biomarkers for Alzheimer's, neuroinflammation markers)
@@ -32,7 +32,6 @@ EATRIS is a European Research Infrastructure Consortium (ERIC) that provides res
 - Partners: [[EBRAINS]], [[EOSC]]
 - Standards: [[CDISC]] (clinical trial data), [[OMOP CDM]] (observational)
 - French nodes: connected to Inserm and CNRS-affiliated platforms
-- Relevant to: [[Paris Brain Institute]] (translational neurology, biomarker validation, imaging trial endpoints)
 
 ## Resources
 - https://eatris.eu

@@ -21,8 +21,6 @@ dg-publish: true
 ## Overview
 The European Genome-phenome Archive (EGA) is the primary European controlled-access repository for human genomic and phenotypic data from biomedical research studies. Operated jointly by EMBL-EBI (Hinxton) and the Centre for Genomic Regulation (CRG, Barcelona), EGA stores data that cannot be publicly released due to patient privacy and consent restrictions — requiring researchers to apply for access through a Data Access Committee (DAC) established by the data submitter.
 
-EGA is directly relevant to [[Paris Brain Institute]] for depositing and accessing genomic and multi-omics data from neurological disease studies involving human participants, where privacy constraints preclude open release in repositories like [[NCBI GEO]].
-
 ## What EGA Stores
 - **Whole genome sequencing (WGS)** — germline and somatic variant data
 - **Whole exome sequencing (WES)** — targeted coding variant data
@@ -45,7 +43,6 @@ The **Federated EGA** initiative extends the EGA model to national nodes, allowi
 - Standards: [[VCF]], [[GA4GH]] standards (Beacon API, DRS)
 - Complementary open-access: [[NCBI GEO]], [[DDBJ]]
 - French alignment: [[Health Data Hub]] (health data), [[IFB]] (ELIXIR-FR node)
-- Relevant to: [[Paris Brain Institute]] (controlled-access genomics from neurological disease cohorts, GWAS data, multi-omics)
 
 ## Resources
 - https://ega-archive.org

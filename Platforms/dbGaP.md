@@ -42,7 +42,7 @@ dbGaP is the NIH-primary controlled-access repository, complementing: **[[NCBI G
 - Standards: [[VCF]], [[GA4GH]] (Beacon, DRS), [[Phenopackets]]
 - Uses: [[SNOMED CT]], [[HPO]] for phenotype annotation
 - Part of: INSDC data sharing ecosystem (with [[DDBJ]], ENA)
-- Relevant to: [[Paris Brain Institute]] (access to ADSP, ENIGMA GWAS; deposition of neurogenomics data from international collaborations)
+
 
 ## Resources
 - https://dbgap.ncbi.nlm.nih.gov

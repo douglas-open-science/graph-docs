@@ -31,9 +31,6 @@ French national node of [[Euro-BioImaging]] ERIC and the imaging node of [[ELIXI
   aligned with [[OME File Formats]] and [[QUAREP-LiMi]] guidelines
 - Coordination with [[France Life Imaging]] for multimodal imaging pipelines
 
-## Relevance to Paris Brain Institute
-France BioImaging nodes cover brain-relevant imaging modalities including super-resolution microscopy of synaptic structures, expansion microscopy, light-sheet imaging of cleared brain tissue, and correlative light-electron microscopy — all directly relevant to [[Paris Brain Institute]] research programmes in cellular and circuit neuroscience.
-
 ## Connections
 - European node: [[Euro-BioImaging]] (French national node)
 - Bioinformatics node: [[ELIXIR]] (French imaging node)
@@ -43,8 +40,7 @@ France BioImaging nodes cover brain-relevant imaging modalities including super-
 - QC standards: [[QUAREP-LiMi]]
 - Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]],
   [[CNRS Open Science]]
-- Related: [[Paris Brain Institute]], [[EBRAINS]],
-  [[Institut Pasteur]] (founding node, Icy software),
+- Related: [[Institut Pasteur]] (founding node, Icy software),
   [[Institut Curie]] (PICT-IBiSA founding node)
 
 ## Resources

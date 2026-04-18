@@ -48,7 +48,6 @@ ENA, [[NCBI GEO|NCBI SRA]], and [[DDBJ]] synchronise data daily under the INSDC 
 - Open variant archive: [[EVA]] (short variants derived from ENA data)
 - Part of: [[ELIXIR]] (core data resource)
 - Standards: [[FASTQ]], [[SAM-BAM-CRAM]], [[GA4GH]] (Crypt4GH for sensitive submissions routed via EGA)
-- Relevant to: [[Paris Brain Institute]] (raw sequencing data deposition from [[iGENSEQ]] for non-sensitive and model organism studies)
 
 ## Resources
 - https://www.ebi.ac.uk/ena

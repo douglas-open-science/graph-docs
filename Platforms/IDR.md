@@ -40,7 +40,6 @@ IDR and the BioImage Archive (BIA, https://www.ebi.ac.uk/biostudies/bioimages) a
 - Part of: [[Euro-BioImaging]] data services ecosystem
 - Complements: BioImage Archive (broader image submission), [[OpenNeuro]] (neuroimaging)
 - Used by: [[France BioImaging]] nodes (data deposition pathway)
-- Relevant to: [[Paris Brain Institute]] (ICM Quant microscopy data deposition)
 
 ## Resources
 - https://idr.openmicroscopy.org

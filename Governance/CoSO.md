@@ -53,7 +53,6 @@ CoSO includes representatives from MESR (Ministry — secretariat), CNRS, Inserm
 - Infrastructure managed/coordinated: [[HAL]], [[Recherche Data Gouv]], [[OPIDoR]]
 - European: [[EOSC]], [[OpenAIRE]], cOAlition S / Plan S
 - Monitoring: [[Barometre Science Ouverte]]
-- Relevant to: [[Paris Brain Institute]] (open science policy compliance; CNRS/Inserm parent org participation)
 
 ## Resources
 - https://www.ouvrirlascience.fr/le-comite-pour-la-science-ouverte/

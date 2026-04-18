@@ -30,7 +30,6 @@ ANR is the main French public research funding agency. Since 2019, all funded pr
 - Implements: [[Ouvrir la Science]], [[FAIR Principles]]
 - Recommended infrastructure: [[Recherche Data Gouv]], [[Zenodo]], [[OPIDoR]] (mandatory DMP tool)
 - European alignment: EU Horizon Europe, [[EOSC]], [[OpenAIRE]]
-- Relevant to: [[Paris Brain Institute]] (all ANR-funded projects must comply)
 
 ## Resources
 - https://anr.fr/fr/lanr-et-la-recherche/engagements-et-valeurs/la-science-ouverte/

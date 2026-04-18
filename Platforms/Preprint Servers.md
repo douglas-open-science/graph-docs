@@ -36,9 +36,6 @@ dg-publish: true
 ## Open Science Role
 Preprint servers are foundational open science infrastructure: **open access by default** — all preprints freely available immediately; **accelerated dissemination** — manuscripts shared months before journal publication; **DOI assignment** — persistent identifiers for citation and data linking; **version history** — all revisions preserved with distinct DOIs; **ORCID integration** — author identification aligned with FAIR principles; **recommended by journals** — Nature, PLOS, eLife, BMJ, and many others encourage or require preprint posting.
 
-## Relevance to ICM / Paris Brain Institute
-Both servers are directly relevant to ICM's open science workflows: **bioRxiv** is the primary preprint venue for ICM neuroimaging, genomics, and computational neuroscience outputs; it complements mandatory deposit in [[HAL]]. **medRxiv** is the primary preprint venue for ICM clinical neurology and clinical trial results; it complements [[ClinicalTrials.gov]] registration. French open science policy ([[Ouvrir la Science]], [[ANR Open Science Policy]]) encourages preprint posting alongside [[HAL]] deposit; preprints on bioRxiv/medRxiv satisfy the immediate open access requirement when journal embargo periods apply.
-
 ## Connections
 - Operators: Cold Spring Harbor Laboratory (bioRxiv), CSHL + Yale + BMJ (medRxiv)
 - Yale connection: [[YODA Project]] co-founders co-founded medRxiv

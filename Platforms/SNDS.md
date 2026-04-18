@@ -56,7 +56,6 @@ The Système National des Données de Santé (SNDS) is the French national healt
 - European context: [[EHDS]], [[BBMRI-ERIC]], [[EOSC]]
 - French governance: [[ANS]], [[Ouvrir la Science]], [[Code de la Sante Publique]]
 - Relevant to [[Paris Brain Institute]]: population-scale neurology and psychiatry cohorts, linkage with CENIR neuroimaging, AP-HP clinical data, pharmacoepidemiology
-
 ## Resources
 - https://www.health-data-hub.fr/page/acces-aux-donnees-du-snds
 - https://documentation-snds.health-data-hub.fr (community documentation portal)

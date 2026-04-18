@@ -30,7 +30,7 @@ Key areas include instrument QC, metadata standards, image quality metrics, fluo
 ## Connections
 - Collaborates with: [[OME]] (metadata model integration, OME-TIFF/NGFF), [[Euro-BioImaging]] (node QC implementation)
 - Standards alignment: [[OME File Formats]], [[FAIR Principles]]
-- French participation: Institut Curie/Inserm/CNRS (PICT-IBiSA), relevant to [[France BioImaging]], [[Paris Brain Institute]]
+- French participation: Institut Curie/Inserm/CNRS (PICT-IBiSA), relevant to [[France BioImaging]]
 - French counterpart: [[GT-GeDeM]] (RTmfm working group on microscopy data management)
 - Related: [[INCF Working Groups]] (analogous QC/standards body for neuroimaging)
 

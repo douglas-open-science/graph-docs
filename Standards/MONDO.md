@@ -21,9 +21,9 @@ dg-publish: true
 # MONDO — Monarch Disease Ontology
 
 ## Overview
-MONDO is an integrated cross-species disease ontology that harmonises major disease classification systems — [[ICD-10]], ICD-11, OMIM (Mendelian inheritance), [[ORDO]] (Orphanet rare diseases), DOID (Disease Ontology), and others — into a single coherent hierarchy. Developed by the Monarch Initiative, MONDO is the single best ontology for **cross-database disease queries** because it provides a unified identifier (e.g. MONDO:0004975 for Alzheimer's disease) that maps to the corresponding codes in every major system. For [[Paris Brain Institute]], MONDO is the key bridge between the [[ICD-10]] / CIM-10 coding used in French health data ([[Health Data Hub]], [[AP-HP]]) and the research disease databases (OMIM, [[ORDO]]) used in genomics and rare disease research.
+MONDO is an integrated cross-species disease ontology that harmonises major disease classification systems — [[ICD-10]], ICD-11, OMIM (Mendelian inheritance), [[ORDO]] (Orphanet rare diseases), DOID (Disease Ontology), and others — into a single coherent hierarchy. Developed by the Monarch Initiative, MONDO is the single best ontology for **cross-database disease queries** because it provides a unified identifier (e.g. MONDO:0004975 for Alzheimer's disease) that maps to the corresponding codes in every major system.
 
-## Key Mappings for ICM Research Areas
+## Key Neurological Mappings
 | Disease | MONDO ID | Maps to |
 |---|---|---|
 | Alzheimer's disease | MONDO:0004975 | ICD-10 G30, OMIM 104300, ORDO:26929 |
@@ -44,7 +44,6 @@ MONDO is part of the OBO Foundry ecosystem and is maintained in close alignment 
 - Used in: [[OMOP CDM]] (disease concepts), [[EBRAINS]], [[BBMRI-ERIC]]
 - Complements: [[HPO]] (phenotypes), [[ORDO]] (rare disease specifics)
 - Part of: [[OBO Foundry]]
-- Relevant to: [[Paris Brain Institute]] (harmonising clinical and genomic disease coding)
 
 ## Resources
 - https://monarchinitiative.org/disease

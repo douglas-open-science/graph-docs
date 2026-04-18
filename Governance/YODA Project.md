@@ -41,12 +41,6 @@ YODA has had direct influence on US and international data sharing policy:
 - Provided proof-of-concept that large-scale clinical trial data sharing is feasible without "the sky falling" — changing minds in the pharmaceutical industry
 - Co-founders Ross and Krumholz subsequently co-founded **medRxiv** (see [[Preprint Servers]]), extending their open science mission to preprints
 
-## Relevance to ICM
-YODA is relevant to [[Paris Brain Institute]] clinical research in two ways:
-- **Data access**: ICM clinical investigators may apply for access to YODA-held trial data for secondary analyses in neurological or psychiatric conditions
-- **Model**: YODA's governance model (independent third-party DAC, public posting of decisions, standardised DUAs) is a reference for clinical data sharing policy development in France and Europe, including [[ECRIN]] and
-  [[Health Data Hub]] frameworks
-
 ## Connections
 - Related platforms: [[VIVLI]] (overlapping clinical trial data sharing scope; VIVLI focuses on individual participant data from academic sponsors; YODA focuses on industry trials)
 - Standards: [[CDISC]] (trial data structure of shared datasets), [[OMOP CDM]] (downstream mapping for secondary analyses)

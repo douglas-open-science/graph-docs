@@ -51,7 +51,6 @@ NIfTI is the pivot format: produced from [[DICOM]], consumed by analysis tools, 
 - Used by: [[CATI]], [[OpenNeuro]], [[LORIS]], [[XNAT]], [[EBRAINS]], [[BrainLife.io]], [[NeuroVault]], [[DANDI Archive]] (indirectly via BIDS)
 - Analysis ecosystems: FSL, FreeSurfer, SPM, ANTs, nilearn, MRtrix3, AFNI
 - Related formats: DICOM (source), [[CIFTI]] (surface+volume HCP format), MGH/MGZ (FreeSurfer native), MINC (Canadian neuroimaging format)
-- Relevant to: [[Paris Brain Institute]], [[CATI]], [[Human Connectome Project]], [[ADNI]], [[UK Biobank]], [[ENIGMA Consortium]]
 
 ## Resources
 - https://nifti.nimh.nih.gov

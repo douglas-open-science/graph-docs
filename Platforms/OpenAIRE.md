@@ -54,7 +54,6 @@ All Horizon Europe projects are required to make publications immediately open a
 - Monitors: Horizon Europe OA compliance, French OA rates (via [[HAL]] metadata)
 - Standards: [[DCAT]] (dataset metadata), [[Dublin Core]] (base metadata), [[FAIR Principles]] (R1.1 licence, F1 PID)
 - French alignment: [[Ouvrir la Science]], [[ANR Open Science Policy]], [[HAL]]
-- Relevant to: [[Paris Brain Institute]] (Horizon Europe compliance, Zenodo deposit, ORCID linking, publication open access monitoring)
 
 ## Resources
 - https://www.openaire.eu

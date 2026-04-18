@@ -20,7 +20,7 @@ dg-publish: true
 ## Overview
 ClinicalTrials.gov is the world's largest registry and results database for clinical trials, operated by the US National Library of Medicine (NLM) / NIH since 2000. It provides public access to information on privately and publicly funded clinical studies conducted around the world. Registration is mandated by the FDA Amendments Act (FDAAA 2007) for US-regulated trials, and is required by the International Committee of Medical Journal Editors (ICMJE) as a condition of publication in most major medical journals worldwide.
 
-For [[Paris Brain Institute]], ClinicalTrials.gov registration is mandatory for all interventional clinical trials involving ICM researchers or [[AP-HP]] as sponsor, and is the primary registry for trials conducted through [[NeurATRIS]] and [[Institut de Myologie]] clinical platforms.
+For [[Paris Brain Institute]], ClinicalTrials.gov registration is mandatory for all interventional clinical trials.
 
 ## What ClinicalTrials.gov Provides
 
@@ -45,7 +45,6 @@ ClinicalTrials.gov data is accessible via a structured API and uses controlled v
 - Complements: EU CTR / CTIS (European registry), WHO ICTRP (global registry)
 - Standards: [[CDISC]] (trial data structure), [[MedDRA]] (adverse events), [[ICD-10]] (condition coding), [[RxNorm]] / [[ChEBI]] (drug coding)
 - French trials: registered here + EudraCT/CTIS; sponsored by [[AP-HP]], [[ECRIN]] for multinational trials
-- Relevant to: [[Paris Brain Institute]] (trial registration requirement; [[NeurATRIS]] and [[Institut de Myologie]] clinical programmes)
 
 ## Resources
 - https://clinicaltrials.gov

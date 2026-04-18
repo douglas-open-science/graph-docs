@@ -26,7 +26,7 @@ NeurATRIS (Infrastructure de Recherche Translationnelle pour les Biothérapies e
 NeurATRIS is the **French component of [[EATRIS]]-ERIC** and uniquely the only EATRIS infrastructure offering a structured, specialised offer in neuroscience and neurology. It is organised as a distributed one-stop network of 7 hospitals and public research institutes in the Paris region, providing seamless access to
 the full continuum of translational research from in vitro models to Phase II clinical trials.
 
-[[Paris Brain Institute]] (Hôpital Pitié-Salpêtrière) is one of NeurATRIS's core member nodes, alongside CEA Paris-Saclay (MIRCen and SHFJ), making [[Paris Brain Institute|ICM]] a direct participant in the NeurATRIS offer.
+[[Paris Brain Institute]] (Hôpital Pitié-Salpêtrière) is one of NeurATRIS's core member nodes, alongside CEA Paris-Saclay (MIRCen and SHFJ).
 
 ## Member Nodes
 NeurATRIS federates 7 hospitals and public research institutes:

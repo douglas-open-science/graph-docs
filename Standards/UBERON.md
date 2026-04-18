@@ -42,7 +42,6 @@ UBERON is a cross-species integrated anatomy ontology covering body parts, organ
 - Used in: [[EBRAINS]] (openMINDS schemas), [[NWB]] (brain region annotation), [[Allen Institute for Brain Science]] (Atlas alignment)
 - Complements: [[Cognitive Atlas]] (cognitive processes), [[HED]] (events)
 - Part of: [[OBO Foundry]] (alongside [[HPO]], [[MONDO]], [[ORDO]])
-- Relevant to: [[Paris Brain Institute]], [[IBL]], [[Human Connectome Project]]
 
 ## Resources
 - https://uberon.org

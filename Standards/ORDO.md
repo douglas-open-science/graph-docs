@@ -22,7 +22,7 @@ dg-publish: true
 # ORDO — Orphanet Rare Disease Ontology
 
 ## Overview
-ORDO is the Orphanet Rare Disease Ontology, providing the European standard classification of rare diseases with 10,000+ rare conditions, their clinical descriptions, genetic causes, epidemiological data, and relationships. Maintained by the **Orphanet** consortium (coordinated by INSERM in France), ORDO is the mandatory coding system for rare diseases in European Reference Networks (ERNs) and is deeply integrated into French rare disease research infrastructure. For [[Paris Brain Institute]], which conducts extensive research on rare neurological diseases (rare epilepsies, rare ataxias, rare dementias, rare movement disorders), ORDO is the primary coding system.
+ORDO is the Orphanet Rare Disease Ontology, providing the European standard classification of rare diseases with 10,000+ rare conditions, their clinical descriptions, genetic causes, epidemiological data, and relationships. Maintained by the **Orphanet** consortium (coordinated by INSERM in France), ORDO is the mandatory coding system for rare diseases in European Reference Networks (ERNs) and is deeply integrated into French rare disease research infrastructure.
 
 ## Structure
 ORDO organises rare diseases using ORPHA codes (e.g. ORPHA:411 for Parkinson's disease, ORPHA:282 for Huntington's disease) at five levels of classification:
@@ -54,7 +54,6 @@ ORDO organises rare diseases using ORPHA codes (e.g. ORPHA:411 for Parkinson's d
 - Integrated in: [[Health Data Hub]] (rare disease), [[BBMRI-ERIC]] (biobank coding)
 - French parent: INSERM (→ [[Inserm Open Science]])
 - Part of: [[OBO Foundry]] ecosystem
-- Relevant to: [[Paris Brain Institute]] (rare neurological disease research, CRMR)
 
 ## Resources
 - https://www.orpha.net

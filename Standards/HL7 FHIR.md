@@ -68,7 +68,6 @@ FHIR and [[OMOP CDM]] serve complementary roles:
 - Adopted by: [[Health Data Hub]], [[AP-HP]], [[ECRIN]], [[i2b2]]
 - Mandated by: [[EHDS]] (primary EHR interoperability standard across EU)
 - French coordination: ANS (national FHIR IGs and profiles)
-- Relevant to: [[Paris Brain Institute]] (AP-HP EDS FHIR access, EHDS compliance, clinical trial data integration)
 
 ## Resources
 - https://hl7.org/fhir/ (FHIR R4 specification)

@@ -52,7 +52,6 @@ RDMkit's **Tool Assembly** pages describe complete RDM workflows for specific co
 - Implements: [[FAIR Principles]] (practical guidance)
 - Tool integration: [[OPIDoR]] (DMP), [[Recherche Data Gouv]] (deposit), [[EGA]] (sensitive human data), [[NCBI GEO]] (expression data)
 - Complements: [[OPIDoR]] DORANum (French training), ELIXIR TeSS (training catalogue)
-- Relevant to: [[Paris Brain Institute]] (FAIR data management guidance for genomics at [[iGENSEQ]], bioimaging at ICM Quant, clinical data)
 
 ## Resources
 - https://rdmkit.elixir-europe.org

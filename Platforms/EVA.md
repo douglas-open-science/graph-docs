@@ -30,8 +30,8 @@ EVA is the primary European archive for variant submissions and is a member of t
 ## Relationship to dbSNP and ClinVar
 EVA, dbSNP (NCBI), and ClinVar together form the international variant data ecosystem: **EVA** — European submission point; open-access; all variant types; **dbSNP** (NCBI) — US mirror; assigns rs# identifiers to short variants; **ClinVar** (NCBI) — clinical interpretation of variants; pathogenicity classifications. EVA and dbSNP exchange data via the INSDC framework.
 
-## Relevance to Neuroscience
-For [[Paris Brain Institute]], EVA is relevant as a **deposition target** for variant data from neurogenomics studies at [[iGENSEQ]] (required for journal publication compliance), an **access point** for variant data from European neurological disease studies, and part of the [[GA4GH]] Beacon network — EVA datasets are discoverable via Beacon API queries.
+## Neuroscience Relevance
+EVA is a deposition target for variant data from neurogenomics studies (required for journal publication compliance), an access point for variant data from European neurological disease studies, and part of the [[GA4GH]] Beacon network — EVA datasets are discoverable via Beacon API queries.
 
 ## Connections
 - Operated by: EMBL-EBI
@@ -40,7 +40,6 @@ For [[Paris Brain Institute]], EVA is relevant as a **deposition target** for va
 - Format: [[VCF]] (primary submission format)
 - Standards: [[GA4GH]] (Beacon API for variant discovery)
 - Controlled-access complement: [[EGA]] (individual-level data)
-- Relevant to: [[Paris Brain Institute]] (variant deposition from neurological disease genomics studies)
 
 ## Resources
 - https://www.ebi.ac.uk/eva/

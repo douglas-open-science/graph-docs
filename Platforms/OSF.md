@@ -33,7 +33,6 @@ Widely used in psychology and increasingly in neuroscience and clinical research
 - Produced by: Center for Open Science (COS) — https://www.cos.io
 - Integrates with: [[Zenodo]], [[ReproNim]], GitHub, Figshare, Dataverse
 - Related: [[Recherche Data Gouv]], [[OpenAIRE]] (preprint indexing)
-- Relevant to: [[Paris Brain Institute]] (pre-registration of clinical trials and neuroimaging studies, open materials sharing)
 
 ## Resources
 - https://osf.io

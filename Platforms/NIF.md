@@ -46,7 +46,6 @@ NIF maintains a curated list of recommended data repositories for neuroscience (
 - Integrates with: [[SPARC SDS]] (SPARC Portal uses NIF resource registry)
 - Data repository guide: https://neuinfo.org/rin/suggested-data-repositories
 - Related: [[INCF]] (complementary international neuroinformatics body)
-- Relevant to: [[Paris Brain Institute]] (RRID use in publications for antibodies, cell lines, and software tools; repository selection guidance)
 
 ## Resources
 - https://neuinfo.org

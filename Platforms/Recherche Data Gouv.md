@@ -45,11 +45,6 @@ Recherche Data Gouv is tightly integrated with [[OPIDoR]]: **DMP OPIDoR** links 
 - [[OpenAIRE]] harvests Recherche Data Gouv metadata for EU open science monitoring
 - Deposits with DOIs are indexed in DataCite, enabling citation tracking
 
-## Depositing from Paris Brain Institute
-For [[Paris Brain Institute]] researchers, Recherche Data Gouv is the appropriate repository for non-sensitive research data not covered by domain-specific repositories (e.g. behavioural data, quantitative microscopy, electrophysiology where [[DANDI Archive]] or [[OpenNeuro]] are not appropriate), software and analysis code (alongside or instead of [[Software Heritage]]), supplementary data associated with publications in [[HAL]], and data that must satisfy ANR or Horizon Europe deposit mandates but lacks a domain-specific FAIR repository.
-
-Neuroimaging data should prefer [[OpenNeuro]] ([[BIDS]]-organised); genomics data should prefer [[NCBI GEO]] (open but US based) or [[EGA]] (controlled access, EU); electrophysiology data should prefer [[DANDI Archive]] ([[NWB]]-formatted).
-
 ## Connections
 - Part of: [[data.gouv.fr]] ecosystem, [[Ouvrir la Science]]
 - Mandated by: [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]]

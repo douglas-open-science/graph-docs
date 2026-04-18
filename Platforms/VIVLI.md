@@ -39,7 +39,6 @@ VIVLI hosts datasets relevant to neurological disease research including Alzheim
 - Standards: [[CDISC]] (SDTM/ADaM), [[OMOP CDM]], [[MeSH]], [[RxNorm]]
 - Related platforms: [[YODA Project]] (Yale-based IPD sharing), [[TransCelerate]] (pharma industry data standardisation)
 - Trial registry: [[ClinicalTrials.gov]] (linked trial registration)
-- Relevant to: [[Paris Brain Institute]] (access to neurological disease trial IPD for meta-analysis and replication)
 
 ## Resources
 - https://vivli.org

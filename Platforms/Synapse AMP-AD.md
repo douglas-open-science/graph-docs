@@ -46,16 +46,12 @@ Lead sites include [[Mount Sinai Neuroscience]] and multiple US institutions. Mu
 - **FAIR alignment** — Synapse implements findability (metadata, DOIs), accessibility (open API), interoperability (standard formats), and reusability (clear licences)
 - **Challenge platform** — Synapse hosts open ML/data science challenges (DREAM Challenges) for method development on biomedical data
 
-## Relevance to ICM
-Synapse / AMP-AD hosts the largest publicly available collection of human brain RNA-seq and multiomics data — directly accessible to [[DAC]] and [[iGENSEQ]] at ICM for benchmarking RNA-seq pipelines against large reference datasets, integrating ICM neurological disease cohort data with AMP-AD Alzheimer's multiomics, and accessing CommonMind / PsychENCODE psychiatric brain transcriptomics for comparison with ICM psychiatric genomics data.
-
 ## Connections
 - Operated by: Sage Bionetworks (non-profit)
 - Key portals: AMP-AD Knowledge Portal (Alzheimer's); CommonMind Consortium; PsychENCODE; DREAM Challenges
 - Lead data contributors: [[Mount Sinai Neuroscience]], Mayo Clinic, Rush University, multiple US academic centres
 - Standards: [[AnnData]], [[VCF]], standard bioinformatics formats
 - Related repositories: [[NCBI GEO]] (cross-linked metadata), [[dbGaP]] (controlled access companion), [[EGA]] (European controlled-access equivalent)
-- Relevant to ICM: [[DAC]], [[iGENSEQ]], Alzheimer's / psychiatric genomics research
 
 ## Resources
 - https://www.synapse.org (Synapse platform)

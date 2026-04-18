@@ -47,12 +47,6 @@ Five case studies demonstrating the framework across different communities:
 4. **IS4** — microbial research
 5. **IS5** — agriculture
 
-## Relevance to Paris Brain Institute
-For [[Paris Brain Institute]], MUDIS4LS is relevant through:
-- **IS1 (multi-omics + imaging integration)** — directly addresses the challenge of combining neuroimaging data ([[BIDS]] / [[CATI]]) with genomics ([[iGENSEQ]]) and clinical data ([[OMOP CDM]]) in a FAIR-compliant framework
-- **IS3 (health data)** — interfaces with [[Health Data Hub]] and [[EHDS]] secondary use infrastructure
-- **DAC connectivity** — [[Paris Brain Institute|ICM]]'s Data Analysis Core uses IFB platforms and benefits from the NNCR computing resources extended under MUDIS4LS
-
 ## Connections
 - Coordinated by: [[IFB]] (IFB manages MUDIS4LS)
 - Part of: [[INBS]] ecosystem
@@ -62,7 +56,6 @@ For [[Paris Brain Institute]], MUDIS4LS is relevant through:
 - Standards: [[FAIR Principles]], [[BIDS]], [[VCF]], [[OME File Formats]]
 - Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]]
 - Funded by: ANR Equipex+ PIA3 (France 2030 programme)
-- Relevant to: [[Paris Brain Institute]] (multi-omics integration, computing)
 
 ## Resources
 - https://www.france-bioinformatique.fr/en/mudis4ls/

@@ -21,8 +21,6 @@ IBiSA is a **Groupement d'Intérêt Scientifique (GIS)** founded in 2007 under t
 
 IBiSA played a foundational role in shaping the current French research infrastructure landscape: its labelling and structuring actions between 2007 and 2013 directly enabled the emergence of the first **Infrastructures Nationales en Biologie-Santé (INBS)**, and the vast majority of platforms now listed on the MESR national roadmap carry the IBiSA label.
 
-For [[Paris Brain Institute]], IBiSA is directly relevant as the labelling body for two of its core technological platforms: [[CENIR]] and [[iGENSEQ]].
-
 ## Structure and Governance
 IBiSA operates as a GIS — a contractual consortium with no legal personality of its own, governed by its eight member institutions: CNRS, INSERM, INRAE, CEA, INRIA, INCa (Institut National du Cancer), France Universités, and the MESR (via DGRI and DGES). The GIS is administered by a secretariat based in Paris and coordinated by a steering committee drawn from its member organisations.
 

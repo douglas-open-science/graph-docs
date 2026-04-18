@@ -46,7 +46,6 @@ NeMO is the primary repository for [[BICAN]] data: **Human Brain Cell Atlas** â€
 - Formats: [[AnnData]] / h5ad, FASTQ (raw reads â†’ [[NCBI GEO]])
 - Annotations use: [[Cell Ontology]], [[UBERON]]
 - Related: [[DANDI Archive]] (electrophysiology), Brain Image Library (microscopy), [[dbGaP]] (controlled-access human genomics)
-- Relevant to: [[Paris Brain Institute]] (reference cell atlas data for neurological disease single-cell studies; [[BICAN]] data access)
 
 ## Resources
 - https://nemoarchive.org

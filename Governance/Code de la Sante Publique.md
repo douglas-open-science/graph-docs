@@ -45,7 +45,6 @@ The CSP creates the legal constraints within which French open science infrastru
 - Interpreted by: CNIL (data protection authority), ANSM (medicines agency), CPP (ethics committees / Comités de Protection des Personnes)
 - Legal resources: [[OPIDoR]] JurisDoR
 - Complemented by: [[EHDS]] (EU layer from 2025/2029)
-- Relevant to: [[Paris Brain Institute]] (all clinical research, biobank operations, health data reuse)
 
 ## Resources
 - https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665/ (full text)

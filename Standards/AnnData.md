@@ -21,8 +21,6 @@ dg-publish: true
 ## Overview
 AnnData (Annotated Data) is the de facto standard data format and Python object for single-cell genomics data, developed by the Theislab at Helmholtz Munich (Fabian Theis group) and now co-maintained with the Broad Institute. The `.h5ad` file format (HDF5-based) is the serialisation of AnnData objects, and has become the universal exchange format for single-cell RNA-seq, single-cell ATAC-seq, spatial transcriptomics, and multi-omics data.
 
-For [[Paris Brain Institute]], AnnData/h5ad is the primary output format of [[iGENSEQ]]'s single-cell RNA-seq workflows (10x Genomics, Visium spatial transcriptomics) and is directly relevant to neurological disease cell atlas studies using [[BICAN]] reference data.
-
 ## Data Structure
 An AnnData object stores a **count matrix** alongside all associated metadata:
 
@@ -61,7 +59,6 @@ AnnData is also used for spatial transcriptomics data (10x Visium, Slide-seq, ME
 - Annotations use: [[Cell Ontology]] (cell types), [[UBERON]] (anatomy), [[HPO]] / [[MONDO]] (disease context)
 - Related format: [[NWB]] (analogous role for electrophysiology)
 - Spatial integration: [[BIDS]] Microscopy BEP031 (emerging alignment)
-- Relevant to: [[Paris Brain Institute]] (scRNA-seq and spatial transcriptomics outputs from [[iGENSEQ]]; [[BICAN]] reference data access)
 
 ## Resources
 - https://anndata.readthedocs.io

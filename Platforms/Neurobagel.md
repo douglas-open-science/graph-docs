@@ -46,7 +46,6 @@ Nipoppy is a Python package that extends [[BIDS]] for managing neuroimaging pipe
 - Complements: [[OpenNeuro]] (centralised open data), [[LORIS]] (site-level data management)
 - Developed by: McGill / [[CONP]] / [[ReproNim]]
 - Deployed at: [[ENIGMA Consortium]] Parkinson's WG, Ontario Brain Institute, others
-- Relevant to: [[Paris Brain Institute]] (multi-site BIDS cohort discovery, CATI-managed datasets)
 
 ## Resources
 - https://neurobagel.org
