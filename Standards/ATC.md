@@ -48,7 +48,6 @@ ATC is a standardised vocabulary in the [[OMOP CDM]] Athena vocabulary browser, 
 - Used in: [[OMOP CDM]] (Athena vocabulary), [[SNDS]] (French national health data), [[Health Data Hub]], [[AP-HP]] EDS, [[OSIRIS]] (oncology drug coding)
 - Complementary terminologies: [[RxNorm]] (US clinical drug names), [[ChEBI]] (chemical entities), [[MedDRA]] (adverse events)
 - Relevant to [[Paris Brain Institute]]: drug coding in SNDS-based pharmacoepidemiology studies; required for OMOP CDM drug_exposure table analysis; used in neurological drug utilisation research (antiepileptics, antiparkinson agents — ATC N03/N04)
-
 ## Resources
 - ATC classification: https://www.who.int/tools/atc-ddd-toolkit/atc-classification
 - ATC/DDD index (searchable): https://atcddd.fhi.no/atc_ddd_index/

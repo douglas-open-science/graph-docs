@@ -52,7 +52,6 @@ The standard citation format is the resource name followed by the RRID in parent
 - Produced by: [[NIF]] (Neuroscience Information Framework / SciCrunch)
 - Resolves via: SciCrunch Registry (https://scicrunch.org)
 - Complements: [[ORCID]] (researcher IDs), [[ROR]] (organisation IDs), [[DataCite]] (output DOIs)
-- Relevant to: [[Paris Brain Institute]], [[DAC]], [[CENIR]], [[iGENSEQ]] (antibody/reagent citations in publications)
 
 ## Resources
 - https://www.rrids.org (RRID initiative)

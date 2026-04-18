@@ -21,7 +21,7 @@ dg-publish: true
 # Dublin Core — Dublin Core Metadata Initiative
 
 ## Overview
-Dublin Core is the simplest and most widely deployed metadata standard, providing 15 basic elements (title, creator, subject, description, publisher, contributor, date, type, format, identifier, source, language, relation, coverage, rights) for describing any resource. Originating from a 1995 workshop in Dublin, Ohio, it became an ISO standard (ISO 15836) and is now ubiquitous as the base metadata layer in virtually every research data repository, publication archive, and digital library. For [[Paris Brain Institute]], Dublin Core is the lowest common denominator: any dataset deposited in [[Zenodo]], [[Recherche Data Gouv]], or [[OpenNeuro]], and any publication deposited in HAL, will carry Dublin Core metadata, often enriched with more specific standards on top.
+Dublin Core is the simplest and most widely deployed metadata standard, providing 15 basic elements (title, creator, subject, description, publisher, contributor, date, type, format, identifier, source, language, relation, coverage, rights) for describing any resource. Originating from a 1995 workshop in Dublin, Ohio, it became an ISO standard (ISO 15836) and is now ubiquitous as the base metadata layer in virtually every research data repository, publication archive, and digital library: any dataset deposited in [[Zenodo]], [[Recherche Data Gouv]], or [[OpenNeuro]], and any publication deposited in HAL, will carry Dublin Core metadata, often enriched with more specific standards on top.
 
 ## The 15 Dublin Core Elements
 | Element | Description | Example |
@@ -47,7 +47,6 @@ Dublin Core is the **lingua franca of metadata** — it is:
 - Used by: [[Zenodo]], [[Recherche Data Gouv]], [[OpenAIRE]], HAL
 - Enriched by: [[DCAT]] (adds dataset-specific concepts), DataCite (adds citation metadata)
 - Implements: [[FAIR Principles]] F1, F2, F4 (at a basic level)
-- Relevant to: [[Paris Brain Institute]] (all data deposits and publications)
 
 ## Resources
 - https://dublincore.org

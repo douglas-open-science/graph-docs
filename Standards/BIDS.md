@@ -72,7 +72,7 @@ BIDS distinguishes two dataset layers:
 - Requires: [[NIfTI]] (mandatory MRI/PET image format within BIDS)
 - Compatible with: [[NIDM]] (provenance layer), [[HED]] (event annotation), [[EDF]] (accepted EEG/iEEG format alongside BrainVision and FIF), [[BrainVision]] (accepted research EEG format alongside EDF and FIF)
 - Required by: [[OpenNeuro]], [[EBRAINS]], [[DANDI Archive]], [[CONP]], [[BrainLife.io]]
-- Adopted by: [[ReproNim]], [[NeuroVault]], [[LORIS]], [[CATI]], [[Neurobagel]], [[Paris Brain Institute]]
+- Adopted by: [[ReproNim]], [[NeuroVault]], [[LORIS]], [[CATI]], [[Neurobagel]]
 - Used with: [[DICOM]] (source format, converted via dcm2niix/heudiconv)
 - Reference publication: Gorgolewski et al. (2016) *Nature Scientific Data* doi:10.1038/sdata.2016.44
 

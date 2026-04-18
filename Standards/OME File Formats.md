@@ -60,7 +60,6 @@ Microscope → Proprietary format (.czi, .lif, .nd2, ...)
 - Endorsed by: [[ELIXIR]], [[EOSC]]
 - Metadata standards: [[REMBI]] (Recommended Metadata for Biological Images), [[QUAREP-LiMi]] (QC metadata)
 - Related formats: [[NIfTI]] (MRI equivalent), [[DICOM]] (clinical imaging), [[VCF]] (genomics equivalent)
-- Relevant to: [[Paris Brain Institute]] (cellular and subcellular microscopy, histology, optogenetics imaging)
 
 ## Resources
 - https://www.openmicroscopy.org/ome-files/ (OME-TIFF)

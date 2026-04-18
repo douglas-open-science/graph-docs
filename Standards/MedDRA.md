@@ -18,7 +18,7 @@ dg-publish: true
 # MedDRA — Medical Dictionary for Regulatory Activities
 
 ## Overview
-MedDRA is the international medical terminology developed under the auspices of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH). It is the required standard for adverse event coding in clinical trial regulatory submissions to the EMA, FDA, and national agencies including the French **ANSM** (Agence Nationale de Sécurité du Médicament). Any clinical trial conducted at [[Paris Brain Institute]] or through [[AP-HP]] that submits to the EU Clinical Trials Regulation (CTR) requires MedDRA coding for adverse events.
+MedDRA is the international medical terminology developed under the auspices of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH). It is the required standard for adverse event coding in clinical trial regulatory submissions to the EMA, FDA, and national agencies including the French **ANSM** (Agence Nationale de Sécurité du Médicament). Any clinical trial conducted at an institution or through [[AP-HP]] that submits to the EU Clinical Trials Regulation (CTR) requires MedDRA coding for adverse events.
 
 ## Structure
 MedDRA uses a five-level hierarchy:
@@ -36,7 +36,7 @@ The **Nervous System Disorders** SOC contains terms for dementia and cognitive i
 - Complements: [[CDISC]] (SDTM format for AE data uses MedDRA coding)
 - Related: [[ICD-10]] (diagnostic coding vs AE coding — different purposes)
 - Implemented in: [[OMOP CDM]] (MedDRA vocabulary available in Athena)
-- Relevant to: [[Paris Brain Institute]] (all clinical trials under EU CTR)
+- Relevant to: clinical trials under EU CTR
 
 ## Resources
 - https://www.meddra.org

@@ -39,7 +39,6 @@ REMBI is a community-developed metadata framework for biological image data, pub
 - Integrated with: [[OME File Formats]] (OME-Zarr RO-Crate metadata)
 - Aligned with: [[QUAREP-LiMi]] (QC metadata), [[GT-GeDeM]] (DMP guidelines)
 - Complements: [[BIDS]] (BIDS has a microscopy BEP building on REMBI concepts)
-- Relevant to: [[France BioImaging]], [[Institut Pasteur]], [[Institut Curie]], [[Paris Brain Institute]] (microscopy data management)
 
 ## Resources
 - https://www.nature.com/articles/s41592-021-01166-8 (Sarkans et al. 2021)

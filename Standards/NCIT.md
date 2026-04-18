@@ -41,7 +41,7 @@ For [[Paris Brain Institute]], NCIt is relevant through clinical trial data mana
 - Produced by: NCI / NIH Enterprise Vocabulary Services (EVS)
 - Used in: [[CDISC]] (SDTM controlled terminology), [[OMOP CDM]] (vocabulary)
 - Complements: [[SNOMED CT]] (broader clinical), [[ICD-10]] / [[ICD-11]] (disease classification), [[MedDRA]] (adverse events), [[ChEBI]] / [[RxNorm]] (drugs)
-- Relevant to: [[Paris Brain Institute]] (clinical trials, neuro-oncology, CDISC submissions via [[ECRIN]])
+- Relevant to: clinical trials, neuro-oncology, CDISC submissions
 
 ## Resources
 - https://ncithesaurus.nci.nih.gov

@@ -19,8 +19,6 @@ dg-publish: true
 ## Overview
 ChEBI (Chemical Entities of Biological Interest) is a freely available dictionary of molecular entities focused on small chemical compounds relevant to biology. Developed and maintained by EMBL-EBI, ChEBI provides a structured, machine-readable classification of chemical entities including metabolites, drugs, natural products, and environmental chemicals — with precise chemical structure, role, and relationship information. It is an OBO Foundry ontology and a core reference vocabulary for pharmacological, metabolomic, and biochemical research.
 
-For [[Paris Brain Institute]], ChEBI is relevant to pharmacological research (drug mechanisms, neurotransmitter chemistry), metabolomics studies, and the semantic annotation of chemical compounds in [[OMOP CDM]] drug records and clinical trial data.
-
 ## Key Concept Areas
 - **Drugs and pharmacological agents** — CNS drugs, anaesthetics, contrast agents, radiopharmaceuticals (PET tracers), therapeutic antibodies
 - **Neurotransmitters and neuromodulators** — dopamine, serotonin, GABA, glutamate, acetylcholine, noradrenaline
@@ -40,7 +38,6 @@ ChEBI serves as the chemical entity reference in several interconnected standard
 - Part of: OBO Foundry (https://obofoundry.org)
 - Complements: [[RxNorm]] (clinical drug formulations), [[LOINC]] (lab tests), [[OMOP CDM]] (drug concepts), [[GO]] (molecular function of chemical agents)
 - Used in: metabolomics, pharmacology, clinical data standardisation
-- Relevant to: [[Paris Brain Institute]] (pharmacological research, OMOP CDM drug mapping, PET radiotracer annotation)
 
 ## Resources
 - https://www.ebi.ac.uk/chebi/

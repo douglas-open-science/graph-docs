@@ -26,9 +26,6 @@ openEHR is an open specification for electronic health records that separates cl
 - **AQL** (Archetype Query Language) — SQL-like query language for openEHR data
 - **CKM** (Clinical Knowledge Manager) — international archetype library
 
-## Neuroscience Relevance
-The AP-HP ecosystem and French health informatics community use openEHR archetypes for structured clinical data capture. For ICM, openEHR is relevant as the semantic EHR layer that feeds into [[OMOP CDM]] and [[HL7 FHIR]] for research purposes. Neurological archetypes exist for seizures, cognitive assessments, motor function, and more.
-
 ## Connections
 - Maps to: [[HL7 FHIR]] (bidirectional mapping supported)
 - Maps to: [[SNOMED CT]] (archetypes use SNOMED CT terms)

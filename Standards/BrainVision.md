@@ -24,8 +24,6 @@ dg-publish: true
 ## Overview
 The BrainVision Core Data Format is the native file format of Brain Products GmbH EEG hardware and software, and one of the two dominant open research EEG formats (alongside [[EDF]]). Where EDF is the clinical EEG standard — used by hospital systems worldwide — BrainVision is the de facto standard for high-density research EEG, widely adopted because of the ubiquity of Brain Products amplifiers (BrainAmp, actiCHamp, LiveAmp) in cognitive neuroscience and research labs globally. It is one of the three formats explicitly accepted by the [[BIDS]] EEG specification, alongside EDF and FIF.
 
-At [[Paris Brain Institute]] and [[CENIR]], BrainVision format is used for high-density EEG recordings acquired with Brain Products systems. It is also the native export format of many EEG labs contributing to [[ENIGMA Consortium]] working groups and [[OpenNeuro]] datasets.
-
 ## Format Structure
 The BrainVision format is a three-file set — all three files must be present together:
 
@@ -78,7 +76,6 @@ In practice, research labs often encounter both: Brain Products systems produce 
 - Event annotation: [[HED]] (HED tags applied to `.vmrk` events in BIDS)
 - Analysis ecosystem: MNE-Python, EEGLAB, BrainVision Analyzer 2
 - Related format: [[EDF]] (clinical EEG counterpart; both BIDS-accepted)
-- Relevant to: [[Paris Brain Institute]] (high-density research EEG at [[CENIR]]; BIDS EEG datasets on [[OpenNeuro]])
 
 ## Resources
 - https://www.brainproducts.com/support-resources/brainvision-core-data-format-1-0/ (Core Data Format specification)

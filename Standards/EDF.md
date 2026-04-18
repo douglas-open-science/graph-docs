@@ -53,9 +53,8 @@ EDF+ adds:
 ### OpenNeuro and DANDI
 [[OpenNeuro]] accepts BIDS-organised EDF datasets; [[DANDI Archive]] requires [[NWB]] format, so EDF data must be converted before DANDI deposit. Several large open EEG datasets on OpenNeuro (e.g. the Temple University Hospital EEG Corpus, TUAB) are distributed in EDF format within BIDS structure.
 
-## Clinical Relevance at ICM
-- **[[CENIR]]** — EEG (scalp, high-density), MEG (Elekta Neuromag raw data converted to FIF, but EDF used for clinical EEG exports)
-- **Clinical EEG service (Pitié-Salpêtrière / [[AP-HP]])** — long-term video-EEG monitoring for epilepsy diagnosis; all clinical EEG recorded and stored in EDF/EDF+ by Natus/Nihon Kohden systems
+## Clinical and Research Use
+- **Clinical EEG** — long-term video-EEG monitoring for epilepsy diagnosis; all clinical EEG recorded and stored in EDF/EDF+ by Natus/Nihon Kohden systems
 - **SEEG (stereo-EEG)** — intracranial EEG for pre-surgical epilepsy evaluation; recordings exported from Micromed/Nihon Kohden in EDF; used by BIDS iEEG specification
 - **Polysomnography** — sleep EEG studies for sleep disorders and neurodegenerative disease; EDF is the international standard export format
 
@@ -69,7 +68,6 @@ EDF+ adds:
 - Converts to: [[NWB]] (via MNE-Python for DANDI deposit)
 - Event annotation: [[HED]] (HED tags can annotate EDF+ annotation channel events in BIDS)
 - Clinical context: [[AP-HP]] (clinical EEG recording and archiving), [[CENIR]] (research EEG)
-- Relevant to: [[Paris Brain Institute]] (clinical EEG, SEEG, polysomnography; BIDS iEEG datasets)
 - Related formats: [[NWB]] (research electrophysiology archive format), [[DICOM]] (clinical imaging equivalent)
 
 ## Resources

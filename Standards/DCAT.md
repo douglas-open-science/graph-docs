@@ -18,7 +18,7 @@ dg-publish: true
 # DCAT — Data Catalog Vocabulary
 
 ## Overview
-DCAT is the W3C standard for describing datasets and data catalogues in RDF (Resource Description Framework), enabling federated data discovery across distributed repositories. Published as a W3C Recommendation (DCAT v1: 2014, DCAT v2: 2020, DCAT v3: 2024), it is the vocabulary that makes data catalogues interoperable: a dataset described with DCAT in [[Recherche Data Gouv]] can be harvested and found through the [[EOSC]] portal, [[data.gouv.fr]], and other DCAT-compliant catalogues without any manual re-entry. For [[Paris Brain Institute]], DCAT is the "invisible" standard that powers discoverability of ICM datasets in the French and European open science ecosystem.
+DCAT is the W3C standard for describing datasets and data catalogues in RDF (Resource Description Framework), enabling federated data discovery across distributed repositories. Published as a W3C Recommendation (DCAT v1: 2014, DCAT v2: 2020, DCAT v3: 2024), it is the vocabulary that makes data catalogues interoperable: a dataset described with DCAT in [[Recherche Data Gouv]] can be harvested and found through the [[EOSC]] portal, [[data.gouv.fr]], and other DCAT-compliant catalogues without any manual re-entry.
 
 ## Core Classes
 | Class | Description |

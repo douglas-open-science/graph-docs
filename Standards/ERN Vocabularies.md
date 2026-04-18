@@ -56,7 +56,6 @@ ERN-EpiCARE coordinates the **EpiCARE registry** covering rare epilepsy syndrome
 - French healthcare partner: [[AP-HP]] (Pitié-Salpêtrière)
 - Policy context: [[EHDS]] (ERN registries are primary use health data sources under EHDS), [[EOSC]]
 - Related standards: [[ORDO]], [[HPO]], [[MONDO]], [[OMOP CDM]]
-- Relevant to: [[Paris Brain Institute]] (rare neurological disease clinical programmes via AP-HP ERN membership)
 
 ## Resources
 - https://ern-rnd.eu (ERN-RND — Rare Neurological Diseases)

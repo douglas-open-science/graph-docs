@@ -37,9 +37,8 @@ For [[Paris Brain Institute]], NBO is relevant to the behavioural phenotyping wo
 ## Connections
 - Part of: OBO Foundry (https://obofoundry.org)
 - Complements: [[HPO]] (human phenotypic abnormalities), [[UBERON]] (anatomy), [[Cognitive Atlas]] (cognitive processes and tasks)
-- Used for: behavioural phenotyping annotation at [[Paris Brain Institute]] PRISME platform
+- Used for: behavioural phenotyping annotation in imaging and preclinical research platforms
 - Integrates with: Mammalian Phenotype Ontology (MP), Mouse Genome Informatics (MGI)
-- Relevant to: [[Paris Brain Institute]] (PRISME platform, clinical cohorts)
 
 ## Resources
 - https://obofoundry.org/ontology/nbo.html

@@ -43,7 +43,6 @@ Key relationships: `wasGeneratedBy`, `used`, `wasAttributedTo`, `wasDerivedFrom`
 - Used by: [[ReproNim]], DataLad, [[OpenNeuro]], [[EOSC]]
 - Complements: [[DCAT]] (dataset description), [[Dublin Core]] (basic metadata)
 - Part of: W3C Semantic Web standards stack (alongside RDF, OWL, SPARQL)
-- Relevant to: [[Paris Brain Institute]] (reproducible neuroimaging pipelines)
 
 ## Resources
 - https://www.w3.org/TR/prov-o/

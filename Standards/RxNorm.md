@@ -44,7 +44,7 @@ France uses its own drug coding systems in administrative health data: **UCD** (
 - Used in: [[OMOP CDM]] (primary drug vocabulary), [[HL7 FHIR]] (medication resources)
 - Complements: [[ChEBI]] (chemical layer), [[SNOMED CT]] (clinical findings), [[LOINC]] (lab tests), ATC (drug class grouping)
 - French mapping: UCD/CIS → RxNorm via OMOP vocabulary
-- Relevant to: [[AP-HP]], [[Health Data Hub]], [[Paris Brain Institute]] (clinical trial drug coding, OMOP CDM medication records)
+- Relevant to: [[AP-HP]], [[Health Data Hub]] (clinical trial drug coding, OMOP CDM medication records)
 
 ## Resources
 - https://www.nlm.nih.gov/research/umls/rxnorm/

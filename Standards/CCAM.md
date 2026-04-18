@@ -48,7 +48,6 @@ CCAM is the French national classification of medical procedures, used for billi
 - Used in: [[Health Data Hub]] (SNDS/DCIR), [[AP-HP]] (PMSI billing)
 - Maps to: [[SNOMED CT]], [[OMOP CDM]] (via Athena CCAM vocabulary)
 - Complements: [[ICD-10]] (diagnoses), [[LOINC]] (lab results)
-- Relevant to: [[Paris Brain Institute]] (any study using AP-HP procedure data)
 
 ## Resources
 - https://www.atih.sante.fr/les-nomenclatures-de-facturation/ccam

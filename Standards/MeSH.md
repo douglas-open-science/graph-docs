@@ -55,7 +55,7 @@ MeSH, [[ICD-10]], [[SNOMED CT]], and [[MONDO]] serve different purposes but over
 - Used by: PubMed, [[ClinicalTrials.gov]], [[dbGaP]], [[OMOP CDM]], [[NIF]]
 - Maps to: [[SNOMED CT]], [[ICD-10]], [[MONDO]], [[HPO]] (via cross-references)
 - Complements: [[RxNorm]] (MeSH covers drug classes; RxNorm covers clinical formulations)
-- Relevant to: [[Paris Brain Institute]] (PubMed literature search; ClinicalTrials.gov registration; OMOP CDM concept mapping)
+- Relevant to: PubMed literature search; ClinicalTrials.gov registration; OMOP CDM concept mapping
 
 ## Resources
 - https://www.nlm.nih.gov/mesh/ (MeSH homepage)

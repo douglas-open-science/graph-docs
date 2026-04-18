@@ -19,8 +19,6 @@ dg-publish: true
 ## Overview
 ClinVar is the authoritative public database for clinical interpretations of genomic variants, operated by NCBI/NIH. It aggregates variant-phenotype relationships submitted by clinical laboratories, research groups, and expert panels worldwide, and assigns each variant a **clinical significance classification** based on submitted evidence. ClinVar is the primary reference for variant interpretation in clinical genetics and is directly referenced by [[OMIM]], [[VCF]] annotation pipelines, and [[Phenopackets]].
 
-For [[Paris Brain Institute]], ClinVar is the key resource for interpreting genetic variants identified in neurological disease patients through [[iGENSEQ]] sequencing, linking variants to established pathogenicity evidence for Alzheimer's, Parkinson's, ALS, and rare neurological diseases.
-
 ## What ClinVar Contains
 - **Variants** — single nucleotide variants (SNVs), indels, copy number variants, structural variants; identified by chromosomal position and HGVS notation
 - **Clinical significance** — five-tier classification: Pathogenic / Likely pathogenic / Uncertain significance (VUS) / Likely benign / Benign
@@ -46,7 +44,6 @@ ClinVar sits at the intersection of variant databases and disease databases:
 - Used in: variant annotation pipelines (Ensembl VEP, ANNOVAR, Franklin)
 - Related: [[EVA]] (EMBL-EBI open variant archive), ClinGen (expert curation)
 - Standards: [[VCF]] (variant format), [[Phenopackets]] (variant-phenotype linking)
-- Relevant to: [[Paris Brain Institute]] (variant interpretation for neurological disease genomics from [[iGENSEQ]]; rare disease diagnosis)
 
 ## Resources
 - https://www.ncbi.nlm.nih.gov/clinvar/

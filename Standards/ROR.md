@@ -43,7 +43,6 @@ ROR is rapidly becoming the standard for affiliation metadata in the scholarly c
 - Complements: [[ORCID]] (persistent identifiers for researchers)
 - Used by: [[DataCite]], [[OpenAIRE]], [[ORCID]], [[Recherche Data Gouv]], [[EOSC]]
 - Related: [[RRID]] (persistent identifiers for research resources)
-- Relevant to: [[Paris Brain Institute]] (ROR ID: https://ror.org/050gn5214; used in dataset and publication metadata)
 
 ## Resources
 - https://ror.org

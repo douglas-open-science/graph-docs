@@ -50,8 +50,8 @@ SDS and [[BIDS]] are complementary standards addressing different nervous system
 
 Convergence efforts are underway to harmonise BIDS and SDS metadata schemas for studies that span central and peripheral nervous systems.
 
-## Relevance to Paris Brain Institute
-SDS/SPARC is relevant to [[Paris Brain Institute]] through peripheral nervous system research programmes (autonomic neurology, enteric nervous system) and cross-domain studies combining CNS ([[BIDS]]) and PNS (SDS) data. The ePHYS platform primarily covers CNS electrophysiology; peripheral nerve recording applications would be a potential future use case.
+## Relevance to Neuroscience
+SDS/SPARC is relevant to peripheral nervous system research programmes (autonomic neurology, enteric nervous system) and cross-domain studies combining CNS ([[BIDS]]) and PNS (SDS) data.
 
 ## Connections
 - Analogous to: [[BIDS]] (CNS equivalent)
@@ -60,7 +60,6 @@ SDS/SPARC is relevant to [[Paris Brain Institute]] through peripheral nervous sy
 - Governance: SPARC Consortium / MIS (Map Core)
 - Standards used within SDS: [[NWB]] (electrophysiology data files), community anatomy ontologies
 - Harmonisation effort: BIDS-SPARC convergence working group
-- Relevant to: [[Paris Brain Institute]] (peripheral neuroscience, ePHYS platform)
 
 ## Resources
 - https://sparc.science (SPARC Portal — dataset repository)

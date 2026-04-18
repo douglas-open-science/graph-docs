@@ -19,7 +19,7 @@ dg-publish: true
 ## Overview
 Online Mendelian Inheritance in Man (OMIM) is the authoritative compendium of human genes and genetic phenotypes, maintained by Johns Hopkins University since 1966 (originally as a print catalogue by Victor McKusick). Each entry in OMIM has a unique **MIM number** identifying either a gene or a phenotype/disease, and describes the molecular basis, inheritance pattern, clinical features, and genotype-phenotype relationships.
 
-OMIM is the primary reference database linking specific genetic variants to human disease phenotypes, and is central to rare disease genomics, variant interpretation, and neurogenomics workflows at institutions like [[Paris Brain Institute]].
+OMIM is the primary reference database linking specific genetic variants to human disease phenotypes, and is central to rare disease genomics, variant interpretation, and neurogenomics workflows.
 
 ## MIM Number System
 OMIM assigns unique 6-digit identifiers:
@@ -44,9 +44,8 @@ OMIM is the primary lookup for rare neurological disease diagnosis (identifies c
 - Produced by: Johns Hopkins University / McKusick-Nathans Institute
 - Maps to / cross-references: [[HPO]], [[MONDO]], [[ORDO]], [[Phenopackets]]
 - Used in variant annotation: [[VCF]] pipelines (Ensembl VEP, ANNOVAR)
-- Used by: [[ERN Vocabularies]] (ERN-RND, ERN-EpiCARE rare disease registries), clinical genetics labs, [[iGENSEQ]] (variant interpretation)
+- Used by: [[ERN Vocabularies]] (ERN-RND, ERN-EpiCARE rare disease registries), clinical genetics labs
 - Related: ClinVar (NCBI — clinical variant classifications referencing OMIM)
-- Relevant to: [[Paris Brain Institute]] (rare neurological disease genomics, variant interpretation, HPO/ORDO phenotyping)
 
 ## Resources
 - https://omim.org
