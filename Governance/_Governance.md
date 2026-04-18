@@ -75,6 +75,10 @@ This index covers all governance bodies, national and European research infrastr
 - [[RDA]] (Research Data Alliance) produces the FAIR Data Maturity Model and coordinates over 120 working groups on open research data.
 - [[UNESCO Open Science Recommendation]] is the 2021 global framework providing internationally agreed principles and definitions for open science policy.
 
+## Health Data Standards Bodies
+
+- [[OHDSI]] (Observational Health Data Sciences and Informatics) maintains [[OMOP CDM]] and provides the ATLAS, ACHILLES, and HADES analytical tools across a global network of 700 million patient records. Both [[EDS AP-HP]] and [[Health Data Hub]] use OHDSI infrastructure.
+
 ## Clinical Research Infrastructure
 
 - [[TransCelerate]] is a pharmaceutical industry consortium promoting [[CDISC]] standards and clinical trial data sharing.
@@ -87,6 +91,7 @@ This index covers all governance bodies, national and European research infrastr
 - [[INCF Working Groups]] are the [[INCF]] task forces that produced [[BIDS]], [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]].
 - [[NWB Working Group]] governs the [[NWB]] specification and NDX extensions under [[INCF]].
 - [[OBO Foundry]] is the Open Biological and Biomedical Ontology Foundry, the governing consortium for interoperable biomedical ontologies including [[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], and [[Cell Ontology]].
+- [[OHDSI Clinical Trials Working Group]] is developing conventions for converting CDISC SDTM data to [[OMOP CDM]], with the aim of enabling clinical trial data to be analysed alongside real-world observational data.
 - [[OHBM Open Science SIG]] promotes open science within OHBM and organises annual Brainhack events.
 - [[QUAREP-LiMi]] is the Quality Assessment and Reproducibility initiative for light microscopy, with 590+ members working toward ISO standards.
 - [[RDA Neuroscience IG]] bridges the [[RDA]] data management community with neuroscience standards bodies such as [[INCF]], [[BIDS]], and [[EBRAINS]].

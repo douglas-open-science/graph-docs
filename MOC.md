@@ -13,13 +13,15 @@ dg-home: true
 
 This page maps the **open science** ecosystem for neuroscience: the frameworks, data standards, platforms, infrastructure, initiatives and working groups that together make up the field. The aim is to make the landscape navigable by making explicit the dependencies and convergences between its many nodes. The graph is anchored at the [[Paris Brain Institute]] and its French and European research infrastructure context, but extends outward to cover the broader international open neuroscience ecosystem and is open to further expansion.
 
-A few structural axes orient the graph:
+## Structural axes
 
 **French-to-European infrastructure.** [[Paris Brain Institute]] sits within a set of French national infrastructures ([[France Life Imaging]], [[France BioImaging]], [[IFB]], [[NeurATRIS]]) that connect upward to their European counterparts ([[Euro-BioImaging]], [[ELIXIR]], [[EATRIS]], [[EOSC]]). The labelling and quality framework for [[Paris Brain Institute|ICM]]'s own platforms ([[CENIR]], [[iGENSEQ]], [[Banque ADN et Cellules]]) runs through [[IBiSA]], which feeds into the [[INBS]] umbrella.
 
 **Neuroimaging and neurophysiology standards.** [[BIDS]] and [[NWB]] form the spine of open neuroimaging and neurophysiology data, governed by [[INCF]] and implemented across repositories such as [[OpenNeuro]], [[DANDI Archive]], and [[EBRAINS]]. [[CATI]] handles multisite MRI harmonisation for [[Paris Brain Institute|ICM]]-associated cohorts such as MEMENTO, INSIGHT-preAD, and iShare, with [[CENIR]] as [[Paris Brain Institute|ICM]]'s acquisition platform.
 
-**Clinical data and health interoperability.** [[OMOP CDM]], [[HL7 FHIR]], and [[SNOMED CT]] are the interoperability standards connecting [[AP-HP]] and the [[EDS AP-HP]], the [[Health Data Hub]], the [[SNDS]], and the [[EHDS]]. The OMOP vocabulary draws on [[ICD-10]], [[LOINC]], [[RxNorm]], and [[CCAM]] as source terminologies.
+**Health data and interoperability.** [[OMOP CDM]], [[HL7 FHIR]], and [[SNOMED CT]] are the interoperability standards connecting [[AP-HP]] and the [[EDS AP-HP]], the [[Health Data Hub]], the [[SNDS]], and the [[EHDS]]. The OMOP vocabulary draws on [[ICD-10]], [[LOINC]], [[RxNorm]], and [[CCAM]] as source terminologies. [[OMOP CDM]] is maintained by [[OHDSI]], which also provides analytical tooling (ATLAS, ACHILLES, and the HADES R package suite) used operationally at both [[EDS AP-HP]] and [[Health Data Hub]].
+
+**Clinical trials.** [[CDISC]] (SDTM, ADaM, CDASH) is the standard for clinical trial data required for regulatory submissions to the FDA and EMA (the US and European medicines regulators). It is the data infrastructure for interventional research conducted through [[ECRIN]] and [[NeurATRIS]], and governs trial data in studies running at [[CIC Neurosciences]] at [[Paris Brain Institute]].
 
 **Genomics and single-cell data.** [[iGENSEQ]] produces sequencing data deposited in [[NCBI GEO]] (open) or [[EGA]] and [[dbGaP]] (controlled access), governed by [[GA4GH]] standards for data access and interoperability. Single-cell data aligns with [[AnnData]] and [[Cell Ontology]], with [[BICAN]] providing the international cell atlas reference.
 
@@ -30,7 +32,7 @@ A few structural axes orient the graph:
 **International neuroscience community.** [[INCF]] coordinates standards governance across [[BIDS Steering Group]], [[NWB Working Group]], and [[INCF Working Groups]]. [[Paris Brain Institute|ICM]] participates in [[ENIGMA Consortium]] for federated neuroimaging meta-analysis and in [[CURE-ND]] and [[JPND]] for European neurodegeneration research alliances, with counterpart institutes including [[DZNE]], [[UK DRI]], and [[Human Brain Project]]/[[EBRAINS]].
 
 
-## Index
+## Browse by directory
 
 The graph is organised across four directories, each with a dedicated sub-MOC with a full alphabetical index of its nodes.
 
@@ -39,7 +41,7 @@ The graph is organised across four directories, each with a dedicated sub-MOC wi
 - [[_Platforms]] — repositories, data platforms and clinical data capture systems
 - [[_Governance]] — national and European infrastructures, policies, working groups and frameworks
 
-## Frontmatter Schema
+## Node structure
 
 Every node uses a lean, non-redundant YAML frontmatter schema. The following fields and values are used:
 
@@ -51,7 +53,7 @@ Every node uses a lean, non-redundant YAML frontmatter schema. The following fie
 | `tags: icm/uses`         | ICM operationally uses this standard, platform or tool                                                                                                            |
 | `tags: icm/participates` | ICM is an active member or participant in this body                                                                                                               |
 
-## Contributing
+## Get involved
 
 The graph is built as an [Obsidian](https://obsidian.md/) vault, published [here](https://publish.obsidian.md/openscience), and openly available in the [git repository](https://gitlab.com/icm-institute/dac/opensciencegraph). Contributions, corrections and suggestions are welcome. Just open an issue or pull request there, or [email me](mailto:stephen.whitmarsh@icm-institute.org) directly. In open science perhaps more than anywhere else, this quote by W.B. Yeats rings true:
 

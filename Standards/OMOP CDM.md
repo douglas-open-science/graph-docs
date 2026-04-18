@@ -70,7 +70,7 @@ OMOP CDM's key innovation is enabling **federated distributed network studies**:
 
 ## Connections
 - Adopted by: [[Health Data Hub]], [[AP-HP]] ([[EDS AP-HP]]), [[ECRIN]], [[BBMRI-ERIC]], [[i2b2]]
-- Maps to: [[HL7 FHIR]] (bidirectional ETL; OMOP-on-FHIR mapping), [[CDISC]] (OMOP↔SDTM mapping for trial data)
+- Maps to: [[HL7 FHIR]] (bidirectional ETL; OMOP-on-FHIR mapping), [[CDISC]] (OMOP↔SDTM mapping for trial data; the [[OHDSI Clinical Trials Working Group]] has published conventions for converting CDISC SDTM to OMOP CDM v5.4, though SDTM-to-OMOP conversions remain uncommon in practice — see https://www.ohdsi.org/web/wiki/doku.php?id=projects:workgroups:clinicalstudy)
 - Vocabularies: [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]], [[CCAM]], [[RxNorm]], [[MeSH]], [[HPO]], [[MONDO]], [[ORDO]]
 - Mandated by: [[EHDS]] (secondary use standardisation for European health data)
 

@@ -58,7 +58,6 @@ This index covers all organisational nodes in the graph: research institutes, in
 ## Genomics, Health Data and Informatics
 
 - [[GA4GH]] (Global Alliance for Genomics and Health) governs [[VCF]], [[Phenopackets]], Beacon, DRS, and DUO.
-- [[OHDSI]] (Observational Health Data Sciences and Informatics) maintains [[OMOP CDM]] and provides the ATLAS, ACHILLES, and HADES tools across a network of 700 million patient records. Both [[EDS AP-HP]] and [[Health Data Hub]] use OHDSI infrastructure.
 - [[UK Biobank]] provides data from 500,000 participants including brain MRI for over 50,000, genomics, and linked NHS records, accessible via the Research Analysis Platform.
 
 ## Molecular Biology and Bioimaging

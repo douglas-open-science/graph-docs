@@ -26,6 +26,9 @@
 ### Actors — renamed redirect stub:
 - `Actors/OBI.md`
 
+### Actors → Governance (moved):
+- `Actors/OHDSI.md`
+
 ### Platforms — OneDrive sync artefact:
 - `Platforms/Recherche Data Gouv-DESKTOP-PBEUQ0K.md`
 

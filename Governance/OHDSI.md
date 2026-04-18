@@ -26,19 +26,19 @@ While [[OMOP CDM]] is the *standard*, OHDSI is the *community and network* that 
 ### Open-Source Tools
 OHDSI develops and maintains the **HADES** (Health Analytics Data-to-Evidence Suite) — a collection of R packages for observational research on OMOP CDM data:
 
-| Tool | Purpose |
-|---|---|
-| **ATLAS** | Web-based cohort definition, characterisation, incidence rates, population-level estimation; no-code interface |
-| **ACHILLES** | Automated data quality and characterisation; generates 170+ statistics on CDM contents |
-| **CohortDiagnostics** | Diagnose phenotype algorithms across databases |
-| **FeatureExtraction** | Extract covariates for patient-level prediction and estimation |
-| **PatientLevelPrediction** | Train and validate ML models for clinical outcomes |
-| **CohortMethod** | Population-level effect estimation (comparative cohort studies) |
-| **SelfControlledCaseSeries** | Self-controlled case series analysis |
-| **Cyclops** | Large-scale regression engine (L1/L2 regularised) |
-| **DataQualityDashboard** | Systematic data quality assessment against the Kahn framework |
-| **White Rabbit** | Source data profiling for ETL design |
-| **Rabbit in a Hat** | Visual ETL mapping tool |
+| Tool                         | Purpose                                                                                                        |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| **ATLAS**                    | Web-based cohort definition, characterisation, incidence rates, population-level estimation; no-code interface |
+| **ACHILLES**                 | Automated data quality and characterisation; generates 170+ statistics on CDM contents                         |
+| **CohortDiagnostics**        | Diagnose phenotype algorithms across databases                                                                 |
+| **FeatureExtraction**        | Extract covariates for patient-level prediction and estimation                                                 |
+| **PatientLevelPrediction**   | Train and validate ML models for clinical outcomes                                                             |
+| **CohortMethod**             | Population-level effect estimation (comparative cohort studies)                                                |
+| **SelfControlledCaseSeries** | Self-controlled case series analysis                                                                           |
+| **Cyclops**                  | Large-scale regression engine (L1/L2 regularised)                                                             |
+| **DataQualityDashboard**     | Systematic data quality assessment against the Kahn framework                                                  |
+| **White Rabbit**             | Source data profiling for ETL design                                                                           |
+| **Rabbit in a Hat**          | Visual ETL mapping tool                                                                                        |
 
 ### Network Studies
 OHDSI coordinates multi-database **network studies** — analytical studies that run identical code across all participating databases, generating site-level results that are meta-analysed centrally:
@@ -60,6 +60,7 @@ OHDSI maintains an open **Phenotype Library** of validated ATLAS cohort definiti
 - Tools: ATLAS, ACHILLES, HADES R packages, DataQualityDashboard
 - Vocabularies (via Athena): [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[MedDRA]], [[RxNorm]], [[CCAM]], [[HPO]], [[MONDO]]
 - Mandated by: [[EHDS]] (OMOP CDM for secondary use)
+- Working group: [[OHDSI Clinical Trials Working Group]] (SDTM↔OMOP conversion conventions)
 
 ## Resources
 - https://ohdsi.org
