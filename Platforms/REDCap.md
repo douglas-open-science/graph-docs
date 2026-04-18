@@ -66,7 +66,6 @@ REDCap is free to non-profit institutions that join the REDCap consortium (https
 - Complements: [[OMOP CDM]] (downstream ETL from REDCap to OMOP)
 - Related platforms: [[LORIS]] (neuroimaging-specific equivalent), [[XNAT]] (imaging data management), [[CleanWEB]] (regulatory-grade French eClinical alternative used at AP-HP)
 - Used in training: [[DAC]] training programme (REDCap sessions Jan–Mar 2026)
-- Relevant to: [[Paris Brain Institute]] (clinical study data collection, eCRF management, longitudinal cohort tracking)
 
 ## Resources
 - https://www.project-redcap.org (REDCap consortium — software and documentation)

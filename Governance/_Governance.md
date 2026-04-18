@@ -12,85 +12,85 @@ This index covers all governance bodies, national and European research infrastr
 
 ## French Open Science Policy and Mandates
 
-- [[ANR Open Science Policy]] — mandates DMP, open access, [[FAIR Principles|FAIR]] deposit for all ANR-funded projects
-- [[Barometre Science Ouverte]] — French Open Science Monitor; tracks OA rates and [[FAIR Principles|FAIR]] data compliance
-- [[CNRS Open Science]] — CNRS institutional open science policy; [[Paris Brain Institute|ICM]] parent org
-- [[CoSO]] — Comite pour la Science Ouverte; coordinates [[Ouvrir la Science]] implementation; [[Paris Brain Institute|ICM]] participates
-- [[Inserm Open Science]] — Inserm institutional open science policy; [[Paris Brain Institute|ICM]] parent org
-- [[Ouvrir la Science]] — French national open science plan (publications, data, software, skills)
+- [[ANR Open Science Policy]] mandates a Data Management Plan, open access publication, and [[FAIR Principles]] deposit for all ANR-funded projects.
+- [[Barometre Science Ouverte]] (French Open Science Monitor) tracks open-access rates and [[FAIR Principles]] data compliance across French publicly funded research.
+- [[CNRS Open Science]] is the CNRS institutional open science policy. CNRS is a founding governing body of [[Paris Brain Institute]].
+- [[CoSO]] (Comité pour la Science Ouverte) coordinates the implementation of [[Ouvrir la Science]] across French research organisations. [[Paris Brain Institute]] participates through its parent bodies.
+- [[Inserm Open Science]] is the Inserm institutional open science policy. Inserm is a founding governing body of [[Paris Brain Institute]].
+- [[Ouvrir la Science]] is the French national open science plan covering publications, research data, software, and researcher training.
 
 ## French Research Infrastructures
 
-- [[France BioImaging]] — national cellular imaging infrastructure; French node of [[Euro-BioImaging]]; [[Paris Brain Institute|ICM]] participates
-- [[France Life Imaging]] — national in vivo imaging infrastructure; [[CATI]] is its neuroimaging data node; [[Paris Brain Institute|ICM]] participates
-- [[IBiSA]] — GIS for labelling and funding of technological platforms and CRBs in biology, health and agronomy; labels [[CENIR]] and [[iGENSEQ]]
-- [[IFB]] — Institut Francais de Bioinformatique ([[ELIXIR]]-FR); FAIR-Checker; usegalaxy.fr; HPC
-- [[INBS]] — umbrella for all French national biology/health infrastructures ([[France BioImaging]], [[France Life Imaging]], [[IFB]], BIOBANQUES)
-- [[MUDIS4LS]] — [[IFB]]-coordinated FAIR digital infrastructure for French life sciences; multi-omics + imaging integration; [[Paris Brain Institute|ICM]] participates
-- [[NeurATRIS]] — French translational neuroscience infrastructure; French node of [[EATRIS]]; [[Paris Brain Institute|ICM]] is core member; [[Paris Brain Institute|ICM]] participates
+- [[France BioImaging]] is the national cellular imaging infrastructure and the French node of [[Euro-BioImaging]]. [[Paris Brain Institute]] participates through its ICM.Quant microscopy platform.
+- [[France Life Imaging]] is the national in vivo imaging infrastructure. [[CATI]] is its neuroimaging data management node, and [[CENIR]] is its Paris Centre hub platform for [[Paris Brain Institute]].
+- [[IBiSA]] is the GIS that labels and funds technological platforms and biological resource centres in biology, health, and agronomy. It labels [[CENIR]] and [[iGENSEQ]] at [[Paris Brain Institute]].
+- [[IFB]] (Institut Français de Bioinformatique) is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). It provides FAIR-Checker, usegalaxy.fr, and HPC resources.
+- [[INBS]] is the umbrella coordinating all French national biology and health infrastructures, including [[France BioImaging]], [[France Life Imaging]], [[IFB]], and the BIOBANQUES biobank network.
+- [[MUDIS4LS]] is an [[IFB]]-coordinated project building FAIR digital infrastructure for French life sciences, with a particular focus on multi-omics and imaging integration. [[Paris Brain Institute]] participates via [[DAC]].
+- [[NeurATRIS]] is the French national translational neuroscience infrastructure and the French node of [[EATRIS]]. [[Paris Brain Institute]] is a core member.
 
 ## French Health Data and Legal Framework
 
-- [[ANS]] — Agence du Numerique en Sante; French health IT standardisation; [[SNOMED CT]] NRC; [[HL7 FHIR]] French profiles
-- [[AP-HP]] — Assistance Publique Hopitaux de Paris; [[EDS AP-HP]] ([[OMOP CDM]]); [[Paris Brain Institute|ICM]] partner via Pitie-Salpetriere
-- [[CNIL]] — Commission Nationale de l'Informatique et des Libertés; French independent data protection authority; issues authorisations and reference methodologies for health and genomic research data; GDPR supervisory authority; oversight of [[Health Data Hub]], [[SNDS]], [[Banque ADN et Cellules]] and all French health research data processing
-- [[Code de la Sante Publique]] — French public health law; governs health data access, biobanking, clinical research
+- [[ANS]] (Agence du Numérique en Santé) is the French health IT standardisation agency. It manages the French [[SNOMED CT]] national release and publishes French [[HL7 FHIR]] implementation guides.
+- [[AP-HP]] (Assistance Publique Hôpitaux de Paris) operates the [[EDS AP-HP]] clinical data warehouse based on [[OMOP CDM]] and is a governing partner of [[Paris Brain Institute]] via Pitié-Salpêtrière.
+- [[CNIL]] (Commission Nationale de l'Informatique et des Libertés) is the French independent data protection authority. It issues authorisations and reference methodologies for health and genomic research data, and oversees [[Health Data Hub]], [[SNDS]], [[Banque ADN et Cellules]], and all French health research data processing.
+- [[Code de la Sante Publique]] is the French public health law governing health data access, biobanking, and clinical research authorisations.
 
 ## Healthcare Interoperability
 
-- [[IHE]] — Integrating the Healthcare Enterprise; international initiative producing implementation profiles on top of [[HL7 FHIR]], [[DICOM]] and [[SNOMED CT]]; IHE France coordinated via [[ANS]]; foundational to [[EHDS]] technical compliance and [[AP-HP]] clinical IT architecture
+- [[IHE]] (Integrating the Healthcare Enterprise) produces implementation profiles specifying how [[HL7 FHIR]], [[DICOM]], and [[SNOMED CT]] are used together in healthcare settings. IHE France is coordinated via [[ANS]] and its profiles underpin [[EHDS]] technical compliance and [[AP-HP]] clinical IT architecture.
 
 ## Research Data, Publishing and Open Science Infrastructure
 
-- [[cOAlition S]] — international funder consortium behind Plan S; mandates immediate open access for publicly funded research; ANR and ERC are members; Rights Retention Strategy; [[Zenodo]], [[HAL]] and [[OpenAIRE]] are compliant routes
-- [[Huma-Num]] — French national digital humanities infrastructure; DARIAH and CLARIN French node
+- [[cOAlition S]] is the international funder consortium behind Plan S, requiring immediate open access for all publicly funded research. ANR and ERC are members, and [[Zenodo]], [[HAL]], and [[OpenAIRE]] are compliant deposit routes.
+- [[Huma-Num]] is the French national digital humanities and social sciences infrastructure, operating DARIAH and CLARIN French nodes.
 
 ## European Research Infrastructures
 
-- [[BBMRI-ERIC]] — European biobanking infrastructure; [[OMOP CDM]], [[VCF]], [[Phenopackets]]
-- [[EATRIS]] — European translational medicine infrastructure; biomarker development; clinical trial support
-- [[ECRIN]] — European Clinical Research Infrastructure Network; multinational trials; [[CDISC]]/[[OMOP CDM]]/[[HL7 FHIR]]
-- [[ELIXIR]] — European life science data infrastructure; 23 national nodes; French node = [[IFB]]
-- [[EOSC]] — European Open Science Cloud; mandates [[FAIR Principles|FAIR]] for EU-funded research
-- [[EOSC-Life]] — Horizon 2020 consortium of 13 ESFRI life science infrastructures; produced WorkflowHub, LS Login and [[RDMkit]]; key participants include [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[ELIXIR]], [[EMBL]], [[Euro-BioImaging]]
-- [[Euro-BioImaging]] — European bioimaging infrastructure; French node = [[France BioImaging]]
+- [[BBMRI-ERIC]] is the European biobanking infrastructure, promoting [[OMOP CDM]], [[VCF]], and [[Phenopackets]] across its member biobank network.
+- [[EATRIS]] is the European translational medicine infrastructure focused on biomarker development and clinical trial support.
+- [[ECRIN]] (European Clinical Research Infrastructure Network) supports multinational academic clinical trials using [[CDISC]], [[OMOP CDM]], and [[HL7 FHIR]].
+- [[ELIXIR]] is the European life science data infrastructure with 23 national nodes. The French node is [[IFB]].
+- [[EOSC]] (European Open Science Cloud) mandates [[FAIR Principles]] compliance for all EU-funded research and federates open science services across Europe.
+- [[EOSC-Life]] was a Horizon 2020 consortium of 13 ESFRI life science infrastructures that produced WorkflowHub, LS Login, and [[RDMkit]]. Key participants included [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[ELIXIR]], [[EMBL]], and [[Euro-BioImaging]].
+- [[Euro-BioImaging]] is the European bioimaging infrastructure. The French national node is [[France BioImaging]].
 
 ## European Policy and Regulation
 
-- [[EC Open Science Policy]] — Horizon Europe OA mandates, Plan S, [[EOSC]] policy; drives all EU open science requirements
-- [[EHDS]] — European Health Data Space Regulation (EU 2025/327); [[HL7 FHIR]] mandated; in force March 2025
+- [[EC Open Science Policy]] sets Horizon Europe open-access mandates and Plan S requirements, and provides the policy foundation for [[EOSC]] and [[EHDS]].
+- [[EHDS]] (European Health Data Space Regulation, EU 2025/327) mandates [[HL7 FHIR]] for EHR exchange and has been in force since March 2025.
 
 ## European Neuroscience Alliances
 
-- [[CURE-ND]] — [[DZNE]] / [[Paris Brain Institute|ICM]] / [[Mission Lucidity]] / [[UK DRI]] alliance for neurodegeneration; [[Paris Brain Institute|ICM]] founding member; [[Paris Brain Institute|ICM]] participates
-- [[JPND]] — Joint Programme Neurodegenerative Disease Research; transnational funding; links [[DZNE]], [[UK DRI]], [[Paris Brain Institute|ICM]]
-- [[LifeTime Initiative]] — single-cell technologies for disease interception; multi-omics + imaging
+- [[CURE-ND]] is the [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]] alliance for neurodegenerative disease research. [[Paris Brain Institute]] is a founding member.
+- [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration, linking [[DZNE]], [[UK DRI]], and [[Paris Brain Institute]].
+- [[LifeTime Initiative]] aims to use single-cell technologies and multi-omics imaging for early disease interception.
 
 ## International Frameworks and Principles
 
-- [[ARDC]] — Australian Research Data Commons; national FAIR/RDM infrastructure; [[EOSC]] counterpart; [[RDA]] partner
-- [[FAIR Principles]] — 15 Findable/Accessible/Interoperable/Reusable principles (Wilkinson et al. 2016)
-- [[GFRN]] — Global Federation of Reproducibility Networks; includes French RFRR network
-- [[HDR UK]] — Health Data Research UK; UK national health data science institute; [[FAIR Principles|FAIR]]; [[OMOP CDM]]; [[HL7 FHIR]]; [[CURE-ND]] AI/ML workshop participant
-- [[RDA]] — Research Data Alliance; FAIR Data Maturity Model; 120+ working groups
-- [[UNESCO Open Science Recommendation]] — 2021 global framework for open science policy
+- [[ARDC]] (Australian Research Data Commons) is Australia's national FAIR and RDM infrastructure, the Australian counterpart to [[EOSC]], and an active [[RDA]] partner.
+- [[FAIR Principles]] are the 15 Findable, Accessible, Interoperable, and Reusable principles published by Wilkinson et al. in 2016.
+- [[GFRN]] (Global Federation of Reproducibility Networks) is the international umbrella for national reproducibility networks, including the French RFRR.
+- [[HDR UK]] (Health Data Research UK) is the UK national health data science institute, working with [[FAIR Principles]], [[OMOP CDM]], and [[HL7 FHIR]]. It participated in the CURE-ND AI and ML workshop.
+- [[RDA]] (Research Data Alliance) produces the FAIR Data Maturity Model and coordinates over 120 working groups on open research data.
+- [[UNESCO Open Science Recommendation]] is the 2021 global framework providing internationally agreed principles and definitions for open science policy.
 
 ## Clinical Research Infrastructure
 
-- [[TransCelerate]] — pharma industry consortium; [[CDISC]] standards; trial data sharing
-- [[YODA Project]] — Yale Open Data Access; independent third-party clinical trial data sharing (499 trials); influenced [[NIH BRAIN Initiative|NIH]] data sharing policy; co-founders created medRxiv
+- [[TransCelerate]] is a pharmaceutical industry consortium promoting [[CDISC]] standards and clinical trial data sharing.
+- [[YODA Project]] (Yale Open Data Access) is an independent third-party platform for clinical trial data sharing, covering 499 trials. Its governance model has influenced NIH data sharing policy, and its co-founders also created medRxiv.
 
 ## Working Groups
 
-- [[BIDS Steering Group]] — governs [[BIDS]] specification and BEP extension process (under [[INCF]])
-- [[GT-GeDeM]] — [[RTmfm]]/CNRS working group on microscopy data management; [[Paris Brain Institute|ICM]] participates
-- [[INCF Working Groups]] — [[INCF]] task forces producing [[BIDS]], [[NWB]], [[HED]], [[NIDM]], [[NeuroML]]
-- [[NWB Working Group]] — governs [[NWB]] specification and NDX extensions (under [[INCF]])
-- [[OBO Foundry]] — Open Biological and Biomedical Ontology Foundry; governing consortium for interoperable biomedical ontologies ([[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], [[Cell Ontology]])
-- [[OHBM Open Science SIG]] — promotes open science within OHBM; organises Brainhack
-- [[QUAREP-LiMi]] — Quality Assessment and Reproducibility for light microscopy; 590+ members; ISO standards
-- [[RDA Neuroscience IG]] — bridges [[RDA]] data management community with neuroscience standards
-- [[RTmfm]] — CNRS thematic network for functional multi-scale microscopy; parent body of [[GT-GeDeM]]; coordinates with [[France BioImaging]] and [[QUAREP-LiMi]]
+- [[BIDS Steering Group]] governs the [[BIDS]] specification and the BEP extension process under [[INCF]].
+- [[GT-GeDeM]] is the [[RTmfm]] and CNRS working group on microscopy data management. [[Paris Brain Institute]] participates.
+- [[INCF Working Groups]] are the [[INCF]] task forces that produced [[BIDS]], [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]].
+- [[NWB Working Group]] governs the [[NWB]] specification and NDX extensions under [[INCF]].
+- [[OBO Foundry]] is the Open Biological and Biomedical Ontology Foundry, the governing consortium for interoperable biomedical ontologies including [[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], and [[Cell Ontology]].
+- [[OHBM Open Science SIG]] promotes open science within OHBM and organises annual Brainhack events.
+- [[QUAREP-LiMi]] is the Quality Assessment and Reproducibility initiative for light microscopy, with 590+ members working toward ISO standards.
+- [[RDA Neuroscience IG]] bridges the [[RDA]] data management community with neuroscience standards bodies such as [[INCF]], [[BIDS]], and [[EBRAINS]].
+- [[RTmfm]] is the CNRS thematic network for functional multi-scale microscopy and the parent body of [[GT-GeDeM]]. It coordinates with [[France BioImaging]] and [[QUAREP-LiMi]].
 
 ## Filtering
 

@@ -61,7 +61,6 @@ NIDM-Results is production-ready and actively used: [[NeuroVault]] accepts NIDM-
 - Used in: [[ReproNim]], [[NeuroVault]] (NIDM-Results), [[CONP]] (NIDM-Experiment)
 - Vocabularies: [[Cognitive Atlas]] (task terms), [[SNOMED CT]] / [[HPO]] (subject terms), [[UBERON]] (anatomy), [[DICOM]] (acquisition metadata)
 - Tools: PyNIDM, ReproIn, NIDM Query Tool
-- Relevant to: [[ReproNim]], [[NeuroVault]] (NIDM-Results), [[CONP]] (NIDM-Experiment)
 
 ## Resources
 - http://nidm.nidash.org

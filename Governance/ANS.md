@@ -47,7 +47,6 @@ ANS is the designated national health data access body (**HDAB**) candidate for 
 - Partners: [[Health Data Hub]] (SNDS data access), [[AP-HP]] (largest French hospital)
 - European: [[EHDS]] national HDAB candidate; European eHealth Network
 - Standards managed: [[SNOMED CT]] (French NRC), [[HL7 FHIR]] (French profiles), [[LOINC]], [[ICD-10]] (CIM-10 French version)
-- Relevant to: [[Paris Brain Institute]] (French FHIR profiles for clinical data; SNOMED CT French terms for AP-HP EDS; EHDS secondary use framework)
 
 ## Resources
 - https://esante.gouv.fr

@@ -60,7 +60,6 @@ OHDSI maintains an open **Phenotype Library** of validated ATLAS cohort definiti
 - Tools: ATLAS, ACHILLES, HADES R packages, DataQualityDashboard
 - Vocabularies (via Athena): [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[MedDRA]], [[RxNorm]], [[CCAM]], [[HPO]], [[MONDO]]
 - Mandated by: [[EHDS]] (OMOP CDM for secondary use)
-- Relevant to: [[Paris Brain Institute]] ([[EDS AP-HP]] access via ATLAS; [[Health Data Hub]] neurological disease cohort studies; [[OMOP CDM]] phenotyping for research)
 
 ## Resources
 - https://ohdsi.org

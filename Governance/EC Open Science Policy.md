@@ -44,7 +44,6 @@ French open science policy ([[Ouvrir la Science]], [[ANR Open Science Policy]]) 
 - Legislates: [[EHDS]] (health data), Data Governance Act, Data Act
 - Promotes: [[FAIR Principles]], Research Data Alliance ([[RDA]])
 - Partners: [[OpenAIRE]], [[ELIXIR]], [[EBRAINS]], [[Euro-BioImaging]]
-- Relevant to: [[Paris Brain Institute]] (Horizon Europe grant conditions, EOSC data deposit requirements, Plan S OA mandate)
 
 ## Resources
 - https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/open-science_en

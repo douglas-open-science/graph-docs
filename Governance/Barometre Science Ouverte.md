@@ -50,7 +50,6 @@ The BSO methodology has been adapted by individual institutions to create local 
 - Implements: [[FAIR Principles]] (methodology is open and reproducible)
 - Policy context: [[ANR Open Science Policy]], [[CoSO]]
 - Related: [[OpenAIRE]] (European equivalent monitoring — Open Science Monitor EU)
-- Relevant to: [[Paris Brain Institute]] (ICM open access rate tracked; Sorbonne Université BSO3 covers ICM publications)
 
 ## Resources
 - https://frenchopensciencemonitor.esr.gouv.fr
