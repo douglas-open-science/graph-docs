@@ -30,10 +30,10 @@ The NCI Thesaurus (NCIt) is a reference terminology produced by the US National 
 - **Procedures and interventions** cover surgical procedures and imaging procedures.
 
 ## Role in Clinical Data Standards
-- **[[CDISC]]** — NCIt is the primary controlled terminology source for CDISC SDTM (Study Data Tabulation Model) and CDASH; clinical trial submissions to FDA/EMA use NCIt codes for intervention, indication, and adverse event coding
+- **[[CDISC]]** — NCIt is the primary controlled terminology source for CDISC SDTM and CDASH; clinical trial submissions to the FDA and EMA (European Medicines Agency) use NCIt codes for intervention, indication, and adverse event coding
 - **[[OMOP CDM]]** — NCIt mapped in OMOP vocabulary for cancer and clinical research concepts; accessible via Athena (https://athena.ohdsi.org)
-- **Cancer registries** — NCIt underpins the ICD-O (International Classification of Diseases for Oncology) mapping used in cancer surveillance
-- **Regulatory** — FDA and EMA accept NCIt-coded controlled terminology in electronic clinical trial submissions
+- **Cancer registries** — NCIt underpins the ICD-O mapping used in cancer surveillance
+- **Regulatory** — the FDA and EMA accept NCIt-coded controlled terminology in electronic clinical trial submissions
 
 ## Connections
 - Produced by: NCI / NIH Enterprise Vocabulary Services (EVS)

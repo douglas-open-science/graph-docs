@@ -33,3 +33,5 @@ ANR is the main French public research funding agency. Since 2019, all funded pr
 
 ## Resources
 - https://anr.fr/fr/lanr-et-la-recherche/engagements-et-valeurs/la-science-ouverte/
+- https://anr.fr/fileadmin/aap/2023/anr-rf-2023.pdf (ANR Plan de Gestion des Données — guide)
+- https://dmp.opidor.fr (DMP OPIDoR — mandatory DMP tool for ANR-funded projects)

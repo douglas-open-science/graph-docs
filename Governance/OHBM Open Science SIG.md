@@ -30,4 +30,6 @@ The OHBM Open Science SIG promotes open science practices in the human brain map
 
 ## Resources
 - https://ossig.netlify.app
+- https://brainhack.org (Brainhack — annual events organised by OHBM OS-SIG)
+- https://github.com/ohbm/OS (GitHub — open science resources)
 

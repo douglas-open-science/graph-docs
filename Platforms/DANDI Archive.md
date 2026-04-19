@@ -29,3 +29,6 @@ DANDI is the primary public archive for neurophysiology data (NIH BRAIN Initiati
 
 ## Resources
 - https://dandiarchive.org
+- https://docs.dandiarchive.org (documentation)
+- https://github.com/dandi/dandi-archive (source code)
+- https://www.dandiarchive.org/handbook/ (submission handbook)

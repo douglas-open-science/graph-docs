@@ -38,3 +38,4 @@ The ontology has two main branches:
 ## Resources
 - https://www.cognitiveatlas.org
 - https://www.cognitiveatlas.org/api (REST API for programmatic access)
+- https://doi.org/10.3389/fninf.2011.00017 (Poldrack et al. 2011, Frontiers — Cognitive Atlas paper)

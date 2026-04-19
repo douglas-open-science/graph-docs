@@ -28,8 +28,8 @@ The Alzheimer's Disease Ontology (ADO) is a domain ontology covering the concept
 - **Cognitive assessments** cover MMSE, MoCA, CDR, and neuropsychological battery results, alignable with [[LOINC]] clinical scales.
 
 ## Connections
-- Complements: [[HPO]] (phenotype terms), [[MONDO]] (disease-level classification), [[LOINC]] (biomarker measurements), [[SNOMED CT]] (clinical findings)
-- Relevant platforms: [[CATI]], [[EBRAINS]], [[Health Data Hub]]
+- Complements: [[HPO]] (phenotype terms), [[MONDO]] (disease-level classification), [[LOINC]] (biomarker measurements), [[SNOMED CT]] (clinical findings), [[GO]] (gene function annotations relevant to Alzheimer's pathways)
+- Relevant platforms: [[EBRAINS]], [[Health Data Hub]], [[ADNI]]
 - Related cohorts: [[ADNI]] (North American Alzheimer's neuroimaging cohort)
 
 ## Resources

@@ -92,7 +92,6 @@ Raw FASTQ deposition is increasingly mandated by journals and funders (NIH DMS P
 - Downstream format: [[SAM-BAM-CRAM]] (after alignment); [[AnnData]] (after single-cell counting)
 - Deposited in: NCBI SRA / [[ENA]] (open), [[EGA]] (controlled access human data)
 - Governed by: [[GA4GH]] (hts-specs; FASTQ informally part of the broader sequencing standards ecosystem)
-- Analysis: [[DAC]] (quality control pipelines; FastQC, MultiQC, fastp; alignment workflows)
 - Related formats: FASTA (sequence only, no quality; used for reference genomes and assemblies)
 
 ## Resources

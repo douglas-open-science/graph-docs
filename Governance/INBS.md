@@ -50,3 +50,5 @@ across all member infrastructures.
 
 ## Resources
 - https://www.insb.cnrs.fr/fr/infrastructures-nationales
+- https://www.insb.cnrs.fr/fr/infrastructures-nationales-en-biologie-sante (INBS overview)
+- https://www.ibisa.net/actualites/ibisa-infrastructures-nationales-en-biologie-sante-33.html (IBiSA and INBS relationship)

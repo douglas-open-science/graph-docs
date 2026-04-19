@@ -34,3 +34,6 @@ ReproNim is a NIH-funded centre dedicated to improving reproducibility in neuroi
 
 ## Resources
 - https://www.repronim.org
+- https://github.com/ReproNim (GitHub organisation)
+- https://www.repronim.org/train.html (ReproNim training materials)
+- https://doi.org/10.3389/fninf.2019.00001 (Kennedy et al. 2019, Frontiers — ReproNim overview)

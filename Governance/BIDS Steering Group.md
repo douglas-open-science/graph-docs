@@ -29,3 +29,6 @@ The BIDS Steering Group governs the [[BIDS]] specification, overseeing the BEP (
 
 ## Resources
 - https://bids.neuroimaging.io/governance
+- https://bids-specification.readthedocs.io (BIDS specification)
+- https://github.com/bids-standard/bids-specification (specification repository)
+- https://github.com/bids-standard/bids-extensions (BEP extension proposals)

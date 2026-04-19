@@ -47,8 +47,8 @@ fMRI/dMRI acquisition → DICOM → NIfTI (volumetric)
 - Developed by: [[Human Connectome Project]]
 - Built on: [[NIfTI]] (uses NIfTI-2 as container format)
 - Used with: [[BIDS]] (BIDS has a CIFTI derivatives BEP)
-- Related formats: [[NIfTI]] (volumetric), GIfTI (surface geometry), [[OME File Formats]] (microscopy equivalent)
-- Relevant to: [[Human Connectome Project]], [[Donders Institute]], [[ENIGMA Consortium]]
+- Related formats: [[NIfTI]] (volumetric), GIfTI (surface geometry)
+- Relevant to: [[Human Connectome Project]], [[Donders Institute]], [[ENIGMA Consortium]], [[EBRAINS]], [[Allen Institute for Brain Science]]
 
 ## Resources
 - https://www.nitrc.org/projects/cifti/

@@ -31,3 +31,5 @@ CONP is the Canadian infrastructure for open neuroscience data sharing, providin
 ## Resources
 - https://conp.ca
 - https://portal.conp.ca
+- https://github.com/CONP-PCNO (GitHub organisation)
+- https://doi.org/10.1038/s41597-022-01694-8 (Harding et al. 2023, Scientific Data — CONP overview)

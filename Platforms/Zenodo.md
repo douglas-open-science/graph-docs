@@ -30,3 +30,6 @@ Zenodo is a general-purpose open research repository (CERN / [[OpenAIRE]]). It a
 
 ## Resources
 - https://zenodo.org
+- https://zenodo.org/help (help and documentation)
+- https://developers.zenodo.org (REST API documentation)
+- https://about.zenodo.org (about Zenodo — policies, principles, infrastructure)

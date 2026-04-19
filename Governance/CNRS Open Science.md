@@ -17,6 +17,9 @@ dg-publish: true
 
 # CNRS Open Science
 
+## Overview
+CNRS is the primary research partner of [[Paris Brain Institute]] and operates the French national nodes of [[INCF]] and [[RDA]]. Its open science policy mandates DMPs, open access via HAL-CNRS, and FAIR data via [[Recherche Data Gouv]].
+
 ## Standards Infrastructure
 - [[INCF]] — operates French national node
 - [[RDA]] — operates French national node
@@ -25,9 +28,6 @@ dg-publish: true
 - [[INBS]] — coordinates French national biology/health platforms
 - [[IFB]] — French bioinformatics infrastructure (ELIXIR-FR)
 - [[France BioImaging]] — French microscopy infrastructure
-
-## Overview
-CNRS is the primary research partner of [[Paris Brain Institute]] and operates the French national nodes of [[INCF]] and [[RDA]]. Its open science policy mandates DMPs, open access via HAL-CNRS, and FAIR data via [[Recherche Data Gouv]].
 
 ## Connections
 - Implements: [[Ouvrir la Science]]

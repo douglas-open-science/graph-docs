@@ -27,3 +27,6 @@ XNAT is an open-source imaging informatics platform for DICOM management, projec
 
 ## Resources
 - https://www.xnat.org
+- https://wiki.xnat.org (XNAT documentation)
+- https://github.com/NrgXnat/xnat-docker-compose (Docker deployment)
+- https://www.xnat.org/about/publications.html (XNAT publications)

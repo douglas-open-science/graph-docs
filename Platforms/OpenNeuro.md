@@ -28,3 +28,6 @@ OpenNeuro is the leading open-access repository for neuroimaging data (MRI, EEG,
 
 ## Resources
 - https://openneuro.org
+- https://openneuro.org/faq (FAQ and usage guide)
+- https://github.com/OpenNeuroOrg/openneuro (source code)
+- https://docs.openneuro.org (documentation)

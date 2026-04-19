@@ -59,7 +59,7 @@ This work is licensed under [Creative Commons Attribution 4.0 International (CC 
 
 This graph started as a working reference at the [Paris Brain Institute](https://institutducerveau-icm.org) and continues to reflect that perspective in places, with nodes for ICM platforms and French infrastructure covered in particular depth. The `icm/uses` and `icm/participates` tags make this perspective explicit and filterable without imposing it on the graph as a whole. The vault is intentionally open and decentralised: any institute, lab, or individual is welcome to use it, adapt it, or contribute to it.
 
-Contributions, corrections, and suggestions are welcome. The vault is openly available at [gitlab.com/icm-institute/dac/opensciencegraph](https://gitlab.com/icm-institute/dac/opensciencegraph). Open an issue or pull request there, or email [stephen.whitmarsh@icm-institute.org](mailto:stephen.whitmarsh@icm-institute.org) directly. For guidance on creating new nodes, see [`_templates/README.md`](_templates/README.md), which covers the frontmatter field reference, controlled vocabularies, section guide, folder placement rules, and publishing checklist.
+The vault is openly available at [gitlab.com/icm-institute/dac/opensciencegraph](https://gitlab.com/icm-institute/dac/opensciencegraph). Open an issue or pull request there, or email [stephen.whitmarsh@icm-institute.org](mailto:stephen.whitmarsh@icm-institute.org) directly. For guidance on creating new nodes, see [`_templates/README.md`](_templates/README.md), which covers the frontmatter field reference, controlled vocabularies, section guide, folder placement rules, and publishing checklist.
 
 In open science perhaps more than anywhere else, this quote by W.B. Yeats rings true:
 

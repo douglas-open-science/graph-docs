@@ -25,11 +25,7 @@ NeuroML is a community standard for describing biologically detailed computation
 - Open Source Brain community — active development and model sharing platform
 
 ## Key Features
-- NeuroML provides a simulator-independent XML description of neurons, channels, synapses, and networks.
-- LEMS (Low Entropy Model Specification) enables formal, executable model descriptions.
-- pyNeuroML and jNeuroML are libraries for programmatic model building and conversion.
-- NeuroML-DB is a searchable database of NeuroML models.
-- Open Source Brain (OSB) is a web platform for collaborative model development.
+NeuroML provides a simulator-independent XML description of neurons, channels, synapses, and networks. LEMS (Low Entropy Model Specification) enables formal, executable model descriptions. pyNeuroML and jNeuroML are libraries for programmatic model building and conversion. NeuroML-DB is a searchable database of NeuroML models. Open Source Brain (OSB) is a web platform for collaborative model development.
 
 ## Key Outputs
 - The NeuroML2 specification is versioned and openly published.

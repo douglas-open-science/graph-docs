@@ -29,3 +29,5 @@ The NWB Working Group governs the [[NWB]] standard specification and the NWB Dat
 
 ## Resources
 - https://www.nwb.org/governance/
+- https://www.nwb.org/nwb-software/ (NWB software tools)
+- https://github.com/NeurodataWithoutBorders (GitHub organisation)

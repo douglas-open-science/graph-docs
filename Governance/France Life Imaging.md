@@ -25,7 +25,7 @@ France Life Imaging is the French national research infrastructure for in vivo b
 FLI is organised into **10 regional hubs** and **one transverse hub**:
 
 ### Regional hubs
-- **Paris Centre** — platforms at Pitié-Salpêtrière, HEGP, Sainte-Anne, Cochin, Bichat-Beaujon; includes **[[CENIR]] ([[Paris Brain Institute|ICM]])** and Institut de Myologie NMR lab
+- **Paris Centre** — platforms at Pitié-Salpêtrière, HEGP, Sainte-Anne, Cochin, Bichat-Beaujon; includes **[[CENIR]]** and Institut de Myologie NMR lab
 - **Paris-Sud** — CEA NeuroSpin, SHFJ (Orsay/Saclay); CEA coordinates FLI nationally from this hub; includes [[CATI]] (listed under CEA/Paris-Sud)
 - **Bordeaux, Grenoble, Lyon, Marseille, Rennes/Grand Ouest, Montpellier, Toulouse, Lorraine/Grand Est, Nord-Ouest** — regional imaging platforms
 

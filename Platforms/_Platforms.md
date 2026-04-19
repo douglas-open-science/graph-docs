@@ -47,6 +47,7 @@ This index covers all data platforms, repositories, and data capture systems in 
 ## Clinical Research
 
 - [[CleanWEB]] is the Telemedicine Technologies eClinical suite and the [[AP-HP]] institutional eCRF platform for regulatory-grade clinical trials since 2003.
+- [[CTIS]] is the EU Clinical Trials Information System, the mandatory registration and results portal for all EU/EEA clinical trials under EU Regulation 536/2014, replacing EudraCT from 2023.
 - [[ClinicalTrials.gov]] is the world's largest clinical trial registry and results database, operated by NLM/NIH.
 - [[EDS AP-HP]] is the AP-HP clinical data warehouse covering 19 million patients. It uses [[OMOP CDM]] and [[HL7 FHIR]], provides the Cohort360 query tool, and has been CNIL-authorised since 2017.
 - [[Health Data Hub]] is the French national health data platform providing access to the SNDS (67 million people) via a secure Datalab. It uses [[OMOP CDM]] and is France's candidate national HDAB under [[EHDS]].

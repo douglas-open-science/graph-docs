@@ -32,3 +32,5 @@ UK Biobank is a large-scale biomedical database with in-depth genetic and health
 
 ## Resources
 - https://www.ukbiobank.ac.uk
+- https://ukbiobank.dnanexus.com (UK Biobank Research Analysis Platform)
+- https://biobank.ndph.ox.ac.uk/showcase/ (UK Biobank Data Showcase — variable catalogue)

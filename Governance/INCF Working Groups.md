@@ -40,3 +40,6 @@ INCF organises multiple working groups on neuroinformatics topics including brai
 
 ## Resources
 - https://incf.org/activities
+- https://github.com/incf-nidash (NIDASH working group — NIDM)
+- https://bids-specification.readthedocs.io (BIDS specification — primary INCF WG output)
+- https://www.nwb.org (NWB — primary INCF WG output)

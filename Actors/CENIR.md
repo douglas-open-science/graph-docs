@@ -49,7 +49,7 @@ For individual research projects outside the CATI framework, data management is 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]
 - Data management: [[CATI]] (multisite cohort data; DICOM → NIfTI → BIDS); individual research projects managed independently
-- Part of: [[France Life Imaging]] (FLI primary neuroimaging node at [[Paris Brain Institute|ICM]])
+- Part of: [[France Life Imaging]] (FLI primary neuroimaging node at [[Paris Brain Institute]])
 - Labelled by: [[IBiSA]] (national platform quality label)
 - External access: [[NeurATRIS]] (clinical neuroimaging for Phase I/II trial endpoints)
 - Standards: [[BIDS]], [[NIfTI]], [[DICOM]], [[EDF]] (clinical EEG and SEEG recordings), [[BrainVision]] (research EEG)

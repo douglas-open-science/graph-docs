@@ -25,3 +25,5 @@ NeuroVault is a public repository for sharing unthresholded statistical maps, pa
 
 ## Resources
 - https://neurovault.org
+- https://neurovault.org/api/ (NeuroVault API documentation)
+- https://github.com/NeuroVault/NeuroVault (source code)

@@ -32,4 +32,6 @@ HED is a structured annotation system for experimental events in neuroscience da
 
 ## Resources
 - https://www.hedtags.org
-- https://github.com/hed-standard
+- https://github.com/hed-standard (GitHub organisation)
+- https://hed-specification.readthedocs.io (HED specification documentation)
+- https://doi.org/10.1038/s41597-021-00988-0 (Robbins et al. 2021, Scientific Data — HED paper)

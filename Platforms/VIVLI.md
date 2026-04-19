@@ -25,12 +25,10 @@ VIVLI's model addresses the gap between two extremes: fully open publication of 
 Pharmaceutical companies, academic institutions, and foundations deposit anonymised individual patient datasets from completed trials. Contributors retain control: they set access conditions and review requests. Major contributors include Johnson & Johnson, Novartis, Pfizer, Roche, GSK, Sanofi, and multiple academic research programmes.
 
 ### For Researchers
-Researchers submit a research proposal describing the planned analysis. VIVLI reviews for completeness; contributors review for scientific validity. Approved researchers access data via a secure **Enclave** (cloud-based remote desktop) — data cannot be downloaded, only analysed in-place. Results and code can be exported after review.
+Researchers submit a research proposal describing the planned analysis. VIVLI reviews for completeness; contributors review for scientific validity. Approved researchers access data via a secure **Enclave** (cloud-based remote desktop). Data cannot be downloaded, only analysed in-place. Results and code can be exported after review.
 
 ## Data Standards
-- **[[CDISC]]** — VIVLI encourages SDTM/ADaM-formatted submissions; provides metadata harmonisation support for non-CDISC datasets
-- **[[OMOP CDM]]** — VIVLI is exploring OMOP harmonisation for federated queries across deposited datasets
-- Metadata uses controlled terminology ([[MeSH]] for conditions, [[RxNorm]] for drugs)
+VIVLI encourages [[CDISC]] SDTM/ADaM-formatted submissions (CDISC's Study Data Tabulation Model and Analysis Data Model) and provides metadata harmonisation support for non-CDISC datasets. It is also exploring [[OMOP CDM]] harmonisation for federated queries across deposited datasets. Metadata uses controlled terminology from [[MeSH]] (conditions) and [[RxNorm]] (drugs).
 
 ## Neurological Disease Datasets
 VIVLI hosts datasets relevant to neurological disease research including Alzheimer's disease trials (cholinesterase inhibitors, amyloid-targeting agents), Parkinson's disease trials, multiple sclerosis disease-modifying therapy trials, and ALS (amyotrophic lateral sclerosis) trials.

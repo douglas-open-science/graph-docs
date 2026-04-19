@@ -7,7 +7,7 @@ publish: false
 
 ## Pending tasks
 
-Nothing currently pending.
+add EU CTIS ?
 
 ---
 

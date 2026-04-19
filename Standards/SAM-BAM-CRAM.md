@@ -99,7 +99,6 @@ BAM/CRAM files are the primary submission format for controlled-access human gen
 - Downstream formats: [[VCF]] (variant calling), [[AnnData]] (expression quantification)
 - Deposited in: [[EGA]], [[dbGaP]], [[NCBI GEO]] / SRA, [[EVA]] (via [[ENA]])
 - Encryption: Crypt4GH ([[GA4GH]] standard for controlled-access submissions)
-- Relevant to: [[iGENSEQ]] (primary output of all WGS, WES, RNA-seq, ATAC-seq pipelines); [[DAC]] (analysis pipelines operating on BAM/CRAM); [[Banque ADN et Cellules]] (downstream of banked DNA)
 
 ## Resources
 - https://samtools.github.io/hts-specs/ (SAM/BAM/CRAM specification)

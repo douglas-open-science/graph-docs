@@ -23,8 +23,6 @@ dg-publish: true
 ## Overview
 EDF (European Data Format) is the long-established open file format for storing and exchanging multichannel biosignal recordings — most importantly clinical and research EEG, polysomnography (PSG/sleep studies), and other continuous physiological time-series. Proposed by Bob Kemp and Josip Värri in 1992 and published in *Electroencephalography and Clinical Neurophysiology*, EDF became the de facto standard for clinical neurophysiology long before NWB or BIDS existed, and remains the format in which virtually all clinical EEG systems export data worldwide. EDF+ (2003) extended the format to support annotations, discontinuous recordings, and a wider range of signal types.
 
-At [[Paris Brain Institute]] and [[AP-HP]], EDF/EDF+ is the primary format for clinical EEG, long-term video-EEG monitoring, polysomnography, and stereo-EEG (SEEG) recordings produced at [[CENIR]] and the clinical neurology service at Pitié-Salpêtrière. It is the format that must be converted or wrapped when depositing electrophysiology data into open repositories in [[BIDS]] format.
-
 ## Format Structure
 An EDF file consists of:
 - **Header** — ASCII-encoded, fixed-length; stores patient ID, recording start time, number of signals, sampling rates, physical and digital min/max, transducer types, and signal labels

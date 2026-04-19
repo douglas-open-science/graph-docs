@@ -25,7 +25,7 @@ icon: https://bids.neuroimaging.io/assets/img/bids-logo.png
 ## Overview
 BIDS (Brain Imaging Data Structure) is the de facto community standard for organising and describing neuroimaging and electrophysiology datasets in a consistent, machine-readable directory and file naming structure. Published in 2016 (Gorgolewski et al., *Nature Scientific Data*), BIDS emerged from the need to eliminate the idiosyncratic, lab-specific dataset organisation that made sharing and reuse of neuroimaging data nearly impossible. It is now mandated or strongly recommended by all major neuroscience data repositories and is the primary format for open neuroimaging data worldwide.
 
-BIDS is governed by [[INCF]] and the [[BIDS Steering Group]] via an open, community-driven extension process. [[CATI]] at [[Paris Brain Institute]] uses BIDS for all its multi-site cohort data management.
+BIDS is governed by [[INCF]] and the [[BIDS Steering Group]] via an open, community-driven extension process. [[CATI]] uses BIDS for all its multi-site cohort data management.
 
 ## What BIDS Defines
 BIDS specifies:

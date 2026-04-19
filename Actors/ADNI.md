@@ -30,3 +30,6 @@ ADNI is a longitudinal multicenter study tracking MRI, PET, biomarkers, clinical
 
 ## Resources
 - https://adni.loni.usc.edu
+- https://adni.loni.usc.edu/data-samples/access-data/ (data access portal)
+- https://adni.loni.usc.edu/study-design/ (study design overview)
+- https://doi.org/10.1016/j.jalz.2010.03.004 (Jack et al. 2010 — ADNI design paper)
