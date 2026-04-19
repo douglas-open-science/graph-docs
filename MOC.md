@@ -11,7 +11,9 @@ dg-home: true
 
 # Map of Content
 
-This page maps the **open science** ecosystem for neuroscience: the frameworks, data standards, platforms, infrastructure, initiatives and working groups that together make up the field. The aim is to make the landscape navigable by making explicit the dependencies and convergences between its many nodes. The graph covers the full international open neuroscience ecosystem, with particular depth in the French and European research infrastructure context.
+Welcome! This graph maps the open science ecosystem for neuroscience, covering the frameworks, data standards, platforms, infrastructures, initiatives and working groups that shape the field today. Navigating this landscape can be overwhelming, so I've tried to make it easier by making the connections and dependencies between its many components explicit as nodes, and providing clear, consistent descriptions of each one. It is also set up to be easily extendable and editable, as the field is rapidly evolving.
+
+Whether you're a researcher, data steward, or infrastructure developer, this map is for anyone trying to find their bearings in open neuroscience. I try to cover the full international open neuroscience ecosystem, but you will find particular depth in the French and European context.
 
 ## Structural axes
 
