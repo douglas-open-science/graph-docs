@@ -20,8 +20,6 @@ dg-publish: true
 ## Overview
 ClinicalTrials.gov is the world's largest registry and results database for clinical trials, operated by the US National Library of Medicine (NLM) / NIH since 2000. It provides public access to information on privately and publicly funded clinical studies conducted around the world. Registration is mandated by the FDA Amendments Act (FDAAA 2007) for US-regulated trials, and is required by the International Committee of Medical Journal Editors (ICMJE) as a condition of publication in most major medical journals worldwide.
 
-For [[Paris Brain Institute]], ClinicalTrials.gov registration is mandatory for all interventional clinical trials.
-
 ## What ClinicalTrials.gov Provides
 
 ### Registry

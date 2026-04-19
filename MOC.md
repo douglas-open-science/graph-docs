@@ -11,14 +11,14 @@ dg-home: true
 
 # Open Neuroscience Graph
 
-Welcome! This graph maps the open science ecosystem for neuroscience, covering the frameworks, data standards, platforms, infrastructures, initiatives and working groups that shape the field today. Navigating this landscape can be overwhelming, so I've tried to make it easier by making the connections and dependencies between its many components explicit as nodes, and providing clear, consistent descriptions of each one. It is also set up to be easily extendable and editable, as the field is rapidly evolving.
+Welcome! This graph maps the open science ecosystem for neuroscience, covering the frameworks, data standards, platforms, infrastructures, initiatives and working groups that shape the field today. Navigating this landscape can be overwhelming. The aim is to make it easier by making the connections and dependencies between its many components explicit as nodes, and providing clear, consistent descriptions of each one. It is set up to be easily extendable and editable, as the field is rapidly evolving.
 
-Whether you're a researcher, data steward, or infrastructure developer, this map is for anyone trying to find their bearings in open neuroscience. I try to cover the full international open neuroscience ecosystem, but you will find particular depth in the French and European context.
+Whether you're a researcher, data steward, or infrastructure developer, this map is for anyone trying to find their bearings in open neuroscience. The graph covers the full international open neuroscience ecosystem, with particular depth in the French and European context.
 
 ## Structural axes
 
-### French-to-European infrastructure
-French national research infrastructures ([[France Life Imaging]], [[France BioImaging]], [[IFB]], [[NeurATRIS]]) connect upward to their European counterparts ([[Euro-BioImaging]], [[ELIXIR]], [[EATRIS]], [[EOSC]]). Individual platforms are labelled and funded through [[IBiSA]], which feeds into the [[INBS]] umbrella.
+### French-to-global infrastructure
+French national research infrastructures ([[France Life Imaging]], [[France BioImaging]], [[IFB]], [[NeurATRIS]]) connect upward to their European counterparts ([[Euro-BioImaging]], [[ELIXIR]], [[EATRIS]], [[EOSC]]), which in turn participate in global networks including [[GA4GH]] and [[RDA]]. Individual platforms are labelled and funded through [[IBiSA]], which feeds into the [[INBS]] umbrella.
 
 ### Neuroimaging and neurophysiology standards
 [[BIDS]] and [[NWB]] form the spine of open neuroimaging and neurophysiology data, governed by [[INCF]] and implemented across repositories such as [[OpenNeuro]], [[DANDI Archive]], and [[EBRAINS]]. [[CATI]] handles multisite MRI harmonisation for large cohort studies across French and European sites.
@@ -27,10 +27,10 @@ French national research infrastructures ([[France Life Imaging]], [[France BioI
 [[OMOP CDM]], [[HL7 FHIR]], and [[SNOMED CT]] are the interoperability standards connecting hospital clinical data warehouses such as [[EDS AP-HP]], national health data platforms such as [[Health Data Hub]] and [[SNDS]], and the European [[EHDS]]. The OMOP vocabulary draws on [[ICD-10]], [[LOINC]], [[RxNorm]], and [[CCAM]] as source terminologies. [[OMOP CDM]] is maintained by [[OHDSI]], which also provides analytical tooling (ATLAS, ACHILLES, and the HADES R package suite).
 
 ### Clinical trials
-[[CDISC]] (SDTM, ADaM, CDASH) is the standard for clinical trial data required for regulatory submissions to the FDA and EMA. It is the data infrastructure for interventional research conducted through [[ECRIN]] and [[NeurATRIS]], and governs trial data in studies running at clinical investigation centres across France.
+[[CDISC]] (SDTM, ADaM, CDASH) is the standard for clinical trial data required for regulatory submissions to the FDA and EMA (the US and European medicines regulators). It is the data infrastructure for interventional research conducted through [[ECRIN]] and [[NeurATRIS]], and governs trial data in studies running at clinical investigation centres across France.
 
 ### Genomics and single-cell data
-Sequencing data is deposited in [[NCBI GEO]] (open) or [[EGA]] and [[dbGaP]] (controlled access), governed by [[GA4GH]] standards for data access and interoperability. Single-cell data aligns with [[AnnData]] and [[Cell Ontology]], with [[BICAN]] providing the international cell atlas reference.
+Sequencing data is deposited in [[NCBI GEO]] (open) or [[EGA]] and [[dbGaP]] (controlled access), governed by [[GA4GH]] standards for data access and interoperability. Single-cell data uses [[AnnData]] as the exchange format and [[Cell Ontology]] for cell type annotation, with [[BICAN]] providing the international cell atlas reference.
 
 ### Open science policy
 [[Ouvrir la Science]] drives French open science mandates, implemented through [[ANR Open Science Policy]], [[CNRS Open Science]], and [[Inserm Open Science]], directing deposits to [[HAL]] (publications), [[Recherche Data Gouv]] (data), and [[Software Heritage]] (code), with [[OPIDoR]] providing the DMP infrastructure. These align upward to [[EOSC]] and [[OpenAIRE]] at the European level.
@@ -46,7 +46,7 @@ Sequencing data is deposited in [[NCBI GEO]] (open) or [[EGA]] and [[dbGaP]] (co
 
 The graph is organised across four directories, each with a dedicated sub-MOC with a full alphabetical index of its nodes.
 
-- [[_Actors]] — consortia, institutes, initiatives, biobanks and ICM core facilities
+- [[_Actors]] — research institutes, consortia, initiatives, biobanks and core facilities
 - [[_Standards]] — data format standards, terminologies, ontologies and metadata frameworks
 - [[_Platforms]] — repositories, data platforms and clinical data capture systems
 - [[_Governance]] — national and European infrastructures, policies, working groups and frameworks

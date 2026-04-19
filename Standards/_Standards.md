@@ -46,7 +46,7 @@ This index covers all data format standards, metadata frameworks, terminologies,
 - [[FASTQ]] is the universal format for raw sequencing reads and the primary output of all NGS instruments.
 - [[GO]] (Gene Ontology) covers biological process, molecular function, and cellular component and is used in transcriptomics workflows.
 - [[Phenopackets]] is the [[GA4GH]] standard (ISO/TS 5435) linking clinical phenotypes via [[HPO]] to genomic data.
-- [[SAM-BAM-CRAM]] are the universal aligned sequencing read formats that form the pipeline backbone between [[FASTQ]] and [[VCF]] or [[AnnData]].
+- [[SAM-BAM-CRAM]] are the universal aligned sequencing read formats that form the pipeline backbone between [[FASTQ]] and [[VCF]].
 - [[VCF]] (Variant Call Format) is the universal format for genomic variant data.
 
 ## Clinical Data Models and Interoperability

@@ -51,7 +51,7 @@ OSIRIS relies on international standards throughout:
 - French governance: [[Code de la Sante Publique]], CNIL, [[ANS]]
 - Standards: [[HL7 FHIR]], [[ICD-10]], [[MedDRA]], [[RxNorm]], [[ATC]], [[OMOP CDM]], [[i2b2]]
 - Related French oncology infrastructure: SIRICs, Unicancer, [[Health Data Hub]]
-- Relevant to [[Paris Brain Institute]]: neuro-oncology data sharing context; OSIRIS is the French standard for multi-centre cancer genomics trials
+
 ## Resources
 - FHIR IG: https://ig-osiris.cancer.fr/ig/osiris/
 - Publication: https://pmc.ncbi.nlm.nih.gov/articles/PMC8140800/

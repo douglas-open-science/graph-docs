@@ -13,7 +13,7 @@ This index covers all data platforms, repositories, and data capture systems in 
 ## Neuroimaging Repositories
 
 - [[DANDI Archive]] is the [[NIH BRAIN Initiative]] archive for neurophysiology data. All submissions must be in [[NWB]] format.
-- [[EBRAINS]] is the EU brain research infrastructure supporting [[BIDS]], [[NWB]], and [[openMINDS]]. [[Paris Brain Institute]] is a member institution.
+- [[EBRAINS]] is the EU brain research infrastructure supporting [[BIDS]], [[NWB]], and [[openMINDS]].
 - [[NeuroVault]] hosts unthresholded statistical maps, parcellations, and atlases, and enables meta-analysis via Neurosynth.
 - [[OpenNeuro]] is the leading open repository for [[BIDS]]-formatted datasets (MRI, EEG, MEG, iEEG, PET) released under CC0/PDDL licences with DataLad versioning.
 
@@ -51,7 +51,7 @@ This index covers all data platforms, repositories, and data capture systems in 
 - [[EDS AP-HP]] is the AP-HP clinical data warehouse covering 19 million patients. It uses [[OMOP CDM]] and [[HL7 FHIR]], provides the Cohort360 query tool, and has been CNIL-authorised since 2017.
 - [[Health Data Hub]] is the French national health data platform providing access to the SNDS (67 million people) via a secure Datalab. It uses [[OMOP CDM]] and is France's candidate national HDAB under [[EHDS]].
 - [[i2b2]] is a clinical data warehousing platform deployed at [[AP-HP]] alongside [[OMOP CDM]].
-- [[REDCap]] is a secure web-based eCRF and clinical data capture platform, supported at [[Paris Brain Institute]] by [[DAC]].
+- [[REDCap]] is a secure web-based eCRF and clinical data capture platform widely used in academic clinical research.
 - [[SNDS]] (Système National des Données de Santé) is the French national health data system managed by [[Health Data Hub]] and the core resource for epidemiological and health economics research.
 - [[VIVLI]] is a global platform for clinical trial individual patient data sharing via a controlled-access enclave.
 

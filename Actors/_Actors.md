@@ -8,7 +8,7 @@ dg-publish: true
 
 *[[MOC]]*
 
-This index covers all organisational nodes in the graph: research institutes, international consortia, funding bodies, genomics organisations, bioimaging bodies, and [[Paris Brain Institute]]'s own internal platforms and core facilities. The central node of the entire graph is [[Paris Brain Institute]] (ICM), whose platforms and affiliations drive much of the network's topology.
+This index covers all organisational nodes in the graph: research institutes, international consortia, funding bodies, genomics organisations, bioimaging bodies, and the core facilities and platforms of [[Paris Brain Institute]].
 
 ## ICM — Paris Brain Institute and Core Facilities
 
@@ -18,7 +18,7 @@ This index covers all organisational nodes in the graph: research institutes, in
 - [[CIC Neurosciences]] (INSERM CIC-1422) is the Inserm and [[AP-HP]] clinical trial platform at Pitié-Salpêtrière. It runs approximately 80 studies per year and is an [[ECRIN]] node via F-CRIN.
 - [[DAC]] is the [[Paris Brain Institute]] Data Analysis Core, providing bioinformatics, statistical analysis, and FAIR data workflows. It is the primary interface with [[IFB]] and [[OPIDoR]].
 - [[iCRIN]] is the [[Paris Brain Institute]] translational clinical research programme, organised around 13 disease-area themes and backed operationally by [[CIC Neurosciences]].
-- [[iGENSEQ]] is the [[Paris Brain Institute]] NGS platform offering RNA-seq, scRNA-seq, WGS, and WES. Data is deposited in [[NCBI GEO]] (open) or [[EGA]] and [[EVA]] (controlled access).
+- [[iGENSEQ]] is the [[Paris Brain Institute]] NGS platform offering RNA-seq, scRNA-seq, WGS, and WES. Data is deposited in [[NCBI GEO]] (open access).
 - [[Paris Brain Institute]] (ICM) is the central node of this graph. It hosts [[CENIR]], [[CATI]], [[iGENSEQ]], [[DAC]], [[Banque ADN et Cellules]], and five other core platforms.
 
 ## Paris and French Peer Institutions

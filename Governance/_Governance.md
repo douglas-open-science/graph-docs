@@ -15,19 +15,19 @@ This index covers all governance bodies, national and European research infrastr
 - [[ANR Open Science Policy]] mandates a Data Management Plan, open access publication, and [[FAIR Principles]] deposit for all ANR-funded projects.
 - [[Barometre Science Ouverte]] (French Open Science Monitor) tracks open-access rates and [[FAIR Principles]] data compliance across French publicly funded research.
 - [[CNRS Open Science]] is the CNRS institutional open science policy. CNRS is a founding governing body of [[Paris Brain Institute]].
-- [[CoSO]] (Comité pour la Science Ouverte) coordinates the implementation of [[Ouvrir la Science]] across French research organisations. [[Paris Brain Institute]] participates through its parent bodies.
+- [[CoSO]] (Comité pour la Science Ouverte) coordinates the implementation of [[Ouvrir la Science]] across French research organisations.
 - [[Inserm Open Science]] is the Inserm institutional open science policy. Inserm is a founding governing body of [[Paris Brain Institute]].
 - [[Ouvrir la Science]] is the French national open science plan covering publications, research data, software, and researcher training.
 
 ## French Research Infrastructures
 
-- [[France BioImaging]] is the national cellular imaging infrastructure and the French node of [[Euro-BioImaging]]. [[Paris Brain Institute]] participates through its ICM.Quant microscopy platform.
-- [[France Life Imaging]] is the national in vivo imaging infrastructure. [[CATI]] is its neuroimaging data management node, and [[CENIR]] is its Paris Centre hub platform for [[Paris Brain Institute]].
-- [[IBiSA]] is the GIS that labels and funds technological platforms and biological resource centres in biology, health, and agronomy. It labels [[CENIR]] and [[iGENSEQ]] at [[Paris Brain Institute]].
+- [[France BioImaging]] is the national cellular imaging infrastructure and the French node of [[Euro-BioImaging]], with member nodes across France.
+- [[France Life Imaging]] is the national in vivo imaging infrastructure. [[CATI]] is its neuroimaging data management node and [[CENIR]] is its Paris Centre hub platform.
+- [[IBiSA]] is the GIS that labels and funds technological platforms and biological resource centres in biology, health, and agronomy. It labels [[CENIR]] and [[iGENSEQ]] among many other national platforms.
 - [[IFB]] (Institut Français de Bioinformatique) is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). It provides FAIR-Checker, usegalaxy.fr, and HPC resources.
 - [[INBS]] is the umbrella coordinating all French national biology and health infrastructures, including [[France BioImaging]], [[France Life Imaging]], [[IFB]], and the BIOBANQUES biobank network.
-- [[MUDIS4LS]] is an [[IFB]]-coordinated project building FAIR digital infrastructure for French life sciences, with a particular focus on multi-omics and imaging integration. [[Paris Brain Institute]] participates via [[DAC]].
-- [[NeurATRIS]] is the French national translational neuroscience infrastructure and the French node of [[EATRIS]]. [[Paris Brain Institute]] is a core member.
+- [[MUDIS4LS]] is an [[IFB]]-coordinated project building FAIR digital infrastructure for French life sciences, with a particular focus on multi-omics and imaging integration.
+- [[NeurATRIS]] is the French national translational neuroscience infrastructure and the French node of [[EATRIS]].
 
 ## French Health Data and Legal Framework
 
@@ -62,8 +62,8 @@ This index covers all governance bodies, national and European research infrastr
 
 ## European Neuroscience Alliances
 
-- [[CURE-ND]] is the [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]] alliance for neurodegenerative disease research. [[Paris Brain Institute]] is a founding member.
-- [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration, linking [[DZNE]], [[UK DRI]], and [[Paris Brain Institute]].
+- [[CURE-ND]] is the [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]] alliance for neurodegenerative disease research.
+- [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration, linking institutes such as [[DZNE]], [[UK DRI]], and [[Paris Brain Institute]].
 - [[LifeTime Initiative]] aims to use single-cell technologies and multi-omics imaging for early disease interception.
 
 ## International Frameworks and Principles
@@ -90,7 +90,7 @@ This index covers all governance bodies, national and European research infrastr
 ## Working Groups
 
 - [[BIDS Steering Group]] governs the [[BIDS]] specification and the BEP extension process under [[INCF]].
-- [[GT-GeDeM]] is the [[RTmfm]] and CNRS working group on microscopy data management. [[Paris Brain Institute]] participates.
+- [[GT-GeDeM]] is the [[RTmfm]] and CNRS working group on microscopy data management.
 - [[INCF Working Groups]] are the [[INCF]] task forces that produced [[BIDS]], [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]].
 - [[NWB Working Group]] governs the [[NWB]] specification and NDX extensions under [[INCF]].
 - [[OBO Foundry]] is the Open Biological and Biomedical Ontology Foundry, the governing consortium for interoperable biomedical ontologies including [[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], and [[Cell Ontology]].

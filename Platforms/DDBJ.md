@@ -29,7 +29,7 @@ The INSDC ensures that nucleotide sequence data is globally accessible regardles
 - **D-way** — unified submission portal for all DDBJ services
 
 ## Relevance to Open Neuroscience
-For [[Paris Brain Institute]], DDBJ is relevant as part of the **global sequence data infrastructure** — BIDS datasets on [[OpenNeuro]] linking to associated genomics data will ultimately have that sequence data mirrored in DDBJ via INSDC. JGA is a controlled-access repository for sensitive Japanese genomic data from neurological disease cohorts, increasingly relevant for international collaborations. DDBJ's GEA hosts Japanese brain transcriptomics datasets accessible to French researchers.
+DDBJ is relevant as part of the global sequence data infrastructure — datasets on [[OpenNeuro]] linking to associated genomics data will ultimately have that sequence data mirrored in DDBJ via INSDC. JGA is a controlled-access repository for sensitive Japanese genomic data from neurological disease cohorts, increasingly relevant for international collaborations. DDBJ's GEA hosts Japanese brain transcriptomics datasets accessible to researchers worldwide.
 
 ## Connections
 - Part of: INSDC (with [[NCBI GEO]] / NCBI and ENA / EMBL-EBI)
@@ -37,7 +37,6 @@ For [[Paris Brain Institute]], DDBJ is relevant as part of the **global sequence
 - Controlled-access equivalent: JGA (Japanese Genotype-phenotype Archive)
 - Open-access expression data: GEA (mirrors [[NCBI GEO]] / ArrayExpress)
 - Standards: [[VCF]], [[GA4GH]] (Beacon API)
-- Relevant to: [[Paris Brain Institute]] (global sequence data access; international genomics collaborations)
 
 ## Resources
 - https://www.ddbj.nig.ac.jp

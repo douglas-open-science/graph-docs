@@ -45,7 +45,7 @@ Open science literacy in researcher training (doctoral schools); data steward pr
 - **EOSC engagement** — CoSO coordinates French participation in [[EOSC]] governance and service development
 
 ## Membership
-CoSO includes representatives from MESR (Ministry — secretariat), CNRS, Inserm, IRD, INRAE, INRIA, CEA, IFREMER (major research organisations), ANR (national research agency), France Universités (CPU — university network), CDEFI (engineering school network), RENATER (national research network), [[IFB]] and CCSD (HAL operator — infrastructure operators). [[Paris Brain Institute]] participates in CoSO activities through its parent organisations CNRS and Inserm.
+CoSO includes representatives from MESR (Ministry — secretariat), CNRS, Inserm, IRD, INRAE, INRIA, CEA, IFREMER (major research organisations), ANR (national research agency), France Universités (CPU — university network), CDEFI (engineering school network), RENATER (national research network), [[IFB]] and CCSD (HAL operator — infrastructure operators).
 
 ## Connections
 - Implements: [[Ouvrir la Science]], Second PNSO, FNSO (Fonds National pour la Science Ouverte)

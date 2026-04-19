@@ -20,13 +20,10 @@ dg-publish: true
 ## Overview
 JPND (Joint Programme — Neurodegenerative Disease Research) is the largest international research initiative on neurodegenerative diseases, co-funded by EU member states and the European Commission. Established in 2009 under the ERA-NET framework, JPND coordinates and co-funds transnational research calls targeting Alzheimer's, Parkinson's, ALS, Huntington's, prion diseases, and related conditions. As of 2024, JPND involves 30+ participating countries, each contributing national funding matched by European co-funding.
 
-JPND connects the key institutes that are also [[CURE-ND]] alliance members:
-[[DZNE]] (Germany), [[UK DRI]] (UK), and [[Paris Brain Institute]] (France, via
-[[CNRS Open Science]] and [[Inserm Open Science]] as participating funders).
+JPND connects the key institutes that are also [[CURE-ND]] alliance members: [[DZNE]] (Germany), [[UK DRI]] (UK), and [[Paris Brain Institute]] (France).
 
 ## Structure and Funding Mechanism
-JPND operates through transnational joint calls (JTC — Joint Transnational Calls), in which national funding agencies co-fund multi-country consortia addressing shared research priorities. Research groups from [[Paris Brain Institute|ICM]]/Paris can access JPND funding through ANR (Agence Nationale de la Recherche) as France's JPND national
-funding body.
+JPND operates through transnational joint calls (JTC — Joint Transnational Calls), in which national funding agencies co-fund multi-country consortia addressing shared research priorities.
 
 Key funding categories:
 - **Basic research** — molecular mechanisms of neurodegeneration
@@ -44,8 +41,8 @@ JPND has established an **Ethics Board** addressing open data and responsible co
 JPND is also one of the members of the **EBRA (European Brain Research Area)** project, which coordinated European and global brain initiatives including HBP/EBRAINS, ERA-Net NEURON, and [[ENIGMA Consortium]].
 
 ## Connections
-- Key national participants: [[DZNE]] (Germany), [[UK DRI]] (UK), [[Paris Brain Institute|ICM]]/CNRS/Inserm (France), plus 27+ other national research agencies
-- Alliance overlap: [[CURE-ND]] ([[DZNE]], [[UK DRI]], [[Paris Brain Institute|ICM]] are all JPND and CURE-ND members)
+- Key national participants: [[DZNE]] (Germany), [[UK DRI]] (UK), [[Paris Brain Institute]] (France), plus 27+ other national research agencies
+- Alliance overlap: [[CURE-ND]] ([[DZNE]], [[UK DRI]], and [[Paris Brain Institute]] are all JPND and CURE-ND members)
 - Infrastructure: [[EBRAINS]], [[EOSC]], [[BBMRI-ERIC]]
 - Consortia: [[ENIGMA Consortium]] (EBRA coordination)
 - Policy: [[EC Open Science Policy]], [[ANR Open Science Policy]]

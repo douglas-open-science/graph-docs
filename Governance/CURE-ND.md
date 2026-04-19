@@ -21,7 +21,7 @@ dg-publish: true
 ## Overview
 CURE-ND is a European alliance of four leading non-profit neurodegenerative disease research institutes, launched in 2020 to accelerate scientific discovery and advocate for long-term European investment in brain research. The four founding members are **[[DZNE]]** (German Centre for Neurodegenerative Diseases, Germany), **[[Paris Brain Institute]]** (Institut du Cerveau / ICM, France), **[[Mission Lucidity]]** (imec / KU Leuven / VIB / UZ Leuven, Belgium), and **[[UK DRI]]** (UK Dementia Research Institute, UK).
 
-Together the four institutes represent more than 2,000 researchers across the continent. [[Paris Brain Institute|ICM]] is a **founding member**, with Director General Prof. Alexis Brice among the signatories at the 2020 launch.
+Together the four institutes represent more than 2,000 researchers across the continent.
 
 ## Mission and Activities
 

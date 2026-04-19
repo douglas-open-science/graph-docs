@@ -21,8 +21,6 @@ dg-publish: true
 ## Overview
 The NCI Thesaurus (NCIt) is a reference terminology produced by the US National Cancer Institute covering the biomedical and clinical domains with particular depth in oncology, clinical trials, and biomedical research. With 170,000+ concepts and 370,000+ synonyms, it is one of the most comprehensive biomedical terminologies available, and is widely used in clinical trial data management, cancer registries, and regulatory submissions. NCIt is used in [[CDISC]] clinical trial standards, is mapped in [[OMOP CDM]] vocabularies, and underpins the NCI Enterprise Vocabulary Services (EVS).
 
-For [[Paris Brain Institute]], NCIt is relevant through clinical trial data management ([[CDISC]] SDTM uses NCIt as a controlled terminology source), neuro-oncology research, and its broad coverage of clinical research concepts that bridge oncology and neurology (brain tumours, neuroendocrine tumours, paraneoplastic syndromes).
-
 ## Key Concept Areas
 - **Disease and conditions** covers cancer diagnoses, benign tumours, and syndromes. Brain and CNS tumours are covered in depth, aligned with the WHO CNS tumour classification.
 - **Anatomy** covers anatomical structures, organs, and tumour sites.
