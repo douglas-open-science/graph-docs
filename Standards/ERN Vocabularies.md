@@ -41,11 +41,8 @@ ERN-EpiCARE coordinates the **EpiCARE registry** covering rare epilepsy syndrome
 - ILAE (International League Against Epilepsy) seizure and syndrome classifications
 - EEG and imaging data models aligned with [[BIDS]] (EEG-BIDS)
 
-## Relevance to Paris Brain Institute
-[[Paris Brain Institute]] is a member of multiple ERNs through its clinical partnership with [[AP-HP]] (Pitié-Salpêtrière Hospital):
-- Movement disorders and neurodegenerative disease programmes → ERN-RND
-- Epilepsy programmes (with AP-HP neurology) → ERN-EpiCARE
-- Rare disease patient data in these registries uses [[ORDO]] + [[HPO]] coding, consistent with the vault's existing terminology infrastructure
+## Relevance to Neuroscience
+ERN-RND covers rare movement disorders, neurodegenerative diseases, and hereditary neurological diseases. ERN-EpiCARE covers rare and complex epilepsy syndromes. Both ERNs are anchored at Pitié-Salpêtrière Hospital in Paris, which hosts several neurological reference centres and participates via [[AP-HP]].
 
 ## Connections
 - Governed by: European Commission / DG SANTE

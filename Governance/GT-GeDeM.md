@@ -20,7 +20,7 @@ dg-publish: true
 # GT-GeDeM — Groupe de Travail Gestion des Données en Microscopie
 
 ## Overview
-GT-GeDeM (Gestion des Données en Microscopie) is a working group of the **RTmfm** (Réseau Technologique Microscopie Fluorescence Multidimensionnelle), the French CNRS technological network for optical microscopy. RTmfm itself is funded by CNRS MITI and brings together microscopy platform personnel, researchers, and engineers across France involved in the development and use of optical microscopy. GT-GeDeM's specific mandate is to facilitate the transition towards FAIR-compliant microscopy data management in French imaging platforms. **[[Paris Brain Institute]] participates in this working group.**
+GT-GeDeM (Gestion des Données en Microscopie) is a working group of the **RTmfm** (Réseau Technologique Microscopie Fluorescence Multidimensionnelle), the French CNRS technological network for optical microscopy. RTmfm itself is funded by CNRS MITI and brings together microscopy platform personnel, researchers, and engineers across France involved in the development and use of optical microscopy. GT-GeDeM's specific mandate is to facilitate the transition towards FAIR-compliant microscopy data management in French imaging platforms.
 
 ## Mandate and Objectives
 GT-GeDeM works from the principle that correct and complete annotation of data and metadata is fundamental for scientific traceability, underpins peer review, guarantees reproducibility, and positions data as a reusable resource. Its four objectives are:
@@ -41,7 +41,6 @@ RTmfm partners with [[France BioImaging]] and GDR Imabio for the annual "Assises
 
 ## Connections
 - Parent network: RTmfm / CNRS MITI
-- Member: [[Paris Brain Institute]] ([[Paris Brain Institute|ICM]] participates in this group)
 - Related working group: [[QUAREP-LiMi]] (RTmfm GT-3M is active in QUAREP-LiMi)
 - Standards alignment: [[OME File Formats]], [[FAIR Principles]] (F and R pillars)
 - Tools: [[OME]] (OMERO recommended for platform data management)

@@ -28,9 +28,9 @@ DCAT is the W3C standard for describing datasets and data catalogues in RDF (Res
 | `dcat:Catalog` | A curated collection of dataset metadata (e.g. Recherche Data Gouv catalogue) |
 | `dcat:DataService` | An API or endpoint providing access to data |
 
-## Where DCAT is Used in the ICM Ecosystem
+## Where DCAT is Used
 - **[[Recherche Data Gouv]]** — uses DCAT as the underlying metadata model; all deposited datasets are described in DCAT-AP (the EU profile of DCAT)
-- **[[EOSC]]** — uses DCAT-AP for cross-portal data discovery across European repositories; ICM datasets on Recherche Data Gouv are automatically harvested into the EOSC catalogue
+- **[[EOSC]]** — uses DCAT-AP for cross-portal data discovery across European repositories
 - **[[data.gouv.fr]]** — uses DCAT for all government open data catalogue entries
 - **[[Health Data Hub]]** — catalogue of health datasets uses DCAT-AP
 

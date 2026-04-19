@@ -19,8 +19,6 @@ dg-publish: true
 ## Overview
 The Neurobehavior Ontology is an OBO Foundry ontology providing a controlled vocabulary for the description of behavioural and neurological phenotypes in both humans and model organisms. NBO covers the full spectrum of neurobehavioural assessments: motor function, sensory processing, cognitive performance, social behaviour, anxiety, aggression, and reward. It is designed to be used in conjunction with [[HPO]] (human phenotypic abnormalities) and the Mammalian Phenotype Ontology (MP) for model organism phenotypes, and integrates with [[UBERON]] for anatomical localisation of behavioural functions.
 
-For [[Paris Brain Institute]], NBO is relevant to the behavioural phenotyping work conducted at the **PRISME** platform and to the annotation of cognitive and behavioural assessments in clinical cohorts such as MEMENTO and INSIGHT-preAD.
-
 ## Key Concept Areas
 - **Motor behaviours** include locomotion, gait, balance, tremor, and coordination.
 - **Cognitive behaviours** include learning, memory, attention, and executive function.

@@ -40,7 +40,7 @@ BBMRI-ERIC is part of the ESFRI Health and Food Research Infrastructure cluster 
 
 ## Connections
 - French node: BIOBANQUES (federates French biobanks including [[Banque ADN et Cellules]])
-- [[Paris Brain Institute|ICM]] connection: [[Banque ADN et Cellules]] (neurology biobank), [[Institut de Myologie]] (Myobank-AFM — neuromuscular biobank)
+- Connection to Paris Brain Institute: [[Banque ADN et Cellules]] (neurology biobank), [[Institut de Myologie]] (Myobank-AFM)
 - ESFRI cluster: [[ELIXIR]], [[EATRIS]], [[ECRIN]], [[Euro-BioImaging]]
 - Standards: [[OMOP CDM]], [[HL7 FHIR]], [[VCF]], [[Phenopackets]], MIABIS
 - Access governance: [[GA4GH]] DUO (Data Use Ontology) for consent term machine-reading

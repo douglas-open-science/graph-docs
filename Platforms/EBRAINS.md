@@ -20,7 +20,7 @@ dg-publish: true
 # EBRAINS
 
 ## Overview
-EBRAINS is the open neuroscience research infrastructure created by the [[Human Brain Project]] (HBP) and launched as an independent infrastructure in 2020. It is the central European hub for brain data sharing, brain atlas services, simulation, and HPC for neuroscience, integrated into [[EOSC]] as a key service provider. [[Paris Brain Institute]] is a participating institution, contributing data and using EBRAINS services for data sharing and computational neuroscience.
+EBRAINS is the open neuroscience research infrastructure created by the [[Human Brain Project]] (HBP) and launched as an independent infrastructure in 2020. It is the central European hub for brain data sharing, brain atlas services, simulation, and HPC for neuroscience, integrated into [[EOSC]] as a key service provider.
 
 EBRAINS is currently on the path to becoming an **ERIC** (European Research Infrastructure Consortium), which will give it permanent legal and funding status comparable to [[BBMRI-ERIC]], [[ELIXIR]], and [[EATRIS]].
 
@@ -54,7 +54,7 @@ EBRAINS is one of the flagship neuroscience services within [[EOSC]]: EBRAINS da
 - Created by: [[Human Brain Project]]
 - Part of: [[EOSC]] (key service provider)
 - Standards: [[BIDS]], [[NWB]], [[openMINDS]] (required metadata), [[UBERON]]
-- Partners: [[INCF]], [[ELIXIR]], [[ECRIN]], [[Paris Brain Institute]], [[Donders Institute]], [[GA4GH]]
+- Partners: [[INCF]], [[ELIXIR]], [[ECRIN]], [[Donders Institute]], [[GA4GH]]
 - Atlases: Julich Brain Atlas, Allen CCF ([[UBERON]] annotation)
 - Simulation: SpiNNaker, BrainScaleS, NEST, NEURON
 

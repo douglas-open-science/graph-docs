@@ -24,7 +24,7 @@ dg-publish: true
 The Health Data Hub is the French national platform for health data, providing access to the SNDS (Systeme National des Donnees de Sante, covering 99% of the French population) via a GDPR-compliant secure Datalab. It uses [[OMOP CDM]] and [[HL7 FHIR]] for data standardisation and connects to [[AP-HP]] hospital data.
 
 ## Key Resources
-- SNDS - National Health Data System (insurance and hospital billing, 67M people)
+- [[SNDS]] - National Health Data System (insurance and hospital billing, 67M people)
 - Datalab - secure cloud workspace for approved researchers
 - Catalog of health datasets from multiple contributors
 
