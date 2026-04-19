@@ -29,13 +29,13 @@ Together the four institutes represent more than 2,000 researchers across the co
 CURE-ND facilitates knowledge exchange across the four partner institutes through joint scientific symposia (e.g. 2023 Paris clinical workshop on clinical trials, digital biomarkers, and preventative trials for genetic diseases), specialised topic workshops (single-cell / organoid approaches at BNA 2022; AI/ML for neurodegeneration at a 2026 workshop with directors of all four institutes plus [[HDR UK]]), and a shared ECR training programme.
 
 ### ECR Programme
-Annual workshops for Early Career Researchers from all four institutes: 2022 — London (UK DRI); 2023 — Leuven (Mission Lucidity / KU Leuven); 2024 — Bonn (DZNE). Each event brings up to 80 delegates (20 per institute) for talks, posters, and career development sessions.
+Annual workshops for Early Career Researchers from all four institutes: 2022 — London ([[UK DRI]]); 2023 — Leuven ([[Mission Lucidity]] / KU Leuven); 2024 — Bonn ([[DZNE]]). Each event brings up to 80 delegates (20 per institute) for talks, posters, and career development sessions.
 
 ### Advocacy
 CURE-ND advocates jointly to European institutions and funders for long-term, coordinated investment in neurodegenerative disease research, calling for increased Horizon Europe budgets and a coherent European brain health strategy.
 
 ## Open Science Relevance
-Although CURE-ND is primarily a collaborative research alliance rather than a data infrastructure initiative, it facilitates open science across its member institutes by promoting joint data access and sharing across the four institutes, enabling cross-border researcher mobility and co-supervision, and aligning data standards and methodologies (neuroimaging, single-cell, clinical) across DZNE, [[Paris Brain Institute|ICM]], Mission Lucidity and UK DRI. The 2026 CURE-ND AI/ML workshop explicitly engaged [[HDR UK]] on health data science and FAIR data practices for neurodegeneration research.
+Although CURE-ND is primarily a collaborative research alliance rather than a data infrastructure initiative, it facilitates open science across its member institutes by promoting joint data access and sharing across the four institutes, enabling cross-border researcher mobility and co-supervision, and aligning data standards and methodologies (neuroimaging, single-cell, clinical) across [[DZNE]], [[Paris Brain Institute|ICM]], [[Mission Lucidity]] and [[UK DRI]]. The 2026 CURE-ND AI/ML workshop explicitly engaged [[HDR UK]] on health data science and FAIR data practices for neurodegeneration research.
 
 ## Connections
 - Founding members: [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], [[UK DRI]]

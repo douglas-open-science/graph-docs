@@ -7,7 +7,7 @@ publish: false
 
 A knowledge graph of the open science ecosystem for neuroscience, built as an [Obsidian](https://obsidian.md/) vault and published at [publish.obsidian.md/openscience](https://publish.obsidian.md/openscience).
 
-The graph maps the standards, platforms, infrastructures, policies, and working groups that make up the open neuroscience data landscape. It is anchored at the [Paris Brain Institute](https://institutducerveau-icm.org) (ICM) and its French and European research infrastructure context, but extends outward to cover the broader international open neuroscience ecosystem. The aim is not to be exhaustive but to make the landscape navigable, making explicit the dependencies and convergences between its many nodes.
+The graph maps the standards, platforms, infrastructures, policies, and working groups that make up the open neuroscience data landscape. It covers the full international open neuroscience ecosystem, with particular depth in the French and European research infrastructure context. The aim is not to be exhaustive but to make the landscape navigable, making explicit the dependencies and convergences between its many nodes.
 
 ## Structure
 
@@ -56,6 +56,8 @@ Node body text is written in continuous prose rather than bullet lists of `**Ter
 This work is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Copyright (c) 2024 Stephen Whitmarsh, Paris Brain Institute. See `LICENSE.md` for the full terms.
 
 ## Contributing
+
+This graph started as a working reference at the [Paris Brain Institute](https://institutducerveau-icm.org) and continues to reflect that perspective in places, with nodes for ICM platforms and French infrastructure covered in particular depth. The `icm/uses` and `icm/participates` tags make this perspective explicit and filterable without imposing it on the graph as a whole. The vault is intentionally open and decentralised: any institute, lab, or individual is welcome to use it, adapt it, or contribute to it.
 
 Contributions, corrections, and suggestions are welcome. The vault is openly available at [gitlab.com/icm-institute/dac/opensciencegraph](https://gitlab.com/icm-institute/dac/opensciencegraph). Open an issue or pull request there, or email [stephen.whitmarsh@icm-institute.org](mailto:stephen.whitmarsh@icm-institute.org) directly. For guidance on creating new nodes, see [`_templates/README.md`](_templates/README.md), which covers the frontmatter field reference, controlled vocabularies, section guide, folder placement rules, and publishing checklist.
 
