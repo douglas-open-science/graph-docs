@@ -12,7 +12,6 @@ status: active
 founded: 1998
 parent_org: HIMSS / RSNA (founding sponsors; now independent)
 tags:
-  - icm/uses
 dg-publish: true
 ---
 

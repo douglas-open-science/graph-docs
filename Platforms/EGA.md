@@ -12,7 +12,6 @@ status: active
 founded: 2008
 parent_org: EMBL-EBI / Centre for Genomic Regulation (CRG)
 tags:
-  - icm/uses
 dg-publish: true
 ---
 

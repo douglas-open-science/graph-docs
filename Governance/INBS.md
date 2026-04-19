@@ -13,6 +13,8 @@ domain:
 status: active
 founded: 2011
 parent_org: CNRS / Investissements d'Avenir PIA
+tags:
+  - icm/participates
 dg-publish: true
 ---
 

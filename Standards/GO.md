@@ -45,7 +45,7 @@ The locations where a gene product is active. Examples: synapse, mitochondrion, 
 ## Connections
 - Produced by: Gene Ontology Consortium (founding members include EBI, ZFIN, MGI, FlyBase, SGD, WormBase)
 - Hosted at: EBI (QuickGO browser), Gene Ontology Consortium (AmiGO browser)
-- Used by: [[IFB]] (bioinformatics pipelines), [[iGENSEQ]] (RNA-seq analysis)
+- Used by: [[IFB]] (bioinformatics pipelines)
 - Complements: [[HPO]] (phenotype), [[MONDO]] (disease), [[ChEBI]] (chemical entities)
 - Part of: [[OBO Foundry]] (https://obofoundry.org)
 

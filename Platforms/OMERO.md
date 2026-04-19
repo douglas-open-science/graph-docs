@@ -10,6 +10,8 @@ domain:
 status: active
 founded: 2006
 parent_org: OME Consortium (University of Dundee)
+tags:
+  - icm/uses
 dg-publish: true
 ---
 

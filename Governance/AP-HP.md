@@ -11,6 +11,8 @@ domain:
 status: active
 founded: 1849
 parent_org: French Ministry of Health
+tags:
+  - icm/participates
 dg-publish: true
 ---
 

@@ -1,15 +1,15 @@
 ---
 type: MOC
 aliases:
-  - Open Science Hub
-  - Open Science Neuroscience Index
+  - Open Neuroscience Graph
+  - ONG
 tags:
   - MOC
 dg-publish: true
 dg-home: true
 ---
 
-# Map of Content
+# Open Neuroscience Graph
 
 Welcome! This graph maps the open science ecosystem for neuroscience, covering the frameworks, data standards, platforms, infrastructures, initiatives and working groups that shape the field today. Navigating this landscape can be overwhelming, so I've tried to make it easier by making the connections and dependencies between its many components explicit as nodes, and providing clear, consistent descriptions of each one. It is also set up to be easily extendable and editable, as the field is rapidly evolving.
 

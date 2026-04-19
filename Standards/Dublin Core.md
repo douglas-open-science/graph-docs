@@ -13,7 +13,6 @@ status: active
 founded: 1995
 parent_org: Dublin Core Metadata Initiative
 tags:
-  - icm/uses
 icon: https://dublincore.org/favicon.ico
 dg-publish: true
 ---

@@ -14,6 +14,8 @@ domain:
 status: active
 founded: 2005
 parent_org: OME Consortium
+tags:
+  - icm/uses
 dg-publish: true
 ---
 

@@ -10,6 +10,8 @@ domain:
 status: active
 founded: 2014
 parent_org: NIF / SciCrunch (UCSD)
+tags:
+  - icm/uses
 dg-publish: true
 ---
 

@@ -11,6 +11,8 @@ domain:
 status: active
 founded: 2013
 parent_org: ESFRI / EU Member States
+tags:
+  - icm/participates
 icon: https://elixir-europe.org/favicon.ico
 dg-publish: true
 ---

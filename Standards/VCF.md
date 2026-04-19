@@ -12,6 +12,8 @@ status: active
 founded: 2010
 parent_org: GA4GH / hts-specs community
 icon: https://www.ga4gh.org/favicon.ico
+tags:
+  - icm/uses
 dg-publish: true
 ---
 

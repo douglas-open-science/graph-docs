@@ -14,7 +14,7 @@ status: active
 founded: 2012
 parent_org: Investissements d'Avenir PIA / ANR
 tags:
-  - icm/uses
+  - icm/participates
 dg-publish: true
 ---
 

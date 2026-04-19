@@ -14,7 +14,7 @@ status: active
 founded: 2010
 parent_org: Paris Brain Institute
 tags:
-  - icm/uses
+  - icm/participates
 dg-publish: true
 ---
 ![[DAC.png|400]]

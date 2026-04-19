@@ -12,7 +12,7 @@ status: active
 founded: 2010
 parent_org: Paris Brain Institute
 tags:
-  - icm/uses
+  - icm/participates
 dg-publish: true
 ---
 
@@ -31,11 +31,10 @@ iGENSEQ is [[Paris Brain Institute]]'s next-generation sequencing (NGS) platform
 - **Long-read sequencing** — Oxford Nanopore (selected applications)
 
 ## Open Science Connections
-- **Data deposition** — sequencing data from publications deposited in [[NCBI GEO]] (open) or [[EGA]] (controlled access for human data)
-- **Variant data** — variant calls in [[VCF]] format; deposited in [[EVA]] or [[dbGaP]] depending on consent conditions
-- **Standards** — data aligned with [[GA4GH]] standards; [[GO]] term enrichment for transcriptomics; [[HPO]] phenotype annotation for rare disease genomics
+- **Data deposition** — sequencing data from publications deposited in [[NCBI GEO]] (open access)
+- **Variant data** — variant calls in [[VCF]] format
 - **Biobank link** — primary downstream user of [[Banque ADN et Cellules]] DNA and RNA stocks
-- **Bioinformatics** — analysis pipelines run via [[IFB]] computing resources (MUDIS4LS/NNCR); [[DAC]] provides bioinformatics support
+- **Bioinformatics** — analysis pipelines run in collaboration with [[DAC]]
 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]
@@ -43,9 +42,8 @@ iGENSEQ is [[Paris Brain Institute]]'s next-generation sequencing (NGS) platform
 - Upstream biobank: [[Banque ADN et Cellules]]
 - Bioinformatics support: DAC (Data Analysis Core)
 - Computing: [[IFB]] (NNCR / [[MUDIS4LS]] — planned for future use)
-- Data deposit (open): [[NCBI GEO]], [[EVA]]
-- Data deposit (controlled): [[EGA]], [[dbGaP]]
-- Standards: [[VCF]], [[FASTQ]], [[SAM-BAM-CRAM]], [[GA4GH]], [[GO]], [[HPO]]
+- Data deposit (open): [[NCBI GEO]]
+- Standards: [[VCF]], [[FASTQ]], [[SAM-BAM-CRAM]], [[GA4GH]]
 - French policy: [[ANR Open Science Policy]], [[Ouvrir la Science]]
 
 ## Resources

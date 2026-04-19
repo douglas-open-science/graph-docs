@@ -11,6 +11,8 @@ domain:
 status: completed
 founded: 2013
 parent_org: EU FET Flagship / Horizon 2020
+tags:
+  - icm/participates
 dg-publish: true
 ---
 

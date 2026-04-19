@@ -10,6 +10,8 @@ domain:
 status: active
 founded: 2019
 parent_org: ROR Community (California Digital Library / Crossref / DataCite / ISNI)
+tags:
+  - icm/uses
 dg-publish: true
 ---
 

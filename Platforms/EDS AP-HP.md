@@ -13,6 +13,8 @@ domain:
 status: active
 founded: 2017
 parent_org: AP-HP / Direction des Services Numériques
+tags:
+  - icm/uses
 dg-publish: true
 ---
 

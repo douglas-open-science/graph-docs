@@ -52,7 +52,7 @@ AnnData is also used for spatial transcriptomics data (10x Visium, Slide-seq, ME
 ## Connections
 - Developed by: Theislab / Helmholtz Munich, Broad Institute
 - Part of: scverse ecosystem (Scanpy, scvi-tools, squidpy, muon)
-- Used by: [[BICAN]], CELLxGENE, Human Cell Atlas, [[iGENSEQ]] workflows
+- Used by: [[BICAN]], CELLxGENE, Human Cell Atlas
 - Annotations use: [[Cell Ontology]] (cell types), [[UBERON]] (anatomy), [[HPO]] / [[MONDO]] (disease context)
 - Related format: [[NWB]] (analogous role for electrophysiology)
 - Spatial integration: [[BIDS]] Microscopy BEP031 (emerging alignment)

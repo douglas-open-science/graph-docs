@@ -11,6 +11,8 @@ domain:
 status: active
 founded: 2008
 parent_org: UCSD / NIH Blueprint for Neuroscience Research
+tags:
+  - icm/uses
 dg-publish: true
 ---
 
