@@ -1,3 +1,8 @@
+---
+dg-publish: false
+publish: false
+---
+
 # opensciencegraph
 
 A knowledge graph of the open science ecosystem for neuroscience, built as an [Obsidian](https://obsidian.md/) vault and published at [publish.obsidian.md/openscience](https://publish.obsidian.md/openscience).

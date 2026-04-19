@@ -1,8 +1,12 @@
+---
+dg-publish: false
+publish: false
+---
+
 # _templates — Node Template Directory
 
 This folder contains Obsidian templates for creating new vault nodes consistently.
-It is **not published** to the Digital Garden site (nodes without `dg-publish: true`
-in their frontmatter are not pushed).
+It is **not published** to either the Digital Garden or Obsidian Publish site.
 
 ---
 
@@ -62,7 +66,7 @@ Only add these tags when the connection is confirmed and substantive.
 ## Section Guide
 
 ### Overview (mandatory)
-Write a prose paragraph of 3–6 sentences covering: what the entity is, who runs it, its founding context, its core purpose, and why it matters for open neuroscience or the ICM context. Do not use bullet points here.
+Write a prose paragraph of 3-6 sentences covering: what the entity is, who runs it, its founding context, its core purpose, and why it matters for open neuroscience or the ICM context. Do not use bullet points here.
 
 ### Descriptive sections (recommended)
 Sections covering features, services, scope, outputs, or structure should be written as continuous prose. Do not use the `**Term** — explanation; more` bullet pattern. If a list is genuinely the clearest form (e.g. a short enumeration of sub-units), write each item as a complete sentence: `- **ICV-iPS** handles the generation and genetic engineering of human iPSC.` rather than `- **ICV-iPS** — iPSC generation and differentiation`.
@@ -110,7 +114,7 @@ The test: what would a domain expert say in conversation?
 
 ## Publishing Checklist
 
-Before publishing a new node via the Digital Garden plugin:
+Before publishing a new node via the Digital Garden or Obsidian Publish plugin:
 
 - [ ] Frontmatter is complete and valid YAML (no wikilinks in YAML values)
 - [ ] `dg-publish: true` is set
