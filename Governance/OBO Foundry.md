@@ -16,7 +16,7 @@ parent_org: OBO Foundry Operations Committee
 dg-publish: true
 ---
 
-# OBO Foundry — Open Biological and Biomedical Ontology Foundry
+# OBO Foundry
 
 ## Overview
 The OBO Foundry is an international consortium of ontology developers committed to developing a suite of interoperable, open biomedical ontologies. Founded in 2001 and formalised in 2007 with the publication of the OBO Foundry principles (*Nature Biotechnology*, Ashburner et al.), it provides the governance framework and quality standards for a coordinated family of ontologies that form the semantic backbone of modern biomedical data integration. For this vault, OBO Foundry is the parent consortium for many of the terminology nodes that appear as standards used across the ICM ecosystem.

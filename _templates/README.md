@@ -27,14 +27,14 @@ The standard template for all new vault nodes. Use this for any new entry in
 | Field | Required | Values / Notes |
 |---|---|---|
 | `name` | ✅ | Full official name |
-| `aliases` | recommended | Acronym, alternate names — used by Obsidian for link resolution |
+| `aliases` | recommended | Acronym, alternate names, used by Obsidian for link resolution |
 | `website` | ✅ | Primary URL |
 | `type` | ✅ | See controlled vocabulary below |
 | `scope` | ✅ | `french` / `european` / `international` |
 | `domain` | ✅ | One or more from controlled vocabulary below |
 | `status` | recommended | `active` / `legacy` / `proposed` |
 | `founded` | recommended | Year as integer (e.g. `2014`) |
-| `parent_org` | optional | Plain text only — no `[[wikilinks]]` in YAML |
+| `parent_org` | optional | Plain text only, no `[[wikilinks]]` in YAML |
 | `tags` | conditional | Add `icm/uses` or `icm/participates` only if confirmed |
 | `dg-publish` | ✅ | Always `true` for published nodes |
 
@@ -47,8 +47,7 @@ The standard template for all new vault nodes. Use this for any new entry in
 `neuroimaging` · `electrophysiology` · `clinical` · `genomics` · `multimodal` ·
 `bioimaging` · `computational` · `behavior` · `health`
 
-**Rule**: use `health` for administrative/EHR/public health data;
-use `clinical` for research trials and clinical research infrastructure.
+**Rule**: use `health` for administrative/EHR/public health data; use `clinical` for research trials and clinical research infrastructure.
 
 ### `tags` — semantic ICM tags
 | Tag | Meaning |
@@ -63,39 +62,44 @@ Only add these tags when the connection is confirmed and substantive.
 ## Section Guide
 
 ### Overview (mandatory)
-Prose paragraph. Do **not** use bullet points. 3–6 sentences covering: what it
-is, who runs it, founding context, core purpose, and why it matters for open
-neuroscience or ICM.
+Write a prose paragraph of 3–6 sentences covering: what the entity is, who runs it, its founding context, its core purpose, and why it matters for open neuroscience or the ICM context. Do not use bullet points here.
 
-### Key Features / Scope (recommended)
-Bullet list of major technical or organisational features. Optional for simple
-nodes (e.g. small working groups), recommended for standards and platforms.
+### Descriptive sections (recommended)
+Sections covering features, services, scope, outputs, or structure should be written as continuous prose. Do not use the `**Term** — explanation; more` bullet pattern. If a list is genuinely the clearest form (e.g. a short enumeration of sub-units), write each item as a complete sentence: `- **ICV-iPS** handles the generation and genetic engineering of human iPSC.` rather than `- **ICV-iPS** — iPSC generation and differentiation`.
 
-### Standards and Terminologies (platforms and infrastructure only)
-List standards, coding systems, and ontologies the resource uses. Always use
-`[[wikilinks]]` to existing vault nodes. Omit for actor or governance nodes
-unless unusually relevant.
+Em-dashes are not used as definition separators within prose. Use commas, colons, or new sentences instead.
 
 ### Connections (mandatory)
-The most important section for graph connectivity. Always include:
-- `Part of / governed by:` — parent organisation or governance body
+The most important section for graph connectivity. Use label:value format with `[[wikilinks]]` throughout. Always include:
+- `Part of / governed by:` parent organisation or governance body
 - Scope-appropriate context lines (French / European / International)
-- `Relevant to [[Paris Brain Institute]]:` — one sentence on the ICM connection
+
+Do not add a generic "Relevant to Paris Brain Institute" line unless there is something specific and non-obvious to say. If the connection is already clear from the rest of the node, it does not need repeating here.
 
 ### Resources (mandatory)
-At minimum, the primary website URL. Add documentation portals or DOIs where
-available.
+At minimum, the primary website URL. Add documentation portals or DOIs where available.
+
+---
+
+## Naming Conventions
+
+Node titles follow one of two patterns. See the root `README.md` for the full explanation. In brief:
+
+- **Abbreviation-primary** (entity known by its abbreviation in practice): `# ABBREVIATION — Full Name`
+- **Name-primary** (entity known by its full name in practice): `# Full Name` or `# Full Name (ABBREV)`
+
+The test: what would a domain expert say in conversation?
 
 ---
 
 ## Folder Placement Rules
 
-| Content                                                                      | Folder       |
-| ---------------------------------------------------------------------------- | ------------ |
-| Research institutes, consortia, projects, labs (incl. Paris Brain Institute) | `Actors`     |
-| Data formats, ontologies, terminologies, coding systems                      | `Standards`  |
-| Repositories, archives, databases, platforms, tools                          | `Platforms`  |
-| Policies, governance bodies, frameworks, working groups, infra               | `Governance` |
+| Content | Folder |
+|---|---|
+| Research institutes, consortia, projects, labs (incl. Paris Brain Institute) | `Actors` |
+| Data formats, ontologies, terminologies, coding systems | `Standards` |
+| Repositories, archives, databases, platforms, tools | `Platforms` |
+| Policies, governance bodies, frameworks, working groups, infra | `Governance` |
 
 **Edge cases:**
 - FAIR Principles: `type: framework` but lives in `Governance` (governance scope)
@@ -110,8 +114,10 @@ Before publishing a new node via the Digital Garden plugin:
 
 - [ ] Frontmatter is complete and valid YAML (no wikilinks in YAML values)
 - [ ] `dg-publish: true` is set
-- [ ] `## Connections` section includes `[[Paris Brain Institute]]` relevance
+- [ ] Title follows the naming convention (abbreviation-primary or name-primary)
+- [ ] Overview is written in prose, not bullet points
+- [ ] Descriptive sections use prose sentences, not `**Term** — explanation` bullets
+- [ ] `## Connections` section includes wikilinks to related vault nodes
 - [ ] All cross-references use `[[wikilinks]]` to existing vault nodes
 - [ ] `icm/uses` or `icm/participates` tag added only if substantiated
 - [ ] Node added to the relevant section of `MOC.md`
-- [ ] MOC vault statistics table updated if adding a node to a folder

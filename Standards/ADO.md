@@ -15,7 +15,7 @@ tags:
 dg-publish: true
 ---
 
-# ADO — Alzheimer's Disease Ontology
+# Alzheimer's Disease Ontology (ADO)
 
 ## Overview
 The Alzheimer's Disease Ontology (ADO) is a domain ontology covering the concepts relevant to Alzheimer's disease research: biomarkers, pathology, clinical stages, genetic risk factors, therapeutic interventions, and cognitive assessments. It provides a semantic framework that links the biological and clinical dimensions of Alzheimer's disease — connecting amyloid and tau biomarker measurements to NIA-AA clinical staging criteria to genetic risk (APOE, PSEN1/2) to imaging findings.

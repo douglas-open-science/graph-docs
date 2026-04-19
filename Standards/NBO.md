@@ -14,7 +14,7 @@ parent_org: OBO Foundry / NBO Consortium
 dg-publish: true
 ---
 
-# NBO — Neurobehavior Ontology
+# Neurobehavior Ontology (NBO)
 
 ## Overview
 The Neurobehavior Ontology is an OBO Foundry ontology providing a controlled vocabulary for the description of behavioural and neurological phenotypes in both humans and model organisms. NBO covers the full spectrum of neurobehavioural assessments: motor function, sensory processing, cognitive performance, social behaviour, anxiety, aggression, and reward. It is designed to be used in conjunction with [[HPO]] (human phenotypic abnormalities) and the Mammalian Phenotype Ontology (MP) for model organism phenotypes, and integrates with [[UBERON]] for anatomical localisation of behavioural functions.

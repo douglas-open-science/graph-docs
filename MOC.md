@@ -53,6 +53,16 @@ Every node uses a lean, non-redundant YAML frontmatter schema. The following fie
 | `tags: icm/uses`         | ICM operationally uses this standard, platform or tool                                                                                                            |
 | `tags: icm/participates` | ICM is an active member or participant in this body                                                                                                               |
 
+### Node naming conventions
+
+Node titles follow one of two patterns depending on how the entity is referred to in practice:
+
+**Abbreviation-primary nodes** are entities that practitioners consistently refer to by their abbreviation in conversation and writing. These use the format `# ABBREVIATION — Full Name` (e.g. `# BIDS — Brain Imaging Data Structure`, `# OMOP CDM — Common Data Model`). The abbreviation is the primary identifier; the full name is provided for context.
+
+**Name-primary nodes** are entities known primarily by their full name. These use the format `# Full Name` with any abbreviation noted in parentheses if useful (e.g. `# Paris Brain Institute`, `# Alzheimer's Disease Ontology (ADO)`, `# OBO Foundry`). Forcing an abbreviation onto these nodes would reduce rather than improve clarity.
+
+The test is simple: what would a domain expert say in conversation? “Have you deposited in DANDI?” vs “Is this covered by the Health Data Hub?” — the answer is usually unambiguous. Wikilinks throughout the vault use whatever form matches the node’s primary identifier.
+
 ## Get involved
 
 The graph is built as an [Obsidian](https://obsidian.md/) vault, published [here](https://publish.obsidian.md/openscience), and openly available in the [git repository](https://gitlab.com/icm-institute/dac/opensciencegraph). Contributions, corrections and suggestions are welcome. Just open an issue or pull request there, or [email me](mailto:stephen.whitmarsh@icm-institute.org) directly. In open science perhaps more than anywhere else, this quote by W.B. Yeats rings true:

@@ -14,7 +14,7 @@ parent_org: OBO Foundry
 dg-publish: true
 ---
 
-# OBI — Ontology for Biomedical Investigations
+# Ontology for Biomedical Investigations (OBI)
 
 ## Overview
 OBI is an OBO Foundry ontology covering the full lifecycle of biomedical experiments: study design, protocols, instruments, assays, data collection, and conclusions. It provides a machine-readable vocabulary for formally describing how a scientific investigation was conducted — the experimental design, what was measured with what instrument, how samples were collected, and what statistical methods were applied. OBI is part of the OBO Foundry ecosystem alongside [[HPO]], [[UBERON]], and [[MONDO]], and integrates with [[BIDS]] via its extensions for study-level metadata.
