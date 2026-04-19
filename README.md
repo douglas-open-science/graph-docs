@@ -46,6 +46,10 @@ The test: what would a domain expert say in conversation? *"Have you deposited i
 
 Node body text is written in continuous prose rather than bullet lists of `**Term** — explanation` fragments. Connections sections use a label:value format as a structured index, but all descriptive sections (overviews, features, services, outputs) are written as readable paragraphs. Em-dashes are not used as definition separators within prose.
 
+## License
+
+This work is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Copyright (c) 2024 Stephen Whitmarsh, Paris Brain Institute. See `LICENSE.md` for the full terms.
+
 ## Contributing
 
 Contributions, corrections, and suggestions are welcome. The vault is openly available at [gitlab.com/icm-institute/dac/opensciencegraph](https://gitlab.com/icm-institute/dac/opensciencegraph). Open an issue or pull request there, or email [stephen.whitmarsh@icm-institute.org](mailto:stephen.whitmarsh@icm-institute.org) directly. For guidance on creating new nodes, see [`_templates/README.md`](_templates/README.md), which covers the frontmatter field reference, controlled vocabularies, section guide, folder placement rules, and publishing checklist.
