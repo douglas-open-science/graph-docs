@@ -17,31 +17,30 @@ dg-publish: true
 # IDR — Image Data Resource
 
 ## Overview
-The Image Data Resource (IDR) is a public repository for reference image datasets from published scientific studies, hosted at EMBL-EBI and built on [[OME]] infrastructure (OMERO). IDR serves as the primary open-access repository for biological microscopy and biomedical imaging data, analogous to what [[OpenNeuro]] is for neuroimaging — a curated, FAIR-compliant public archive of imaging datasets associated with peer-reviewed publications.
-
-IDR is operated jointly by EMBL-EBI and the University of Dundee OME team, and is part of the BioImage Archive ecosystem. It focuses on reference datasets — meaning datasets that support reproducibility and reanalysis of published findings — rather than raw data submissions.
+The Image Data Resource (IDR) is a public repository for reference image datasets from published scientific studies, hosted at EMBL-EBI and operated jointly with the University of Dundee [[OME]] team. It is the primary open-access archive for biological microscopy and biomedical imaging data associated with peer-reviewed publications, analogous to what [[OpenNeuro]] is for neuroimaging. IDR focuses on curated reference datasets that support reproducibility and reanalysis of published findings, rather than raw data submissions. All datasets are FAIR-compliant and linked to their source publications, with structured metadata following [[REMBI]] and [[OME File Formats]] standards.
 
 ## Scope and Content
-IDR hosts imaging datasets across a wide range of biological imaging modalities including light microscopy (fluorescence, confocal, super-resolution, high-content screening), electron microscopy (TEM, SEM, correlative CLEM), medical imaging (clinical radiology and pathology datasets), high-content screening (phenotypic screens with associated compound libraries), and spatial transcriptomics and multiplexed imaging.
-
-All datasets are linked to their source publications and curated with structured metadata following [[REMBI]] (Recommended Metadata for Biological Images) and [[OME File Formats]] standards.
+IDR hosts imaging datasets across a wide range of biological modalities. Light microscopy is well represented, including fluorescence, confocal, super-resolution, and high-content screening data. Electron microscopy modalities (TEM, SEM, and correlative CLEM) are also covered, as are medical imaging datasets from clinical radiology and pathology, high-content phenotypic screens with associated compound libraries, and spatial transcriptomics and multiplexed imaging.
 
 ## Technical Infrastructure
-IDR runs on [[OME]]'s OMERO platform, providing programmatic access via OMERO Python/Java/R APIs, web-based image browsing and annotation, integration with Jupyter notebooks for remote analysis, metadata in [[OME File Formats]] (OME-TIFF, OME-Zarr) for interoperability, and DOI assignment via EMBL-EBI data submission system.
+IDR runs on [[OME]]'s [[OMERO]] platform. It provides programmatic access via OMERO Python, Java, and R APIs, as well as web-based image browsing and annotation. Datasets can be analysed remotely via integration with Jupyter notebooks, without downloading the underlying files. Metadata is stored in [[OME File Formats]] (OME-TIFF and OME-Zarr) for interoperability, and DOIs are assigned through the EMBL-EBI data submission system.
 
 ## Relationship to BioImage Archive
-IDR and the BioImage Archive (BIA, https://www.ebi.ac.uk/biostudies/bioimages) are complementary EMBL-EBI services: **IDR** — curated reference datasets from published studies; OMERO-based; rich metadata and re-analysis tools; **BIA** — broader submission repository for all biological image data supporting open access mandates (analogous to ENA for sequences).
+[[BioImage Archive]] and IDR are complementary EMBL-EBI services that serve different purposes within the open bioimaging ecosystem.
+
+- **IDR** is a curated repository of reference datasets from published studies. It is built on OMERO and provides rich metadata, programmatic access, and tools for remote reanalysis.
+- **[[BioImage Archive]]** is a broader submission repository for all biological image data submitted to meet open access mandates, analogous to what [[ENA]] is for sequence data.
 
 ## Connections
-- Built on: [[OME]] (OMERO platform)
+- Part of / governed by: [[EMBL]] (EMBL-EBI) / University of Dundee [[OME]]
+- Part of: [[Euro-BioImaging]] data services ecosystem
+- Built on: [[OME]] / [[OMERO]]
 - File formats: [[OME File Formats]] (OME-TIFF, OME-Zarr)
 - Metadata standard: [[REMBI]]
-- Hosted by: EMBL-EBI / University of Dundee
-- Part of: [[Euro-BioImaging]] data services ecosystem
-- Complements: BioImage Archive (broader image submission), [[OpenNeuro]] (neuroimaging)
+- Complements: [[BioImage Archive]] (broader image submission), [[OpenNeuro]] (neuroimaging)
 - Used by: [[France BioImaging]] nodes (data deposition pathway)
 
 ## Resources
 - https://idr.openmicroscopy.org
 - https://idr.openmicroscopy.org/about/
-- https://www.ebi.ac.uk/biostudies/bioimages (BioImage Archive)
+- https://doi.org/10.1038/nmeth.4326 (Williams et al. 2017, IDR primary publication)

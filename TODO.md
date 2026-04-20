@@ -7,7 +7,8 @@ publish: false
 
 ## Pending tasks
 
-add EU CTIS ?
+~~remove em dashes from IDR text~~
+~~add https://www.ebi.ac.uk/bioimage-archive/~~
 
 ---
 

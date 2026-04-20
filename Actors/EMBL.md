@@ -21,44 +21,36 @@ dg-publish: true
 # EMBL — European Molecular Biology Laboratory
 
 ## Overview
-The European Molecular Biology Laboratory (EMBL) is Europe's flagship intergovernmental organisation for life science research and infrastructure, founded in 1974 and headquartered in Heidelberg, Germany. With six sites across Europe, EMBL performs basic research in molecular biology, operates major open-access biological data resources, trains scientists, and develops new technologies.
-
-For open neuroscience and the broader life sciences data ecosystem, EMBL's most consequential role is through **EMBL-EBI** (European Bioinformatics Institute, Hinxton, UK), which operates the world's most comprehensive suite of free biological databases and data services — including several repositories central to this vault.
+The European Molecular Biology Laboratory (EMBL) is a European intergovernmental organisation for life science research and infrastructure, founded in 1974. With six sites across Europe, EMBL performs basic research in molecular biology, operates open-access biological data resources, trains scientists, and develops new technologies. For open neuroscience and the broader life sciences data ecosystem, EMBL's most consequential role is through **EMBL-EBI** (European Bioinformatics Institute), which operates biological databases and data services spanning genomics, proteomics, structural biology, and bioimaging.
 
 ## EMBL Sites
-- **EMBL Heidelberg** (Germany) — headquarters; structural biology, cell biology, genome biology, developmental biology; hosts Bio-Hub of [[Euro-BioImaging]]
-- **EMBL-EBI** (Hinxton, UK) — European Bioinformatics Institute; operates all major European biological databases
-- **EMBL Rome** (Italy) — mouse biology, epigenetics
-- **EMBL Grenoble** (France) — structural biology; synchrotron beamlines at ESRF
-- **EMBL Hamburg** (Germany) — structural biology; beamlines at PETRA III
-- **EMBL Barcelona** (Spain) — tissue biology and disease; single-cell biology
+- **EMBL Heidelberg** (Germany) is the headquarters, covering structural biology, cell biology, genome biology, and developmental biology. It hosts the Bio-Hub of [[Euro-BioImaging]].
+- **EMBL-EBI** (Hinxton, UK) is the European Bioinformatics Institute and operates a broad range of open biological databases and data services.
+- **EMBL Rome** (Italy) focuses on mouse biology and epigenetics.
+- **EMBL Grenoble** (France) specialises in structural biology and operates synchrotron beamlines at ESRF, with relevance to structural neuroscience and drug target characterisation.
+- **EMBL Hamburg** (Germany) covers structural biology with beamlines at PETRA III.
+- **EMBL Barcelona** (Spain) works on tissue biology, disease, and single-cell biology.
 
 ## EMBL-EBI Databases and Services
 EMBL-EBI operates the core European data infrastructure for life sciences, including repositories directly referenced in this vault:
-- **[[EGA]]** — European Genome-phenome Archive (controlled-access genomics)
-- **[[EVA]]** — European Variation Archive (open-access variant data)
-- **[[IDR]]** — Image Data Resource (reference microscopy/imaging datasets)
-- **[[ENA]]** — European Nucleotide Archive (INSDC partner; raw sequences)
-- **UniProt** — protein sequence and function database
-- **ChEMBL** — bioactive molecules and drug data
-- **ArrayExpress** / **BioStudies** — functional genomics data
-- **BioImage Archive** — broad biological image data repository
-- **Ensembl** — genome browser and annotation (human, mouse, and others)
-- **PDBe** — Protein Data Bank in Europe (macromolecular structures)
-
-## Neuroscience Relevance
-EMBL's key contributions to neuroscience include:
-- **EMBL Grenoble** — structural biology resources at ESRF (French synchrotron), relevant to structural neuroscience and drug target characterisation
-- **EMBL-EBI databases** — [[EGA]] (genomics data deposition/access), [[EVA]] (variant data), [[IDR]] (microscopy data), [[ENA]] (sequencing data) are all primary deposition and access points for [[Paris Brain Institute|ICM]] research outputs
-- **EMBL Barcelona** — single-cell and tissue biology directly relevant to [[BICAN]] and neurological disease cell type characterisation
+- **[[EGA]]** is the European Genome-phenome Archive, handling controlled-access human genomics data.
+- **[[EVA]]** is the European Variation Archive, providing open-access variant data.
+- **[[IDR]]** is the Image Data Resource, a curated repository of reference microscopy and imaging datasets.
+- **[[ENA]]** is the European Nucleotide Archive, the primary European repository for raw nucleotide sequence data, synchronising data with [[NCBI GEO|NCBI SRA]] and [[DDBJ]] under a global partnership.
+- **[[BioImage Archive]]** is the broad-intake repository for all biological image data accompanying publications.
+- **UniProt** is the reference database for protein sequences and functional annotation.
+- **ChEMBL** provides bioactive molecule and drug data.
+- **ArrayExpress / BioStudies** archive functional genomics data.
+- **Ensembl** is the genome browser and annotation resource for human, mouse, and other organisms.
+- **PDBe** is the Protein Data Bank in Europe, archiving macromolecular structures.
 
 ## Connections
-- Operates: [[EGA]], [[EVA]], [[IDR]], [[ENA]], UniProt, ChEMBL, Ensembl, BioImage Archive
+- Operates: [[EGA]], [[EVA]], [[IDR]], [[ENA]], UniProt, ChEMBL, Ensembl, [[BioImage Archive]]
 - Part of: [[ELIXIR]] (EMBL-EBI is the ELIXIR Hub)
 - Hosts: Bio-Hub of [[Euro-BioImaging]] (Heidelberg)
 - Partners: [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]] (ESFRI cluster)
-- French node: EMBL Grenoble (ESRF beamlines); IFB = [[IFB]] (French ELIXIR node)
-- Standards: [[GA4GH]] (EMBL-EBI co-leads several GA4GH workstreams)
+- French presence: EMBL Grenoble (ESRF beamlines); [[IFB]] is the French ELIXIR node
+- Standards: [[GA4GH]]
 
 ## Resources
 - https://www.embl.org
