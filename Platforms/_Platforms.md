@@ -41,6 +41,7 @@ This index covers all data platforms, repositories, and data capture systems in 
 
 ## Bioimaging
 
+- [[BioImage Archive]] is the [[EMBL]]-EBI broad-intake repository for all biological image data accompanying publications, serving as the mandatory deposition point under major funder open access mandates.
 - [[IDR]] (Image Data Resource) is the [[EMBL]]-EBI reference image repository built on [[OMERO]], hosting published microscopy datasets.
 - [[OMERO]] is [[OME]]'s institutional image management platform, deployed at [[Euro-BioImaging]] and [[France BioImaging]] nodes worldwide.
 

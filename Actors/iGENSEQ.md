@@ -39,6 +39,7 @@ iGENSEQ is [[Paris Brain Institute]]'s next-generation sequencing (NGS) platform
 ## Connections
 - Hosted at: [[Paris Brain Institute]]
 - Labelled by: [[IBiSA]] (national platform quality label)
+- Member of: [[France Génomique]] (national genomics infrastructure, since 2022)
 - Upstream biobank: [[Banque ADN et Cellules]]
 - Bioinformatics support: DAC (Data Analysis Core)
 - Computing: [[IFB]] (NNCR / [[MUDIS4LS]] — planned for future use)

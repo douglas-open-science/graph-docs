@@ -16,27 +16,20 @@ dg-publish: true
 # DDBJ — DNA Data Bank of Japan
 
 ## Overview
-The DNA Data Bank of Japan (DDBJ) is Japan's national nucleotide sequence database and the Asian partner in the **International Nucleotide Sequence Database Collaboration (INSDC)**, alongside [[NCBI GEO]] / NCBI (USA) and ENA / EMBL-EBI (Europe). DDBJ collects, annotates, and distributes nucleotide sequence data submitted by researchers worldwide and fully mirrors all data with its INSDC partners — meaning data submitted to any of the three databases is automatically available from all three.
-
-## INSDC Collaboration
-The INSDC ensures that nucleotide sequence data is globally accessible regardless of where it was submitted: **DDBJ** (Japan) — accepts submissions from Asia-Pacific region; operates DDBJ Sequence Read Archive (DRA) for raw reads; **NCBI** (USA) — GenBank for annotated sequences; SRA for raw reads; **ENA** (EMBL-EBI, Europe) — European Nucleotide Archive. All three databases exchange data daily and provide identical access to the complete INSDC dataset.
+The DNA Data Bank of Japan (DDBJ) is Japan's national nucleotide sequence database and the Asian partner in the **International Nucleotide Sequence Database Collaboration (INSDC)**, alongside [[NCBI GEO|NCBI SRA]] (USA) and [[ENA]] / [[EMBL]]-EBI (Europe). DDBJ collects, annotates, and distributes nucleotide sequence data submitted by researchers worldwide, synchronising data daily with its INSDC partners so that a submission to any of the three databases is automatically available from all three.
 
 ## DDBJ Services
-- **DDBJ** — annotated nucleotide sequences (equivalent to GenBank/ENA)
-- **DRA** — DDBJ Sequence Read Archive; raw next-generation sequencing reads
-- **GEA** — Genomic Expression Archive; functional genomics data (equivalent to [[NCBI GEO]] and ArrayExpress)
-- **JGA** — Japanese Genotype-phenotype Archive; controlled-access human data (equivalent to [[EGA]])
-- **D-way** — unified submission portal for all DDBJ services
+DDBJ operates several specialised archives under a unified submission portal (D-way). The core **DDBJ** database archives annotated nucleotide sequences, equivalent to GenBank and [[ENA]]. **DRA** (DDBJ Sequence Read Archive) stores sequencing data at two levels: raw reads in [[FASTQ]] format as the direct sequencer output, and aligned reads in [[SAM-BAM-CRAM]] format after mapping to a reference genome. It is equivalent to NCBI SRA and [[ENA]]. **GEA** (Genomic Expression Archive) hosts functional genomics data including RNA-seq and microarray datasets, equivalent to [[NCBI GEO]]. **JGA** (Japanese Genotype-phenotype Archive) provides controlled-access storage for sensitive human genomic and phenotypic data, equivalent to [[EGA]].
 
 ## Relevance to Open Neuroscience
-DDBJ is relevant as part of the global sequence data infrastructure — datasets on [[OpenNeuro]] linking to associated genomics data will ultimately have that sequence data mirrored in DDBJ via INSDC. JGA is a controlled-access repository for sensitive Japanese genomic data from neurological disease cohorts, increasingly relevant for international collaborations. DDBJ's GEA hosts Japanese brain transcriptomics datasets accessible to researchers worldwide.
+DDBJ is relevant as part of the global sequence data infrastructure: sequence data from any study deposited in [[ENA]] or NCBI SRA is automatically mirrored in DDBJ. JGA is a controlled-access repository for sensitive Japanese genomic data from neurological disease cohorts, relevant for international collaborations involving Japanese cohorts. DDBJ's GEA hosts Japanese brain transcriptomics datasets accessible to researchers worldwide.
 
 ## Connections
-- Part of: INSDC (with [[NCBI GEO]] / NCBI and ENA / EMBL-EBI)
+- Part of: INSDC (with [[NCBI GEO|NCBI SRA]] and [[ENA]] / [[EMBL]]-EBI; see https://www.insdc.org)
 - Operated by: NIG / ROIS (Japan)
-- Controlled-access equivalent: JGA (Japanese Genotype-phenotype Archive)
-- Open-access expression data: GEA (mirrors [[NCBI GEO]] / ArrayExpress)
-- Standards: [[VCF]], [[GA4GH]] (Beacon API)
+- Controlled-access equivalent: JGA (Japanese Genotype-phenotype Archive; equivalent to [[EGA]])
+- Open-access expression data: GEA (equivalent to [[NCBI GEO]])
+- Standards: [[FASTQ]], [[SAM-BAM-CRAM]], [[VCF]], [[GA4GH]] (Beacon API)
 
 ## Resources
 - https://www.ddbj.nig.ac.jp

@@ -17,7 +17,7 @@ tags:
 dg-publish: true
 ---
 
-# VCF - Variant Call Format
+# VCF — Variant Call Format
 
 ## Overview
 VCF is the universal file format for storing genomic variant data — single nucleotide polymorphisms (SNPs), insertions/deletions (indels), structural variants, and copy number variants. Originally developed by the 1000 Genomes Project in 2010, it is now maintained by [[GA4GH]] through the hts-specs community and is as foundational to genomics as [[DICOM]] is to medical imaging. Every genomics study, including neurogenomics and psychiatric genetics research, produces and exchanges data in VCF format. BCF (Binary Call Format) is the compressed binary equivalent.

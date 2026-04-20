@@ -38,9 +38,10 @@ EMBL-EBI operates the core European data infrastructure for life sciences, inclu
 - **[[IDR]]** is the Image Data Resource, a curated repository of reference microscopy and imaging datasets.
 - **[[ENA]]** is the European Nucleotide Archive, the primary European repository for raw nucleotide sequence data, synchronising data with [[NCBI GEO|NCBI SRA]] and [[DDBJ]] under a global partnership.
 - **[[BioImage Archive]]** is the broad-intake repository for all biological image data accompanying publications.
+- **[BioStudies](https://www.ebi.ac.uk/biostudies/)** is a cross-archive study metadata database linking data from all EMBL-EBI repositories to their source publications.
 - **UniProt** is the reference database for protein sequences and functional annotation.
 - **ChEMBL** provides bioactive molecule and drug data.
-- **ArrayExpress / BioStudies** archive functional genomics data.
+- **ArrayExpress** archives functional genomics data.
 - **Ensembl** is the genome browser and annotation resource for human, mouse, and other organisms.
 - **PDBe** is the Protein Data Bank in Europe, archiving macromolecular structures.
 

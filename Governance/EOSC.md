@@ -17,7 +17,7 @@ dg-publish: true
 # EOSC - European Open Science Cloud
 
 ## Overview
-EOSC is the EU's flagship open science infrastructure providing a federated ecosystem for research data, services, and tools across European research communities. It mandates [[FAIR Principles]] for EU-funded research and integrates [[EBRAINS]], [[OpenAIRE]], [[ELIXIR]], and national infrastructures including French ones.
+EOSC (European Open Science Cloud) is the EU's federated infrastructure for research data, services, and tools across European research communities. Established in 2018 and governed by the EOSC Association, it mandates [[FAIR Principles]] compliance for all EU-funded research outputs and federates open science services across national and thematic infrastructures. EOSC integrates major European research infrastructures including [[EBRAINS]], [[OpenAIRE]], and [[ELIXIR]], as well as national platforms such as [[Recherche Data Gouv]] in France. It provides the policy and technical framework within which the European Research Area's open data commitments are implemented, and is closely aligned with [[EHDS]] for health data.
 
 ## Connections
 - Integrated: [[EBRAINS]], [[OpenAIRE]], [[ELIXIR]], [[Zenodo]]

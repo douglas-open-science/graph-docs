@@ -31,7 +31,7 @@ This index covers all data format standards, metadata frameworks, terminologies,
 
 ## Computational Neuroscience
 
-- [[NeuroML]] is a simulator-independent XML format for describing computational neuron and network models.
+- [[NeuroML]] is a simulator-independent XML format for describing computational neuron and network models. It is endorsed by [[INCF]] and used within the [[EBRAINS]] ecosystem.
 
 ## Microscopy and Bioimaging
 
@@ -97,4 +97,4 @@ This index covers all data format standards, metadata frameworks, terminologies,
 
 `type:` — `standard` | `terminology` | `framework`
 
-`domain:` — `neuroimaging` | `electrophysiology` | `clinical` | `genomics` | `bioimaging` | `computational` | `health`
+`domain:` — `neuroimaging` | `electrophysiology` | `clinical` | `genomics` | `bioimaging` | `health`

@@ -40,10 +40,10 @@ The core BIDS specification and its extensions (BEPs) cover:
 - **MRI** including structural (T1w, T2w, FLAIR), functional (BOLD), diffusion (DWI), perfusion (ASL), and quantitative MRI.
 - **PET** brain imaging with blood input function metadata.
 - **EEG** (scalp electroencephalography), **MEG** (magnetoencephalography), and **iEEG** (stereo-EEG and ECoG).
-- **Microscopy** — histology and optical microscopy (BEP031).
-- **MRS** — magnetic resonance spectroscopy (BEP038).
-- **Genetics** — genomics data associated with imaging participants (BEP018).
-- **Motion** — body motion capture data (BEP029).
+- **Microscopy** covers histology and optical microscopy (BEP031).
+- **MRS** covers magnetic resonance spectroscopy (BEP038).
+- **Genetics** covers genomics data associated with imaging participants (BEP018).
+- **Motion** covers body motion capture data (BEP029).
 
 ## BEP Extension Process
 New modalities and data types are added via **BIDS Extension Proposals (BEPs)**, a community-driven RFC-style process where anyone can propose, discuss, and implement extensions. BEPs are tracked on GitHub with open discussion. Accepted BEPs are merged into the official specification, and the [[BIDS Steering Group]] governs the process and ratifies proposals.

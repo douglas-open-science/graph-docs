@@ -28,14 +28,14 @@ The NeMO Archive (Neuroscience Multi-Omic Archive) is the primary data repositor
 - **Processed data** — cell type annotations, dimensionality reductions, clustering results alongside raw counts
 
 ## Access Model
-NeMO operates a **tiered access model**: **open access** — processed data (cell type annotations, metadata, summary files) freely downloadable without registration; **controlled access** — raw data from human subjects requires data access request (similar to [[dbGaP]]); managed through NeMO Access portal; **NeMO Analytics** — cloud-based analysis workspace for controlled-access data (analogous to [[VIVLI]] Enclave or [[Health Data Hub]] Datalab).
+NeMO operates a tiered access model. Processed data (cell type annotations, metadata, summary files) is freely downloadable without registration. Raw data from human subjects requires a data access request managed through the NeMO Access portal, similar to [[dbGaP]]. The **NeMO Analytics** workspace provides cloud-based analysis of controlled-access data without requiring download, analogous to [[Health Data Hub]]'s Datalab or [[VIVLI]]'s enclave model.
 
 ## BICAN Datasets
-NeMO is the primary repository for [[BICAN]] data: **Human Brain Cell Atlas** — comprehensive human brain single-cell taxonomy; millions of cells across all major brain regions; **Non-human primate atlases** — macaque and marmoset brain cell atlases; **Mouse brain atlas** — continuation and expansion of BICCN mouse data; **Spatial transcriptomics** — MERFISH brain maps with cell type spatial distributions. These datasets provide the reference cell type framework for neurological disease research at [[Paris Brain Institute]].
+NeMO is the primary repository for [[BICAN]] data. The **Human Brain Cell Atlas** provides a comprehensive human brain single-cell taxonomy covering millions of cells across all major brain regions. **Non-human primate atlases** cover macaque and marmoset brain cell types. The **Mouse brain atlas** continues and expands BICCN mouse data. **Spatial transcriptomics** datasets include MERFISH brain maps with cell type spatial distributions. These datasets provide the reference cell type framework for neurological disease research at [[Paris Brain Institute]].
 
 ## Data Standards
 - Primary format: [[AnnData]] / h5ad (processed data)
-- Raw reads: FASTQ → deposited in [[NCBI GEO]] / SRA (cross-linked)
+- Raw reads: [[FASTQ]] files deposited in NCBI SRA (cross-linked from NeMO records)
 - Cell type annotations: [[Cell Ontology]] (CL) terms
 - Anatomy: [[UBERON]] brain region terms
 - Access: REST API and AWS S3 for large-scale data transfer

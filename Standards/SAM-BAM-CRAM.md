@@ -22,7 +22,7 @@ dg-publish: true
 # SAM / BAM / CRAM — Sequence Alignment Formats
 
 ## Overview
-SAM (Sequence Alignment Map), BAM (Binary Alignment Map), and CRAM are the universal formats for storing raw and aligned sequencing reads — the primary output of every next-generation sequencing (NGS) pipeline. Developed originally by Heng Li and colleagues at the Wellcome Sanger Institute in 2009 and now governed by [[GA4GH]] through the hts-specs community, these formats form the backbone of all genomics data processing: every sample sequenced at [[iGENSEQ]] passes through SAM/BAM/CRAM before reaching the endpoint formats ([[VCF]] for variants, [[AnnData]] for single-cell expression counts).
+SAM (Sequence Alignment Map), BAM (Binary Alignment Map), and CRAM are the universal formats for storing aligned sequencing reads — the output of mapping [[FASTQ]] reads to a reference genome. Developed originally by Heng Li and colleagues at the Wellcome Sanger Institute in 2009 and now governed by [[GA4GH]] through the hts-specs community, these formats form the backbone of all genomics data processing: every sample sequenced at [[iGENSEQ]] passes through SAM/BAM/CRAM before reaching the endpoint formats ([[VCF]] for variants, [[AnnData]] for single-cell expression counts).
 
 The three formats are tightly related:
 - **SAM** is a human-readable tab-delimited text format and the reference specification.

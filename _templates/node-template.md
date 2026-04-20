@@ -11,7 +11,7 @@ website: <https://...>
 type: <standard | terminology | framework | platform | repository | infrastructure | facility | institute | consortium | initiative | working-group | policy | biobank>
 scope: <french | european | international>
 domain:
-  - <neuroimaging | electrophysiology | clinical | genomics | multimodal | bioimaging | computational | behavior | health>
+  - <neuroimaging | electrophysiology | clinical | genomics | multimodal | bioimaging | behavior | health>
 status: <active | legacy | proposed>
 founded: <YYYY>
 parent_org: <Parent institution or governing body, plain text, no wikilinks in YAML>

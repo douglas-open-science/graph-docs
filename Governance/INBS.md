@@ -34,6 +34,7 @@ The full INBS network includes 9 national infrastructures. Those most directly r
 - **PHENOME** — plant phenotyping (less directly relevant)
 - **METABOHUB** — metabolomics infrastructure
 - **PROTEOMICS FRENCH INFRASTRUCTURE** (ProFI) — proteomics
+- **[[France Génomique]]** — national genomics sequencing infrastructure; member platforms cover WGS, WES, transcriptomics, and single-cell genomics
 - **BIOBANQUES** — French biobank network; connects to [[BBMRI-ERIC]]
 - **[[IBiSA]]** — GIS for labelling and funding of technological platforms and CRBs across all INBS; the entry point into the national infrastructure system
 

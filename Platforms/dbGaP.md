@@ -17,23 +17,16 @@ dg-publish: true
 # dbGaP — Database of Genotypes and Phenotypes
 
 ## Overview
-The Database of Genotypes and Phenotypes (dbGaP) is the NIH repository for controlled-access human genomic and phenotypic data from studies investigating the relationship between genotype and phenotype — particularly genome-wide association studies (GWAS), sequencing studies, and epidemiological cohorts. Operated by NCBI/NIH, it is the US counterpart to the European [[EGA]] for controlled-access genomic research data.
-
-dbGaP hosts data from major NIH-funded neurological and psychiatric research initiatives including ADSP (Alzheimer's Disease Sequencing Project), ABCD Study, UK Biobank-linked studies, and numerous GWAS for neurological diseases.
+The Database of Genotypes and Phenotypes (dbGaP) is the NIH repository for controlled-access human genomic and phenotypic data from studies investigating the relationship between genotype and phenotype, particularly genome-wide association studies (GWAS), sequencing studies, and epidemiological cohorts. Operated by NCBI/NIH, it is the US counterpart to the European [[EGA]] for controlled-access genomic research data. dbGaP hosts data from major NIH-funded neurological and psychiatric research initiatives including ADSP (Alzheimer's Disease Sequencing Project), ABCD Study, and numerous GWAS for neurological diseases.
 
 ## Access Model
-dbGaP uses a **controlled-access model** managed by NIH: **open access** — aggregate-level summary statistics and metadata are freely accessible without approval; **controlled access** — individual-level genotype and phenotype data requires a Data Access Request (DAR) approved by the relevant Data Access Committee (DAC). Access requests are submitted through NIH's eRA Commons system. Approved researchers receive dbGaP data via the SRA Toolkit or cloud platforms.
+dbGaP uses a controlled-access model managed by NIH. Aggregate-level summary statistics and metadata are freely accessible without approval. Individual-level genotype and phenotype data requires a Data Access Request (DAR) approved by the relevant Data Access Committee (DAC), submitted through NIH's eRA Commons system. Approved researchers receive dbGaP data via the SRA Toolkit or cloud platforms.
 
 ## Key Neuroscience Datasets
-Notable neurological/psychiatric datasets hosted in dbGaP:
-- **ADSP** — Alzheimer's Disease Sequencing Project (WGS + WES, 20,000+ samples)
-- **ABCD Study** — Adolescent Brain Cognitive Development (longitudinal, 11,000+ children)
-- **ENIGMA** — summary statistics from multiple ENIGMA working groups
-- **NIMH collections** — schizophrenia, bipolar disorder, ASD GWAS datasets
-- **UK Biobank GWAS** — neuroimaging and cognitive GWAS summary statistics
+Notable neurological and psychiatric datasets hosted in dbGaP include the **ADSP** (Alzheimer's Disease Sequencing Project, WGS and WES, 20,000+ samples), the **ABCD Study** (Adolescent Brain Cognitive Development, longitudinal, 11,000+ children), **ENIGMA** summary statistics from multiple ENIGMA working groups, **NIMH collections** covering schizophrenia, bipolar disorder, and ASD GWAS datasets, and **UK Biobank GWAS** summary statistics for neuroimaging and cognitive phenotypes.
 
 ## Relationship to Other Repositories
-dbGaP is the NIH-primary controlled-access repository, complementing: **[[NCBI GEO]]** — open-access gene expression data (GEO hosts open data; dbGaP hosts controlled-access); **[[EGA]]** — European equivalent for controlled-access genomics; **[[DDBJ]]** — Japanese partner for sequence data (INSDC member); and **SRA** — raw sequencing reads linked from dbGaP studies.
+dbGaP is the NIH primary controlled-access repository. [[NCBI GEO]] hosts open-access gene expression data while dbGaP handles the controlled-access counterpart. [[EGA]] is the European equivalent for controlled-access genomics. [[DDBJ]] is the Japanese INSDC partner for sequence data. Raw sequencing reads from dbGaP studies are linked to NCBI SRA and synchronised with [[ENA]] and [[DDBJ]] via the INSDC framework.
 
 ## Connections
 - Operated by: NCBI / NIH
@@ -41,7 +34,7 @@ dbGaP is the NIH-primary controlled-access repository, complementing: **[[NCBI G
 - Open-access companion: [[NCBI GEO]]
 - Standards: [[VCF]], [[GA4GH]] (Beacon, DRS), [[Phenopackets]]
 - Uses: [[SNOMED CT]], [[HPO]] for phenotype annotation
-- Part of: INSDC data sharing ecosystem (with [[DDBJ]], ENA)
+- Part of: INSDC data sharing ecosystem (with [[DDBJ]], [[ENA]])
 
 
 ## Resources

@@ -25,7 +25,7 @@ dg-publish: true
 # Paris Brain Institute
 
 ## Overview
-The Paris Brain Institute (Institut du Cerveau — ICM) is a world-leading neuroscience research centre located at Pitié-Salpêtrière Hospital, Paris. It unites basic science, clinical neurology, and translational research under one roof, co-governed by [[CNRS Open Science]], [[Inserm Open Science]], [[AP-HP]], and [[Sorbonne Universite]].
+The Paris Brain Institute (Institut du Cerveau — ICM) is a neuroscience research centre located at Pitié-Salpêtrière Hospital, Paris. It unites basic science, clinical neurology, and translational research under one roof, co-governed by [[CNRS Open Science]], [[Inserm Open Science]], [[AP-HP]], and [[Sorbonne Universite]].
 
 ## Core Facilities
 

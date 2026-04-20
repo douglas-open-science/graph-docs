@@ -21,6 +21,7 @@ This index covers all governance bodies, national and European research infrastr
 
 ## French Research Infrastructures
 
+- [[France Génomique]] is the French national genomics sequencing infrastructure, federating major sequencing platforms including [[iGENSEQ]] across France under the [[INBS]] umbrella.
 - [[France BioImaging]] is the national cellular imaging infrastructure and the French node of [[Euro-BioImaging]], with member nodes across France.
 - [[France Life Imaging]] is the national in vivo imaging infrastructure. [[CATI]] is its neuroimaging data management node and [[CENIR]] is its Paris Centre hub platform.
 - [[IBiSA]] is the GIS that labels and funds technological platforms and biological resource centres in biology, health, and agronomy. It labels [[CENIR]] and [[iGENSEQ]] among many other national platforms.

@@ -25,15 +25,10 @@ The Gene Expression Omnibus (GEO) is the primary international public repository
 > GEO is a **fully open-access** repository: all deposited data is publicly downloadable without any access restrictions. It is therefore **not suitable** for individual-level human genomic or phenotypic data where privacy, consent, or ethical approval conditions restrict open release (e.g. GWAS, WGS, WES from patient cohorts). Such data must instead be deposited in a controlled-access repository: **[[dbGaP]]** (NIH, US) or **[[EGA]]** (EMBL-EBI/CRG, Europe). GEO may still be used to share derived or aggregate-level results (e.g. normalised expression matrices without identifying metadata) if consent and ethics approval permit.
 
 ## Data Types Accepted
-- **Microarray** — gene expression, SNP genotyping, CGH arrays, ChIP-on-chip
-- **RNA-seq** — bulk RNA-seq, single-cell RNA-seq (scRNA-seq), spatial transcriptomics
-- **ChIP-seq** — chromatin immunoprecipitation sequencing (histone marks, TF binding)
-- **ATAC-seq** — chromatin accessibility
-- **Bisulfite sequencing** — DNA methylation (WGBS, RRBS)
-- **Other functional genomics** — CLIP-seq, Ribo-seq, Hi-C
+GEO accepts a broad range of functional genomics data types. **Microarray** data includes gene expression, SNP genotyping, CGH arrays, and ChIP-on-chip. **RNA-seq** covers bulk RNA-seq, single-cell RNA-seq, and spatial transcriptomics. **ChIP-seq** stores chromatin immunoprecipitation sequencing data for histone marks and transcription factor binding. **ATAC-seq** provides chromatin accessibility profiles. **Bisulfite sequencing** covers DNA methylation (WGBS, RRBS). Other functional genomics types including CLIP-seq, Ribo-seq, and Hi-C are also accepted.
 
 ## Structure
-GEO organises data into three levels: **Platform (GPL)** — describes the array or sequencer used; **Sample (GSM)** — a single biological sample; raw and processed data; **Series (GSE)** — a collection of samples forming a study; the primary submission unit. Raw sequencing data (FASTQ files) associated with GEO submissions are typically archived in **SRA (Sequence Read Archive)**, which is NCBI's companion repository for raw reads, cross-linked from GEO series records.
+GEO organises data into three levels. A **Platform (GPL)** record describes the array or sequencer used. A **Sample (GSM)** record represents a single biological sample with its raw and processed data. A **Series (GSE)** record is a collection of samples forming a study and is the primary submission unit. Raw sequencing data ([[FASTQ]] files) associated with GEO submissions are archived in **SRA (Sequence Read Archive)**, NCBI's companion repository for raw reads, cross-linked from GEO series records.
 
 ## International Partners (INSDC)
 GEO is part of the **International Nucleotide Sequence Database Collaboration (INSDC)** along with **[[DDBJ]]** (DNA Data Bank of Japan) and **[[ENA]]** (European Nucleotide Archive, EMBL-EBI). These three databases mirror each other's sequence data, ensuring global redundancy and access.

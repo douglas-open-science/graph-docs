@@ -7,7 +7,6 @@ website: https://neuroml.org
 type: standard
 scope: international
 domain:
-  - computational
   - electrophysiology
 status: active
 founded: 2001

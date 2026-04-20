@@ -20,9 +20,7 @@ dg-publish: true
 # FASTQ — Raw Sequencing Read Format
 
 ## Overview
-FASTQ is the universal format for storing raw sequencing reads — the direct output of every next-generation sequencing (NGS) instrument. Originally described by Cock et al. (2010, *Nucleic Acids Research*) to formalise an informal convention that had evolved from the Sanger-era FASTA format, FASTQ has no formal governance body but is universally adopted as the starting point of every genomics pipeline. Every sample sequenced at [[iGENSEQ]] leaves the sequencer as FASTQ files before any downstream processing.
-
-FASTQ stores both the **base calls** (the nucleotide sequence) and their associated **quality scores** (Phred-scaled probability of a base call error) in a simple four-line-per-read text format, making it self-contained and readable by every genomics tool.
+FASTQ is the universal format for storing raw sequencing reads — the direct output of every next-generation sequencing (NGS) instrument. Originally described by Cock et al. (2010, *Nucleic Acids Research*) to formalise an informal convention that had evolved from the Sanger-era FASTA format, FASTQ has no formal governance body but is universally adopted as the starting point of every genomics pipeline. It stores both the **base calls** (the nucleotide sequence) and their associated **quality scores** (Phred-scaled probability of a base call error) in a simple four-line-per-read text format, making it self-contained and readable by every genomics tool. Every sample sequenced at [[iGENSEQ]] leaves the sequencer as FASTQ files before any downstream processing.
 
 ## Format Structure
 Each read in a FASTQ file occupies exactly four lines:
@@ -34,10 +32,10 @@ SEQUENCE
 QUALITY_SCORES
 ```
 
-- **Line 1** — `@` followed by the read identifier (instrument, flowcell, lane, tile, coordinates, index)
-- **Line 2** — nucleotide sequence (A, T, G, C, N for ambiguous bases)
-- **Line 3** — `+` separator (optionally repeating the read name)
-- **Line 4** — quality scores encoded as ASCII characters; each character encodes a Phred quality score Q = −10 log₁₀(P), where P is the probability of a base call error
+- **Line 1** is the `@` symbol followed by the read identifier (instrument, flowcell, lane, tile, coordinates, index).
+- **Line 2** is the nucleotide sequence (A, T, G, C, N for ambiguous bases).
+- **Line 3** is a `+` separator, optionally repeating the read name.
+- **Line 4** contains quality scores encoded as ASCII characters; each character encodes a Phred quality score Q = −10 log₁₀(P), where P is the probability of a base call error.
 
 ## Phred Quality Scores
 The quality encoding maps ASCII characters to error probabilities:
@@ -71,21 +69,15 @@ Sequencer → FASTQ (raw reads; base calls + quality scores)
 
 ### Quality Control
 Before alignment, FASTQ files are assessed and optionally trimmed:
-- **FastQC** — per-base quality, GC content, adapter contamination, duplication rates
-- **MultiQC** — aggregates FastQC reports across all samples in a study
-- **Trimmomatic / fastp / Cutadapt** — adapter trimming and quality filtering
+- **FastQC** assesses per-base quality, GC content, adapter contamination, and duplication rates.
+- **MultiQC** aggregates FastQC reports across all samples in a study.
+- **Trimmomatic / fastp / Cutadapt** perform adapter trimming and quality filtering.
 
 ### FASTQ in Single-Cell Workflows
 For single-cell RNA-seq (10x Genomics), FASTQ files contain cell barcodes and UMIs embedded in the read sequence. Cell Ranger (10x) and STARsolo demultiplex reads to cells and produce count matrices ([[AnnData]]/h5ad) directly from FASTQ.
 
 ## Data Deposition
-FASTQ files are the preferred raw data submission format for sequence archives:
-- **NCBI SRA** (Sequence Read Archive) — primary US raw read archive; cross-linked with [[NCBI GEO]]
-- **ENA** ([[ENA]], European Nucleotide Archive, EMBL-EBI) — primary European raw read archive; INSDC partner
-- **DDBJ** — Japanese national sequence archive; INSDC partner
-- **[[EGA]]** — controlled-access human FASTQ; Crypt4GH encryption required for sensitive data
-
-Raw FASTQ deposition is increasingly mandated by journals and funders (NIH DMS Policy, ANR, Horizon Europe) alongside processed data in [[NCBI GEO]] or [[EGA]].
+FASTQ files are the preferred raw data submission format for sequence archives. **NCBI SRA** (Sequence Read Archive) is the primary US raw read archive, cross-linked with [[NCBI GEO]]. **[[ENA]]** (European Nucleotide Archive, [[EMBL]]-EBI) is the primary European raw read archive and INSDC partner. **[[DDBJ]]** is the Japanese national sequence archive and INSDC partner. **[[EGA]]** accepts controlled-access human FASTQ with Crypt4GH encryption required for sensitive data. Raw FASTQ deposition is increasingly mandated by journals and funders (NIH DMS Policy, ANR, Horizon Europe) alongside processed data in [[NCBI GEO]] or [[EGA]].
 
 ## Connections
 - Produced by: [[iGENSEQ]] (all sequencing modalities: WGS, WES, RNA-seq, scRNA-seq, ATAC-seq)
