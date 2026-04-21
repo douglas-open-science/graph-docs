@@ -5,6 +5,9 @@ publish: false
 
 # TODO
 
+
+Make node for Seurat - similar to Anndata
+
 _Actors.md — a few issues. The "Molecular Biology" section contains only [[EMBL]] and its description is thin compared to what the full node now says. The "Genomics, Health Data and Informatics" section contains only [[UK Biobank]], which seems oddly placed — UK Biobank is a cohort/biobank, not really an informatics body. The ICM section is missing [[PRISME]] and [[ePHYS]] and [[HISTOMICS]] and other platforms that have their own entries in the Paris Brain Institute node, though those may be intentionally excluded as sub-platforms.
 
 _Standards.md — good overall. The "Computational Neuroscience" section now has a single entry. Given we just removed computational as a domain, consider renaming it to "Computational and Systems Neuroscience" or simply folding NeuroML into the Neurophysiology section where it fits naturally (it's a format for neuron models that underpin electrophysiology simulation).
