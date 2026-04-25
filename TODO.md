@@ -5,6 +5,253 @@ publish: false
 
 # TODO
 
+## Verification log
+
+Work through tiers in order. For each node: read it, search key claims against primary sources, fix errors, add `sources` to frontmatter, set `verified: true`. Check the box when done. Start each session by reading this file to find the first unchecked item.
+
+**Session protocol:**
+1. Read `TODO.md` — find first unchecked node in current tier
+2. Read the node
+3. Identify claims needing verification (regulatory status, figures, governance)
+4. Search primary sources
+5. Edit node: fix errors, add `sources` field, set `verified: true`
+6. Check off here and move to next
+
+**Already verified in this working session (April 2026):** SNDS, Health Data Hub, EHDS, HL7 FHIR, OMOP CDM, SNOMED CT, FAIR Principles, ANS, Code de la Sante Publique, ICD-10, CCAM, ATC
+
+---
+
+### Tier 1 — Governance, legal, health/clinical standards (verify first)
+*These nodes make regulatory, legal, or governance claims where errors have real-world consequences.*
+
+#### Already verified
+- [x] Platforms/SNDS.md
+- [x] Platforms/Health Data Hub.md
+- [x] Governance/EHDS.md
+- [x] Standards/HL7 FHIR.md
+- [x] Standards/OMOP CDM.md
+- [x] Standards/SNOMED CT.md
+- [x] Governance/FAIR Principles.md
+- [x] Governance/ANS.md
+- [x] Governance/Code de la Sante Publique.md
+- [x] Standards/ICD-10.md
+- [x] Standards/CCAM.md
+- [x] Standards/ATC.md
+
+#### Governance — French regulatory and health bodies
+- [x] Governance/CNIL.md
+- [x] Governance/AP-HP.md
+- [x] Platforms/EDS AP-HP.md
+- [x] Governance/NeurATRIS.md *(standards claims need re-verification in next session)*
+- [x] Governance/INBS.md
+- [x] Governance/France Life Imaging.md
+- [x] Governance/France BioImaging.md
+- [x] Governance/France Génomique.md
+- [x] Governance/Inserm Open Science.md
+- [x] Governance/ANR Open Science Policy.md
+- [x] Governance/CNRS Open Science.md
+- [ ] Governance/CoSO.md
+- [ ] Governance/Ouvrir la Science.md
+- [ ] Governance/Barometre Science Ouverte.md
+- [ ] Governance/IBiSA.md
+- [ ] Governance/IFB.md
+- [ ] Governance/Huma-Num.md
+- [ ] Governance/ARDC.md
+
+#### Governance — European and international health/research infrastructure
+- [ ] Governance/BBMRI-ERIC.md
+- [ ] Governance/ECRIN.md
+- [ ] Governance/EATRIS.md
+- [ ] Governance/ELIXIR.md
+- [ ] Governance/EOSC.md
+- [ ] Governance/EOSC-Life.md
+- [ ] Governance/GA4GH.md
+- [ ] Governance/INCF.md
+- [ ] Governance/OHDSI.md
+- [ ] Governance/IHE.md
+- [ ] Governance/HDR UK.md
+- [ ] Governance/JPND.md
+- [ ] Governance/LifeTime Initiative.md
+- [ ] Governance/MUDIS4LS.md
+- [ ] Governance/EC Open Science Policy.md
+- [ ] Governance/UNESCO Open Science Recommendation.md
+- [ ] Governance/cOAlition S.md
+- [ ] Governance/GFRN.md
+- [ ] Governance/GT-GeDeM.md
+- [ ] Governance/RTmfm.md
+- [ ] Governance/CURE-ND.md
+- [ ] Governance/TransCelerate.md
+- [ ] Governance/YODA Project.md
+
+#### Standards — Clinical health terminologies and data models
+- [ ] Standards/ICD-11.md
+- [ ] Standards/LOINC.md
+- [ ] Standards/MedDRA.md
+- [ ] Standards/RxNorm.md
+- [ ] Standards/CDISC.md
+- [ ] Standards/openEHR.md
+- [ ] Standards/HL7 FHIR.md *(done above)*
+- [ ] Standards/OMOP CDM.md *(done above)*
+- [ ] Standards/SNOMED CT.md *(done above)*
+- [ ] Standards/ORDO.md
+- [ ] Standards/HPO.md
+- [ ] Standards/MONDO.md
+- [ ] Standards/OSIRIS.md
+- [ ] Standards/ERN Vocabularies.md
+- [ ] Standards/Phenopackets.md
+- [ ] Standards/OBI.md
+
+#### Platforms — Access-regulated or governance-heavy
+- [ ] Platforms/EGA.md
+- [ ] Platforms/dbGaP.md
+- [ ] Platforms/EBRAINS.md
+- [ ] Platforms/DANDI Archive.md
+- [ ] Platforms/OpenNeuro.md
+- [ ] Platforms/Health Data Hub.md *(done above)*
+- [ ] Platforms/SNDS.md *(done above)*
+- [ ] Platforms/ClinicalTrials.gov.md
+- [ ] Platforms/CTIS.md
+- [ ] Platforms/VIVLI.md
+- [ ] Platforms/Zenodo.md
+- [ ] Platforms/HAL.md
+- [ ] Platforms/OPIDoR.md
+- [ ] Platforms/Recherche Data Gouv.md
+- [ ] Platforms/data.gouv.fr.md
+- [ ] Platforms/SNDS.md *(done above)*
+- [ ] Platforms/Health Data Hub.md *(done above)*
+- [ ] Platforms/i2b2.md
+- [ ] Platforms/LORIS.md
+
+---
+
+### Tier 2 — Technical standards and format specifications
+*Claims are about content and structure; errors tend to be minor (wrong version, concept count). Lower risk but still worth a pass.*
+
+#### Neuroimaging and electrophysiology formats
+- [ ] Standards/BIDS.md
+- [ ] Standards/NIfTI.md
+- [ ] Standards/DICOM.md
+- [ ] Standards/NWB.md
+- [ ] Standards/EDF.md
+- [ ] Standards/BrainVision.md
+- [ ] Standards/CIFTI.md
+- [ ] Standards/NeuroML.md
+- [ ] Standards/HED.md
+- [ ] Standards/NIDM.md
+- [ ] Standards/openMINDS.md
+
+#### Genomics and molecular formats
+- [ ] Standards/VCF.md
+- [ ] Standards/SAM-BAM-CRAM.md
+- [ ] Standards/FASTQ.md
+- [ ] Standards/AnnData.md
+- [ ] Standards/ClinVar.md
+- [ ] Standards/OMIM.md
+- [ ] Standards/NCIT.md
+
+#### Metadata and ontology standards
+- [ ] Standards/DCAT.md
+- [ ] Standards/Dublin Core.md
+- [ ] Standards/PROV-O.md
+- [ ] Standards/ROR.md
+- [ ] Standards/RRID.md
+- [ ] Standards/GO.md
+- [ ] Standards/ChEBI.md
+- [ ] Standards/NBO.md
+- [ ] Standards/ADO.md
+- [ ] Standards/Cell Ontology.md
+- [ ] Standards/UBERON.md
+- [ ] Standards/Cognitive Atlas.md
+- [ ] Standards/SPARC SDS.md
+- [ ] Standards/REMBI.md
+- [ ] Standards/MeSH.md
+
+#### Imaging-specific
+- [ ] Standards/OME File Formats.md
+- [ ] Platforms/OMERO.md
+- [ ] Platforms/IDR.md
+- [ ] Platforms/BioImage Archive.md
+
+#### Other platforms
+- [ ] Platforms/XNAT.md
+- [ ] Platforms/REDCap.md
+- [ ] Platforms/NCBI GEO.md
+- [ ] Platforms/NeMO Archive.md
+- [ ] Platforms/NeuroVault.md
+- [ ] Platforms/BrainLife.io.md
+- [ ] Platforms/Brain-CODE.md
+- [ ] Platforms/OpenAIRE.md
+- [ ] Platforms/DataCite.md
+- [ ] Platforms/ORCID.md
+- [ ] Platforms/OSF.md
+- [ ] Platforms/Software Heritage.md
+- [ ] Platforms/RDMkit.md
+- [ ] Platforms/Preprint Servers.md
+- [ ] Platforms/Neurobagel.md
+- [ ] Platforms/Synapse AMP-AD.md
+- [ ] Platforms/DDBJ.md
+- [ ] Platforms/EVA.md
+- [ ] Platforms/NIF.md
+- [ ] Platforms/CleanWEB.md
+- [ ] Platforms/ENA.md
+
+#### Governance — Working groups and lighter bodies
+- [ ] Governance/BIDS Steering Group.md
+- [ ] Governance/NWB Working Group.md
+- [ ] Governance/INCF Working Groups.md
+- [ ] Governance/OHBM Open Science SIG.md
+- [ ] Governance/OHDSI Clinical Trials Working Group.md
+- [ ] Governance/OBO Foundry.md
+- [ ] Governance/RDA.md
+- [ ] Governance/RDA Neuroscience IG.md
+- [ ] Governance/OME.md
+- [ ] Governance/Euro-BioImaging.md
+- [ ] Governance/QUAREP-LiMi.md
+
+---
+
+### Tier 3 — Actors / research institutes
+*Mostly stable facts (founding year, location, mission). Verify by spot-checking the institute website. Focus on any quantitative claims or governance statements.*
+
+- [ ] Actors/Paris Brain Institute.md
+- [ ] Actors/DAC.md
+- [ ] Actors/CATI.md
+- [ ] Actors/CENIR.md
+- [ ] Actors/CIC Neurosciences.md
+- [ ] Actors/Banque ADN et Cellules.md
+- [ ] Actors/iGENSEQ.md
+- [ ] Actors/iCRIN.md
+- [ ] Actors/CEA.md
+- [ ] Actors/Sorbonne Universite.md
+- [ ] Actors/Institut Pasteur.md
+- [ ] Actors/Institut Curie.md
+- [ ] Actors/Institut de Myologie.md
+- [ ] Actors/EMBL.md
+- [ ] Actors/Allen Institute for Brain Science.md
+- [ ] Actors/NIH BRAIN Initiative.md
+- [ ] Actors/Human Connectome Project.md
+- [ ] Actors/Human Brain Project.md
+- [ ] Actors/ADNI.md
+- [ ] Actors/UK Biobank.md
+- [ ] Actors/UK DRI.md
+- [ ] Actors/DZNE.md
+- [ ] Actors/Donders Institute.md
+- [ ] Actors/The Florey.md
+- [ ] Actors/IBL.md
+- [ ] Actors/ENIGMA Consortium.md
+- [ ] Actors/BICAN.md
+- [ ] Actors/Brain-MINDS.md
+- [ ] Actors/ReproNim.md
+- [ ] Actors/CONP.md
+- [ ] Actors/Ontario Brain Institute.md
+- [ ] Actors/Mount Sinai Neuroscience.md
+- [ ] Actors/Mission Lucidity.md
+- [ ] Actors/TOSI.md
+
+---
+
+SNDS is updated, with many aspects hallucinated before such as the governance and standards. Check all the links and edit or remove those not verified.
+
 
 Make node for Seurat - similar to Anndata
 

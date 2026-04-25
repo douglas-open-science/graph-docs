@@ -17,6 +17,9 @@ founded: <YYYY>
 parent_org: <Parent institution or governing body, plain text, no wikilinks in YAML>
 tags:
   - <icm/uses or icm/participates — delete if not applicable>
+sources:
+  - <URL of primary source consulted — official docs, legislation, organisation site>
+verified: false
 dg-publish: true
 ---
 

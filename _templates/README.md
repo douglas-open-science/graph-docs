@@ -40,6 +40,8 @@ The standard template for all new vault nodes. Use this for any new entry in
 | `founded` | recommended | Year as integer (e.g. `2014`) |
 | `parent_org` | optional | Plain text only, no `[[wikilinks]]` in YAML |
 | `tags` | conditional | Add `icm/uses` or `icm/participates` only if confirmed |
+| `sources` | recommended | One or more URLs actually consulted when writing the node. Omitting this field signals the node has not been verified against a primary source. |
+| `verified` | optional | Set to `true` only after an active fact-check pass against primary sources. Remove or set `false` after any substantive factual edit until re-verified. |
 | `dg-publish` | ✅ | Always `true` for published nodes |
 
 ### `type` — controlled vocabulary
@@ -60,6 +62,43 @@ The standard template for all new vault nodes. Use this for any new entry in
 | `icm/participates` | ICM is an active member or participant in this body |
 
 Only add these tags when the connection is confirmed and substantive.
+
+---
+
+## Accuracy and Verification
+
+### The `sources` field
+Every node should list in frontmatter the primary URLs that were actually consulted when writing it. One or two authoritative links is sufficient — this is not a bibliography. Its purpose is to make the verification gap visible: a node without `sources` is explicitly unverified. Acceptable sources are official documentation, legislation (Légifrance, EUR-Lex), organisation websites, and peer-reviewed publications. Secondary sources (Wikipedia, news articles) are acceptable only for stable historical facts, not for regulatory or governance claims.
+
+### The `verified` flag
+Set `verified: true` only after an active fact-check pass against primary sources — reading the actual legislation, the organisation's own documentation, or the standard specification. Remove the flag (or set `false`) after any edit that changes a substantive claim, until that edit is itself verified. The flag is optional; its absence simply means unverified.
+
+A Dataview query to surface all unverified nodes:
+```dataview
+TABLE type, scope FROM "" WHERE !verified OR verified = false
+```
+
+### Epistemic vocabulary for regulatory and technical claims
+This is the most frequent source of errors in the vault. Use the following terms precisely:
+
+| Term | Meaning | When to use |
+|---|---|---|
+| **mandated** | Explicitly required by binding legislation or a regulation article | Only after reading the specific article that creates the legal obligation |
+| **designated** | Named as the reference or preferred standard by a regulation, without a hard legal requirement | EHDS designating FHIR as the EHR exchange format |
+| **recommended** | Endorsed by a working group, joint action, or non-binding guidance | TEHDAS recommending OMOP CDM for secondary use |
+| **used by** | Deployed in practice, confirmed by the organisation's own documentation | HDH using OMOP CDM; AP-HP deploying FHIR R4 |
+| **aligned with** | Consistent with or supportive of a standard, without formal adoption | EHDS being aligned with FAIR Principles |
+
+**Default to the weakest accurate term.** If you are not certain whether a relationship is mandatory or merely recommended, write "used by" or "aligned with" until you can verify the stronger claim. Never write "mandated" on the basis of secondary sources or general knowledge — read the primary text.
+
+### Staleness conventions for figures
+Quantitative claims (population counts, network sizes, concept counts) go out of date silently. When writing a figure that could change, append an approximate date: `"over 500 data sources as of 2024"`, not `"500+ data sources"`. This makes staleness visible. For figures that are structurally stable (e.g. the number of FAIR principles), no date is needed.
+
+### What not to do
+- Do not copy a claim from one vault node into another without independently verifying it. Errors propagate this way.
+- Do not write "the primary X for Y" or "the most important X" without a source. Use "a central X" or "one of the main X" if the superlative cannot be confirmed.
+- Do not infer that a standard is mandated by a regulation because the regulation mentions it. Read what the regulation says about it.
+- Do not use a figure from a node that has no `sources` field as evidence for a claim in another node.
 
 ---
 
@@ -125,3 +164,7 @@ Before publishing a new node via the Digital Garden or Obsidian Publish plugin:
 - [ ] All cross-references use `[[wikilinks]]` to existing vault nodes
 - [ ] `icm/uses` or `icm/participates` tag added only if substantiated
 - [ ] Node added to the relevant section of `MOC.md`
+- [ ] Regulatory and governance claims use precise epistemic vocabulary: **mandated** / **designated** / **recommended** / **used by** / **aligned with** (see Accuracy and Verification section)
+- [ ] All quantitative figures include an approximate date (e.g. "as of 2024")
+- [ ] `sources` field in frontmatter lists at least one primary URL consulted
+- [ ] `verified: true` set if a full fact-check pass was completed

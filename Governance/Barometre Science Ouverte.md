@@ -11,6 +11,10 @@ domain:
 status: active
 founded: 2019
 parent_org: Ministère de l'Enseignement Supérieur et de la Recherche (MESR)
+sources:
+  - https://frenchopensciencemonitor.esr.gouv.fr
+  - https://www.ouvrirlascience.fr/the-open-science-monitor/
+verified: true
 dg-publish: true
 ---
 
@@ -39,7 +43,7 @@ The BSO is built entirely on open data and open-source methodology, with all cod
 - Software Heritage deposits
 
 ## Technical Implementation
-The BSO uses **Unpaywall** and **OpenAlex** for publication open access status, **[[HAL]]** metadata for French repository deposits, **DOI** resolution for publication identification, and **[[DCAT]]** / **[[Dublin Core]]** for dataset metadata. All source code: https://github.com/MinistereSupRecherche/bso.
+The BSO uses **Unpaywall** and **OpenAlex** for publication open access status, **[[HAL]]** metadata for French repository deposits, **DOI** resolution for publication identification, and **[[DCAT]]** / **[[Dublin Core]]** for dataset metadata. All source code: https://github.com/dataesr/bso-publications (publications) and https://github.com/dataesr/bso-ui (interface).
 
 ## Institutional Adaptations
 The BSO methodology has been adapted by individual institutions to create local open science monitors: **BSO3** — institutional version deployed at universities and research organisations including Inserm, CNRS, and Sorbonne Université; **Institut Pasteur Barometer** — Pasteur's local adaptation tracking its 90%+ open access rate. These local monitors feed into the national BSO aggregation.

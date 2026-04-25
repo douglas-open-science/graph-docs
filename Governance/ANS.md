@@ -18,7 +18,7 @@ dg-publish: true
 # ANS — Agence du Numérique en Santé
 
 ## Overview
-The Agence du Numérique en Santé (ANS) is the French national agency responsible for developing and coordinating digital health standards, interoperability frameworks, and health information systems in France. Created in 2019 from the merger of the former ASIP Santé and the digital health mission of the DGOS (Direction Générale de l'Offre de Soins), ANS operates under the French Ministry of Health and is the French national competent body for health IT standardisation. It manages the French national release of [[SNOMED CT]], publishes French national [[HL7 FHIR]] Implementation Guides (IGs) and profiles, operates the interoperability framework (CI-SIS) that defines how French health information systems must exchange data, and is the national HDAB candidate for [[EHDS]] implementation in France.
+The Agence du Numérique en Santé (ANS) is the French national agency responsible for developing and coordinating digital health standards, interoperability frameworks, and health information systems in France. Created in 2019 from the merger of the former ASIP Santé and the digital health mission of the DGOS (Direction Générale de l'Offre de Soins), ANS operates under the French Ministry of Health and is the French national competent body for health IT standardisation. It manages the French national release of [[SNOMED CT]], publishes French national [[HL7 FHIR]] Implementation Guides (IGs) and profiles, operates the interoperability framework (CI-SIS) that defines how French health information systems must exchange data, and is active in the EHDS preparatory work on national digital health infrastructure. France has not yet formally designated its HDAB under [[EHDS]], but ANS plays a central role in the MyHealth@EU primary use pillar as the national eHealth contact point.
 
 ## Key Responsibilities
 
@@ -34,8 +34,8 @@ The **CI-SIS** is France's master interoperability framework for health informat
 ### Espace Numérique de Santé (ENS) / Mon Espace Santé
 ANS operates France's national patient health portal (**Mon Espace Santé**) and coordinates the **Espace Numérique de Santé**, the French national personal health record system, which stores and exchanges patient documents (prescriptions, vaccination records, medical summaries) in [[HL7 FHIR]] format and is accessible to all French citizens. This is distinct from the [[SNDS]], which is the national claims and hospital discharge database used for population-level research and held at the [[Health Data Hub]].
 
-### EHDS National HDAB
-ANS is the designated national health data access body (**HDAB**) candidate for France under [[EHDS]] (European Health Data Space), responsible for managing secondary use access to French health data in the EHDS framework, working alongside [[Health Data Hub]] which currently handles the operational SNDS access.
+### EHDS National Digital Health Context
+ANS is the national contact point for the MyHealth@EU primary use infrastructure under [[EHDS]], operating the Sesali service that enables French healthcare professionals to consult a European patient's medical summary. France has not yet formally designated an HDAB for the secondary use pillar of the EHDS as of 2025; the Délégation au numérique en santé (DNS) is coordinating national preparations, with ANS and [[Health Data Hub]] both likely to play roles.
 
 ## Connections
 - Manages: French [[SNOMED CT]] NRC (National Release Centre)
@@ -43,7 +43,7 @@ ANS is the designated national health data access body (**HDAB**) candidate for 
 - Operates: Mon Espace Santé (French national health portal, FHIR-based)
 - Framework: CI-SIS (French health IT interoperability framework)
 - Partners: [[Health Data Hub]] (SNDS data access), [[AP-HP]] (largest French hospital)
-- European: [[EHDS]] national HDAB candidate; European eHealth Network
+- European: [[EHDS]] national digital health contact point (MyHealth@EU); European eHealth Network
 - Standards managed: [[SNOMED CT]] (French NRC), [[HL7 FHIR]] (French profiles), [[LOINC]], [[ICD-10]] (CIM-10 French version)
 
 ## Resources

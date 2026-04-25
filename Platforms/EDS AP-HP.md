@@ -15,15 +15,17 @@ founded: 2017
 parent_org: AP-HP / Direction des Services Numériques
 tags:
   - icm/uses
+sources:
+  - https://eds.aphp.fr/a-propos-eds/
+  - https://eds.aphp.fr
+verified: true
 dg-publish: true
 ---
 
 # EDS AP-HP — Entrepôt de Données de Santé
 
 ## Overview
-The EDS AP-HP (Entrepôt de Données de Santé de l'Assistance Publique – Hôpitaux de Paris) is one of the largest hospital clinical data warehouses in Europe, integrating administrative and medical data from the 38 establishments of [[AP-HP]]. Authorised by [[CNIL]] since January 2017, it provides a unified, standardised research infrastructure for observational studies, cohort building, algorithm development, and AI applications in clinical medicine.
-
-For [[Paris Brain Institute]], the EDS AP-HP is a primary resource for neurological disease epidemiology and real-world data studies, leveraging the full Pitié-Salpêtrière patient population linked to ICM research cohorts.
+The EDS AP-HP (Entrepôt de Données de Santé de l'Assistance Publique – Hôpitaux de Paris) is one of the largest hospital clinical data warehouses in Europe, integrating administrative and medical data from the 38 establishments of [[AP-HP]]. Authorised by [[CNIL]] since 19 January 2017 (authorisation n°1980120), it provides a unified, standardised research infrastructure for observational studies, cohort building, algorithm development, and AI applications in clinical medicine. For [[Paris Brain Institute]], the EDS AP-HP is a key resource for neurological disease epidemiology and real-world data studies, leveraging the full Pitié-Salpêtrière patient population linked to ICM research cohorts.
 
 ## Scale (current figure)
 - **19 million patients**
@@ -35,13 +37,7 @@ For [[Paris Brain Institute]], the EDS AP-HP is a primary resource for neurologi
 [Source](https://eds.aphp.fr/a-propos-eds/)
 
 ## Data Content
-The EDS integrates structured and unstructured data from across AP-HP's hospital information systems:
-- **Administrative data** covers hospitalisations, consultations, diagnoses (PMSI), procedures ([[CCAM]]), and billing.
-- **Biological data** contains laboratory results coded with [[LOINC]].
-- **Prescriptions and dispensing** carry drug data using [[ATC]] classification.
-- **Clinical notes** are free-text medical reports processed with NLP.
-- **Imaging metadata** links to [[DICOM]] imaging data.
-- **Diagnostic coding** uses [[ICD-10]] / CIM-10 (PMSI) and [[SNOMED CT]].
+The EDS integrates structured and unstructured data from across AP-HP's hospital information systems. Administrative data covers hospitalisations, consultations, diagnoses (PMSI), procedures ([[CCAM]]), and billing. Biological data contains laboratory results coded with [[LOINC]]. Prescriptions and dispensing carry drug data using [[ATC]] classification. Clinical notes are free-text medical reports processed with NLP tools. Imaging metadata links to [[DICOM]] imaging data. Diagnostic coding in source data uses [[ICD-10]] / CIM-10 (PMSI); within the [[OMOP CDM]] layer, conditions and procedures are mapped to [[SNOMED CT]] as the standard target vocabulary.
 
 ## Standards and Interoperability
 Data is standardised to international standards: [[OMOP CDM]] as the primary common data model, [[HL7 FHIR]] for API access, and medical terminologies including [[LOINC]], CIM-10 ([[ICD-10]]), and [[ATC]]. This standardisation enabled AP-HP to join the international 4CE consortium (Consortium for Clinical Characterization of COVID-19 by EHR) for federated international analyses during the pandemic.

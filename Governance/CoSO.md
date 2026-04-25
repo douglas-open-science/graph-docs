@@ -13,6 +13,9 @@ founded: 2018
 parent_org: Ministere de l'Enseignement Superieur et de la Recherche
 tags:
   - icm/participates
+sources:
+  - https://www.ouvrirlascience.fr/the-committee-for-open-science/
+verified: true
 dg-publish: true
 ---
 
@@ -32,8 +35,8 @@ Open access to scientific publications; implementation of Plan S / cOAlition S i
 ### College Research Data
 [[FAIR Principles]] implementation for French research data; [[Recherche Data Gouv]] development and governance; DMP mandates via [[OPIDoR]]; disciplinary repository alignment ([[OpenNeuro]], [[EGA]], [[NCBI GEO]]); [[EHDS]] national implementation for health data.
 
-### College Open Software
-Open source software publication mandates; Software Heritage deposit recommendations; code citation practices; ORCID and software persistent identifiers.
+### College Europe & International
+Coordination of French participation in [[EOSC]] governance and service development; alignment with European open science initiatives and cOAlition S; international open science policy engagement.
 
 ### College Competences and Training
 Open science literacy in researcher training (doctoral schools); data steward profession development; [[RDMkit]] and [[OPIDoR]] DORANum training resources; evaluation reform (moving beyond impact factors — San Francisco Declaration / DORA).

@@ -3,7 +3,7 @@ name: FAIR Principles
 aliases:
   - FAIR
   - Findable Accessible Interoperable Reusable
-website: https://www.fairprinciples.org
+website: https://www.go-fair.org/fair-principles/
 type: framework
 scope: international
 domain:
@@ -17,8 +17,7 @@ dg-publish: true
 # FAIR Principles
 
 ## Overview
-The FAIR Principles are 15 guiding principles for scientific data management and stewardship, published in 2016 by Wilkinson et al. in *Nature Scientific Data* (DOI:10.1038/sdata.2016.18). FAIR stands for **Findable, Accessible, Interoperable, Reusable**. They are not a standard or a certification — they are a set of aspirational properties that data and metadata should have to maximise their value for both humans and machines. They are now mandated by most major funders worldwide including the EU (Horizon Europe, [[EOSC]], [[EHDS]]) and
-France ([[ANR Open Science Policy]], [[Ouvrir la Science]]).
+The FAIR Principles are 15 guiding principles for scientific data management and stewardship, published in 2016 by Wilkinson et al. in *Scientific Data* (DOI:10.1038/sdata.2016.18). FAIR stands for **Findable, Accessible, Interoperable, Reusable**. They are not a standard or a certification — they are a set of aspirational properties that data and metadata should have to maximise their value for both humans and machines. The principles emerged from a Lorentz Center workshop in January 2014 and were refined through the FORCE11 community before formal publication. They are now required by most major funders worldwide including the EU (Horizon Europe, [[EOSC]]) and France ([[ANR Open Science Policy]], [[Ouvrir la Science]]), and the [[EHDS]] secondary use infrastructure is aligned with them.
 
 ## The 15 Principles
 
@@ -70,8 +69,7 @@ and infrastructures. This distinction matters for the vault:
 | European infrastructure | [[EOSC]], [[ELIXIR]], [[OpenAIRE]] |
 
 ## Created By
-- [[FORCE11]] — co-authored the original 2016 Wilkinson et al. paper
-- [[RDA]] — produced the FAIR Data Maturity Model (RDA WG output, 2020)
+The FAIR Principles were co-authored by a diverse group of stakeholders from academia, industry, funding agencies, and publishers, convened at a Lorentz Center workshop in Leiden in January 2014. The first draft was published on the FORCE11 community website and refined over almost two years before formal publication in 2016. [[RDA]] produced the FAIR Data Maturity Model (RDA WG output, 2020), providing a standardised framework for assessing FAIR compliance.
 
 ## Actively Promoted / Measured By
 These bodies have FAIR as a core operational mandate — not just alignment:

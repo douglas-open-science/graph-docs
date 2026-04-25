@@ -13,6 +13,11 @@ founded: 2012
 parent_org: Investissements d'Avenir PIA / ANR (coordinated by CEA)
 tags:
   - icm/participates
+sources:
+  - https://francelifeimaging.fr/about/?lang=en
+  - https://francelifeimaging.fr/about/hubs/?lang=en
+  - https://francelifeimaging.fr/about/hubs/iam-analyse-management-de-linformation/?lang=en
+verified: true
 dg-publish: true
 ---
 
@@ -22,23 +27,16 @@ dg-publish: true
 France Life Imaging is the French national research infrastructure for in vivo biomedical imaging, federating regional imaging hubs across France covering MRI (preclinical and clinical), PET, optical imaging, ultrasound, and multimodal preclinical imaging. Founded in 2012 under the Investissements d'Avenir programme (PIA) and coordinated nationally by the **CEA** (Paris-Sud node), FLI provides open access to in vivo imaging platforms for academic and industrial researchers. It is the in vivo whole-body imaging counterpart to [[France BioImaging]] (cellular/subcellular scale imaging).
 
 ## Structure
-FLI is organised into **10 regional hubs** and **one transverse hub**:
+FLI is organised into 10 regional hubs and one transverse hub, coordinated by a national steering committee. The regional hubs are Paris Centre, Paris-Sud, Bordeaux, Grenoble, Lyon, Marseille, Grand Est, Occitan, Grand Ouest, and Nord-Ouest (the last three joined in 2020 and 2025). The Paris Centre hub incorporates platforms near Pitié-Salpêtrière, HEGP, Sainte-Anne, Cochin, and Bichat-Beaujon, including [[CENIR]]. The Paris-Sud hub is based at CEA NeuroSpin and SHFJ (Orsay/Saclay) and coordinates the CATI neuroimaging data management programme.
 
-### Regional hubs
-- **Paris Centre** — platforms at Pitié-Salpêtrière, HEGP, Sainte-Anne, Cochin, Bichat-Beaujon; includes **[[CENIR]]** and Institut de Myologie NMR lab
-- **Paris-Sud** — CEA NeuroSpin, SHFJ (Orsay/Saclay); CEA coordinates FLI nationally from this hub; includes [[CATI]] (listed under CEA/Paris-Sud)
-- **Bordeaux, Grenoble, Lyon, Marseille, Rennes/Grand Ouest, Montpellier, Toulouse, Lorraine/Grand Est, Nord-Ouest** — regional imaging platforms
-
-### Transverse hub: IAM (Information Analysis and Management)
-The IAM hub is FLI's data management infrastructure, coordinated by **INRIA** (Rennes). It integrates four pre-existing national data management solutions: **CATI** (CEA/Paris-Sud), SHANOIR (INRIA/Rennes), MediBase (CNRS/Strasbourg), and Archimed (INSERM/Nancy), alongside image processing tools VIP, MedInria, and BrainVisa.
+The transverse hub, IAM (Information Analysis and Management), builds the hardware and software infrastructure for storing, managing, and processing large sets of clinical and preclinical imaging data. It is scientifically coordinated by INRIA (Rennes), with contributions from CNRS, CEA MIRCen, and INSERM.
 
 ## Connections
 - ICM platform member: [[CENIR]] (Paris Centre hub)
-- CATI within FLI: [[CATI]] (listed under CEA/Paris-Sud node; IAM transverse hub)
+- CATI within FLI: [[CATI]] (Paris-Sud hub; CATI neuroimaging data management programme)
 - Coordinated by: [[CEA]] (national coordination from Paris-Sud node)
 - National counterpart: [[France BioImaging]] (cellular imaging)
 - European: [[Euro-BioImaging]] (Med-Hub covers in vivo modalities)
-- Standards: [[BIDS]], [[NIfTI]], [[DICOM]]
 - Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]], [[CNRS Open Science]]
 
 ## Resources

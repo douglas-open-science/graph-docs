@@ -13,6 +13,10 @@ status: active
 founded: 1978
 parent_org: French State (independent administrative authority)
 tags:
+sources:
+  - https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes
+  - https://www.cnil.fr/fr/cnil-direct/question/la-cnil-cest-quoi
+verified: true
 dg-publish: true
 ---
 
@@ -20,9 +24,7 @@ dg-publish: true
 
 ## Overview
 
-CNIL is France's independent data protection authority, established by the Loi Informatique et Libertés of 6 January 1978, one of the earliest national data protection laws in the world. It is responsible for ensuring that data processing activities in France comply with the GDPR (General Data Protection Regulation, EU 2016/679) and its French implementing legislation. CNIL has powers of investigation, sanction and guidance, and issues binding authorisations for certain categories of sensitive data processing, including health and genetic data.
-
-CNIL occupies a central position in the French research data ecosystem: virtually any research project involving personal health data, biological samples or genomic data requires either a CNIL authorisation or a declaration of conformity to a CNIL reference methodology before data collection or processing can begin.
+CNIL is France's independent data protection authority, established by the Loi Informatique et Libertés (loi n° 78-17) of 6 January 1978, one of the earliest national data protection laws in the world, predated only by those of Germany (1971) and Sweden (1973). CNIL is responsible for ensuring that data processing activities in France comply with the GDPR (Regulation EU 2016/679) and its French implementing legislation, and has powers of investigation, sanction, and guidance. It issues binding authorisations for certain categories of sensitive data processing, including health and genetic data, and virtually any research project involving personal health data in France requires either a CNIL authorisation or a declaration of conformity to a CNIL reference methodology before data collection or processing can begin. Under [[EHDS]], CNIL will play a supervisory role in French compliance with secondary use provisions, working alongside the [[Health Data Hub]] and whichever body France formally designates as its HDAB.
 
 ## Role in Health and Research Data
 
@@ -38,7 +40,7 @@ Access to the [[SNDS]] via the [[Health Data Hub]] is conditional on CNIL author
 
 ## Relationship to GDPR and EHDS
 
-CNIL is France's designated supervisory authority under GDPR and participates in the European Data Protection Board (EDPB), which coordinates enforcement across EU member states. In the context of the [[EHDS]] (European Health Data Space), CNIL will play a role in overseeing French compliance with the secondary use provisions of the regulation, working alongside the [[Health Data Hub]] in its role as the candidate French Health Data Access Body (HDAB).
+CNIL is France's designated supervisory authority under GDPR and participates in the European Data Protection Board (EDPB), which coordinates enforcement across EU member states. In the context of [[EHDS]], CNIL will play a role in overseeing French compliance with secondary use provisions, working alongside whichever body France formally designates as its HDAB. The HDAB designation remains unresolved as of 2025 (see [[ANS]] and [[Health Data Hub]]).
 
 ## Relationship to ANS and Code de la Santé Publique
 

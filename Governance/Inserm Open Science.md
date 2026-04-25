@@ -10,10 +10,14 @@ domain:
   - clinical
   - multimodal
 status: active
-founded: 2019
+founded: 2023
 parent_org: Inserm
 tags:
   - icm/uses
+sources:
+  - https://pro.inserm.fr/rubriques/en-labo/science-ouverte/la-science-ouverte-a-linserm
+  - https://insermbiblio.inserm.fr/la-science-ouverte/
+verified: true
 dg-publish: true
 ---
 

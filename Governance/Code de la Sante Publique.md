@@ -20,7 +20,7 @@ dg-publish: true
 ## Overview
 The Code de la Santé Publique (CSP) is the primary French legislative framework governing all aspects of public health, healthcare organisation, medical practice, and health data. For open neuroscience and biomedical research, the most relevant provisions are those regulating **health data access**, **biobanking**, **clinical research**, and **patient consent** — the legal layer underlying operational frameworks like [[Health Data Hub]] and [[EHDS]].
 
-The CSP is the domestic legal transposition of several European directives including the Clinical Trials Regulation (EU 536/2014, transposed as loi Jardé) and GDPR provisions for health data. It operates alongside the **Règlement Général sur la Protection des Données (RGPD/GDPR)** and the **Loi Informatique et Libertés** (LIL) for data protection.
+The CSP is the domestic legal framework that operates alongside several European regulations, including the Clinical Trials Regulation (EU 536/2014) and GDPR provisions for health data. France transposed clinical research requirements through the loi Jardé (2012), which was adopted before EU 536/2014 but has been progressively aligned with it. The CSP operates alongside the **Règlement Général sur la Protection des Données (RGPD/GDPR)** and the **Loi Informatique et Libertés** (LIL) for data protection.
 
 ## Key Provisions Relevant to Open Neuroscience
 
@@ -34,7 +34,7 @@ Legal framework for collections of biological samples (biobanques): authorisatio
 The loi Jardé (2012, fully implemented 2017) framework for research involving human subjects, distinguishing three categories: **Catégorie 1** — interventional research with risk > minimal (full RCP approval); **Catégorie 2** — interventional research minimal risk (simplified approval); **Catégorie 3** — non-interventional / observational research (CNIL/IRB declaration). This governs all clinical research at [[Paris Brain Institute]] and clinical platforms at [[NeurATRIS]] and [[Institut de Myologie]].
 
 ### Patient Consent and Data Sharing
-Informed consent requirements for data and sample collection, right to object to use of medical records for research (opt-out mechanisms), and conditions for waiving individual consent in retrospective studies (under MR-004 / MR-006 frameworks).
+Informed consent requirements for data and sample collection, right to object to use of medical records for research (opt-out mechanisms), and conditions for waiving individual consent in retrospective studies (under CNIL reference methodologies such as MR-007 for non-interventional studies).
 
 ## Operational Interface with Open Science
 The CSP creates the legal constraints within which French open science infrastructure operates: [[Health Data Hub]] data access is governed by CSP Articles L. 1460-1 ff.; [[OPIDoR]] JurisDoR legal resource centre interprets CSP requirements for research data management; [[EHDS]] secondary use rights (from 2029) will modify and complement existing CSP provisions under EU primacy.
