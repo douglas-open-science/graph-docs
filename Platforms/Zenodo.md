@@ -13,6 +13,10 @@ parent_org: CERN / OpenAIRE / EU
 tags:
   - icm/uses
 icon: https://zenodo.org/static/img/logos/zenodo-gradient-round.svg
+sources:
+  - https://zenodo.org
+  - https://about.zenodo.org
+verified: true
 dg-publish: true
 ---
 

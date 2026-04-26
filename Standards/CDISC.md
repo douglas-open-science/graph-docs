@@ -11,10 +11,13 @@ status: active
 founded: 1997
 tags:
   - icm/uses
+sources:
+  - https://www.cdisc.org/standards
+verified: true
 dg-publish: true
 ---
 
-# CDISC - Clinical Data Interchange Standards Consortium
+# CDISC — Clinical Data Interchange Standards Consortium
 
 ## Overview
 CDISC is the global standards body for clinical research data, developing and maintaining the data standards required for regulatory submissions to the FDA and EMA (the US and European medicines regulators). It is widely adopted in pharmaceutical clinical trials and increasingly in academic clinical neuroscience, including studies conducted through [[ECRIN]] and at academic hospital centres such as [[AP-HP]]. Its standards ensure that clinical trial data is structured, traceable, and reusable across studies and regulatory jurisdictions.

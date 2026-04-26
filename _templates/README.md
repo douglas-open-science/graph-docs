@@ -102,7 +102,34 @@ Quantitative claims (population counts, network sizes, concept counts) go out of
 
 ---
 
-## Section Guide
+## Pre-edit gate — check every proposed edit before submitting
+
+Before calling `edit_file` on any node, scan the proposed text against each item below. Do not submit the edit if any item fails.
+
+**Em-dashes**
+- [ ] No `—` anywhere in prose body text (search literally for `—`)
+- [ ] Exception: title lines using the abbreviation-primary format `# ABBREV — Full Name` are permitted
+- [ ] Exception: the Connections section label:value lines are permitted
+- [ ] If `—` appears anywhere else: replace with a comma, colon, or new sentence
+
+**Bold + em-dash bullet pattern**
+- [ ] No `**Term** — explanation` anywhere in the text (search for `**` followed by `—`)
+- [ ] If found: rewrite as a complete prose sentence or a `- **Term**: explanation` colon form
+
+**Bullet lists**
+- [ ] Descriptive sections (Overview, services, outputs, features, missions, structure) contain no bullet lists
+- [ ] If bullets exist in a descriptive section: rewrite as prose
+- [ ] Exception: Connections section uses label:value bullets — permitted
+- [ ] Exception: Resources section uses URL bullets — permitted
+- [ ] Exception: short enumerations where a list is genuinely clearest and every item is a complete sentence — permitted
+
+**Overview**
+- [ ] Overview is a single prose paragraph (no blank line splitting it into two)
+
+**Bold mid-sentence**
+- [ ] Bold used only on first-mention of a proper name or acronym, not on every occurrence of tool/programme names throughout the text
+
+---
 
 ### Overview (mandatory)
 Write a prose paragraph of 3-6 sentences covering: what the entity is, who runs it, its founding context, its core purpose, and why it matters for open neuroscience or the ICM context. Do not use bullet points here.

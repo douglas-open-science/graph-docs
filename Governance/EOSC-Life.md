@@ -14,16 +14,17 @@ status: completed
 founded: 2019
 parent_org: European Commission (Horizon 2020)
 tags:
+sources:
+  - https://www.eosc-life.eu
+  - https://workflowhub.eu
+verified: true
 dg-publish: true
 ---
 
 # EOSC-Life
 
 ## Overview
-
-EOSC-Life was a Horizon 2020 project (2019–2023) that brought together 13 of Europe's major life science research infrastructures to build open tools, workflows and data management solutions within the [[EOSC]] ecosystem. The project aimed to create a digital space where life science data across disciplines and infrastructures could be found, accessed, interoperated and reused in line with the [[FAIR Principles]].
-
-The 13 participating ESFRI (European Strategy Forum on Research Infrastructures) life science research infrastructures included [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[ELIXIR]], [[EMBL]], [[Euro-BioImaging]] and [[INSTRUCT-ERIC]], among others spanning marine biology, plant phenotyping, structural biology, biodiversity and systems biology. This breadth made EOSC-Life unique: it was the first initiative to operationalise cross-domain FAIR data sharing across the full breadth of European life science infrastructure.
+EOSC-Life was a Horizon 2020 project (2019–2023) that brought together 13 of Europe's major life science research infrastructures to build open tools, workflows and data management solutions within the [[EOSC]] ecosystem. The project aimed to create a digital space where life science data across disciplines and infrastructures could be found, accessed, interoperated and reused in line with the [[FAIR Principles]]. The 13 participating ESFRI life science research infrastructures included [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[ELIXIR]], [[EMBL]], and [[Euro-BioImaging]], among others spanning marine biology, plant phenotyping, structural biology, biodiversity and systems biology, making it the first initiative to operationalise cross-domain FAIR data sharing across the full breadth of European life science infrastructure.
 
 ## Key Outputs
 

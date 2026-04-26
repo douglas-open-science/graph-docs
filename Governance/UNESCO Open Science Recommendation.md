@@ -10,6 +10,10 @@ domain:
 status: active
 founded: 2021
 parent_org: UNESCO
+sources:
+  - https://www.unesco.org/en/open-science
+  - https://doi.org/10.54677/MNMH8546
+verified: true
 dg-publish: true
 ---
 
@@ -47,20 +51,10 @@ The Recommendation defines open science across four interconnected pillars:
 - Epistemic diversity in scientific practices
 
 ## Key Definitions
-The Recommendation provides the internationally agreed definition of open science:
-
-> *"Open science is defined as an inclusive construct that combines various movements
-> and practices aiming to make multilingual scientific knowledge openly available,
-> accessible and reusable for everyone, to increase scientific collaborations and
-> sharing of information for the benefits of science and society, and to open the
-> processes of scientific knowledge creation, evaluation and communication to
-> societal actors beyond the traditional scientific community."*
+The Recommendation defines open science as an inclusive construct combining various movements and practices aimed at making multilingual scientific knowledge openly available and reusable, increasing scientific collaborations and information sharing for the benefit of science and society, and opening the processes of scientific knowledge creation, evaluation, and communication to societal actors beyond the traditional scientific community.
 
 ## Implementation
-- UNESCO monitors implementation through biennial reports from member states
-- **Global Open Science Conference** — UNESCO convenes regular ministerial-level meetings on open science implementation
-- France reports implementation via [[CoSO]] and the [[Barometre Science Ouverte]]
-- The Recommendation explicitly endorses [[FAIR Principles]] as the technical framework for open research data
+UNESCO monitors implementation through biennial reports from member states. The Global Open Science Conference is a regular ministerial-level meeting UNESCO convenes on open science implementation. France reports implementation via [[CoSO]] and the [[Barometre Science Ouverte]]. The Recommendation explicitly endorses [[FAIR Principles]] as the technical framework for open research data.
 
 ## Connections
 - Aligns with: [[FAIR Principles]], [[Ouvrir la Science]], [[EC Open Science Policy]]

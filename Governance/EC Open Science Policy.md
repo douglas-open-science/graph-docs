@@ -11,15 +11,16 @@ domain:
 status: active
 founded: 2016
 parent_org: European Commission — DG Research and Innovation (DG RTD)
+sources:
+  - https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/open-science_en
+verified: true
 dg-publish: true
 ---
 
 # European Commission Open Science Policy
 
 ## Overview
-The European Commission's open science policy is the overarching EU framework mandating open access, FAIR data, and open science practices for all EU-funded research. Implemented through DG Research and Innovation (DG RTD), it provides the policy foundation for the [[EOSC]] ecosystem, shapes Horizon Europe grant conditions, and drives the [[EHDS]] regulatory framework.
-
-The EC open science policy operates through several instruments: mandatory grant conditions in Horizon Europe, the EOSC Partnership, EU legislation (EHDS, Data Governance Act, Data Act), and soft law guidance (recommendations, communications).
+The European Commission's open science policy is the overarching EU framework requiring open access, FAIR data, and open science practices for all EU-funded research. Implemented through DG Research and Innovation (DG RTD) since 2016, it provides the policy foundation for the [[EOSC]] ecosystem, shapes Horizon Europe grant conditions, and drives the [[EHDS]] regulatory framework. It operates through several instruments: mandatory grant conditions in Horizon Europe, the EOSC Partnership, EU legislation (EHDS, Data Governance Act, Data Act), and soft-law guidance via recommendations and communications.
 
 ## Key Policy Instruments
 

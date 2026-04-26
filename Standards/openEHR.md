@@ -12,6 +12,10 @@ domain:
 status: active
 founded: 1999
 parent_org: openEHR Foundation
+sources:
+  - https://openehr.org
+  - https://ckm.openehr.org
+verified: true
 dg-publish: true
 ---
 

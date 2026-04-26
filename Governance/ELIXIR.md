@@ -14,6 +14,10 @@ parent_org: ESFRI / EU Member States
 tags:
   - icm/participates
 icon: https://elixir-europe.org/favicon.ico
+sources:
+  - https://elixir-europe.org/about-us/who-we-are
+  - https://elixir-europe.org/platforms
+verified: true
 dg-publish: true
 ---
 

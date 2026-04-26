@@ -11,22 +11,19 @@ domain:
 status: active
 founded: 2013
 parent_org: Yale University
+sources:
+  - https://yoda.yale.edu
+verified: true
 dg-publish: true
 ---
 
 # YODA Project — Yale Open Data Access
 
 ## Overview
-The Yale University Open Data Access (YODA) Project is an independent, academic initiative housed at Yale University that facilitates responsible sharing of individual participant-level clinical trial data. Founded in 2013 by Joseph Ross and Harlan Krumholz at Yale School of Medicine, YODA operates as a trusted third-party intermediary between industry data holders and external researchers — taking full jurisdiction over data access decisions, removing conflicts of interest from the data sharing process.
-
-The YODA Project's mission is to promote open science and research transparency by making clinical trial data available for secondary analysis, meta-analysis, and replication while protecting participant confidentiality and ensuring good data stewardship.
+The Yale University Open Data Access (YODA) Project is an independent, academic initiative housed at Yale University that facilitates responsible sharing of individual participant-level clinical trial data. Founded in 2013 by Joseph Ross and Harlan Krumholz at Yale School of Medicine, YODA operates as a trusted third-party intermediary between industry data holders and external researchers, taking full jurisdiction over data access decisions and removing conflicts of interest from the data sharing process. Its mission is to promote open science and research transparency by making clinical trial data available for secondary analysis while protecting participant confidentiality.
 
 ## Model and Scope
-YODA's data-sharing model is distinctive:
-- **Independent jurisdiction** — data partners contractually transfer full decision-making authority to YODA; the Project, not the data owner, grants or denies access
-- **499 trials available** (as of 2024) — predominantly pharmaceutical and medical device trials from partners including Johnson & Johnson and SI-BONE
-- **385 requests processed** — ~95% approval rate; all requests and decisions publicly posted for transparency
-- **Secure enclave access** — approved researchers access data alongside protocols, analysis plans, and clinical study reports (CSRs) in a secure environment
+YODA's data-sharing model gives YODA independent jurisdiction: data partners contractually transfer full decision-making authority to YODA, so the Project rather than the data owner grants or denies access. As of 2024, 499 trials are available, predominantly pharmaceutical and medical device trials from partners including Johnson & Johnson and SI-BONE, with approximately 385 requests processed at a roughly 95% approval rate. All requests and decisions are publicly posted for transparency. Approved researchers access data alongside protocols, analysis plans, and clinical study reports in a secure enclave.
 
 ## Data Access Process
 1. Researcher submits proposal with analysis plan via YODA website

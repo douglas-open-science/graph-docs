@@ -13,16 +13,16 @@ status: active
 founded: 2018
 parent_org: Science Europe (secretariat)
 tags:
+sources:
+  - https://www.coalition-s.org
+verified: true
 dg-publish: true
 ---
 
 # cOAlition S — Plan S
 
 ## Overview
-
-cOAlition S is an international consortium of research funding organisations that launched Plan S in September 2018 with the goal of making all research outputs from publicly funded research immediately and fully open access, without embargo. The initiative was coordinated by Science Europe and announced with the support of the European Commission and the European Research Council. It represents the most significant coordinated policy intervention in scholarly publishing in the open access era.
-
-Plan S is articulated as a set of principles rather than a single policy: funders commit to requiring that publications resulting from their grants be made immediately open access under a Creative Commons licence (CC BY or equivalent), and to not funding publication in journals that do not offer a compliant open access route. The "S" was stated by cOAlition S to stand for "Science" as well as for the shock to the system the initiative intended to deliver.
+cOAlition S is an international consortium of research funding organisations that launched Plan S in September 2018 with the goal of making all research outputs from publicly funded research immediately and fully open access, without embargo. Coordinated by Science Europe and announced with the support of the European Commission and the European Research Council, it represents the most significant coordinated policy intervention in scholarly publishing in the open access era. Plan S is articulated as a set of principles rather than a single policy: funders commit to requiring that publications from their grants be immediately open access under a Creative Commons licence, and to not funding publication in journals that do not offer a compliant open access route.
 
 ## Principles and Implementation
 
@@ -34,15 +34,7 @@ The ten Plan S principles cover licence requirements, quality standards for open
 - **Journal checker tool**: a public tool allowing researchers to verify whether a specific journal is compliant with their funder's Plan S implementation
 
 ## Member Funders
-
-cOAlition S membership includes major European and international funders. Members directly relevant to this graph include:
-
-- **Agence Nationale de la Recherche (ANR)** — French national research funder; Plan S commitment embedded in [[ANR Open Science Policy]]
-- **European Research Council (ERC)** — EU flagship basic research funder; Plan S commitment embedded in [[EC Open Science Policy]]
-- **UKRI** — UK Research and Innovation; relevant to [[UK DRI]] and [[HDR UK]] funded research
-- **Wellcome Trust** — major international biomedical funder with open access and open data mandates aligned with Plan S
-- **NWO** — Dutch Research Council; relevant to [[Donders Institute]] funded research
-- **FWO** — Flemish Research Council; relevant to [[Mission Lucidity]] funded research
+cOAlition S membership includes major European and international funders. The Agence Nationale de la Recherche (ANR) is the French national research funder, with its Plan S commitment embedded in [[ANR Open Science Policy]]. The European Research Council (ERC) is the EU flagship basic research funder, with its Plan S commitment embedded in [[EC Open Science Policy]]. UKRI (UK Research and Innovation) is relevant to [[UK DRI]] and [[HDR UK]] funded research. Wellcome Trust is a major international biomedical funder with open access and open data mandates aligned with Plan S. NWO (Dutch Research Council) is relevant to [[Donders Institute]] funded research, and FWO (Flemish Research Council) is relevant to [[Mission Lucidity]] funded research.
 
 ## Relationship to Open Infrastructure
 

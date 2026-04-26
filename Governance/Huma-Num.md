@@ -11,6 +11,10 @@ domain:
 status: active
 founded: 2013
 parent_org: CNRS / Aix-Marseille Université / Campus Condorcet
+sources:
+  - https://www.huma-num.fr
+  - https://documentation.huma-num.fr/humanum-en/
+verified: false
 dg-publish: true
 ---
 
@@ -22,23 +26,13 @@ Huma-Num is the French national research infrastructure for digital humanities a
 While primarily serving humanities disciplines, Huma-Num is relevant to [[Paris Brain Institute]] through its overlap with cognitive and social neuroscience, its connection to the broader French open science infrastructure, and its role as a French node of the European **DARIAH** (Digital Research Infrastructure for the Arts and Humanities) and **CLARIN** (Common Language Resources and Technology Infrastructure) ERICs.
 
 ## Key Services
-- **Nakala** — persistent storage and publication service for research data and collections; assigns persistent identifiers (handles); exports to [[Recherche Data Gouv]] catalogue
-- **Isidore** — search platform aggregating French and European SHS open access publications and data
-- **Sharedocs** — collaborative document management
-- **Stylo** — semantic text editor for scholarly writing with structured metadata
-- **HumaNum Box** — collaborative file sharing and storage for research teams
-- **Consortium support** — Huma-Num supports 30+ national discipline-specific consortia (CAHIER, CORLI, etc.) for data standardisation in their fields
+Nakala is a persistent storage and publication service for research data and collections that assigns persistent identifiers (handles) and exports to the [[Recherche Data Gouv]] catalogue. Isidore is a search platform aggregating French and European SHS open access publications and data. Sharedocs provides collaborative document management, and Stylo is a semantic text editor for scholarly writing with structured metadata. HumaNum Box offers collaborative file sharing and storage for research teams. Finally, Huma-Num supports 30+ national discipline-specific consortia (CAHIER, CORLI, and others) for data standardisation in their fields.
 
 ## DARIAH and CLARIN Membership
-Huma-Num is the French node of two European ERICs:
-- **DARIAH-EU** — digital methods and infrastructure for arts and humanities research across Europe
-- **CLARIN-EU** — language resources and technology infrastructure for linguistics and language-based research
+Huma-Num is the French node of two European ERICs. DARIAH-EU supports digital methods and infrastructure for arts and humanities research across Europe. CLARIN-EU provides language resources and technology infrastructure for linguistics and language-based research.
 
 ## Relevance to Neuroscience
-The overlap with neuroscience is primarily through:
-- **Cognitive neuroscience** — studies of language, memory, and behaviour that bridge neuroscience and humanities methodology
-- **Open science alignment** — Huma-Num implements [[FAIR Principles]] and [[Ouvrir la Science]] for SHS; model for cross-domain open science practice
-- **Digital humanities tools** — applicable to qualitative research and patient narrative data in clinical neuroscience contexts
+The overlap with neuroscience is primarily through cognitive neuroscience studies of language, memory, and behaviour that bridge neuroscience and humanities methodology; through open science alignment, since Huma-Num implements [[FAIR Principles]] and [[Ouvrir la Science]] for SHS and serves as a model for cross-domain open science practice; and through digital humanities tools applicable to qualitative research and patient narrative data in clinical neuroscience contexts.
 
 ## Connections
 - Operated by: CNRS / Aix-Marseille Université

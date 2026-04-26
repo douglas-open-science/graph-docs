@@ -12,6 +12,9 @@ domain:
 status: active
 founded: 2001
 parent_org: US National Library of Medicine (NLM)
+sources:
+  - https://www.nlm.nih.gov/research/umls/rxnorm/
+verified: true
 dg-publish: true
 ---
 

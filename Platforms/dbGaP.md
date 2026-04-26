@@ -11,6 +11,9 @@ domain:
 status: active
 founded: 2006
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
+sources:
+  - https://dbgap.ncbi.nlm.nih.gov
+verified: true
 dg-publish: true
 ---
 

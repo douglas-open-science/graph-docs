@@ -14,15 +14,17 @@ parent_org: Human Brain Project / EU Horizon
 tags:
   - icm/participates
 icon: https://ebrains.eu/favicon.ico
+sources:
+  - https://ebrains.eu
+  - https://ebrains.eu/services/data-and-knowledge
+verified: true
 dg-publish: true
 ---
 
 # EBRAINS
 
 ## Overview
-EBRAINS is the open neuroscience research infrastructure created by the [[Human Brain Project]] (HBP) and launched as an independent infrastructure in 2020. It is the central European hub for brain data sharing, brain atlas services, simulation, and HPC for neuroscience, integrated into [[EOSC]] as a key service provider.
-
-EBRAINS is currently on the path to becoming an **ERIC** (European Research Infrastructure Consortium), which will give it permanent legal and funding status comparable to [[BBMRI-ERIC]], [[ELIXIR]], and [[EATRIS]].
+EBRAINS is the open neuroscience research infrastructure created by the [[Human Brain Project]] (HBP) and launched as an independent infrastructure in 2020. It is the central European hub for brain data sharing, brain atlas services, simulation, and HPC for neuroscience, integrated into [[EOSC]] as a key service provider. EBRAINS is currently on the path to becoming an ERIC (European Research Infrastructure Consortium), which will give it permanent legal and funding status comparable to [[BBMRI-ERIC]], [[ELIXIR]], and [[EATRIS]].
 
 ## Key Services
 
@@ -45,7 +47,7 @@ EBRAINS is currently on the path to becoming an **ERIC** (European Research Infr
 - **NEST, NEURON, and TVB** are simulation engines available via EBRAINS Lab.
 
 ### Live Papers
-**Live Papers** — interactive, reproducible scientific publications that embed data, code, and simulations directly in the paper; readers can re-execute analyses; built on EBRAINS infrastructure.
+Live Papers are interactive, reproducible scientific publications that embed data, code, and simulations directly in the paper so readers can re-execute analyses. They are built on EBRAINS infrastructure.
 
 ## EBRAINS and EOSC
 EBRAINS is one of the flagship neuroscience services within [[EOSC]]: EBRAINS datasets and services are discoverable via the EOSC Portal; openMINDS metadata is harvested by [[OpenAIRE]] for EU open science monitoring; EBRAINS is a model for domain-specific EOSC service integration.

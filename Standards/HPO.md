@@ -12,18 +12,20 @@ status: active
 founded: 2008
 parent_org: The Jackson Laboratory / Monarch Initiative
 icon: https://hpo.jax.org/favicon.ico
+sources:
+  - https://hpo.jax.org
+  - https://obofoundry.org/ontology/hp.html
+verified: true
 dg-publish: true
 ---
 
-# HPO - Human Phenotype Ontology
+# HPO — Human Phenotype Ontology
 
 ## Overview
-The Human Phenotype Ontology is the standard controlled vocabulary for describing human disease phenotypes — abnormal morphological, physiological, and behavioural features — in a machine-readable, hierarchically organised format. With 18,000+ terms covering all organ systems including the nervous system, HPO is the primary phenotype language for rare disease genomics globally. It is directly integrated into [[Phenopackets]] and is used by virtually every rare disease gene discovery programme.
+The Human Phenotype Ontology is the standard controlled vocabulary for describing human disease phenotypes in a machine-readable, hierarchically organised format. With over 18,000 terms as of 2024 covering all organ systems including the nervous system, HPO is the primary phenotype language for rare disease genomics globally. It is directly integrated into [[Phenopackets]] and is used by virtually every rare disease gene discovery programme.
 
 ## Created / Governed By
-- The Jackson Laboratory (JAX) and the Monarch Initiative — primary development
-- International rare disease community — community-curated ontology
-- Endorsed by: [[GA4GH]] (integrated into [[Phenopackets]])
+HPO is developed primarily by The Jackson Laboratory (JAX) and the Monarch Initiative. It is a community-curated ontology maintained by the international rare disease community and endorsed by [[GA4GH]] through integration into [[Phenopackets]].
 
 ## Key Features
 - HPO contains over 18,000 terms organised in a directed acyclic graph (DAG) hierarchy.

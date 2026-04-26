@@ -11,14 +11,18 @@ domain:
 status: active
 founded: 2005
 tags:
+sources:
+  - https://incf.org/about-incf
+  - https://www.incf.org/network/nodes/france
+verified: true
 dg-publish: true
 icon: https://summerofcode.withgoogle.com/media/org/incf/gnryoa8kunjogh9a-360.png
 ---
 
-# INCF - International Neuroinformatics Coordinating Facility
+# INCF — International Neuroinformatics Coordinating Facility
 
 ## Overview
-INCF coordinates neuroscience data standards and neuroinformatics infrastructure globally. It governs [[BIDS]], endorses [[NWB]], [[HED]], and [[NIDM]], runs a network of national nodes (including a French node via [[CNRS Open Science]]), and provides the INCF TrainingSpace open neuroscience training catalog.
+INCF is the international organisation for neuroscience data standards and neuroinformatics, established in 2005 through the OECD Global Science Forum and hosted by Karolinska Institutet in Stockholm. Its mission is to develop, evaluate, and endorse standards and best practices supporting open, FAIR, and citable neuroscience. INCF governs [[BIDS]] as its primary governing body, endorses [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]], and operates a network spanning 18 countries as of 2024. It runs the INCF TrainingSpace open neuroscience training catalogue and co-leads the GA4GH–INCF Neuroscience Community.
 
 ## Key Outputs
 INCF governs [[BIDS]] as its primary governing body, and endorses [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]]. It provides the INCF TrainingSpace open neuroscience training catalogue and maintains the INCF Standards and Best Practices collection.
@@ -37,7 +41,7 @@ INCF governs [[BIDS]] as its primary governing body, and endorses [[NWB]], [[HED
 
 ## Connections
 - Standards governed: [[BIDS]], [[NWB]], [[HED]], [[NIDM]]
-- French national node: coordinated via the French INCF node consortium (includes CNRS and affiliated institutions)
+- French national node: based at NeuroPSI (CNRS-Université Paris-Saclay), operating under ITMO Neurosciences authority
 - Partners: [[OHBM Open Science SIG]], [[RDA]], [[EBRAINS]], [[ReproNim]], [[GA4GH]]
 
 ## Resources

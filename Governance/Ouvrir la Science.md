@@ -28,7 +28,7 @@ dg-publish: true
 ## Overview
 Ouvrir la Science is the French national open science plan (2018, updated 2021-2024). It mandates open access to publications, FAIR research data deposit, open source software publication, and transformed research evaluation. Implemented by [[CoSO]] and enforced through [[ANR Open Science Policy]].
 
-## Key Pillars (2021–2024) — Second PNSO
+## Key Pillars of the Second PNSO (2021–2024)
 The Second National Plan for Open Science (2021–2024, https://www.ouvrirlascience.fr/second-national-plan-for-open-science-npos/) expanded the original 2018 PNSO with four pillars. The first pillar is **open access to publications** via [[HAL]], aligned with cOAlition S and Plan S. The second is **FAIR research data** via [[Recherche Data Gouv]], with mandatory DMPs via [[OPIDoR]]. The third is **open source software**, covering Software Heritage deposits and code citation. The fourth is **transforming research practices and incentives**, embedding open science in hiring and evaluation.
 
 ### Fonds National pour la Science Ouverte (FNSO)

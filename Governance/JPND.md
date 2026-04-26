@@ -12,24 +12,19 @@ domain:
 status: active
 founded: 2009
 parent_org: EU Member States / European Commission
+sources:
+  - https://neurodegenerationresearch.eu
+verified: true
 dg-publish: true
 ---
 
 # JPND — Joint Programme Neurodegenerative Disease Research
 
 ## Overview
-JPND (Joint Programme — Neurodegenerative Disease Research) is the largest international research initiative on neurodegenerative diseases, co-funded by EU member states and the European Commission. Established in 2009 under the ERA-NET framework, JPND coordinates and co-funds transnational research calls targeting Alzheimer's, Parkinson's, ALS, Huntington's, prion diseases, and related conditions. As of 2024, JPND involves 30+ participating countries, each contributing national funding matched by European co-funding.
-
-JPND connects the key institutes that are also [[CURE-ND]] alliance members: [[DZNE]] (Germany), [[UK DRI]] (UK), and [[Paris Brain Institute]] (France).
+JPND (Joint Programme on Neurodegenerative Disease Research) is the largest international research initiative on neurodegenerative diseases, co-funded by EU member states and the European Commission. Established in 2009 under the ERA-NET framework, JPND coordinates and co-funds transnational research calls targeting Alzheimer's, Parkinson's, ALS, Huntington's, prion diseases, and related conditions, with 30+ participating countries as of 2024. It connects the key institutes that are also [[CURE-ND]] alliance members: [[DZNE]] (Germany), [[UK DRI]] (UK), and [[Paris Brain Institute]] (France).
 
 ## Structure and Funding Mechanism
-JPND operates through transnational joint calls (JTC — Joint Transnational Calls), in which national funding agencies co-fund multi-country consortia addressing shared research priorities.
-
-Key funding categories:
-- **Basic research** — molecular mechanisms of neurodegeneration
-- **Translational research** — disease models, biomarkers, therapeutic targets
-- **Clinical research** — trial platforms, digital biomarkers, prevention
-- **Health and social care** — care systems, patient registries, quality of life
+JPND operates through transnational joint calls (JTC, or Joint Transnational Calls), in which national funding agencies co-fund multi-country consortia addressing shared research priorities. Funded categories include basic research into molecular mechanisms of neurodegeneration, translational research covering disease models, biomarkers, and therapeutic targets, clinical research involving trial platforms, digital biomarkers, and prevention, and health and social care research addressing care systems, patient registries, and quality of life.
 
 ## Open Science Alignment
 JPND has established an **Ethics Board** addressing open data and responsible conduct standards across its funded programmes. The programme explicitly promotes:

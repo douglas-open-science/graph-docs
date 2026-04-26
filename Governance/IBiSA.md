@@ -28,26 +28,16 @@ IBiSA is a **Groupement d'Intérêt Scientifique (GIS)** founded in 2007 under t
 IBiSA played a foundational role in shaping the current French research infrastructure landscape: its labelling and structuring actions between 2007 and 2013 directly enabled the emergence of the first **Infrastructures Nationales en Biologie-Santé (INBS)**, and the vast majority of platforms now listed on the MESR national roadmap carry the IBiSA label.
 
 ## Structure and Governance
-IBiSA operates as a GIS — a contractual consortium with no legal personality of its own, governed by its eight member institutions: CNRS, INSERM, INRAE, CEA, INRIA, INCa (Institut National du Cancer), France Universités, and the MESR (via DGRI and DGES). The GIS is administered by a secretariat based in Paris and coordinated by a steering committee drawn from its member organisations.
+IBiSA operates as a GIS (Groupement d'Intérêt Scientifique), a contractual consortium with no legal personality of its own, governed by its eight member institutions: CNRS, INSERM, INRAE, CEA, INRIA, INCa (Institut National du Cancer), France Universités, and the MESR (via DGRI and DGES). The GIS is administered by a secretariat based in Paris and coordinated by a steering committee drawn from its member organisations.
 
 ## Missions
-IBiSA carries out four main types of activity:
-
-**Labelling** — IBiSA runs annual competitive calls (appels d'offres Plateformes and CRB) to award its label to platforms and biological resource centres demonstrating scientific excellence, openness to the community, and quality management. The IBiSA label is a nationally recognised mark of quality for French life sciences platforms and is a prerequisite for membership in most INBS.
-
-**Funding** — IBiSA provides direct financial support to labelled platforms for equipment investment and methodological or technological development projects. It is the only funding instrument shared across all member institutions in the life sciences.
-
-**Quality support** — IBiSA promotes quality management and certification among its labelled platforms, including ISO-aligned approaches, and organises training workshops on quality practice and ecological footprint.
-
-**INBS coordination** — IBiSA acts as intermediary and facilitator between the full network of 27 INBS and their supervising institutions. It participates in the INBS club (an informal coordination forum), advises on structural and operational optimisation, and supports the creation of regional governance structures and disciplinary networks.
+IBiSA runs annual competitive calls (appels d'offres Plateformes and CRB) to award its label to platforms and biological resource centres demonstrating scientific excellence, openness to the community, and quality management. The IBiSA label is a nationally recognised mark of quality for French life sciences platforms and is a prerequisite for membership in most INBS. IBiSA also provides direct financial support to labelled platforms for equipment investment and methodological or technological development projects, and is the only funding instrument shared across all member institutions in the life sciences. A third strand of activity covers quality management and certification, including ISO-aligned approaches and training workshops on quality practice and ecological footprint. Finally, IBiSA acts as intermediary and facilitator between the full network of 27 INBS and their supervising institutions, participating in the INBS club, advising on structural and operational optimisation, and supporting the creation of regional governance structures and disciplinary networks.
 
 ## Relationship to INBS
 All platforms within the [[INBS]] ecosystem are typically IBiSA-labelled. IBiSA thus operates one level below the INBS tier: where INBS are the federated national infrastructures (e.g. [[France BioImaging]], [[France Life Imaging]], [[IFB]]), IBiSA is the body that individually labels and funds the constituent platforms that make up those infrastructures. This layered relationship means IBiSA's label is effectively the entry point into the national infrastructure system.
 
 ## ICM-Labelled Platforms
-Two core platforms at [[Paris Brain Institute]] hold the IBiSA label:
-- **[[CENIR]]** — multimodal human neuroimaging (MRI, PET-MRI, MEG, EEG, TMS); IBiSA-labelled platform within [[France Life Imaging]]
-- **[[iGENSEQ]]** — next-generation sequencing; IBiSA-labelled platform for genomics
+Two core platforms at [[Paris Brain Institute]] hold the IBiSA label. [[CENIR]] is the multimodal human neuroimaging platform (MRI, PET-MRI, MEG, EEG, TMS) and an IBiSA-labelled platform within [[France Life Imaging]]. [[iGENSEQ]] is an IBiSA-labelled next-generation sequencing platform.
 
 ## Connections
 - Type: GIS (Groupement d'Intérêt Scientifique)

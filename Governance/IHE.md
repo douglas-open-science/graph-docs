@@ -12,16 +12,17 @@ status: active
 founded: 1998
 parent_org: HIMSS / RSNA (founding sponsors; now independent)
 tags:
+sources:
+  - https://www.ihe.net
+  - https://www.ihe-europe.net
+verified: true
 dg-publish: true
 ---
 
 # IHE — Integrating the Healthcare Enterprise
 
 ## Overview
-
-IHE is an international initiative that produces implementation specifications — called integration profiles — that define precisely how health IT standards such as [[HL7 FHIR]], [[DICOM]], and [[SNOMED CT]] should be applied together to solve specific clinical interoperability problems. Where standards bodies define the vocabulary and syntax, IHE defines the choreography: which transactions occur in which order, which actors send and receive them, and which options are required versus voluntary.
-
-Founded in 1998 as a collaboration between HIMSS and the Radiological Society of North America (RSNA), IHE has since expanded far beyond radiology into laboratory, pathology, pharmacy, patient identity, document sharing, and IT infrastructure. It is now governed as an independent international organisation with national deployment initiatives active across Europe, North America, Asia and Australia.
+IHE is an international initiative that produces implementation specifications called integration profiles, which define precisely how health IT standards such as [[HL7 FHIR]], [[DICOM]], and [[SNOMED CT]] should be applied together to solve specific clinical interoperability problems. Founded in 1998 as a collaboration between HIMSS and the Radiological Society of North America (RSNA) and now governed as an independent international organisation, IHE has expanded from radiology into laboratory, pathology, pharmacy, patient identity, document sharing, and IT infrastructure, with national deployment initiatives active across Europe, North America, Asia, and Australia. Where standards bodies define the vocabulary and syntax, IHE defines the choreography: which transactions occur in which order, which actors send and receive them, and which options are required versus voluntary.
 
 ## Integration Profiles
 

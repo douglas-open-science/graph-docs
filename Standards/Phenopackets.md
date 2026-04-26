@@ -12,10 +12,14 @@ domain:
 status: active
 founded: 2019
 parent_org: GA4GH
+sources:
+  - https://www.ga4gh.org/product/phenopackets/
+  - https://phenopacket-schema.readthedocs.io
+verified: true
 dg-publish: true
 ---
 
-# Phenopackets - GA4GH Phenopacket Schema
+# Phenopackets — GA4GH Phenopacket Schema
 
 ## Overview
 The GA4GH Phenopacket Schema is a community standard for the computable exchange of clinical and phenotypic data linked to genomic information. It provides a human- and machine-readable structure that captures a patient's phenotypic features (using [[HPO]] terms), diagnoses, biosample data, genomic variants (via [[VCF]] / VRS), medical actions, and pedigree information in a single coherent package. Adopted as an ISO standard (ISO/TS 5435:2022), it is the key bridge between the clinical phenotype world and the genomics world.

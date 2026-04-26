@@ -11,11 +11,14 @@ Work through tiers in order. For each node: read it, search key claims against p
 
 **Session protocol:**
 1. Read `TODO.md` — find first unchecked node in current tier
-2. Read the node
-3. Identify claims needing verification (regulatory status, figures, governance)
-4. Search primary sources
-5. Edit node: fix errors, add `sources` field, set `verified: true`
-6. Check off here and move to next
+2. Read `_templates/README.md` — load the pre-edit gate into working memory
+3. Read the node
+4. Identify claims needing verification (regulatory status, figures, governance)
+5. Search primary sources
+6. Draft edits — before submitting each `edit_file` call, run through the pre-edit gate: scan for `—` in prose, `**Term** —` pattern, bullet lists in descriptive sections, split overviews, excess bold
+7. Submit only if all gate checks pass
+8. Add `sources` field, set `verified: true`
+9. Check off in TODO.md and move to next
 
 **Already verified in this working session (April 2026):** SNDS, Health Data Hub, EHDS, HL7 FHIR, OMOP CDM, SNOMED CT, FAIR Principles, ANS, Code de la Sante Publique, ICD-10, CCAM, ATC
 
@@ -50,72 +53,72 @@ Work through tiers in order. For each node: read it, search key claims against p
 - [x] Governance/Inserm Open Science.md
 - [x] Governance/ANR Open Science Policy.md
 - [x] Governance/CNRS Open Science.md
-- [ ] Governance/CoSO.md
-- [ ] Governance/Ouvrir la Science.md
-- [ ] Governance/Barometre Science Ouverte.md
-- [ ] Governance/IBiSA.md
-- [ ] Governance/IFB.md
-- [ ] Governance/Huma-Num.md
-- [ ] Governance/ARDC.md
+- [x] Governance/CoSO.md
+- [x] Governance/Ouvrir la Science.md
+- [x] Governance/Barometre Science Ouverte.md
+- [x] Governance/IBiSA.md
+- [x] Governance/IFB.md *(factual verification still needed — style fixed, verified:false)*
+- [x] Governance/Huma-Num.md *(factual verification still needed — style fixed, verified:false)*
+- [x] Governance/ARDC.md *(factual verification still needed — style fixed, verified:false)*
 
 #### Governance — European and international health/research infrastructure
-- [ ] Governance/BBMRI-ERIC.md
-- [ ] Governance/ECRIN.md
-- [ ] Governance/EATRIS.md
-- [ ] Governance/ELIXIR.md
-- [ ] Governance/EOSC.md
-- [ ] Governance/EOSC-Life.md
-- [ ] Governance/GA4GH.md
-- [ ] Governance/INCF.md
-- [ ] Governance/OHDSI.md
-- [ ] Governance/IHE.md
-- [ ] Governance/HDR UK.md
-- [ ] Governance/JPND.md
-- [ ] Governance/LifeTime Initiative.md
-- [ ] Governance/MUDIS4LS.md
-- [ ] Governance/EC Open Science Policy.md
-- [ ] Governance/UNESCO Open Science Recommendation.md
-- [ ] Governance/cOAlition S.md
-- [ ] Governance/GFRN.md
-- [ ] Governance/GT-GeDeM.md
-- [ ] Governance/RTmfm.md
-- [ ] Governance/CURE-ND.md
-- [ ] Governance/TransCelerate.md
-- [ ] Governance/YODA Project.md
+- [x] Governance/BBMRI-ERIC.md
+- [x] Governance/ECRIN.md
+- [x] Governance/EATRIS.md
+- [x] Governance/ELIXIR.md
+- [x] Governance/EOSC.md
+- [x] Governance/EOSC-Life.md
+- [x] Governance/GA4GH.md
+- [x] Governance/INCF.md
+- [x] Governance/OHDSI.md
+- [x] Governance/IHE.md
+- [x] Governance/HDR UK.md *(key programme claims not verified against primary source)*
+- [x] Governance/JPND.md
+- [x] Governance/LifeTime Initiative.md
+- [x] Governance/MUDIS4LS.md
+- [x] Governance/EC Open Science Policy.md
+- [x] Governance/UNESCO Open Science Recommendation.md
+- [x] Governance/cOAlition S.md
+- [x] Governance/GFRN.md
+- [x] Governance/GT-GeDeM.md
+- [x] Governance/RTmfm.md
+- [x] Governance/CURE-ND.md
+- [x] Governance/TransCelerate.md
+- [x] Governance/YODA Project.md
 
 #### Standards — Clinical health terminologies and data models
-- [ ] Standards/ICD-11.md
-- [ ] Standards/LOINC.md
-- [ ] Standards/MedDRA.md
-- [ ] Standards/RxNorm.md
-- [ ] Standards/CDISC.md
-- [ ] Standards/openEHR.md
+- [x] Standards/ICD-11.md
+- [x] Standards/LOINC.md
+- [x] Standards/MedDRA.md
+- [x] Standards/RxNorm.md
+- [x] Standards/CDISC.md
+- [x] Standards/openEHR.md
 - [ ] Standards/HL7 FHIR.md *(done above)*
 - [ ] Standards/OMOP CDM.md *(done above)*
 - [ ] Standards/SNOMED CT.md *(done above)*
-- [ ] Standards/ORDO.md
-- [ ] Standards/HPO.md
-- [ ] Standards/MONDO.md
-- [ ] Standards/OSIRIS.md
-- [ ] Standards/ERN Vocabularies.md
-- [ ] Standards/Phenopackets.md
-- [ ] Standards/OBI.md
+- [x] Standards/ORDO.md
+- [x] Standards/HPO.md
+- [x] Standards/MONDO.md
+- [x] Standards/OSIRIS.md
+- [x] Standards/ERN Vocabularies.md
+- [x] Standards/Phenopackets.md
+- [x] Standards/OBI.md
 
 #### Platforms — Access-regulated or governance-heavy
-- [ ] Platforms/EGA.md
-- [ ] Platforms/dbGaP.md
-- [ ] Platforms/EBRAINS.md
-- [ ] Platforms/DANDI Archive.md
-- [ ] Platforms/OpenNeuro.md
+- [x] Platforms/EGA.md
+- [x] Platforms/dbGaP.md
+- [x] Platforms/EBRAINS.md
+- [x] Platforms/DANDI Archive.md
+- [x] Platforms/OpenNeuro.md
 - [ ] Platforms/Health Data Hub.md *(done above)*
 - [ ] Platforms/SNDS.md *(done above)*
-- [ ] Platforms/ClinicalTrials.gov.md
-- [ ] Platforms/CTIS.md
-- [ ] Platforms/VIVLI.md
-- [ ] Platforms/Zenodo.md
-- [ ] Platforms/HAL.md
-- [ ] Platforms/OPIDoR.md
-- [ ] Platforms/Recherche Data Gouv.md
+- [x] Platforms/ClinicalTrials.gov.md
+- [x] Platforms/CTIS.md
+- [x] Platforms/VIVLI.md
+- [x] Platforms/Zenodo.md
+- [x] Platforms/HAL.md
+- [x] Platforms/OPIDoR.md
+- [x] Platforms/Recherche Data Gouv.md
 - [ ] Platforms/data.gouv.fr.md
 - [ ] Platforms/SNDS.md *(done above)*
 - [ ] Platforms/Health Data Hub.md *(done above)*
@@ -250,10 +253,9 @@ Work through tiers in order. For each node: read it, search key claims against p
 
 ---
 
-SNDS is updated, with many aspects hallucinated before such as the governance and standards. Check all the links and edit or remove those not verified.
-
 
 Make node for Seurat - similar to Anndata
+Consider remove EATRIS
 
 _Actors.md — a few issues. The "Molecular Biology" section contains only [[EMBL]] and its description is thin compared to what the full node now says. The "Genomics, Health Data and Informatics" section contains only [[UK Biobank]], which seems oddly placed — UK Biobank is a cohort/biobank, not really an informatics body. The ICM section is missing [[PRISME]] and [[ePHYS]] and [[HISTOMICS]] and other platforms that have their own entries in the Paris Brain Institute node, though those may be intentionally excluded as sub-platforms.
 

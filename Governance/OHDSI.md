@@ -11,13 +11,17 @@ domain:
 status: active
 founded: 2014
 parent_org: Columbia University (coordinating)
+sources:
+  - https://ohdsi.org
+  - https://www.ohdsi.org/data-standardization/
+verified: true
 dg-publish: true
 ---
 
 # OHDSI — Observational Health Data Sciences and Informatics
 
 ## Overview
-OHDSI (pronounced "Odyssey") is an international, open-science collaborative established in 2014 that generates evidence from observational health data through transparent, reproducible, and multi-database analytics. OHDSI maintains the [[OMOP CDM]] standard, develops the open-source tools that run on it, and coordinates a global network of 500+ data partners covering 700M+ patient records in 30+ countries — enabling large-scale pharmacoepidemiological and outcomes research that no single institution could conduct alone.
+OHDSI (pronounced "Odyssey") is an international, open-science collaborative established in 2014 that generates evidence from observational health data through transparent, reproducible, and multi-database analytics. OHDSI maintains the [[OMOP CDM]] standard, develops the open-source tools that run on it, and coordinates a global network of 300+ data sources covering nearly 1 billion patient records across 30+ countries as of 2024, enabling large-scale pharmacoepidemiological and outcomes research that no single institution could conduct alone.
 
 While [[OMOP CDM]] is the *standard*, OHDSI is the *community and network* that makes it operationally useful.
 
@@ -56,7 +60,7 @@ OHDSI maintains an open **Phenotype Library** of validated ATLAS cohort definiti
 - Adopted by: [[Health Data Hub]], [[EDS AP-HP]], [[ECRIN]], [[BBMRI-ERIC]]
 - Tools: ATLAS, ACHILLES, HADES R packages, DataQualityDashboard
 - Vocabularies (via Athena): [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[MedDRA]], [[RxNorm]], [[CCAM]], [[HPO]], [[MONDO]]
-- Mandated by: [[EHDS]] (OMOP CDM for secondary use)
+- Recommended by: [[EHDS]] (OMOP CDM for secondary use)
 - Working group: [[OHDSI Clinical Trials Working Group]] (SDTM↔OMOP conversion conventions)
 
 ## Resources

@@ -11,13 +11,17 @@ status: active
 founded: 2018
 parent_org: European Commission
 icon: https://eosc.eu/favicon.ico
+sources:
+  - https://eosc.eu
+  - https://eosc.eu/eosc-association
+verified: true
 dg-publish: true
 ---
 
-# EOSC - European Open Science Cloud
+# EOSC — European Open Science Cloud
 
 ## Overview
-EOSC (European Open Science Cloud) is the EU's federated infrastructure for research data, services, and tools across European research communities. Established in 2018 and governed by the EOSC Association, it mandates [[FAIR Principles]] compliance for all EU-funded research outputs and federates open science services across national and thematic infrastructures. EOSC integrates major European research infrastructures including [[EBRAINS]], [[OpenAIRE]], and [[ELIXIR]], as well as national platforms such as [[Recherche Data Gouv]] in France. It provides the policy and technical framework within which the European Research Area's open data commitments are implemented, and is closely aligned with [[EHDS]] for health data.
+EOSC (European Open Science Cloud) is the EU's federated infrastructure for research data, services, and tools across European research communities. Established in 2018 and governed by the EOSC Association, it requires [[FAIR Principles]] compliance for all EU Horizon Europe-funded research outputs and federates open science services across national and thematic infrastructures. EOSC integrates major European research infrastructures including [[EBRAINS]], [[OpenAIRE]], and [[ELIXIR]], as well as national platforms such as [[Recherche Data Gouv]] in France. It provides the policy and technical framework within which the European Research Area's open data commitments are implemented, and is closely aligned with [[EHDS]] for health data.
 
 ## Connections
 - Integrated: [[EBRAINS]], [[OpenAIRE]], [[ELIXIR]], [[Zenodo]]

@@ -10,10 +10,14 @@ domain:
   - clinical
 status: active
 founded: 2013
+sources:
+  - https://www.ga4gh.org/about-us/
+  - https://www.ga4gh.org/genomic-data-toolkit/
+verified: true
 dg-publish: true
 ---
 
-# GA4GH - Global Alliance for Genomics and Health
+# GA4GH — Global Alliance for Genomics and Health
 
 ## Overview
 GA4GH is the international standards-setting body for genomics and health-related data sharing, analogous to [[INCF]] for neuroscience. Founded in 2013 by a consortium of research and clinical institutions, it develops a coordinated suite of technical standards and policy frameworks to enable responsible, federated sharing of genomic and clinical data at scale. Its standards are directly relevant to [[Paris Brain Institute]] through neurogenomics research, rare neurological disease diagnostics, and compliance with [[EHDS]] secondary use requirements.
@@ -42,7 +46,6 @@ The **GA4GH Neuroscience Community** (https://www.ga4gh.org/community/neuroscien
 - Ontologies used: [[HPO]] (Human Phenotype Ontology, integrated in Phenopackets)
 - Interoperates with: [[HL7 FHIR]], [[OMOP CDM]], [[SNOMED CT]]
 - Adopted by: [[BBMRI-ERIC]], [[ELIXIR]], [[UK Biobank]], [[Health Data Hub]]
-- Required by: [[EHDS]] (genomic data secondary use from March 2031)
 - Partners: [[INCF]] (GA4GH–INCF Neuroscience Community co-lead programme)
 - Related: [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]]
 

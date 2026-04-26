@@ -12,13 +12,16 @@ parent_org: Stanford Center for Reproducible Neuroscience
 tags:
   - icm/uses
 icon: https://openneuro.org/favicon.ico
+sources:
+  - https://openneuro.org
+verified: true
 dg-publish: true
 ---
 
 # OpenNeuro
 
 ## Overview
-OpenNeuro is the leading open-access repository for neuroimaging data (MRI, EEG, MEG, iEEG, PET). All uploads must be in [[BIDS]] format. It hosts 1,000+ datasets under CC0/PDDL licences with DOI assignment and DataLad-based versioning.
+OpenNeuro is the leading open-access repository for neuroimaging data, covering MRI, EEG, MEG, iEEG, and PET modalities. All uploads must be in [[BIDS]] format. It hosts over 1,000 datasets as of 2024 under CC0/PDDL licences with DOI assignment and DataLad-based versioning, operated by the Stanford Center for Reproducible Neuroscience.
 
 ## Connections
 - Requires: [[BIDS]]

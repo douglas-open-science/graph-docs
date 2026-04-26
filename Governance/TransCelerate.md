@@ -9,13 +9,16 @@ domain:
   - clinical
 status: active
 founded: 2012
+sources:
+  - https://www.transceleratebiopharmainc.com
+verified: true
 dg-publish: true
 ---
 
 # TransCelerate BioPharma
 
 ## Overview
-TransCelerate BioPharma is a non-profit industry consortium of major pharmaceutical companies (20+ members including AstraZeneca, Bristol Myers Squibb, Eli Lilly, GSK, Johnson & Johnson, Novartis, Pfizer, Roche, Sanofi, and others) established in 2012 with the mission to improve the efficiency, quality, and cost-effectiveness of biopharmaceutical clinical research. Rather than competing on trial operations, Thranscelerate members collaborate on shared challenges that affect the entire industry.
+TransCelerate BioPharma is a non-profit industry consortium of major pharmaceutical companies (20+ members including AstraZeneca, Bristol Myers Squibb, Eli Lilly, GSK, Johnson & Johnson, Novartis, Pfizer, Roche, Sanofi, and others) established in 2012 with the mission to improve the efficiency, quality, and cost-effectiveness of biopharmaceutical clinical research. Rather than competing on trial operations, TransCelerate members collaborate on shared challenges that affect the entire industry.
 
 ## Key Programmes
 

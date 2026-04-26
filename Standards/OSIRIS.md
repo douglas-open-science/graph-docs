@@ -12,6 +12,10 @@ status: active
 founded: 2015
 parent_org: INCa (Institut National du Cancer)
 tags:
+sources:
+  - https://ig-osiris.cancer.fr/ig/osiris/
+  - https://pmc.ncbi.nlm.nih.gov/articles/PMC8140800/
+verified: true
 dg-publish: true
 ---
 
@@ -21,13 +25,7 @@ dg-publish: true
 OSIRIS (Interoperability and data sharing of clinical and biological data in Oncology) is a French national minimum data set and Common Data Model for clinical and genomic data sharing in oncology, developed through a bottom-up national consensus process launched in 2015. Funded by INCa (the French National Cancer Institute), it was built by a task force of Integrated Cancer Research Sites (SIRICs), comprehensive cancer centres (Unicancer network), and university hospitals. The resulting model specifies 67 clinical items and 65 omics items in an event-based data model that captures longitudinal disease course, treatment, and genomic findings in precision medicine trials. OSIRIS is aligned with [[HL7 FHIR]] (a full FHIR R4 Implementation Guide exists), approved by a National Plan Strategic Committee, and freely released.
 
 ## Scope and Model
-The OSIRIS event-based data model organises data around Treatment Plan Episodes (TPEs) — clinical moments anchored to treatment decisions — and captures:
-- **Patient characteristics** — demographics, family history, clinical trial participation
-- **Disease characteristics** — ICD-O-3 tumour histology, ICD-10 diagnosis coding
-- **Treatment** — drug administration, surgical procedures, radiotherapy, adverse events
-- **Genomics** — sequencing analysis, SNVs, copy number variants, fusions, annotations
-- **Response evaluation** — RECIST, biomarker measurements
-- **Imaging** — radiomics, imaging study metadata
+The OSIRIS event-based data model organises data around Treatment Plan Episodes (TPEs), clinical moments anchored to treatment decisions. It captures patient characteristics (demographics, family history, clinical trial participation), disease characteristics (ICD-O-3 tumour histology, ICD-10 diagnosis coding), treatment (drug administration, surgical procedures, radiotherapy, adverse events), genomics (sequencing analysis, SNVs, copy number variants, fusions, annotations), response evaluation (RECIST, biomarker measurements), and imaging (radiomics, imaging study metadata).
 
 ## Terminologies Used
 OSIRIS relies on international standards throughout:

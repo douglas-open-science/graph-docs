@@ -12,15 +12,17 @@ domain:
 status: active
 founded: 2023
 parent_org: European Medicines Agency (EMA) / European Commission
+sources:
+  - https://euclinicaltrials.eu
+  - https://www.ema.europa.eu/en/human-regulatory-overview/research-and-development/clinical-trials-human-medicines/clinical-trials-regulation
+verified: true
 dg-publish: true
 ---
 
 # CTIS — EU Clinical Trials Information System
 
 ## Overview
-The Clinical Trials Information System (CTIS) is the EU's centralised portal for the authorisation, supervision, and transparency of clinical trials conducted under EU Clinical Trials Regulation 536/2014 (EU CTR). Operated by the European Medicines Agency (EMA), CTIS replaced the previous EudraCT system and became the mandatory registration and submission platform for all new clinical trials in the EU and European Economic Area from 31 January 2023. All EudraCT trials were required to transition to CTIS by 31 January 2025.
-
-CTIS centralises what was previously fragmented across 30 national competent authorities (NCAs) into a single EU-wide workflow: sponsors submit one application to CTIS, and the relevant member states coordinate their assessment through the system. For trials conducted at academic neurology centres such as those supported by [[ECRIN]] and [[NeurATRIS]], CTIS is the operational gateway to all EU regulatory authorisation, ethics review, and results submission.
+The Clinical Trials Information System (CTIS) is the EU's centralised portal for the authorisation, supervision, and transparency of clinical trials conducted under EU Clinical Trials Regulation 536/2014 (EU CTR). Operated by the European Medicines Agency (EMA), CTIS replaced the previous EudraCT system and became the mandatory registration and submission platform for all new clinical trials in the EU and EEA from 31 January 2023, with all existing EudraCT trials required to transition by 31 January 2025. For trials conducted at academic neurology centres such as those supported by [[ECRIN]] and [[NeurATRIS]], CTIS is the operational gateway to all EU regulatory authorisation, ethics review, and results submission.
 
 ## What CTIS Provides
 

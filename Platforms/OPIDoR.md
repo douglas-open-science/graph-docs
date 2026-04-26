@@ -16,6 +16,10 @@ parent_org: INIST-CNRS / Ministère de l'Enseignement Supérieur et de la Recher
 tags:
   - icm/uses
 icon: https://opidor.fr/favicon.ico
+sources:
+  - https://opidor.fr
+  - https://dmp.opidor.fr
+verified: true
 dg-publish: true
 ---
 

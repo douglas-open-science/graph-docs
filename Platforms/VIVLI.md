@@ -9,15 +9,16 @@ domain:
   - clinical
 status: active
 founded: 2016
+sources:
+  - https://vivli.org
+verified: true
 dg-publish: true
 ---
 
 # VIVLI — Center for Global Clinical Research Data
 
 ## Overview
-VIVLI is an independent non-profit platform (founded 2016, Boston) that enables responsible sharing and reuse of individual patient-level data (IPD) from clinical trials globally. It serves as a neutral, trusted intermediary repository between pharmaceutical companies, academic sponsors, and researchers seeking access to trial data for secondary analysis, meta-analysis, and replication studies.
-
-VIVLI's model addresses the gap between two extremes: fully open publication of trial data (which risks privacy) and complete data lock-up (which wastes research value). Instead, VIVLI implements a **controlled-access model** where researchers submit proposals, and data contributors decide on a case-by-case basis whether to grant access through a standardised request and review process.
+VIVLI is an independent non-profit platform (founded 2016, Boston) that enables responsible sharing and reuse of individual patient-level data (IPD) from clinical trials globally, serving as a neutral, trusted intermediary repository between pharmaceutical companies, academic sponsors, and researchers seeking access to trial data for secondary analysis, meta-analysis, and replication studies. Rather than making data fully open (which risks privacy) or fully locked (which wastes research value), VIVLI implements a controlled-access model where researchers submit proposals and data contributors decide on a case-by-case basis whether to grant access through a standardised request and review process.
 
 ## How VIVLI Works
 

@@ -13,33 +13,23 @@ domain:
 status: active
 founded: 2017
 parent_org: European Commission / DG SANTE
+sources:
+  - https://ern-rnd.eu
+  - https://epi-care.eu
+verified: true
 dg-publish: true
 ---
 
 # ERN Vocabularies — European Reference Network Terminologies
 
 ## Overview
-The European Reference Networks (ERNs) are virtual networks connecting healthcare providers across Europe for rare and complex diseases. Established in 2017 under the Cross-Border Healthcare Directive (2011/24/EU), there are 24 ERNs covering different disease domains. Two are directly relevant to [[Paris Brain Institute]] and the neurological rare disease ecosystem:
-
-- **ERN-RND** — European Reference Network for Rare Neurological Diseases (https://ern-rnd.eu); covers rare movement disorders, neurodegenerative diseases, hereditary neurological diseases, and neuroimmunological conditions
-- **ERN-EpiCARE** — European Reference Network for Rare and Complex Epilepsies (https://epi-care.eu); covers rare and complex epilepsy syndromes
-
-Each ERN develops and maintains **patient registry data models and controlled vocabularies** for their disease domains — these are the "ERN vocabularies" referenced in this vault.
+The European Reference Networks (ERNs) are virtual networks connecting healthcare providers across Europe for rare and complex diseases, established in 2017 under the Cross-Border Healthcare Directive (2011/24/EU). There are 24 ERNs covering different disease domains. ERN-RND (European Reference Network for Rare Neurological Diseases, https://ern-rnd.eu) covers rare movement disorders, neurodegenerative diseases, hereditary neurological diseases, and neuroimmunological conditions. ERN-EpiCARE (European Reference Network for Rare and Complex Epilepsies, https://epi-care.eu) covers rare and complex epilepsy syndromes. Each ERN develops and maintains patient registry data models and controlled vocabularies for their disease domains.
 
 ## ERN-RND Vocabulary and Registry
-ERN-RND coordinates the **RND-registry** — a federated European patient registry for rare neurological diseases built on a shared data model using:
-- [[ORDO]] — Orphanet Rare Disease Ontology for disease coding
-- [[HPO]] — Human Phenotype Ontology for phenotypic characterisation
-- [[OMOP CDM]] — for data standardisation enabling federated analyses
-- ICD-10/11 codes alongside ORDO for administrative interoperability
-- ERN-RND-specific data dictionaries for disease-specific assessments (e.g. ataxia rating scales, dystonia severity, Huntington progression)
+ERN-RND coordinates the RND-registry, a federated European patient registry for rare neurological diseases built on a shared data model. It uses [[ORDO]] for disease coding, [[HPO]] for phenotypic characterisation, [[OMOP CDM]] for data standardisation enabling federated analyses, ICD-10/11 codes alongside ORDO for administrative interoperability, and ERN-RND-specific data dictionaries for disease-specific assessments such as ataxia rating scales, dystonia severity, and Huntington progression.
 
 ## ERN-EpiCARE Vocabulary and Registry
-ERN-EpiCARE coordinates the **EpiCARE registry** covering rare epilepsy syndromes:
-- [[ORDO]] for rare epilepsy syndrome coding
-- [[HPO]] for seizure type and phenotype description
-- ILAE (International League Against Epilepsy) seizure and syndrome classifications
-- EEG and imaging data models aligned with [[BIDS]] (EEG-BIDS)
+ERN-EpiCARE coordinates the EpiCARE registry covering rare epilepsy syndromes. It uses [[ORDO]] for rare epilepsy syndrome coding, [[HPO]] for seizure type and phenotype description, ILAE (International League Against Epilepsy) seizure and syndrome classifications, and EEG and imaging data models aligned with [[BIDS]] (EEG-BIDS).
 
 ## Relevance to Neuroscience
 ERN-RND covers rare movement disorders, neurodegenerative diseases, and hereditary neurological diseases. ERN-EpiCARE covers rare and complex epilepsy syndromes. Both ERNs are anchored at Pitié-Salpêtrière Hospital in Paris, which hosts several neurological reference centres and participates via [[AP-HP]].
