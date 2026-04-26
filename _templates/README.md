@@ -99,6 +99,9 @@ Quantitative claims (population counts, network sizes, concept counts) go out of
 - Do not write "the primary X for Y" or "the most important X" without a source. Use "a central X" or "one of the main X" if the superlative cannot be confirmed.
 - Do not infer that a standard is mandated by a regulation because the regulation mentions it. Read what the regulation says about it.
 - Do not use a figure from a node that has no `sources` field as evidence for a claim in another node.
+- Do not treat a claim as verified because it is plausible or consistent with other vault nodes. Plausibility is not evidence. Every claim must trace back to a primary source independently consulted for that node.
+- Do not mention software tools (analysis libraries, converters, viewers, pipelines) as if they were vault entities. Tools may be named in plain text as contextual illustration (e.g. "converted via dcm2niix") but must not be bolded, wikilinked, or listed in `sources`. If a tool is central enough to warrant its own node, create one in `Platforms`.
+- Do not use semicolons to join independent clauses. Write two sentences instead. Do not chain three or more semicolon-joined clauses. Do not use em-dashes as parentheticals or list introducers in prose.
 
 ---
 
@@ -126,8 +129,19 @@ Before calling `edit_file` on any node, scan the proposed text against each item
 **Overview**
 - [ ] Overview is a single prose paragraph (no blank line splitting it into two)
 
+**Sentence structure**
+- [ ] No sentence uses semicolons to join independent clauses — split into separate sentences instead
+- [ ] No em-dash used as a parenthetical or list introducer in prose (search for ` — ` with spaces)
+- [ ] Sentences are short and direct: one idea per sentence
+- [ ] No sentence chains three or more items with semicolons
+
 **Bold mid-sentence**
 - [ ] Bold used only on first-mention of a proper name or acronym, not on every occurrence of tool/programme names throughout the text
+
+**Software tools**
+- [ ] No software tool (library, converter, pipeline, viewer) is bolded, wikilinked, or listed in `sources`
+- [ ] Tool names appearing in plain text as contextual illustration are acceptable (e.g. "converted via dcm2niix")
+- [ ] If a tool is given the same weight as a vault entity, either remove it or create a node for it in `Platforms`
 
 ---
 
@@ -195,3 +209,4 @@ Before publishing a new node via the Digital Garden or Obsidian Publish plugin:
 - [ ] All quantitative figures include an approximate date (e.g. "as of 2024")
 - [ ] `sources` field in frontmatter lists at least one primary URL consulted
 - [ ] `verified: true` set if a full fact-check pass was completed
+- [ ] No software tools appear as bolded terms, wikilinks, or `sources` entries — tool names in plain prose are acceptable, vault entities are not

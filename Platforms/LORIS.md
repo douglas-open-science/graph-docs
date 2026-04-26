@@ -11,15 +11,17 @@ domain:
 status: active
 founded: 2002
 parent_org: McGill University / MCIN
+sources:
+  - https://loris.ca
+  - https://mcin.ca/technology/loris/
+verified: true
 dg-publish: true
 ---
 
 # LORIS — Longitudinal Online Research and Imaging System
 
 ## Overview
-LORIS (Longitudinal Online Research and Imaging System) is an open-source web-based data and project management platform for neuroimaging and clinical research, developed and maintained by the **McGill Centre for Integrative Neuroscience (MCIN)** at the Montreal Neurological Institute (MNI), McGill University. Originally built in 1999 for the NIH MRI Study of Normal Brain Development (NIHPD), LORIS has grown into a comprehensive framework for managing multimodal longitudinal and multisite datasets — integrating neuroimaging, clinical, behavioural, electrophysiology, biospecimen, and genetic data in a single secure web-accessible database.
-
-LORIS is primarily a Canadian platform but has an international user community spanning 4 continents and 400+ research sites. Its deployment model is self-hosted: institutions download and operate their own LORIS instance, with the MCIN core team providing development, governance, and community support.
+LORIS (Longitudinal Online Research and Imaging System) is an open-source web-based data and project management platform for neuroimaging and clinical research, developed and maintained by the McGill Centre for Integrative Neuroscience (MCIN) at the Montreal Neurological Institute, McGill University. Originally built in 1999 for an NIH study of normal brain development, LORIS has grown into a comprehensive framework for managing multimodal longitudinal and multisite datasets, integrating neuroimaging, clinical, behavioural, electrophysiology, biospecimen, and genetic data in a single secure web-accessible database. It is primarily a Canadian platform but has an international user community spanning 400+ research sites across four continents as of 2024, with deployment as a self-hosted instance supported by the MCIN core team.
 
 ## Key Features
 - LORIS provides DICOM ingestion, automated QC, and [[BIDS]] conversion pipelines.
@@ -31,22 +33,11 @@ LORIS is primarily a Canadian platform but has an international user community s
 
 ## Confirmed Institutional Users and Projects
 
-### Canada (primary user base)
-- **McGill University / MNI / MCIN** — origin and development hub; PreventAD, StoP-AD, C-BIG (TOSI open biobank), EEGNet
-- **[[TOSI]]** — Tanenbaum Open Science Institute; C-BIG Repository runs on LORIS
-- **[[Ontario Brain Institute]] / [[Brain-CODE]]** — Brain-CODE federates with LORIS at McGill for neuroimaging data exchange
-- **[[CONP]]** — Canadian Open Neuroscience Platform; LORIS is one of the primary backend platforms; all LORIS-hosted datasets registered on the CONP portal
-- **CCNA** (Canadian Consortium on Neurodegeneration in Aging) — multisite dementia cohort
-- **QPN / C-OPN** — Quebec Parkinson Network / Canadian Open Parkinson Network
-- **IBIS Network** — Infant Brain Imaging Study (autism); multisite infant neuroimaging
-- **HBCD** — Healthy Brain and Child Development study (addiction/neurodevelopment)
-- **CAPTURE** — ALS multisite study
+### Canada
+McGill University / MNI / MCIN is the origin and development hub, running PreventAD, StoP-AD, C-BIG (TOSI open biobank), and EEGNet. [[TOSI]] (Tanenbaum Open Science Institute) operates the C-BIG Repository on LORIS. [[Ontario Brain Institute]] / [[Brain-CODE]] federates with LORIS at McGill for neuroimaging data exchange. [[CONP]] (Canadian Open Neuroscience Platform) uses LORIS as one of its primary backend platforms, with all LORIS-hosted datasets registered on the CONP portal. Other Canadian studies on LORIS include CCNA (Canadian Consortium on Neurodegeneration in Aging), QPN / C-OPN (Quebec Parkinson Network), IBIS Network (Infant Brain Imaging Study), HBCD (Healthy Brain and Child Development), and CAPTURE (ALS multisite study).
 
 ### International
-- **[[ADNI]]** — Alzheimer's Disease Neuroimaging Initiative; one of LORIS's earliest large-scale multisite deployments
-- **GUSTO** — birth cohort study, Singapore
-- **Indian Dementia Network / National Brain Research Centre** — India
-- **European Alzheimer's Network** — multisite European deployment
+[[ADNI]] (Alzheimer's Disease Neuroimaging Initiative) is one of LORIS's earliest large-scale multisite deployments. Other international users include the GUSTO birth cohort study in Singapore, the Indian Dementia Network / National Brain Research Centre, and a European Alzheimer's Network multisite deployment.
 
 ## Connections
 - Developed by: McGill MCIN (Montreal Neurological Institute / McGill University)

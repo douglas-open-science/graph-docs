@@ -13,13 +13,17 @@ founded: 2020
 parent_org: EBRAINS / Human Brain Project
 tags:
 icon: https://openminds.ebrains.eu/favicon.ico
+sources:
+  - https://openminds.ebrains.eu
+  - https://github.com/HumanBrainProject/openMINDS
+verified: true
 dg-publish: true
 ---
 
 # openMINDS — Open Metadata Initiative for Neuroscience Data Structures
 
 ## Overview
-openMINDS is the metadata framework developed by [[EBRAINS]] for describing neuroscience research products — datasets, models, software, and workflows — with rich, FAIR-compliant, machine-readable schemas. It is the metadata infrastructure that powers EBRAINS Data and Knowledge: every dataset, model, and software tool shared on the EBRAINS platform is described using openMINDS schemas. Institutions depositing data on EBRAINS use openMINDS schemas as part of the curation process.
+openMINDS is the metadata framework developed by [[EBRAINS]] for describing neuroscience research products, including datasets, models, software, and workflows, with FAIR-compliant, machine-readable schemas. Every dataset, model, and software tool shared on the EBRAINS platform is described using openMINDS schemas as part of the curation process.
 
 ## Schema Collections
 openMINDS is organised into domain-specific schema collections:
@@ -28,12 +32,8 @@ openMINDS is organised into domain-specific schema collections:
 - **computation** covers computational models, simulations, and workflows, relevant for EBRAINS neuromorphic computing and modelling datasets.
 - **controlled terms** is the controlled vocabulary library for openMINDS, covering brain regions, species, techniques, licences, and more.
 
-## FAIR Integration
-openMINDS schemas are designed to fulfil the FAIR principles:
-- **F** — every dataset gets a persistent identifier via EBRAINS Knowledge Graph
-- **A** — metadata retrievable via EBRAINS Knowledge Graph API
-- **I** — uses [[UBERON]], [[BIDS]] conventions, and linked data (JSON-LD)
-- **R** — rich provenance including protocols, subjects, techniques, licenses
+## FAIR Alignment
+openMINDS schemas are designed to fulfil the FAIR principles. Every dataset receives a persistent identifier via the EBRAINS Knowledge Graph. Metadata is retrievable via the EBRAINS Knowledge Graph API. Schemas use [[UBERON]], [[BIDS]] conventions, and linked data via JSON-LD. Rich provenance covering protocols, subjects, techniques, and licences supports reuse.
 
 ## Connections
 - Required for: [[EBRAINS]] data and model sharing

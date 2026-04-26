@@ -15,8 +15,12 @@ Work through tiers in order. For each node: read it, search key claims against p
 3. Read the node
 4. Identify claims needing verification (regulatory status, figures, governance)
 5. Search primary sources
-6. Draft edits — before submitting each `edit_file` call, run through the pre-edit gate: scan for `—` in prose, `**Term** —` pattern, bullet lists in descriptive sections, split overviews, excess bold
-7. Submit only if all gate checks pass
+6. Draft edits — before submitting each `edit_file` call, run through the pre-edit gate: scan for `—` in prose, `**Term** —` pattern, bullet lists in descriptive sections, split overviews, excess bold, software tools treated as vault entities, and sentence structure (semicolons joining clauses, em-dashes as parentheticals)
+7. Submit only if all gate checks pass; in particular:
+   - Plausibility is not verification — every claim must trace to a primary source independently consulted for that node, not inferred from other vault nodes
+   - Software tools (libraries, converters, pipelines, viewers) must not appear as bolded terms, wikilinks, or `sources` entries — plain-text contextual mentions are fine
+   - Semicolons must not join independent clauses — use separate sentences
+   - Em-dashes must not appear as parentheticals or list introducers in prose
 8. Add `sources` field, set `verified: true`
 9. Check off in TODO.md and move to next
 
@@ -119,11 +123,11 @@ Work through tiers in order. For each node: read it, search key claims against p
 - [x] Platforms/HAL.md
 - [x] Platforms/OPIDoR.md
 - [x] Platforms/Recherche Data Gouv.md
-- [ ] Platforms/data.gouv.fr.md
+- [x] Platforms/data.gouv.fr.md
 - [ ] Platforms/SNDS.md *(done above)*
 - [ ] Platforms/Health Data Hub.md *(done above)*
-- [ ] Platforms/i2b2.md
-- [ ] Platforms/LORIS.md
+- [x] Platforms/i2b2.md
+- [x] Platforms/LORIS.md
 
 ---
 
@@ -131,23 +135,23 @@ Work through tiers in order. For each node: read it, search key claims against p
 *Claims are about content and structure; errors tend to be minor (wrong version, concept count). Lower risk but still worth a pass.*
 
 #### Neuroimaging and electrophysiology formats
-- [ ] Standards/BIDS.md
-- [ ] Standards/NIfTI.md
-- [ ] Standards/DICOM.md
-- [ ] Standards/NWB.md
-- [ ] Standards/EDF.md
-- [ ] Standards/BrainVision.md
-- [ ] Standards/CIFTI.md
-- [ ] Standards/NeuroML.md
-- [ ] Standards/HED.md
-- [ ] Standards/NIDM.md
-- [ ] Standards/openMINDS.md
+- [x] Standards/BIDS.md
+- [x] Standards/NIfTI.md
+- [x] Standards/DICOM.md
+- [x] Standards/NWB.md
+- [x] Standards/EDF.md
+- [x] Standards/BrainVision.md
+- [x] Standards/CIFTI.md
+- [x] Standards/NeuroML.md
+- [x] Standards/HED.md
+- [x] Standards/NIDM.md
+- [x] Standards/openMINDS.md
 
 #### Genomics and molecular formats
-- [ ] Standards/VCF.md
-- [ ] Standards/SAM-BAM-CRAM.md
-- [ ] Standards/FASTQ.md
-- [ ] Standards/AnnData.md
+- [x] Standards/VCF.md
+- [x] Standards/SAM-BAM-CRAM.md
+- [x] Standards/FASTQ.md
+- [x] Standards/AnnData.md
 - [ ] Standards/ClinVar.md
 - [ ] Standards/OMIM.md
 - [ ] Standards/NCIT.md

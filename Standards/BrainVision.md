@@ -16,69 +16,25 @@ founded: 1996
 parent_org: Brain Products GmbH
 tags:
   - icm/uses
+sources:
+  - https://www.brainproducts.com/support-resources/brainvision-core-data-format-1-0/
+verified: true
 dg-publish: true
 ---
 
 # BrainVision Data Format
 
 ## Overview
-The BrainVision Core Data Format is the native file format of Brain Products GmbH EEG hardware and software, and one of the two dominant open research EEG formats (alongside [[EDF]]). Where EDF is the clinical EEG standard — used by hospital systems worldwide — BrainVision is the de facto standard for high-density research EEG, widely adopted because of the ubiquity of Brain Products amplifiers (BrainAmp, actiCHamp, LiveAmp) in cognitive neuroscience and research labs globally. It is one of the three formats explicitly accepted by the [[BIDS]] EEG specification, alongside EDF and FIF.
+The BrainVision Core Data Format is the native file format of Brain Products GmbH EEG hardware and software, and one of the formats accepted by [[BIDS]] for EEG data alongside [[EDF]]. It uses a three-file structure: a plain-text header file (.vhdr) storing channel names, sampling rate, and recording parameters; a plain-text marker file (.vmrk) storing all event markers with timing and description; and a binary data file (.eeg) storing the raw sample data. This separation makes the metadata human-readable without specialist tools. The format supports higher sample precision than [[EDF]], uses an openly published specification, and is widely used in cognitive neuroscience research labs running Brain Products amplifiers.
 
-## Format Structure
-The BrainVision format is a three-file set — all three files must be present together:
-
-| File | Extension | Content |
-|---|---|---|
-| Header file | `.vhdr` | Plain-text INI-style file; stores channel names, sampling rate, amplifier settings, data format, reference electrode, and pointers to the marker and data files |
-| Marker file | `.vmrk` | Plain-text file; stores all event markers with type, description, position (in samples), and duration |
-| Data file | `.eeg` | Binary file; stores the raw sample data as interleaved channel values (16-bit or 32-bit integer, or 32-bit float depending on recording settings) |
-
-This separation of header, events, and data is the key structural difference from [[EDF]], which stores everything in a single file. The plain-text `.vhdr` and `.vmrk` files make the metadata human-readable and easy to parse without specialist libraries.
-
-## Key Properties
-- The format uses an **open specification** — Brain Products publishes the Core Data Format specification openly with no licence required to read or write it.
-- It provides **high-density EEG support**, naturally handling 32 to 256+ channel systems with individual channel metadata.
-- **Flexible data precision** supports 16-bit integer, 32-bit integer, and 32-bit float sample storage; the float format avoids the quantisation limitations of [[EDF]]'s fixed-range integer encoding.
-- **Rich event marking** via the `.vmrk` file stores stimulus and response codes, boundary markers, and custom annotations with type and description fields.
-- **Reference electrode metadata** is stored explicitly in the header, important for EEG re-referencing in analysis.
-- The format has **no built-in compression**; `.eeg` files are uncompressed binary and can be large for high-density long recordings.
-
-## BrainVision in the Open Neuroscience Ecosystem
-
-### BIDS integration
-[[BIDS]] accepts BrainVision as one of three allowed EEG file formats (with [[EDF]] and FIF). In a BIDS dataset the three files (`.vhdr`, `.vmrk`, `.eeg`) are stored together in the `eeg/` directory alongside the standard BIDS sidecar files (`.json` metadata, `channels.tsv`, `electrodes.tsv`, `events.tsv`). The BIDS EEG specification maps BrainVision header fields directly to BIDS metadata fields, making conversion straightforward. **MNE-BIDS** handles BrainVision-to-BIDS conversion natively.
-
-### MNE-Python ecosystem
-MNE-Python reads BrainVision format natively via `mne.io.read_raw_brainvision()`, making it directly usable in the dominant open-source EEG/MEG analysis pipeline. The MNE ecosystem connects BrainVision data to [[NWB]] export (for [[DANDI Archive]] deposit), [[HED]] event annotation, and [[OpenNeuro]] upload via MNE-BIDS.
-
-### OpenNeuro datasets
-Many of the largest open EEG datasets on [[OpenNeuro]] are distributed in BrainVision format within BIDS structure — particularly datasets from cognitive neuroscience labs running Brain Products hardware, which represents a substantial fraction of research EEG globally.
-
-## Relationship to EDF
-BrainVision and [[EDF]] are complementary rather than competing:
-
-| Feature | BrainVision | EDF / EDF+ |
-|---|---|---|
-| Primary context | Research EEG | Clinical EEG |
-| Hardware origin | Brain Products amplifiers | Clinical hospital systems |
-| File structure | Three files (.vhdr / .vmrk / .eeg) | Single file |
-| Data precision | 16/32-bit int or 32-bit float | 16-bit integer |
-| Event storage | Separate .vmrk file | Annotations channel (EDF+) |
-| BIDS support | Yes | Yes |
-| Clinical use | Rare | Universal |
-
-In practice, research labs often encounter both: Brain Products systems produce BrainVision files for high-density cognitive EEG, while clinical recordings from hospital EEG labs arrive in EDF. Both are converted to BIDS for open data sharing.
+## Role in the Open Neuroscience Ecosystem
+[[BIDS]] accepts BrainVision as one of the accepted EEG file formats. In a BIDS dataset the three files (.vhdr, .vmrk, .eeg) are stored together in the `eeg/` directory alongside standard BIDS sidecar files. Many open EEG datasets on [[OpenNeuro]] are distributed in BrainVision format within BIDS structure.
 
 ## Connections
-- Produced by: Brain Products GmbH amplifiers and BrainVision Recorder software
-- Used with: [[BIDS]] (one of three accepted EEG formats)
-- Converts to: [[NWB]] (via MNE-Python for [[DANDI Archive]] deposit)
-- Event annotation: [[HED]] (HED tags applied to `.vmrk` events in BIDS)
-- Analysis ecosystem: MNE-Python, EEGLAB, BrainVision Analyzer 2
+- Used with: [[BIDS]] (accepted EEG format)
+- Used on: [[OpenNeuro]] (common format for open EEG datasets)
+- Event annotation: [[HED]] (HED tags applied to .vmrk events in BIDS)
 - Related format: [[EDF]] (clinical EEG counterpart; both BIDS-accepted)
 
 ## Resources
 - https://www.brainproducts.com/support-resources/brainvision-core-data-format-1-0/ (Core Data Format specification)
-- https://mne.tools/stable/generated/mne.io.read_raw_brainvision.html (MNE-Python reader)
-- https://bids-specification.readthedocs.io/en/stable/modality-specific-files/electroencephalography.html (BIDS EEG — BrainVision accepted format)
-- https://www.brainproducts.com (Brain Products GmbH)

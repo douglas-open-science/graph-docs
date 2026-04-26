@@ -14,13 +14,16 @@ parent_org: NEMA / DICOM Standards Committee
 tags:
   - icm/uses
 icon: https://www.dicomstandard.org/favicon.ico
+sources:
+  - https://www.dicomstandard.org
+verified: true
 dg-publish: true
 ---
 
 # DICOM — Digital Imaging and Communications in Medicine
 
 ## Overview
-DICOM is the universal standard for storing, transmitting, and displaying medical imaging data. Developed jointly by the ACR (American College of Radiology) and NEMA (National Electrical Manufacturers Association) from 1983, DICOM defines both the **file format** for medical images and the **network protocol** for communicating between imaging devices, PACS systems, and clinical applications. Every clinical MRI, CT, PET, ultrasound, and X-ray scanner in the world produces DICOM files. All imaging data at neuroimaging research centres originates as DICOM and is subsequently converted to [[NIfTI]] and organised into [[BIDS]] for research use.
+DICOM is the universal standard for storing, transmitting, and displaying medical imaging data. Developed jointly by the ACR (American College of Radiology) and NEMA (National Electrical Manufacturers Association) from 1983, DICOM defines both the file format for medical images and the network protocol for communicating between imaging devices, PACS systems, and clinical applications. Every clinical MRI, CT, PET, ultrasound, and X-ray scanner in the world produces DICOM files. All imaging data at neuroimaging research centres originates as DICOM and is subsequently converted to [[NIfTI]] and organised into [[BIDS]] for research use.
 
 ## DICOM Object Model
 A DICOM dataset is organised hierarchically:
@@ -54,25 +57,21 @@ Beyond file storage, DICOM defines network services for clinical workflow:
 - **WADO-RS** (Web Access to DICOM Objects) is the modern RESTful image retrieval protocol used by the [[HL7 FHIR]] ImagingStudy resource.
 
 ## DICOM to Research Pipeline
-At research sites using [[CATI]] pipelines, DICOM files are converted to research formats via standardised tools:
+At research sites, DICOM files are typically converted to research formats via standardised tools:
 
 ```
 Scanner → DICOM (raw) → dcm2niix → NIfTI + JSON sidecar → BIDS
                       → heudiconv (alternative converter with automatic naming)
 ```
 
-Key tools:
-- **dcm2niix** is the primary DICOM-to-NIfTI converter, produced by Chris Rorden (MRIcroGL) and used by the [[CATI]] CATIconv pipeline and most BIDS converters.
-- **heudiconv** is a flexible DICOM organiser for automated [[BIDS]] conversion, used in [[ReproNim]] workflows.
-- **Orthanc** is an open-source DICOM server for local PACS and research DICOM management.
-- **[[XNAT]]** is an imaging data management platform built on DICOM.
+Key tools include dcm2niix (the primary DICOM-to-NIfTI converter, produced by Chris Rorden and used by most BIDS converters), heudiconv (a flexible DICOM organiser for automated [[BIDS]] conversion, used in [[ReproNim]] workflows), Orthanc (an open-source DICOM server for local PACS and research DICOM management), and [[XNAT]] (an imaging data management platform built on DICOM).
 
 ## DICOM Structured Reports (SR)
 DICOM SR allows machine-readable, coded clinical findings to be embedded directly in the DICOM object alongside images. Used for radiology reports with coded measurements, AI/CAD findings (lesion measurements, segmentation results), and [[HL7 FHIR]] DiagnosticReport which can link to DICOM SR objects via WADO-RS.
 
 ## Connections
 - Converted to: [[NIfTI]] (via dcm2niix, heudiconv), then organised into [[BIDS]]
-- Used by: [[CATI]] (CATIconv pipeline), [[XNAT]], [[LORIS]], [[AP-HP]]
+- Used by: [[XNAT]], [[LORIS]], [[AP-HP]]
 - Compatible with: [[HL7 FHIR]] (ImagingStudy and DiagnosticReport resources)
 - Tools: dcm2niix, heudiconv, Orthanc, [[XNAT]]
 
