@@ -19,9 +19,9 @@ dg-publish: true
 # Ontario Brain Institute (OBI)
 
 ## Overview
-The Ontario Brain Institute (OBI) is a provincially funded, not-for-profit research organisation established in 2010 to maximise the impact of neuroscience research and establish Ontario as a world leader in brain research, commercialisation, and care. It funds and coordinates five **Integrated Discovery Programs (IDPs)** spanning cerebral palsy, depression, concussion, neurodevelopmental disorders, and youth mental health — pan-Ontario programmes that bring together researchers, clinicians, industry partners, and patients across disciplines.
+The Ontario Brain Institute (OBI) is a provincially funded, not-for-profit research organisation established in 2010 to maximise the impact of neuroscience research in Ontario. It funds and coordinates five **Integrated Discovery Programs (IDPs)** spanning cerebral palsy, depression, concussion, neurodevelopmental disorders, and youth mental health.
 
-OBI's central contribution to open neuroscience is **[[Brain-CODE]]** — a large-scale neuroinformatics platform for the collection, curation, federation, and sharing of multimodal brain research data — and its role as a founding sponsor of the **[[CONP]]** (Canadian Open Neuroscience Platform).
+OBI's central contribution to open neuroscience is [[Brain-CODE]], a large-scale neuroinformatics platform for the collection, curation, federation, and sharing of multimodal brain research data. OBI is also a founding sponsor of the [[CONP]] (Canadian Open Neuroscience Platform).
 
 ## Integrated Discovery Programs
 OBI's five IDPs collect standardised multimodal data (clinical, neuroimaging, genetic, molecular, behavioural) using Common Data Elements (CDEs) across brain disorders, enabling cross-disorder comparisons:

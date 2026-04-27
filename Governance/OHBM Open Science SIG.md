@@ -17,8 +17,8 @@ dg-publish: true
 # OHBM Open Science SIG
 
 ## Standards Promoted
-- [[BIDS]] — community advocacy and adoption within OHBM
-- [[NIDM]] — reproducibility standards advocacy
+- [[BIDS]]: community advocacy and adoption within OHBM
+- [[NIDM]]: reproducibility standards advocacy
 
 ## Overview
 The OHBM Open Science SIG promotes open science practices in the human brain mapping community, organising annual Brainhack events, producing open science educational resources, and advocating for [[BIDS]], [[OpenNeuro]], and reproducibility standards within OHBM.

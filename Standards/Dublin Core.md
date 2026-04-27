@@ -12,8 +12,10 @@ domain:
 status: active
 founded: 1995
 parent_org: Dublin Core Metadata Initiative
-tags:
-icon: https://dublincore.org/favicon.ico
+sources:
+  - https://dublincore.org
+  - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
+verified: true
 dg-publish: true
 ---
 
@@ -36,11 +38,7 @@ Dublin Core is the simplest and most widely deployed metadata standard, providin
 | `dc:rights` | License | "CC BY 4.0" |
 
 ## Role in the Open Science Ecosystem
-Dublin Core is the **lingua franca of metadata** — it is:
-- The base layer beneath [[DCAT]], DataCite, and schema.org in all major repositories
-- Used by [[Zenodo]], HAL, [[Recherche Data Gouv]], and institutional repositories
-- Automatically generated when depositing data in any major repository
-- Harvested by aggregators (OpenAIRE, [[EOSC]]) for cross-portal search
+Dublin Core is the base metadata layer beneath [[DCAT]], DataCite, and schema.org in all major repositories. It is used by [[Zenodo]], HAL, [[Recherche Data Gouv]], and institutional repositories. It is automatically generated when depositing data in any major repository and is harvested by aggregators such as [[OpenAIRE]] and [[EOSC]] for cross-portal search.
 
 ## Connections
 - Used by: [[Zenodo]], [[Recherche Data Gouv]], [[OpenAIRE]], HAL

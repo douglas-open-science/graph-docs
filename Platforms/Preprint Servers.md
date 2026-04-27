@@ -12,6 +12,10 @@ domain:
 status: active
 founded: 2013
 parent_org: Cold Spring Harbor Laboratory / Yale University
+sources:
+  - https://www.biorxiv.org
+  - https://www.medrxiv.org
+verified: true
 dg-publish: true
 ---
 
@@ -34,7 +38,13 @@ dg-publish: true
 - Rapidly became the dominant preprint server for clinical research; cited in WHO evidence reviews and national clinical guidelines
 
 ## Open Science Role
-Preprint servers are foundational open science infrastructure: **open access by default** — all preprints freely available immediately; **accelerated dissemination** — manuscripts shared months before journal publication; **DOI assignment** — persistent identifiers for citation and data linking; **version history** — all revisions preserved with distinct DOIs; **ORCID integration** — author identification aligned with FAIR principles; **recommended by journals** — Nature, PLOS, eLife, BMJ, and many others encourage or require preprint posting.
+Preprint servers are foundational open science infrastructure:
+- **open access by default**: all preprints freely available immediately
+- **accelerated dissemination**: manuscripts shared months before journal publication
+- **DOI assignment**: persistent identifiers for citation and data linking
+- **version history**: all revisions preserved with distinct DOIs
+- **ORCID integration**: author identification aligned with FAIR principles
+- **recommended by journals**: Nature, PLOS, eLife, BMJ, and many others encourage or require preprint posting
 
 ## Connections
 - Operators: Cold Spring Harbor Laboratory (bioRxiv), CSHL + Yale + BMJ (medRxiv)

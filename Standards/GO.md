@@ -12,35 +12,28 @@ domain:
 status: active
 founded: 1998
 parent_org: Gene Ontology Consortium
+sources:
+  - https://geneontology.org
+  - https://doi.org/10.1038/s41586-023-06424-z
+verified: true
 dg-publish: true
 ---
 
 # GO — Gene Ontology
 
 ## Overview
-The Gene Ontology is the world's largest source of information on the functions of genes and gene products. Developed by the Gene Ontology Consortium since 1998, GO provides a structured, precisely defined, common controlled vocabulary for describing gene product attributes across all organisms. It is organised into three independent ontologies: **Biological Process** (BP), **Molecular Function** (MF), and **Cellular Component** (CC). GO terms are used to annotate gene products in databases worldwide, enabling systematic, cross-species functional analysis of genomic and transcriptomic data.
+The Gene Ontology is a controlled vocabulary for describing gene product attributes across all organisms, developed by the Gene Ontology Consortium since 1998. It is organised into three independent ontologies covering biological processes, molecular functions, and cellular components. GO terms are used to annotate gene products in databases worldwide, enabling systematic cross-species functional analysis of genomic and transcriptomic data.
 
 ## Three Ontology Domains
-
-### Biological Process (BP)
-The larger processes accomplished by multiple molecular activities. Examples: synaptic transmission, myelination, DNA repair, axon guidance, apoptosis.
-
-### Molecular Function (MF)
-The biochemical activities of gene products. Examples: kinase activity, ion channel activity, RNA binding, receptor signalling.
-
-### Cellular Component (CC)
-The locations where a gene product is active. Examples: synapse, mitochondrion, nucleus, plasma membrane, extracellular space.
+- **Biological Process (BP)**: the larger biological processes accomplished by multiple molecular activities (e.g. synaptic transmission, myelination, axon guidance)
+- **Molecular Function (MF)**: the biochemical activities of individual gene products (e.g. kinase activity, ion channel activity, receptor binding)
+- **Cellular Component (CC)**: the locations where a gene product is active (e.g. synapse, mitochondrion, nucleus)
 
 ## Usage in Neuroscience
-- **Transcriptomics** — GO enrichment analysis (GSEA, ORA) identifies biological processes dysregulated in neurological disease conditions
-- **Single-cell RNA-seq** — cell type annotation and cluster functional characterisation using GO terms
-- **Comparative genomics** — cross-species functional comparison using GO annotations from model organisms (mouse, zebrafish, Drosophila)
-- **Drug target identification** — GO MF terms identify molecular pathways for therapeutic intervention
+GO enrichment analysis is used in transcriptomics to identify biological processes dysregulated in neurological disease conditions. In single-cell RNA-seq workflows, GO terms support cell type annotation and cluster functional characterisation. Cross-species functional comparison uses GO annotations from model organisms. GO Molecular Function terms are also used to identify molecular pathways relevant to drug target identification.
 
 ## Integration with Other Standards
-- [[OMOP CDM]] — GO terms used in pharmacogenomics and biomarker modules
-- [[Phenopackets]] / [[HPO]] — GO (gene function) complements HPO (phenotype) in rare disease genomics workflows
-- [[VCF]] — variant functional annotation pipelines (e.g. Ensembl VEP) map variants to GO terms via affected genes
+[[OMOP CDM]] uses GO terms in pharmacogenomics and biomarker modules. GO complements [[HPO]] in rare disease genomics workflows, with GO covering gene function and HPO covering phenotype. Variant functional annotation pipelines map variants to GO terms via affected genes, linking [[VCF]] data to functional context.
 
 ## Connections
 - Produced by: Gene Ontology Consortium (founding members include EBI, ZFIN, MGI, FlyBase, SGD, WormBase)

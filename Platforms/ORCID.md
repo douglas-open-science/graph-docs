@@ -13,6 +13,10 @@ founded: 2012
 parent_org: Independent non-profit membership organisation
 tags:
   - icm/uses
+sources:
+  - https://orcid.org
+  - https://info.orcid.org/what-is-orcid/
+verified: true
 dg-publish: true
 ---
 
@@ -20,7 +24,7 @@ dg-publish: true
 
 ## Overview
 
-ORCID is an international non-profit organisation that provides persistent digital identifiers for researchers and contributors to scholarly activity. An ORCID iD is a 16-digit identifier (formatted as a URL: https://orcid.org/0000-0000-0000-0000) that uniquely and persistently identifies a researcher across institutions, name changes and career stages. Launched in 2012, ORCID now has over 20 million registered researchers and is integrated into hundreds of publishing, funding, repository and research management systems worldwide.
+ORCID is an international non-profit organisation that provides persistent digital identifiers for researchers and contributors to scholarly activity. An ORCID iD is a 16-digit identifier (formatted as a URL: https://orcid.org/0000-0000-0000-0000) that uniquely and persistently identifies a researcher across institutions, name changes and career stages. ORCID has millions of registered researchers and is integrated into hundreds of publishing, funding, repository and research management systems worldwide.
 
 The core problem ORCID solves is name ambiguity: common names, transliterations, middle name conventions and institutional affiliations change over time, making it unreliable to identify researchers by name string alone. The ORCID iD is researcher-controlled and researcher-asserted: the researcher owns their record and grants permissions to trusted organisations to read from or write to it.
 

@@ -28,9 +28,9 @@ ENIGMA conducts coordinated neuroimaging and genetics studies across 45+ working
 
 ## Confirmed Paris Brain Institute Participation
 Researchers affiliated with [[Paris Brain Institute]] (primarily Baptiste Couvy-Duchesne, Sorbonne Université / Paris Brain Institute) appear as named authors in the following ENIGMA working group publications:
-- **ENIGMA-MDD** (Major Depressive Disorder) — multiple publications including brain age replication studies, antidepressant use and brain morphology, and deep learning classification of MDD (2022–2025)
-- **ENIGMA-STB** (Suicidal Thoughts and Behaviours) — white matter microstructure mega-analysis across 40 cohorts
-- **ENIGMA-TS** (Tourette Syndrome) — Pitié-Salpêtrière Department of Neurophysiology (Worbe / Hartmann group) listed as a contributing site
+- **ENIGMA-MDD** (Major Depressive Disorder): multiple publications including brain age replication studies, antidepressant use and brain morphology, and deep learning classification of MDD (2022–2025)
+- **ENIGMA-STB** (Suicidal Thoughts and Behaviours): white matter microstructure mega-analysis across 40 cohorts
+- **ENIGMA-TS** (Tourette Syndrome): Pitié-Salpêtrière Department of Neurophysiology (Worbe / Hartmann group) listed as a contributing site
 
 ## Connections
 - Standards used: [[BIDS]], [[DICOM]]

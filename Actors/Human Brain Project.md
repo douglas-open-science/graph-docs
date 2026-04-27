@@ -41,20 +41,20 @@ The HBP's most significant legacy is [[EBRAINS]] — the open neuroscience resea
 The HBP contributed significantly to the development and application of [[UBERON]] (cross-species anatomy ontology) for brain region annotation in atlases and data models, establishing it as the standard for linking brain structure names across species in computational models and data repositories.
 
 ### Multi-Level Brain Atlas
-The HBP created the **Julich Brain Atlas** — a cytoarchitectonic probabilistic atlas of the human brain at cellular resolution, integrated into [[EBRAINS]] and freely available. The atlas provides probability maps for 200+ brain areas and is linked to [[UBERON]] anatomy terms.
+The HBP created the **Julich Brain Atlas**, a cytoarchitectonic probabilistic atlas of the human brain at cellular resolution, integrated into [[EBRAINS]] and freely available. The atlas provides probability maps for 200+ brain areas and is linked to [[UBERON]] anatomy terms.
 
 ### Neuromorphic Computing
-The HBP built two neuromorphic computing platforms — **SpiNNaker** (Manchester) and **BrainScaleS** (Heidelberg) — available via [[EBRAINS]] for energy-efficient neural simulation, relevant to computational neuroscience and AI hardware research.
+The HBP built two neuromorphic computing platforms, **SpiNNaker** (Manchester) and **BrainScaleS** (Heidelberg), available via [[EBRAINS]] for energy-efficient neural simulation, relevant to computational neuroscience and AI hardware research.
 
 ### FAIR Neuroscience Data Sharing
-The HBP established FAIR data sharing practices in neuroscience at a European scale — making [[BIDS]] and [[NWB]] adoption a requirement for HBP data, driving the creation of [[EBRAINS]] data sharing workflows, and contributing to [[INCF]] standards governance.
+The HBP established FAIR data sharing practices in neuroscience at a European scale. It made [[BIDS]] and [[NWB]] adoption a requirement for HBP data, drove the creation of [[EBRAINS]] data sharing workflows, and contributed to [[INCF]] standards governance.
 
 ## Timeline
-- **2013** — HBP launched; 135 partner institutions; Chris Markram (EPFL) as director
-- **2015** — Major restructuring following open letter from 800+ neuroscientists criticising original plan; focus shifted to infrastructure
-- **2016–2020** — Infrastructure consolidation; EBRAINS pilot services; atlas development
-- **2020** — EBRAINS officially launched as successor infrastructure
-- **2023** — HBP project concluded; EBRAINS continues as independent ERIC candidate
+- **2013**: HBP launched; 135 partner institutions; Chris Markram (EPFL) as director
+- **2015**: Major restructuring following open letter from 800+ neuroscientists criticising original plan; focus shifted to infrastructure
+- **2016–2020**: Infrastructure consolidation; EBRAINS pilot services; atlas development
+- **2020**: EBRAINS officially launched as successor infrastructure
+- **2023**: HBP project concluded; EBRAINS continues as independent ERIC candidate
 
 ## Connections
 - Created: [[EBRAINS]] (primary legacy infrastructure)

@@ -26,25 +26,25 @@ iCRIN is distinct from the [[CIC Neurosciences]] (CIC-1422), which provides the 
 ## Structure and Thematic Projects
 iCRIN is organised around 13 disease-area themes, each a collaboration between an AP-HP clinical service and one or more [[Paris Brain Institute|ICM]] research teams:
 
-- **Alzheimer's disease** — in collaboration with IM2A (Institut de la Mémoire et de la Maladie d'Alzheimer); cohort building, cognitive markers, biomarker-enriched early-phase trials
-- **Parkinson's disease** — familial forms cohort, prodromal biomarkers (CSF, imaging, biofluids), genetic risk
-- **Epilepsy** — electro-clinico-biological characterisation; autoimmune epilepsy; digital tools (rEPI, EpiDay)
-- **Stroke** — acute stroke biomarkers, neuroimaging endpoints, neuromodulation rehabilitation
-- **ALS / MND** — biomarker development; therapeutic trial design
-- **Multiple sclerosis** — biomarkers, imaging, neuromodulation
-- **Neurogenetics** — rare neurological diseases; genotype-phenotype correlation
-- **Neuro-oncology** — brain tumour biomarkers and therapeutic strategies
-- **Psychiatry** — digital phenotyping, neuromodulation (rTMS/tDCS), mood disorders, PTSD, ASD
-- **Neuromodulation / rehabilitation** — therapeutic video games, Living Lab collaboration, digital rehabilitation tools
+- **Alzheimer's disease**: in collaboration with IM2A (Institut de la Mémoire et de la Maladie d'Alzheimer); cohort building, cognitive markers, biomarker-enriched early-phase trials
+- **Parkinson's disease**: familial forms cohort, prodromal biomarkers (CSF, imaging, biofluids), genetic risk
+- **Epilepsy**: electro-clinico-biological characterisation; autoimmune epilepsy; digital tools (rEPI, EpiDay)
+- **Stroke**: acute stroke biomarkers, neuroimaging endpoints, neuromodulation rehabilitation
+- **ALS / MND**: biomarker development; therapeutic trial design
+- **Multiple sclerosis**: biomarkers, imaging, neuromodulation
+- **Neurogenetics**: rare neurological diseases; genotype-phenotype correlation
+- **Neuro-oncology**: brain tumour biomarkers and therapeutic strategies
+- **Psychiatry**: digital phenotyping, neuromodulation (rTMS/tDCS), mood disorders, PTSD, ASD
+- **Neuromodulation / rehabilitation**: therapeutic video games, Living Lab collaboration, digital rehabilitation tools
 - Additional themes covering movement disorders, pain, and neuroinflammation
 
 ## Role in the Clinical Research Ecosystem
 iCRIN integrates several [[Paris Brain Institute|ICM]] infrastructures:
-- **[[CIC Neurosciences]]** (CIC-1422) — operational backbone for trial conduct, regulatory submissions, patient recruitment
-- **[[CENIR]]** — neuroimaging endpoints (MRI, PET-MRI, MEG) for iCRIN studies
-- **[[Banque ADN et Cellules]]** — biobanking of cohort samples (DNA, CSF, plasma, cells)
-- **[[DAC]]** — bioinformatics and statistical analysis of iCRIN cohort data
-- **[[REDCap]]** — clinical data capture for iCRIN observational studies and trial databases
+- **[[CIC Neurosciences]]** (CIC-1422): operational backbone for trial conduct, regulatory submissions, patient recruitment
+- **[[CENIR]]**: neuroimaging endpoints (MRI, PET-MRI, MEG) for iCRIN studies
+- **[[Banque ADN et Cellules]]**: biobanking of cohort samples (DNA, CSF, plasma, cells)
+- **[[DAC]]**: bioinformatics and statistical analysis of iCRIN cohort data
+- **[[REDCap]]**: clinical data capture for iCRIN observational studies and trial databases
 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]

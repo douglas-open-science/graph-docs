@@ -13,13 +13,17 @@ founded: 2004
 parent_org: Vanderbilt University
 tags:
   - icm/uses
+sources:
+  - https://www.project-redcap.org
+  - https://doi.org/10.1016/j.jbi.2019.103208
+verified: true
 dg-publish: true
 ---
 
 # REDCap — Research Electronic Data Capture
 
 ## Overview
-REDCap (Research Electronic Data Capture) is a secure, web-based software platform for building and managing online surveys and databases for research and clinical data collection. Developed at Vanderbilt University in 2004 and now supported by a global consortium of 6,000+ institutional partners, REDCap is the de facto standard electronic data capture (EDC) tool for academic clinical research and clinical trials worldwide. It is used for eCRF (electronic Case Report Form) design, longitudinal study management, survey distribution, and clinical data warehousing.
+REDCap (Research Electronic Data Capture) is a secure, web-based platform for building and managing online surveys and databases for research and clinical data collection. Developed at Vanderbilt University in 2004 and supported by a global consortium of thousands of institutional partners in over one hundred countries, REDCap is widely used for eCRF (electronic Case Report Form) design, longitudinal study management, survey distribution, and clinical data warehousing in academic clinical research.
 
 ## Key Features
 
@@ -50,21 +54,18 @@ REDCap (Research Electronic Data Capture) is a secure, web-based software platfo
 - Over 500 community-developed **external modules** extend the platform's functionality.
 
 ## REDCap Consortium and Deployment
-REDCap is free to non-profit institutions that join the REDCap consortium (https://www.project-redcap.org). Each institution hosts its own REDCap server; the consortium provides software updates, documentation, and community support. In France: [[AP-HP]] operates REDCap instances for clinical data collection across its hospitals; [[ECRIN]] operates a GDPR-compliant REDCap instance available to ECRIN-supported multinational clinical studies.
+REDCap is free to non-profit institutions that join the REDCap consortium (https://www.project-redcap.org). Each institution hosts its own REDCap server; the consortium provides software updates, documentation, and community support. In France, [[AP-HP]] operates REDCap instances for clinical data collection across its hospitals. [[ECRIN]] operates a GDPR-compliant REDCap instance available to ECRIN-supported multinational clinical studies.
 
 ## Standards Alignment
-- **[[CDISC]]** — REDCap exports to CDISC ODM (Operational Data Model) XML; complements SDTM/ADaM pipelines
-- **[[HL7 FHIR]]** — REDCap on FHIR enables bidirectional EHR data exchange
-- **[[OMOP CDM]]** — REDCap data can be mapped to OMOP CDM via ETL pipelines
+REDCap exports to [[CDISC]] ODM (Operational Data Model) XML, complementing SDTM/ADaM pipelines. REDCap on FHIR enables bidirectional [[HL7 FHIR]] EHR data exchange. REDCap data can be mapped to [[OMOP CDM]] via ETL pipelines.
 
 ## Connections
 - Deployed at: [[AP-HP]], [[ECRIN]] (multinational trials instance)
 - Standards: [[CDISC]] (ODM XML export), [[HL7 FHIR]] (CDIS module)
 - Complements: [[OMOP CDM]] (downstream ETL from REDCap to OMOP)
 - Related platforms: [[LORIS]] (neuroimaging-specific equivalent), [[XNAT]] (imaging data management), [[CleanWEB]] (regulatory-grade French eClinical alternative)
-- Used in training: [[DAC]] training programme
 
 ## Resources
-- https://www.project-redcap.org (REDCap consortium — software and documentation)
+- https://www.project-redcap.org (REDCap consortium, software and documentation)
 - https://redcap.vanderbilt.edu (Vanderbilt REDCap home)
 - https://projectredcap.org/resources/videos/ (training videos)

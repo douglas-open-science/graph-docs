@@ -13,10 +13,10 @@ parent_org: EU, NSF, NIH, Australian Government
 dg-publish: true
 ---
 
-# RDA - Research Data Alliance
+# RDA — Research Data Alliance
 
 ## Standards Produced
-- [[FAIR Principles]] — FAIR Data Maturity Model Working Group output
+- [[FAIR Principles]]: FAIR Data Maturity Model Working Group output
 
 ## Overview
 RDA builds social and technical infrastructure for open data sharing through community Working Groups and Interest Groups producing concrete outputs in 18-month cycles. The [[RDA Neuroscience IG]] connects RDA to brain data standards. French national node via [[CNRS Open Science]].

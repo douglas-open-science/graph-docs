@@ -28,7 +28,7 @@ While [[OMOP CDM]] is the *standard*, OHDSI is the *community and network* that 
 ## What OHDSI Produces
 
 ### Open-Source Tools
-OHDSI develops and maintains the **HADES** (Health Analytics Data-to-Evidence Suite) — a collection of R packages for observational research on OMOP CDM data:
+OHDSI develops and maintains the HADES (Health Analytics Data-to-Evidence Suite), a collection of R packages for observational research on OMOP CDM data:
 
 | Tool                         | Purpose                                                                                                        |
 | ---------------------------- | -------------------------------------------------------------------------------------------------------------- |

@@ -102,6 +102,7 @@ Quantitative claims (population counts, network sizes, concept counts) go out of
 - Do not treat a claim as verified because it is plausible or consistent with other vault nodes. Plausibility is not evidence. Every claim must trace back to a primary source independently consulted for that node.
 - Do not mention software tools (analysis libraries, converters, viewers, pipelines) as if they were vault entities. Tools may be named in plain text as contextual illustration (e.g. "converted via dcm2niix") but must not be bolded, wikilinked, or listed in `sources`. If a tool is central enough to warrant its own node, create one in `Platforms`.
 - Do not use semicolons to join independent clauses. Write two sentences instead. Do not chain three or more semicolon-joined clauses. Do not use em-dashes as parentheticals or list introducers in prose.
+- Do not state a specific fact — a format, a submission requirement, a count, a date — without having verified it from a primary source for that specific claim. General knowledge and plausible inference are not sufficient. If you are not certain, use a hedged form ("typically", "in many cases") or omit the claim and note it needs verification. Never assert specifics confidently if the source is memory or inference.
 
 ---
 
@@ -113,6 +114,7 @@ Before calling `edit_file` on any node, scan the proposed text against each item
 - [ ] No `—` anywhere in prose body text (search literally for `—`)
 - [ ] Exception: title lines using the abbreviation-primary format `# ABBREV — Full Name` are permitted
 - [ ] Exception: the Connections section label:value lines are permitted
+- [ ] Resources section parentheticals use commas, not em-dashes: `(description, more detail)` not `(description — more detail)`
 - [ ] If `—` appears anywhere else: replace with a comma, colon, or new sentence
 
 **Bold + em-dash bullet pattern**
@@ -134,6 +136,12 @@ Before calling `edit_file` on any node, scan the proposed text against each item
 - [ ] No em-dash used as a parenthetical or list introducer in prose (search for ` — ` with spaces)
 - [ ] Sentences are short and direct: one idea per sentence
 - [ ] No sentence chains three or more items with semicolons
+
+**Epistemic confidence**
+- [ ] Every specific claim (a format name, submission requirement, count, date, governance relationship) has a source that was consulted for this node
+- [ ] Claims not yet verified use hedged language: "typically", "commonly", "in many cases"
+- [ ] No claim asserts specifics on the basis of memory, inference, or plausibility alone
+- [ ] If uncertain whether a claim is accurate, omit it or flag it with a `_to be confirmed_` note rather than stating it confidently
 
 **Bold mid-sentence**
 - [ ] Bold used only on first-mention of a proper name or acronym, not on every occurrence of tool/programme names throughout the text
@@ -210,3 +218,4 @@ Before publishing a new node via the Digital Garden or Obsidian Publish plugin:
 - [ ] `sources` field in frontmatter lists at least one primary URL consulted
 - [ ] `verified: true` set if a full fact-check pass was completed
 - [ ] No software tools appear as bolded terms, wikilinks, or `sources` entries — tool names in plain prose are acceptable, vault entities are not
+- [ ] Every specific claim has been verified against a primary source — no specifics asserted on the basis of memory or inference alone

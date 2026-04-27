@@ -15,10 +15,10 @@ parent_org: Flatiron Institute / Simons Foundation (coordinating)
 dg-publish: true
 ---
 
-# IBL - International Brain Laboratory
+# IBL — International Brain Laboratory
 
 ## Overview
-The International Brain Laboratory is a global consortium of ~20 experimental and theoretical neuroscience laboratories that operates under an explicit policy of releasing all collected data and code publicly. Founded in 2017 with support from the Simons Foundation and Wellcome Trust, IBL was designed from the outset as an open science collaboration — data sharing is not an afterthought but a core structural commitment. Its flagship output, the Brain Wide Map, provides the first brain-wide atlas of neural activity during a standardised decision-making task, fully released on [[DANDI Archive]] in [[NWB]] format.
+The International Brain Laboratory is a global consortium of approximately 20 experimental and theoretical neuroscience laboratories that operates under an explicit policy of releasing all collected data and code publicly. Founded in 2017 with support from the Simons Foundation and Wellcome Trust, IBL was designed from the outset as an open science collaboration, with data sharing as a core structural commitment rather than an afterthought. Its flagship output, the Brain Wide Map, provides the first brain-wide atlas of neural activity during a standardised decision-making task, fully released on [[DANDI Archive]] in [[NWB]] format.
 
 ## Open Science Commitments
 - All experimental data released publicly on [[DANDI Archive]] in [[NWB]] format

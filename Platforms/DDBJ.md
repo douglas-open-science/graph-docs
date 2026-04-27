@@ -10,6 +10,9 @@ domain:
 status: active
 founded: 1986
 parent_org: National Institute of Genetics (NIG) / Research Organization of Information and Systems (ROIS), Japan
+sources:
+  - https://www.ddbj.nig.ac.jp
+verified: true
 dg-publish: true
 ---
 

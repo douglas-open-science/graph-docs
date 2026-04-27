@@ -10,6 +10,10 @@ domain:
 status: active
 founded: 2021
 parent_org: EMBL-EBI / BioImage Archive community
+sources:
+  - https://www.nature.com/articles/s41592-021-01166-8
+  - https://www.ebi.ac.uk/bioimage-archive/rembi/
+verified: true
 dg-publish: true
 ---
 
@@ -25,14 +29,7 @@ REMBI is a community-developed metadata framework for biological image data, pub
 - [[QUAREP-LiMi]] — QC metadata alignment
 
 ## Key Metadata Sections
-- **Study** covers experimental context, funding, and publication links.
-- **Study Component** describes individual imaging experiments within a study.
-- **Biosample** covers the organism, tissue, cell type, and genetic background.
-- **Specimen** describes sample preparation, labelling, and fixation.
-- **Image Acquisition** covers the instrument, imaging modality, and acquisition parameters.
-- **Image Data** describes the file format, dimensions, pixel size, and coordinate systems.
-- **Image Correlation** applies to correlative (CLEM) imaging studies.
-- **Image Analysis** covers analysis software, algorithms, and output types.
+REMBI defines eight metadata sections. Study covers experimental context, funding, and publication links. Study Component describes individual imaging experiments within a study. Biosample covers the organism, tissue, cell type, and genetic background. Specimen describes sample preparation, labelling, and fixation. Image Acquisition covers the instrument, imaging modality, and acquisition parameters. Image Data describes the file format, dimensions, pixel size, and coordinate systems. Image Correlation applies to correlative (CLEM) imaging studies. Image Analysis covers analysis software, algorithms, and output types.
 
 ## Connections
 - Adopted by: BioImage Archive (EMBL-EBI), [[Euro-BioImaging]]

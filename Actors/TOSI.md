@@ -16,7 +16,7 @@ parent_org: Montreal Neurological Institute-Hospital (The Neuro) / McGill Univer
 dg-publish: true
 ---
 
-# TOSI - Tanenbaum Open Science Institute
+# TOSI — Tanenbaum Open Science Institute
 
 ## Overview
 TOSI is the open science institute at The Neuro (Montreal Neurological Institute-Hospital, McGill University), established in 2016 with a $20M gift from the Larry and Judy Tanenbaum family. It was the first institute in the world to formally adopt Open Science as a core institutional value. TOSI's mission is to establish open science best practices within The Neuro and to build a growing alliance of Canadian neuroscience research institutes committed to open science principles.

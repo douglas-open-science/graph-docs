@@ -29,9 +29,9 @@ Mission Lucidity is a **founding member** of the [[CURE-ND]] alliance alongside 
 
 ## Research Approach
 Mission Lucidity takes a three-sided innovation platform:
-- **Nanoscale technologies** — imec's nanoelectronics expertise applied to neural recording, brain-computer interfaces, and diagnostic biosensors
-- **Human disease studies** — clinical research at UZ Leuven and KU Leuven on symptoms, biomarkers, and disease processes in patients
-- **Brain activity modulation** — bridging cellular-level and systems-level understanding of neurodegeneration
+- **Nanoscale technologies**: imec's nanoelectronics expertise applied to neural recording, brain-computer interfaces, and diagnostic biosensors
+- **Human disease studies**: clinical research at UZ Leuven and KU Leuven on symptoms, biomarkers, and disease processes in patients
+- **Brain activity modulation**: bridging cellular-level and systems-level understanding of neurodegeneration
 
 Key research areas include Alzheimer's disease (spatial transcriptomics, single-cell omics), Parkinson's disease, and cerebral small vessel disease.
 

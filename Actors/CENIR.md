@@ -15,6 +15,9 @@ founded: 2010
 parent_org: Paris Brain Institute
 tags:
   - icm/participates
+sources:
+  - https://cenir.institutducerveau.org
+verified: true
 dg-publish: true
 ---
 
@@ -24,12 +27,7 @@ dg-publish: true
 CENIR (Centre de NeuroImagerie de Recherche) is [[Paris Brain Institute]]'s human neuroimaging research centre, one of [[Paris Brain Institute|ICM]]'s 10 core technological platforms. Located at Pitié-Salpêtrière Hospital, it provides state-of-the-art multimodal human neuroimaging for research and translational studies, serving [[Paris Brain Institute|ICM]] research teams, [[NeurATRIS]] external users, and academic and industrial collaborators.
 
 ## Equipment
-- **3T MRI × 2** — structural, functional (fMRI), diffusion, spectroscopy
-- **PET-MRI** — Siemens Biograph mMR simultaneous PET and MRI; 18F-FDG, amyloid, tau, and dopaminergic tracers
-- **MEG** — Elekta Neuromag 306-channel magnetoencephalography
-- **EEG** — high-density EEG systems
-- **TMS** — transcranial magnetic stimulation (combined with EEG/MRI)
-- **Eye-tracking** — compatible with MRI and MEG environments
+CENIR operates two 3T MRI scanners (structural, functional fMRI, diffusion, spectroscopy), a Siemens Biograph mMR simultaneous PET-MRI (18F-FDG, amyloid, tau, and dopaminergic tracers), an Elekta Neuromag 306-channel MEG system, high-density EEG systems, transcranial magnetic stimulation (TMS, combined with EEG/MRI), and eye-tracking compatible with MRI and MEG environments.
 
 ## Research Role
 CENIR is the primary neuroimaging node for:

@@ -16,6 +16,9 @@ founded: 1995
 parent_org: Inserm / AP-HP
 tags:
   - icm/participates
+sources:
+  - https://www.cic-neurosciences.com
+verified: true
 dg-publish: true
 ---
 
@@ -27,12 +30,7 @@ The Centre d'Investigation Clinique Neurosciences (CIC-1422) is a dedicated clin
 CICs (Centres d'Investigation Clinique) are a national network created in 1992 by Inserm and the French Ministry of Health (DGOS) to bridge fundamental research and clinical application within university hospitals. The Pitié-Salpêtrière CIC Neurosciences is the neurology-specialist node of this network, one of ~30 CICs across France, and the French local partner of [[ECRIN]] (European Clinical Research Infrastructure Network) via F-CRIN.
 
 ## Role and Activities
-- **~80 clinical studies per year**, approximately half of which are therapeutic trials (Phase I/II/III)
-- **Regulatory and ethics support** — preparation of CTA (Clinical Trial Authorisation) files for ANSM, CPP ethics submissions, CTIS coordination
-- **Sponsor and CRO liaison** — interface between academic [[Paris Brain Institute|ICM]] researchers (as investigators) and pharmaceutical/biotech sponsors
-- **Patient recruitment** — access to the Pitié-Salpêtrière neurology ward and [[Paris Brain Institute|ICM]] cohort populations (Alzheimer's, Parkinson's, ALS, epilepsy, rare neurological diseases)
-- **Outcome measure development** — works with [[NeurATRIS]] on Phase I/II trial endpoints for neurological biotherapies
-- **Data management** — clinical trial data captured via [[REDCap]] and [[CleanWEB]]; data structured to [[CDISC]] standards for regulatory submissions
+The CIC-1422 supports approximately 80 clinical studies per year, approximately half of which are therapeutic trials (Phase I/II/III). It provides regulatory and ethics support including preparation of CTA (Clinical Trial Authorisation) files for ANSM, CPP ethics submissions, and CTIS coordination. It acts as the interface between academic [[Paris Brain Institute|ICM]] researchers (as investigators) and pharmaceutical or biotech sponsors. The CIC provides access to the Pitié-Salpêtrière neurology ward and [[Paris Brain Institute|ICM]] cohort populations for patient recruitment. It works with [[NeurATRIS]] on Phase I/II trial endpoints for neurological biotherapies. Clinical trial data is captured via [[REDCap]] and [[CleanWEB]] and structured to [[CDISC]] standards for regulatory submissions.
 
 ## Governance and Network
 - **Dual supervision**: Inserm (scientific governance) and AP-HP (operational and financial)

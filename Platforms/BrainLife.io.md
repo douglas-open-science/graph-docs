@@ -11,6 +11,10 @@ status: active
 founded: 2017
 parent_org: Indiana University / NIH
 icon: https://brainlife.io/favicon.ico
+sources:
+  - https://brainlife.io
+  - https://doi.org/10.1038/s41592-024-02237-2
+verified: true
 dg-publish: true
 ---
 

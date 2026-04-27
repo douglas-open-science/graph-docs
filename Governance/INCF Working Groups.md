@@ -18,11 +18,11 @@ dg-publish: true
 # INCF Working Groups and Task Forces
 
 ## Standards Produced
-- [[BIDS]] — developed through INCF task forces
-- [[NWB]] — developed through INCF task forces
-- [[HED]] — developed through INCF task forces
-- [[NIDM]] — NIDASH working group output
-- [[NeuroML]] — multiscale modeling task force output
+- [[BIDS]]: developed through INCF task forces
+- [[NWB]]: developed through INCF task forces
+- [[HED]]: developed through INCF task forces
+- [[NIDM]]: NIDASH working group output
+- [[NeuroML]]: multiscale modeling task force output
 
 ## Overview
 INCF organises multiple working groups on neuroinformatics topics including brain atlases, metadata standards, ontologies, and reproducibility. Groups produce endorsed standards and best practice recommendations for neuroscience data.

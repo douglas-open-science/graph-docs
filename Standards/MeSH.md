@@ -12,32 +12,22 @@ domain:
 status: active
 founded: 1960
 parent_org: National Library of Medicine (NLM) / NIH
+sources:
+  - https://www.nlm.nih.gov/mesh/
+verified: true
 dg-publish: true
 ---
 
 # MeSH — Medical Subject Headings
 
 ## Overview
-Medical Subject Headings (MeSH) is the controlled vocabulary thesaurus produced and maintained by the US National Library of Medicine (NLM) for indexing, cataloguing, and searching biomedical and health-related literature. Established in 1960, MeSH is the primary indexing system for **PubMed** — the world's largest biomedical literature database — meaning every article indexed in PubMed is tagged with MeSH terms describing its subject matter.
-
-MeSH provides a hierarchically organised vocabulary of ~30,000 descriptors covering diseases, anatomy, organisms, drugs, chemicals, biological processes, and research methodology. It is one of the most widely used biomedical controlled vocabularies in the world, and is referenced across clinical research infrastructure including [[ClinicalTrials.gov]] (condition coding), [[OMOP CDM]] (concept mapping), and [[dbGaP]] (phenotype description).
+Medical Subject Headings (MeSH) is the controlled vocabulary thesaurus produced and maintained by the US National Library of Medicine (NLM) for indexing, cataloguing, and searching biomedical and health-related literature. Established in 1960, MeSH is the indexing system for PubMed and provides a hierarchically organised vocabulary of approximately 30,000 descriptors as of 2024, covering diseases, anatomy, organisms, drugs, chemicals, biological processes, and research methodology. It is referenced across clinical research infrastructure including [[ClinicalTrials.gov]] (condition coding), [[OMOP CDM]] (concept mapping), and [[dbGaP]] (phenotype description).
 
 ## Structure
-MeSH is organised into **Descriptor Records** (main concepts) and **Supplementary Concept Records** (chemicals, drugs, rare diseases). Descriptors are arranged in a polyhierarchical tree structure (MeSH Tree) with 16 top-level categories:
-- **C — Diseases** — the most relevant category for clinical neuroscience; includes neurological diseases (C10), psychiatric disorders (F03), etc.
-- **A — Anatomy** — brain structures, cell types, nervous system anatomy
-- **D — Chemicals and Drugs** — neurotransmitters, drugs, chemical compounds
-- **G — Phenomena and Processes** — biological and physiological processes
-- **F — Psychiatry and Psychology** — cognitive processes, behaviour
-- **E — Analytical, Diagnostic and Therapeutic Techniques** — imaging, electrophysiology, clinical procedures
+MeSH is organised into Descriptor Records (main concepts) and Supplementary Concept Records (chemicals, drugs, rare diseases). Descriptors are arranged in a polyhierarchical tree with 16 top-level categories. The most relevant to neuroscience are: C (Diseases), covering neurological diseases and psychiatric disorders; A (Anatomy), covering brain structures and nervous system anatomy; D (Chemicals and Drugs); G (Phenomena and Processes); and F (Psychiatry and Psychology).
 
 ## Role in Clinical Research Infrastructure
-- **PubMed indexing** — all PubMed articles are MeSH-tagged; MeSH terms are the primary controlled vocabulary for literature search
-- **[[ClinicalTrials.gov]]** — condition and intervention fields use MeSH terms for standardised trial registration and search
-- **[[OMOP CDM]]** — MeSH concepts mapped in the OMOP vocabulary (via Athena) for conditions and drug classes
-- **[[dbGaP]]** — phenotype descriptions in GWAS studies use MeSH disease terms
-- **[[NIF]]** — RRID registry uses MeSH for resource categorisation
-- **[[GO]]** / **[[HPO]]** alignment — MeSH disease terms cross-referenced with HPO phenotype terms and GO biological process terms
+All PubMed articles are MeSH-tagged; MeSH terms are the primary controlled vocabulary for literature search. [[ClinicalTrials.gov]] condition and intervention fields use MeSH terms for standardised trial registration and search. [[OMOP CDM]] maps MeSH concepts via the Athena vocabulary for conditions and drug classes. [[dbGaP]] phenotype descriptions in GWAS studies use MeSH disease terms. [[NIF]] uses MeSH for resource categorisation.
 
 ## Relationship to Other Disease Terminologies
 MeSH, [[ICD-10]], [[SNOMED CT]], and [[MONDO]] serve different purposes but overlap:

@@ -22,19 +22,19 @@ dg-publish: true
 iGENSEQ is [[Paris Brain Institute]]'s next-generation sequencing (NGS) platform, one of [[Paris Brain Institute|ICM]]'s 10 core technological platforms. It provides a full suite of genomic sequencing services to [[Paris Brain Institute|ICM]] research teams and external academic and industrial collaborators, covering bulk transcriptomics, single-cell genomics, whole-genome and whole-exome sequencing, and targeted panels.
 
 ## Services
-- **RNA-seq** — bulk, stranded, total or polyA-selected
-- **Single-cell RNA-seq (scRNA-seq)** — droplet-based (10x Genomics)
-- **Whole-genome sequencing (WGS)** — germline and somatic
-- **Whole-exome sequencing (WES)** — targeted coding variant capture
-- **Targeted panels** — custom and commercial gene panels
-- **ChIP-seq, ATAC-seq** — chromatin and epigenomics
-- **Long-read sequencing** — Oxford Nanopore (selected applications)
+- **RNA-seq**: bulk, stranded, total or polyA-selected
+- **Single-cell RNA-seq (scRNA-seq)**: droplet-based (10x Genomics)
+- **Whole-genome sequencing (WGS)**: germline and somatic
+- **Whole-exome sequencing (WES)**: targeted coding variant capture
+- **Targeted panels**: custom and commercial gene panels
+- **ChIP-seq, ATAC-seq**: chromatin and epigenomics
+- **Long-read sequencing**: Oxford Nanopore (selected applications)
 
 ## Open Science Connections
-- **Data deposition** — sequencing data from publications deposited in [[NCBI GEO]] (open access)
-- **Variant data** — variant calls in [[VCF]] format
-- **Biobank link** — primary downstream user of [[Banque ADN et Cellules]] DNA and RNA stocks
-- **Bioinformatics** — analysis pipelines run in collaboration with [[DAC]]
+- **Data deposition**: sequencing data from publications deposited in [[NCBI GEO]] (open access)
+- **Variant data**: variant calls in [[VCF]] format
+- **Biobank link**: primary downstream user of [[Banque ADN et Cellules]] DNA and RNA stocks
+- **Bioinformatics**: analysis pipelines run in collaboration with [[DAC]]
 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]

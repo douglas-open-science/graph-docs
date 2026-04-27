@@ -42,7 +42,7 @@ The OMOP CDM organises clinical data into standardised **domain tables**:
 | **Death** | DEATH | Date and cause of death |
 | **Specimen** | SPECIMEN | Biological samples (linked to biobanks) |
 
-All clinical concepts are mapped to the **OMOP Standard Vocabulary** — a harmonised vocabulary space where source codes ([[ICD-10]], [[CCAM]], [[MedDRA]], local codes) are mapped to standard concepts primarily drawn from [[SNOMED CT]], [[LOINC]], [[RxNorm]], and [[MedDRA]].
+All clinical concepts are mapped to the OMOP Standard Vocabulary, a harmonised vocabulary space where source codes ([[ICD-10]], [[CCAM]], [[MedDRA]], local codes) are mapped to standard concepts primarily drawn from [[SNOMED CT]], [[LOINC]], [[RxNorm]], and [[MedDRA]].
 
 ## OHDSI Vocabulary (Athena)
 The OMOP vocabulary system is managed via **Athena** (https://athena.ohdsi.org). Athena allows users to browse and download all OMOP standard vocabularies and map local codes (ICD-10, CCAM, MedDRA, local lab codes) to OMOP standard concepts. It is freely available with regular updates. Vocabularies include [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]], [[RxNorm]], [[CCAM]], [[MeSH]], [[HPO]], [[MONDO]], [[ORDO]], and NDC.

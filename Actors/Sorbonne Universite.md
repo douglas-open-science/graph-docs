@@ -23,14 +23,14 @@ dg-publish: true
 ## Overview
 Sorbonne Université is one of France's leading research-intensive universities, formed in 2018 through the merger of Paris-Sorbonne (Paris IV) and Pierre et Marie Curie University (UPMC / Paris VI). It is a founding and governing member of [[Paris Brain Institute]], alongside [[CNRS Open Science]], [[Inserm Open Science]], and [[AP-HP]]. Sorbonne Université hosts the Faculty of Medicine (Pitié-Salpêtrière) and the Faculty of Science and Engineering, making it central to the clinical and scientific ecosystem within which [[Paris Brain Institute|ICM]] operates.
 
-With 55,000+ students, 6,000+ researchers, and 100+ laboratories, Sorbonne Université is France's largest university by research output and a major European research institution. It holds a strong open science policy commitment formalised in its strategic plan.
+With 55,000+ students and 6,000+ researchers as of 2024, Sorbonne Université is one of France's largest research-intensive universities. It holds a strong open science policy commitment formalised in its strategic plan.
 
 ## Open Science Policy
 Sorbonne Université has formally committed to open science across four pillars:
-- **Open access to publications** — mandatory deposit in HAL-Sorbonne for all publications; target 100% open access
-- **Research data management** — institutional DMP support via [[OPIDoR]]; recommended deposit in [[Recherche Data Gouv]]
-- **Open source software** — encouragement of Software Heritage deposits
-- **Research integrity** — alignment with ALLEA European Code of Conduct
+- **Open access to publications**: mandatory deposit in HAL-Sorbonne for all publications; target 100% open access
+- **Research data management**: institutional DMP support via [[OPIDoR]]; recommended deposit in [[Recherche Data Gouv]]
+- **Open source software**: encouragement of Software Heritage deposits
+- **Research integrity**: alignment with ALLEA European Code of Conduct
 
 Full policy: https://www.sorbonne-universite.fr/recherche-et-innovation/lengagement-pour-la-science-ouverte
 

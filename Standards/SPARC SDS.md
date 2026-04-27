@@ -14,15 +14,17 @@ domain:
 status: active
 founded: 2019
 parent_org: NIH SPARC Program / SPARC Consortium
+sources:
+  - https://docs.sparc.science/docs/sparc-data-structure
+  - https://sparc.science
+verified: true
 dg-publish: true
 ---
 
 # SPARC Data Structure (SDS)
 
 ## Overview
-The SPARC Data Structure (SDS) is the data organisation standard developed by the NIH SPARC (Stimulating Peripheral Activity to Relieve Conditions) programme for sharing data about the peripheral nervous system, autonomic nervous system, and organ-nerve interactions. Conceptually analogous to [[BIDS]] for neuroimaging, SDS provides a standardised folder hierarchy and metadata schema for organising experimental data from SPARC-funded studies — covering electrophysiology, anatomy, connectivity mapping, imaging, and behavioural data related to peripheral nervous system function.
-
-SDS-formatted datasets are deposited in the **SPARC Portal** (sparc.science), which serves as the primary open data repository for peripheral nervous system research, analogous to [[OpenNeuro]] for central nervous system neuroimaging.
+The SPARC Data Structure (SDS) is the data organisation standard developed by the NIH SPARC (Stimulating Peripheral Activity to Relieve Conditions) programme for sharing data about the peripheral nervous system, autonomic nervous system, and organ-nerve interactions. Conceptually analogous to [[BIDS]] for neuroimaging, SDS provides a standardised folder hierarchy and metadata schema for organising experimental data from SPARC-funded studies, covering electrophysiology, anatomy, connectivity mapping, imaging, and behavioural data related to peripheral nervous system function. SDS-formatted datasets are deposited in the SPARC Portal (sparc.science), which serves as the primary open data repository for peripheral nervous system research.
 
 ## Structure
 SDS organises a dataset into a standardised hierarchy:

@@ -25,13 +25,13 @@ OBO Foundry occupies the same role for biomedical ontologies that [[INCF]] occup
 
 ## Foundry Principles
 OBO ontologies must adhere to a set of shared principles ensuring quality and interoperability:
-- **Open** — freely available under CC BY 3.0 or equivalent
-- **Common format** — OWL2 and/or OBO flat file format
-- **Unique identifiers** — globally unique, stable term IDs (e.g. `HP:0001250`, `GO:0007268`)
-- **Versioned** — dated releases with stable identifiers across versions
-- **Scope** — each ontology has a defined, non-overlapping domain
-- **Textual definitions** — all terms have human-readable definitions
-- **Interoperability** — ontologies reuse terms from other OBO Foundry members rather than duplicating them (e.g. UBERON anatomy terms are reused in HPO, GO, and MONDO)
+- **Open**: freely available under CC BY 3.0 or equivalent
+- **Common format**: OWL2 and/or OBO flat file format
+- **Unique identifiers**: globally unique, stable term IDs (e.g. `HP:0001250`, `GO:0007268`)
+- **Versioned**: dated releases with stable identifiers across versions
+- **Scope**: each ontology has a defined, non-overlapping domain
+- **Textual definitions**: all terms have human-readable definitions
+- **Interoperability**: ontologies reuse terms from other OBO Foundry members rather than duplicating them (e.g. UBERON anatomy terms are reused in HPO, GO, and MONDO)
 
 ## Key OBO Foundry Ontologies in This Vault
 The following OBO Foundry member ontologies have dedicated nodes:
@@ -49,11 +49,11 @@ The following OBO Foundry member ontologies have dedicated nodes:
 | MeSH | [[MeSH]] | Medical subject headings (NLM; OBO aligned) |
 
 ## Tools and Infrastructure
-- **OntoBee** — OBO ontology browser (https://www.ontobee.org)
-- **EBI OLS** (Ontology Lookup Service) — EMBL-EBI ontology browser supporting all OBO Foundry members (https://www.ebi.ac.uk/ols)
-- **BioPortal** — NCBO ontology portal hosting OBO and non-OBO ontologies (https://bioportal.bioontology.org)
-- **Protégé** — primary ontology editing tool used by OBO Foundry curators (https://protege.stanford.edu)
-- **ROBOT** — command-line tool for OBO ontology manipulation and quality control (https://robot.obolibrary.org)
+- **OntoBee**: OBO ontology browser (https://www.ontobee.org)
+- **EBI OLS** (Ontology Lookup Service): EMBL-EBI ontology browser supporting all OBO Foundry members (https://www.ebi.ac.uk/ols)
+- **BioPortal**: NCBO ontology portal hosting OBO and non-OBO ontologies (https://bioportal.bioontology.org)
+- **Protégé**: primary ontology editing tool used by OBO Foundry curators (https://protege.stanford.edu)
+- **ROBOT**: command-line tool for OBO ontology manipulation and quality control (https://robot.obolibrary.org)
 
 ## Connections
 - Member ontologies: [[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], [[Cell Ontology]], [[ChEBI]]

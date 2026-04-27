@@ -13,7 +13,7 @@ founded: 2004
 dg-publish: true
 ---
 
-# ADNI - Alzheimer's Disease Neuroimaging Initiative
+# ADNI — Alzheimer's Disease Neuroimaging Initiative
 
 ## Overview
 ADNI is a longitudinal multicenter study tracking MRI, PET, biomarkers, clinical, and genetic data across the Alzheimer's disease spectrum. One of the most widely used open clinical neuroimaging datasets, accessible via the LONI Image and Data Archive. [[CATI]] manages analogous European multisite cohorts (MEMENTO, INSIGHT-preAD).

@@ -26,12 +26,12 @@ PICT-IBiSA (Plateforme d'Imagerie Cellulaire et Tissulaire — Infrastructure en
 - Full spectrum: confocal, spinning-disk, super-resolution (STED, PALM/STORM), multiphoton, light-sheet, HCS (Biophenics), electron microscopy, CryoEM
 - IBiSA-labelled since 2008; [[France BioImaging]] member since 2011
 - Member of [[Euro-BioImaging]] ERIC
-- Hosts the **Nikon Imaging Centre @ Institut Curie-CNRS** — one of 3 in Europe
+- Hosts the **Nikon Imaging Centre @ Institut Curie-CNRS**, one of three in Europe
 - Participates in [[QUAREP-LiMi]] working groups on microscopy QC and metadata
 
 ## Image Data Management
-- **Curie Image Database (CID) / iManage** — developed with Strand Life Sciences; open to all [[France BioImaging]] PICT users; interoperates with [[OME]] (OMERO)
-- **BioImageIT** — open-source framework for integration of image data management with analysis, developed in collaboration with France BioImaging and Inria
+- **Curie Image Database (CID) / iManage**: developed with Strand Life Sciences; open to all [[France BioImaging]] PICT users; interoperates with [[OME]] (OMERO)
+- **BioImageIT**: open-source framework for integration of image data management with analysis, developed in collaboration with France BioImaging and Inria
 - Collaboration with Inria-Serpico (now Inria MathNeuro) on image analysis algorithms for super-resolution microscopy, CLEM, and 4D imaging
 
 ## Connections

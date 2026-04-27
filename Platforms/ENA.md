@@ -10,6 +10,9 @@ domain:
 status: active
 founded: 2008
 parent_org: EMBL-EBI
+sources:
+  - https://www.ebi.ac.uk/ena
+verified: true
 dg-publish: true
 ---
 

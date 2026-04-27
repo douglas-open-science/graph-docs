@@ -11,26 +11,26 @@ domain:
 status: active
 founded: 2009
 parent_org: OBO Foundry / NBO Consortium
+sources:
+  - https://obofoundry.org/ontology/nbo.html
+verified: true
 dg-publish: true
 ---
 
 # Neurobehavior Ontology (NBO)
 
 ## Overview
-The Neurobehavior Ontology is an OBO Foundry ontology providing a controlled vocabulary for the description of behavioural and neurological phenotypes in both humans and model organisms. NBO covers the full spectrum of neurobehavioural assessments: motor function, sensory processing, cognitive performance, social behaviour, anxiety, aggression, and reward. It is designed to be used in conjunction with [[HPO]] (human phenotypic abnormalities) and the Mammalian Phenotype Ontology (MP) for model organism phenotypes, and integrates with [[UBERON]] for anatomical localisation of behavioural functions.
+The Neurobehavior Ontology is an [[OBO Foundry]] ontology providing a controlled vocabulary for the description of behavioural and neurological phenotypes in both humans and model organisms. It is designed to be used in conjunction with [[HPO]] for human phenotypic abnormalities and the Mammalian Phenotype Ontology (MP) for model organism phenotypes, and integrates with [[UBERON]] for anatomical localisation of behavioural functions.
 
-## Key Concept Areas
-- **Motor behaviours** include locomotion, gait, balance, tremor, and coordination.
-- **Cognitive behaviours** include learning, memory, attention, and executive function.
-- **Sensory behaviours** cover pain sensitivity, olfaction, vision, and audition.
-- **Social and affective behaviours** include anxiety, depression-like behaviour, social interaction, aggression, and reward and addiction responses.
-- **Sleep and circadian behaviours** cover sleep architecture and circadian rhythm.
+## Coverage and Use
+NBO covers the following domains (examples of terms given for each):
+- Motor behaviours: locomotion, gait, balance, tremor
+- Cognitive behaviours: learning, memory, attention, executive function
+- Sensory behaviours: pain sensitivity, olfaction, vision
+- Social and affective behaviours: anxiety, social interaction, aggression, reward
+- Sleep and circadian behaviours
 
-## Usage in Neuroscience
-- **Preclinical phenotyping** — annotation of mouse model behavioural data at platforms like PRISME; NBO terms link behavioural readouts to disease models
-- **Clinical cohort annotation** — standardising description of behavioural and cognitive assessments across multisite studies
-- **Cross-species comparison** — NBO bridges human clinical behavioural terms with model organism phenotype descriptions (MP, Rat Genome Database)
-- **FAIR data annotation** — structured behavioural metadata enables cross-study comparison and federated analyses
+These terms are used to annotate behavioural data from preclinical phenotyping platforms, to standardise assessment descriptions across multisite clinical cohort studies, and to enable cross-species comparison by bridging human clinical terms with model organism phenotype descriptions.
 
 ## Connections
 - Part of: OBO Foundry (https://obofoundry.org)

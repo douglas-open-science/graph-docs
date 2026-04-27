@@ -22,31 +22,27 @@ The FAIR Principles are 15 guiding principles for scientific data management and
 ## The 15 Principles
 
 ### Findable
-- **F1** — Data and metadata are assigned a globally unique and persistent identifier
-- **F2** — Data are described with rich metadata
-- **F3** — Metadata clearly and explicitly include the identifier of the data they describe
-- **F4** — Data and metadata are registered or indexed in a searchable resource
+- **F1**: Data and metadata are assigned a globally unique and persistent identifier
+- **F2**: Data are described with rich metadata
+- **F3**: Metadata clearly and explicitly include the identifier of the data they describe
+- **F4**: Data and metadata are registered or indexed in a searchable resource
 
 ### Accessible
-- **A1** — Data and metadata are retrievable by their identifier using a standardised
-  communications protocol; the protocol is open, free, and universally implementable
-- **A1.1** — The protocol allows for an authentication and authorisation procedure
-  where necessary
-- **A1.2** — The protocol allows for access to metadata even when data are no longer available
-- **A2** — Metadata are accessible even when the data are no longer available
+- **A1**: Data and metadata are retrievable by their identifier using a standardised communications protocol; the protocol is open, free, and universally implementable
+- **A1.1**: The protocol allows for an authentication and authorisation procedure where necessary
+- **A1.2**: The protocol allows for access to metadata even when data are no longer available
+- **A2**: Metadata are accessible even when the data are no longer available
 
 ### Interoperable
-- **I1** — Data and metadata use a formal, accessible, shared, and broadly applicable
-  language for knowledge representation
-- **I2** — Data and metadata use vocabularies that follow FAIR principles
-- **I3** — Data and metadata include qualified references to other data and metadata
+- **I1**: Data and metadata use a formal, accessible, shared, and broadly applicable language for knowledge representation
+- **I2**: Data and metadata use vocabularies that follow FAIR principles
+- **I3**: Data and metadata include qualified references to other data and metadata
 
 ### Reusable
-- **R1** — Data and metadata are richly described with a plurality of accurate and
-  relevant attributes
-- **R1.1** — Data and metadata are released with a clear and accessible data usage licence
-- **R1.2** — Data and metadata are associated with detailed provenance
-- **R1.3** — Data and metadata meet domain-relevant community standards
+- **R1**: Data and metadata are richly described with a plurality of accurate and relevant attributes
+- **R1.1**: Data and metadata are released with a clear and accessible data usage licence
+- **R1.2**: Data and metadata are associated with detailed provenance
+- **R1.3**: Data and metadata meet domain-relevant community standards
 
 ## Key Distinction: Principles vs Implementation
 FAIR principles are **aspirational** — they describe what data *should* be, not

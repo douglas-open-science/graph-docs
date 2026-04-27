@@ -11,13 +11,17 @@ domain:
 status: active
 founded: 2009
 parent_org: EU / OpenAIRE consortium (50+ organisations)
+sources:
+  - https://www.openaire.eu
+  - https://graph.openaire.eu
+verified: true
 dg-publish: true
 ---
 
 # OpenAIRE
 
 ## Overview
-OpenAIRE (Open Access Infrastructure for Research in Europe) is the EU's primary open science and open access infrastructure, operating since 2009 through successive EU-funded projects and now as the **OpenAIRE AMKE** (Association Membre sans but Lucratif) — a legal entity consortium of 50+ research organisations, funders, and infrastructure providers across Europe. OpenAIRE manages the European scholarly communication ecosystem: it aggregates open access publications, research data, and software from repositories worldwide, operates [[Zenodo]] as the flagship open research repository, monitors Horizon Europe open access compliance, and provides the technical services that connect research outputs to ORCID identifiers, funding information, and persistent identifiers.
+OpenAIRE (Open Access Infrastructure for Research in Europe) is the EU's primary open science and open access infrastructure, operating since 2009 through successive EU-funded projects and now as the OpenAIRE AMKE (Association Membre sans but Lucratif), a legal entity consortium of 50+ research organisations, funders, and infrastructure providers across Europe. OpenAIRE manages the European scholarly communication ecosystem: it aggregates open access publications, research data, and software from repositories worldwide, operates [[Zenodo]] as the flagship open research repository, monitors Horizon Europe open access compliance, and provides the technical services that connect research outputs to ORCID identifiers, funding information, and persistent identifiers.
 
 ## Key Services
 
@@ -38,10 +42,10 @@ The Graph powers literature search (https://explore.openaire.eu), open access mo
 The **OpenAIRE Monitor** (https://monitor.openaire.eu) provides open science monitoring dashboards for institutional open access rates, funder compliance (Horizon Europe), and country and repository-level statistics.
 
 ### Amnesia
-**Amnesia** (https://amnesia.openaire.eu) is OpenAIRE's anonymisation tool for research datasets, designed to help researchers share sensitive data by applying k-anonymisation and other privacy-preserving transformations — directly relevant to health and genomics data sharing under [[EHDS]] and GDPR.
+**Amnesia** (https://amnesia.openaire.eu) is OpenAIRE's anonymisation tool for research datasets, designed to help researchers share sensitive data by applying k-anonymisation and other privacy-preserving transformations. It is directly relevant to health and genomics data sharing under [[EHDS]] and GDPR.
 
 ### Scholix
-OpenAIRE co-developed **Scholix** (Scholarly Link Exchange) — the framework for linking publications to their underlying datasets, enabling research data citation and tracking across publishers and repositories.
+OpenAIRE co-developed **Scholix** (Scholarly Link Exchange), the framework for linking publications to their underlying datasets, enabling research data citation and tracking across publishers and repositories.
 
 ## Horizon Europe Compliance
 All Horizon Europe projects are required to make publications immediately open access and deposit datasets in an [[EOSC]]-compatible repository. OpenAIRE's monitoring infrastructure verifies compliance and feeds into the European Commission's open access reporting.

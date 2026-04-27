@@ -19,6 +19,10 @@ parent_org:
   - CNRS
   - Inserm
   - AP-HP
+sources:
+  - https://institutducerveau-icm.org
+  - https://parisbraininstitute.org/our-commitments
+verified: true
 dg-publish: true
 ---
 
@@ -33,7 +37,6 @@ The Paris Brain Institute (Institut du Cerveau — ICM) is a neuroscience resear
 
 ### CENIR — Centre de NeuroImagerie de Recherche
 Human and small-animal neuroimaging research centre grouping four sub-platforms: MRI (human and preclinical), MEG/EEG, neurophysiology and TMS (PANAM), and stereotaxy and imaging (STIM). Human MRI equipment includes two 3T Siemens scanners, a simultaneous PET-MRI (Siemens Biograph mMR), and a 7T Siemens MRI. MEG is provided by an Elekta Neuromag system. The platform supports structural, functional, diffusion, spectroscopy, and molecular imaging for integrative, cognitive, and clinical neuroscience. Raw DICOM data is managed internally via [[XNAT]] and multisite cohort data is processed through [[CATI]] pipelines. It is the primary imaging site for the MEMENTO, INSIGHT-preAD, and iShare cohorts. [Info](https://cenir.institutducerveau.org)
-
 ### [[CATI]] — Centre d'Acquisition et de Traitement des Images
 French national neuroimaging data management centre. HQ at [[CEA]] NeuroSpin; also hosted at [[Paris Brain Institute|ICM]]. Manages neuroimaging data for [[Paris Brain Institute|ICM]]-associated multisite cohort studies. [Info](https://cati-neuroimaging.com)
 

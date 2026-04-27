@@ -13,6 +13,10 @@ founded: 2009
 parent_org: Independent non-profit membership organisation
 tags:
   - icm/uses
+sources:
+  - https://datacite.org
+  - https://schema.datacite.org
+verified: true
 dg-publish: true
 ---
 
@@ -34,12 +38,12 @@ The related identifier field is particularly important for open science: it allo
 
 Virtually every open repository in this graph uses DataCite DOIs as persistent identifiers for deposited objects:
 
-- [[Zenodo]] — all deposits receive a DataCite DOI; Zenodo is itself a DataCite member
-- [[DANDI Archive]] — NWB datasets receive DataCite DOIs
-- [[OpenNeuro]] — BIDS datasets receive DataCite DOIs
-- [[Recherche Data Gouv]] — DataCite DOIs for all deposited datasets; French node via INIST-CNRS
-- [[HAL]] — DataCite DOIs for data linked from HAL records
-- [[OSF]] — DataCite DOIs for registered projects and datasets
+- [[Zenodo]]: all deposits receive a DataCite DOI; Zenodo is itself a DataCite member
+- [[DANDI Archive]]: NWB datasets receive DataCite DOIs
+- [[OpenNeuro]]: BIDS datasets receive DataCite DOIs
+- [[Recherche Data Gouv]]: DataCite DOIs for all deposited datasets; French node via INIST-CNRS
+- [[HAL]]: DataCite DOIs for data linked from HAL records
+- [[OSF]]: DataCite DOIs for registered projects and datasets
 
 DataCite also operates Make Data Count, a project that tracks dataset views and downloads as equivalent metrics to article citations, relevant for incentivising open data sharing under [[Ouvrir la Science]] and [[EC Open Science Policy]] mandates.
 

@@ -28,15 +28,15 @@ IHE is an international initiative that produces implementation specifications c
 
 IHE profiles are grouped into domain-specific technical frameworks. Key frameworks relevant to this graph include:
 
-- **IHE ITI (IT Infrastructure)** — foundational profiles for patient identity management (PIX/PDQ), cross-enterprise document sharing (XDS, XDR, XDM), audit logging (ATNA), and the FHIR-based Mobile access to Health Documents (MHD) profile used in [[EHDS]] implementation contexts
-- **IHE RAD (Radiology)** — profiles governing [[DICOM]] workflow, scheduled imaging, results distribution and structured reporting; foundational to PACS and RIS integration at [[CENIR]] and [[AP-HP]]
-- **IHE LAB (Laboratory)** — profiles for laboratory order and result exchange; relevant to [[LOINC]]-coded result reporting
-- **IHE PCC (Patient Care Coordination)** — clinical document profiles including the International Patient Summary (IPS), which is mandated under [[EHDS]]
-- **IHE QRPH (Quality, Research and Public Health)** — profiles supporting clinical research, registries and public health reporting; relevant to [[CDISC]] and [[OMOP CDM]] integration contexts
+- **IHE ITI (IT Infrastructure)**: foundational profiles for patient identity management (PIX/PDQ), cross-enterprise document sharing (XDS, XDR, XDM), audit logging (ATNA), and the FHIR-based Mobile access to Health Documents (MHD) profile used in [[EHDS]] implementation contexts
+- **IHE RAD (Radiology)**: profiles governing [[DICOM]] workflow, scheduled imaging, results distribution and structured reporting; foundational to PACS and RIS integration at [[CENIR]] and [[AP-HP]]
+- **IHE LAB (Laboratory)**: profiles for laboratory order and result exchange; relevant to [[LOINC]]-coded result reporting
+- **IHE PCC (Patient Care Coordination)**: clinical document profiles including the International Patient Summary (IPS), which is mandated under [[EHDS]]
+- **IHE QRPH (Quality, Research and Public Health)**: profiles supporting clinical research, registries and public health reporting; relevant to [[CDISC]] and [[OMOP CDM]] integration contexts
 
 ## Relationship to HL7 FHIR and DICOM
 
-IHE does not compete with [[HL7 FHIR]] or [[DICOM]] but sits on top of them, specifying how implementations must use these standards to achieve confirmed interoperability. The Connectathon testing events — held annually in Europe and North America — allow vendors and institutions to validate implementations against IHE profiles in a structured environment. Software that passes Connectathon testing receives an IHE Integration Statement, which is increasingly required in public procurement.
+IHE does not compete with [[HL7 FHIR]] or [[DICOM]] but sits on top of them, specifying how implementations must use these standards to achieve confirmed interoperability. The Connectathon testing events, held annually in Europe and North America, allow vendors and institutions to validate implementations against IHE profiles in a structured environment. Software that passes Connectathon testing receives an IHE Integration Statement, which is increasingly required in public procurement.
 
 ## IHE Europe and IHE France
 

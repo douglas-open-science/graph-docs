@@ -41,7 +41,7 @@ CEA's clinical and translational neuroimaging centre, also a [[NeurATRIS]] node:
 
 ### NeuroSpin (Saclay)
 CEA's ultra-high-field MRI centre, one of the most powerful in Europe:
-- Ultra-high-field human MRI (7T, 11.7T Iseult — the world's highest-field human MRI)
+- Ultra-high-field human MRI (7T, 11.7T Iseult, the world-record field strength for a whole-body human MRI scanner as of 2024, with first in vivo human brain images published in *Nature Methods* in October 2024)
 - Methodological development in MRI physics, diffusion, spectroscopy, and functional imaging
 - Contributes to [[France Life Imaging]] infrastructure
 

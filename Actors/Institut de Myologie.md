@@ -38,20 +38,20 @@ Nine scientific teams covering fundamental research, neuromuscular disease mecha
 
 ### Neuromuscular Investigation Center (NIC)
 Applied and clinical research infrastructure comprising:
-- **NeuPEL** — Neuromuscular Physiology and Evaluation Laboratory; develops outcome measures and measurement tools for clinical trials (MyoWrist dynamometer, ultrasound diaphragm assessment — RespiMyo project)
-- **NMR and Spectroscopy Laboratory** — in vivo muscle anatomy, physiology, and biochemistry using MRI and spectroscopy
-- **Morphological Unit** — identification and characterisation of neuromuscular diseases of genetic origin (neuropathology, muscle biopsy)
-- **Myobank-AFM** — IBiSA-labelled biobank of human muscle, nerve, and fluid samples from neuromuscular and rare disease patients; aligned with [[BBMRI-ERIC]] standards; uses [[HPO]] and [[ORDO]] for phenotyping
+- **NeuPEL**: Neuromuscular Physiology and Evaluation Laboratory; develops outcome measures and measurement tools for clinical trials (MyoWrist dynamometer, ultrasound diaphragm assessment via the RespiMyo project)
+- **NMR and Spectroscopy Laboratory**: in vivo muscle anatomy, physiology, and biochemistry using MRI and spectroscopy
+- **Morphological Unit**: identification and characterisation of neuromuscular diseases of genetic origin (neuropathology, muscle biopsy)
+- **Myobank-AFM**: IBiSA-labelled biobank of human muscle, nerve, and fluid samples from neuromuscular and rare disease patients; aligned with [[BBMRI-ERIC]] standards; uses [[HPO]] and [[ORDO]] for phenotyping
 
 ### Clinical Centres
-- **I-Motion Pediatric** — paediatric clinical trial centre for neuromuscular diseases
-- **I-Motion Adults** — adult clinical trial centre
-- Service de Neuro-Myologie — clinical department at Pitié-Salpêtrière
+- **I-Motion Pediatric**: paediatric clinical trial centre for neuromuscular diseases
+- **I-Motion Adults**: adult clinical trial centre
+- Service de Neuro-Myologie: clinical department at Pitié-Salpêtrière
 
 ## Key Open Science Resources
-- **Muscle Atlas** — open-access histological atlas of muscle pathology
-- **Myotools** — open-source tools for neuromuscular outcome measures
-- **Registers and Databases** — French and European neuromuscular disease registries aligned with [[ERN Vocabularies]] (ERN-NMD)
+- **Muscle Atlas**: open-access histological atlas of muscle pathology
+- **Myotools**: open-source tools for neuromuscular outcome measures
+- **Registers and Databases**: French and European neuromuscular disease registries aligned with [[ERN Vocabularies]] (ERN-NMD)
 
 ## Connections
 - Campus partner: [[Paris Brain Institute]] (same Pitié-Salpêtrière site)

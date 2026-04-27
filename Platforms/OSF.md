@@ -12,6 +12,10 @@ status: active
 founded: 2013
 parent_org: Center for Open Science
 icon: https://osf.io/static/img/favicon.ico
+sources:
+  - https://osf.io
+  - https://www.cos.io
+verified: true
 dg-publish: true
 ---
 
@@ -23,11 +27,11 @@ OSF (Open Science Framework) is the flagship product of the **Center for Open Sc
 Widely used in psychology and increasingly in neuroscience and clinical research, OSF integrates with [[Zenodo]], GitHub, [[LORIS]], and [[ReproNim]] tools.
 
 ## COS Initiatives
-- **Preregistration** — OSF Registries; study designs and hypotheses registered before data collection; reduces publication bias
-- **Registered Reports** — journal format where peer review occurs before data collection; accepted regardless of results
-- **TOP Guidelines** — Transparency and Openness Promotion guidelines; adopted by 5,000+ journals
-- **OSF Preprints** — preprint server aggregating disciplinary preprint communities (PsyArXiv, SocArXiv, etc.)
-- **SHARE** — metadata aggregator for open scholarship outputs
+- **Preregistration**: OSF Registries; study designs and hypotheses registered before data collection; reduces publication bias
+- **Registered Reports**: journal format where peer review occurs before data collection; accepted regardless of results
+- **TOP Guidelines**: Transparency and Openness Promotion guidelines; adopted by 5,000+ journals
+- **OSF Preprints**: preprint server aggregating disciplinary preprint communities (PsyArXiv, SocArXiv, etc.)
+- **SHARE**: metadata aggregator for open scholarship outputs
 
 ## Connections
 - Produced by: Center for Open Science (COS) — https://www.cos.io

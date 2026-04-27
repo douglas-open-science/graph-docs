@@ -12,6 +12,9 @@ status: active
 founded: 2014
 parent_org: W3C (World Wide Web Consortium)
 icon: https://www.w3.org/favicon.ico
+sources:
+  - https://www.w3.org/TR/vocab-dcat/
+verified: true
 dg-publish: true
 ---
 
@@ -29,10 +32,7 @@ DCAT is the W3C standard for describing datasets and data catalogues in RDF (Res
 | `dcat:DataService` | An API or endpoint providing access to data |
 
 ## Where DCAT is Used
-- **[[Recherche Data Gouv]]** — uses DCAT as the underlying metadata model; all deposited datasets are described in DCAT-AP (the EU profile of DCAT)
-- **[[EOSC]]** — uses DCAT-AP for cross-portal data discovery across European repositories
-- **[[data.gouv.fr]]** — uses DCAT for all government open data catalogue entries
-- **[[Health Data Hub]]** — catalogue of health datasets uses DCAT-AP
+[[Recherche Data Gouv]] uses DCAT as the underlying metadata model; all deposited datasets are described in DCAT-AP (the EU profile of DCAT). [[EOSC]] uses DCAT-AP for cross-portal data discovery across European repositories. [[data.gouv.fr]] uses DCAT for all government open data catalogue entries. [[Health Data Hub]] uses DCAT-AP for its dataset catalogue.
 
 ## DCAT-AP
 DCAT-AP is the European Application Profile of DCAT — a specification that adds requirements and recommendations specific to European public sector data. It is the standard for data portals in the EU Open Data Portal and for EOSC.

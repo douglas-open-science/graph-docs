@@ -11,27 +11,25 @@ domain:
 status: active
 founded: 2017
 parent_org: University of Maryland / NIH BRAIN Initiative
+sources:
+  - https://nemoarchive.org
+verified: true
 dg-publish: true
 ---
 
 # NeMO Archive — Neuroscience Multi-Omic Archive
 
 ## Overview
-The NeMO Archive (Neuroscience Multi-Omic Archive) is the primary data repository for multi-omic single-cell data from the **[[NIH BRAIN Initiative]]** and specifically the primary archive for [[BICAN]] (BRAIN Initiative Cell Atlas Network) datasets. Hosted at the University of Maryland Institute for Genome Sciences, NeMO stores and distributes single-cell and single-nucleus sequencing data — scRNA-seq, snRNA-seq, scATAC-seq, spatial transcriptomics, multi-omics — from human, non-human primate, and mouse brain studies.
+The NeMO Archive (Neuroscience Multi-Omic Archive) is a data repository for multi-omic single-cell data from the [[NIH BRAIN Initiative]] and the primary archive for [[BICAN]] (BRAIN Initiative Cell Atlas Network) datasets. Hosted at the University of Maryland Institute for Genome Sciences, NeMO stores and distributes single-cell and single-nucleus sequencing data from human, non-human primate, and mouse brain studies.
 
 ## What NeMO Stores
-- **scRNA-seq / snRNA-seq** — single-cell and single-nucleus transcriptomics of brain tissue; the primary data type; stored as [[AnnData]]/h5ad files
-- **scATAC-seq** — chromatin accessibility at single-cell resolution
-- **Spatial transcriptomics** — MERFISH, Slide-seq, Visium brain tissue maps
-- **Multi-omics** — joint transcriptome + chromatin accessibility (SHARE-seq, SNARE-seq)
-- **Epigenomics** — DNA methylation (snmC-seq, bisulfite sequencing)
-- **Processed data** — cell type annotations, dimensionality reductions, clustering results alongside raw counts
+NeMO stores scRNA-seq and snRNA-seq (single-cell and single-nucleus transcriptomics of brain tissue) as [[AnnData]]/h5ad files. It also stores scATAC-seq (chromatin accessibility), spatial transcriptomics (MERFISH, Slide-seq, Visium), multi-omics (joint transcriptome and chromatin accessibility), epigenomics (DNA methylation), and processed data including cell type annotations and clustering results.
 
 ## Access Model
-NeMO operates a tiered access model. Processed data (cell type annotations, metadata, summary files) is freely downloadable without registration. Raw data from human subjects requires a data access request managed through the NeMO Access portal, similar to [[dbGaP]]. The **NeMO Analytics** workspace provides cloud-based analysis of controlled-access data without requiring download, analogous to [[Health Data Hub]]'s Datalab or [[VIVLI]]'s enclave model.
+NeMO operates a tiered access model. Processed data (cell type annotations, metadata, summary files) is freely downloadable without registration. Raw data from human subjects requires a data access request managed through the NeMO Access portal, similar to [[dbGaP]]. The NeMO Analytics workspace provides cloud-based analysis of controlled-access data without requiring download.
 
 ## BICAN Datasets
-NeMO is the primary repository for [[BICAN]] data. The **Human Brain Cell Atlas** provides a comprehensive human brain single-cell taxonomy covering millions of cells across all major brain regions. **Non-human primate atlases** cover macaque and marmoset brain cell types. The **Mouse brain atlas** continues and expands BICCN mouse data. **Spatial transcriptomics** datasets include MERFISH brain maps with cell type spatial distributions. These datasets provide the reference cell type framework for neurological disease research at [[Paris Brain Institute]].
+NeMO is the primary repository for [[BICAN]] data. The Human Brain Cell Atlas provides a comprehensive human brain single-cell taxonomy covering millions of cells across all major brain regions. Non-human primate atlases cover macaque and marmoset brain cell types. The mouse brain atlas continues and expands BICCN mouse data. Spatial transcriptomics datasets include MERFISH brain maps with cell type spatial distributions.
 
 ## Data Standards
 - Primary format: [[AnnData]] / h5ad (processed data)

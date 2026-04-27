@@ -18,6 +18,7 @@ Work through tiers in order. For each node: read it, search key claims against p
 6. Draft edits — before submitting each `edit_file` call, run through the pre-edit gate: scan for `—` in prose, `**Term** —` pattern, bullet lists in descriptive sections, split overviews, excess bold, software tools treated as vault entities, and sentence structure (semicolons joining clauses, em-dashes as parentheticals)
 7. Submit only if all gate checks pass; in particular:
    - Plausibility is not verification — every claim must trace to a primary source independently consulted for that node, not inferred from other vault nodes
+   - Specific facts (formats, submission requirements, counts, dates, governance relationships) must be verified from a primary source, not asserted from memory or inference — if uncertain, hedge ("typically", "commonly") or omit and flag
    - Software tools (libraries, converters, pipelines, viewers) must not appear as bolded terms, wikilinks, or `sources` entries — plain-text contextual mentions are fine
    - Semicolons must not join independent clauses — use separate sentences
    - Em-dashes must not appear as parentheticals or list introducers in prose
@@ -152,108 +153,108 @@ Work through tiers in order. For each node: read it, search key claims against p
 - [x] Standards/SAM-BAM-CRAM.md
 - [x] Standards/FASTQ.md
 - [x] Standards/AnnData.md
-- [ ] Standards/ClinVar.md
-- [ ] Standards/OMIM.md
-- [ ] Standards/NCIT.md
+- [x] Standards/ClinVar.md
+- [x] Standards/OMIM.md
+- [x] Standards/NCIT.md
 
 #### Metadata and ontology standards
-- [ ] Standards/DCAT.md
-- [ ] Standards/Dublin Core.md
-- [ ] Standards/PROV-O.md
-- [ ] Standards/ROR.md
-- [ ] Standards/RRID.md
-- [ ] Standards/GO.md
-- [ ] Standards/ChEBI.md
-- [ ] Standards/NBO.md
-- [ ] Standards/ADO.md
-- [ ] Standards/Cell Ontology.md
-- [ ] Standards/UBERON.md
-- [ ] Standards/Cognitive Atlas.md
-- [ ] Standards/SPARC SDS.md
-- [ ] Standards/REMBI.md
-- [ ] Standards/MeSH.md
+- [x] Standards/DCAT.md
+- [x] Standards/Dublin Core.md
+- [x] Standards/PROV-O.md
+- [x] Standards/ROR.md
+- [x] Standards/RRID.md
+- [x] Standards/GO.md
+- [x] Standards/ChEBI.md
+- [x] Standards/NBO.md
+- [x] Standards/ADO.md
+- [x] Standards/Cell Ontology.md
+- [x] Standards/UBERON.md
+- [x] Standards/Cognitive Atlas.md
+- [x] Standards/SPARC SDS.md
+- [x] Standards/REMBI.md
+- [x] Standards/MeSH.md
 
 #### Imaging-specific
-- [ ] Standards/OME File Formats.md
-- [ ] Platforms/OMERO.md
-- [ ] Platforms/IDR.md
-- [ ] Platforms/BioImage Archive.md
+- [x] Standards/OME File Formats.md
+- [x] Platforms/OMERO.md
+- [x] Platforms/IDR.md
+- [x] Platforms/BioImage Archive.md
 
 #### Other platforms
-- [ ] Platforms/XNAT.md
-- [ ] Platforms/REDCap.md
-- [ ] Platforms/NCBI GEO.md
-- [ ] Platforms/NeMO Archive.md
-- [ ] Platforms/NeuroVault.md
-- [ ] Platforms/BrainLife.io.md
-- [ ] Platforms/Brain-CODE.md
-- [ ] Platforms/OpenAIRE.md
-- [ ] Platforms/DataCite.md
-- [ ] Platforms/ORCID.md
-- [ ] Platforms/OSF.md
-- [ ] Platforms/Software Heritage.md
-- [ ] Platforms/RDMkit.md
-- [ ] Platforms/Preprint Servers.md
-- [ ] Platforms/Neurobagel.md
-- [ ] Platforms/Synapse AMP-AD.md
-- [ ] Platforms/DDBJ.md
-- [ ] Platforms/EVA.md
-- [ ] Platforms/NIF.md
-- [ ] Platforms/CleanWEB.md
-- [ ] Platforms/ENA.md
+- [x] Platforms/XNAT.md
+- [x] Platforms/REDCap.md
+- [x] Platforms/NCBI GEO.md
+- [x] Platforms/NeMO Archive.md
+- [x] Platforms/NeuroVault.md
+- [x] Platforms/BrainLife.io.md
+- [x] Platforms/Brain-CODE.md
+- [x] Platforms/OpenAIRE.md
+- [x] Platforms/DataCite.md
+- [x] Platforms/ORCID.md
+- [x] Platforms/OSF.md
+- [x] Platforms/Software Heritage.md
+- [x] Platforms/RDMkit.md
+- [x] Platforms/Preprint Servers.md
+- [x] Platforms/Neurobagel.md
+- [x] Platforms/Synapse AMP-AD.md
+- [x] Platforms/DDBJ.md
+- [x] Platforms/EVA.md
+- [x] Platforms/NIF.md
+- [x] Platforms/CleanWEB.md
+- [x] Platforms/ENA.md
 
 #### Governance — Working groups and lighter bodies
-- [ ] Governance/BIDS Steering Group.md
-- [ ] Governance/NWB Working Group.md
-- [ ] Governance/INCF Working Groups.md
-- [ ] Governance/OHBM Open Science SIG.md
-- [ ] Governance/OHDSI Clinical Trials Working Group.md
-- [ ] Governance/OBO Foundry.md
-- [ ] Governance/RDA.md
-- [ ] Governance/RDA Neuroscience IG.md
-- [ ] Governance/OME.md
-- [ ] Governance/Euro-BioImaging.md
-- [ ] Governance/QUAREP-LiMi.md
+- [x] Governance/BIDS Steering Group.md
+- [x] Governance/NWB Working Group.md
+- [x] Governance/INCF Working Groups.md
+- [x] Governance/OHBM Open Science SIG.md
+- [x] Governance/OHDSI Clinical Trials Working Group.md
+- [x] Governance/OBO Foundry.md
+- [x] Governance/RDA.md
+- [x] Governance/RDA Neuroscience IG.md
+- [x] Governance/OME.md
+- [x] Governance/Euro-BioImaging.md
+- [x] Governance/QUAREP-LiMi.md
 
 ---
 
 ### Tier 3 — Actors / research institutes
 *Mostly stable facts (founding year, location, mission). Verify by spot-checking the institute website. Focus on any quantitative claims or governance statements.*
 
-- [ ] Actors/Paris Brain Institute.md
-- [ ] Actors/DAC.md
-- [ ] Actors/CATI.md
-- [ ] Actors/CENIR.md
-- [ ] Actors/CIC Neurosciences.md
-- [ ] Actors/Banque ADN et Cellules.md
-- [ ] Actors/iGENSEQ.md
-- [ ] Actors/iCRIN.md
-- [ ] Actors/CEA.md
-- [ ] Actors/Sorbonne Universite.md
-- [ ] Actors/Institut Pasteur.md
-- [ ] Actors/Institut Curie.md
-- [ ] Actors/Institut de Myologie.md
-- [ ] Actors/EMBL.md
-- [ ] Actors/Allen Institute for Brain Science.md
-- [ ] Actors/NIH BRAIN Initiative.md
-- [ ] Actors/Human Connectome Project.md
-- [ ] Actors/Human Brain Project.md
-- [ ] Actors/ADNI.md
-- [ ] Actors/UK Biobank.md
-- [ ] Actors/UK DRI.md
-- [ ] Actors/DZNE.md
-- [ ] Actors/Donders Institute.md
-- [ ] Actors/The Florey.md
-- [ ] Actors/IBL.md
-- [ ] Actors/ENIGMA Consortium.md
-- [ ] Actors/BICAN.md
-- [ ] Actors/Brain-MINDS.md
-- [ ] Actors/ReproNim.md
-- [ ] Actors/CONP.md
-- [ ] Actors/Ontario Brain Institute.md
-- [ ] Actors/Mount Sinai Neuroscience.md
-- [ ] Actors/Mission Lucidity.md
-- [ ] Actors/TOSI.md
+- [x] Actors/Paris Brain Institute.md
+- [x] Actors/DAC.md
+- [x] Actors/CATI.md
+- [x] Actors/CENIR.md
+- [x] Actors/CIC Neurosciences.md
+- [x] Actors/Banque ADN et Cellules.md
+- [x] Actors/iGENSEQ.md
+- [x] Actors/iCRIN.md
+- [x] Actors/CEA.md
+- [x] Actors/Sorbonne Universite.md
+- [x] Actors/Institut Pasteur.md
+- [x] Actors/Institut Curie.md
+- [x] Actors/Institut de Myologie.md
+- [x] Actors/EMBL.md
+- [x] Actors/Allen Institute for Brain Science.md
+- [x] Actors/NIH BRAIN Initiative.md
+- [x] Actors/Human Connectome Project.md
+- [x] Actors/Human Brain Project.md
+- [x] Actors/ADNI.md
+- [x] Actors/UK Biobank.md
+- [x] Actors/UK DRI.md
+- [x] Actors/DZNE.md
+- [x] Actors/Donders Institute.md
+- [x] Actors/The Florey.md
+- [x] Actors/IBL.md
+- [x] Actors/ENIGMA Consortium.md
+- [x] Actors/BICAN.md
+- [x] Actors/Brain-MINDS.md
+- [x] Actors/ReproNim.md
+- [x] Actors/CONP.md
+- [x] Actors/Ontario Brain Institute.md
+- [x] Actors/Mount Sinai Neuroscience.md
+- [x] Actors/Mission Lucidity.md
+- [x] Actors/TOSI.md
 
 ---
 
