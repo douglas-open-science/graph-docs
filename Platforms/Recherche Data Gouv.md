@@ -22,7 +22,7 @@ dg-publish: true
 # Recherche Data Gouv
 
 ## Overview
-Recherche Data Gouv is the French national multidisciplinary research data repository, launched in 2021 by the Ministry of Higher Education and Research (MESR) within the [[data.gouv.fr]] ecosystem. It is the primary recommended deposit destination for research data from French publicly funded projects, fulfilling the data deposit mandates of [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]], and [[Ouvrir la Science]]. It fills a distinct role from [[data.gouv.fr]] (government open data), [[Health Data Hub]] (clinical/health data), [[HAL]] (publications), and [[Zenodo]] (general-purpose EU repository).
+Recherche Data Gouv is the French national multidisciplinary research data repository, launched in 2021 by the Ministry of Higher Education and Research (MESR) within the [[data.gouv.fr]] ecosystem. It is the primary recommended deposit destination for research data from French publicly funded projects, fulfilling the data deposit mandates of [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]], and [[Ouvrir la Science]].
 
 ## What Recherche Data Gouv Provides
 
@@ -44,13 +44,10 @@ Recherche Data Gouv is tightly integrated with [[OPIDoR]]: **DMP OPIDoR** links 
 - Part of: [[data.gouv.fr]] ecosystem, [[Ouvrir la Science]]
 - Mandated by: [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]]
 - Life sciences node: [[IFB]] (ELIXIR-FR Disciplinary Competence Centre)
-- DMP integration: [[OPIDoR]] (DMP OPIDoR → Recherche Data Gouv pipeline)
-- Legal guidance: [[OPIDoR]] JurisDoR
-- Metadata standards: [[DCAT]] / DCAT-AP (EU profile), [[Dublin Core]] (base)
-- European discoverability: [[EOSC]], [[OpenAIRE]] (DCAT-AP harvesting)
-- Domain alternatives: [[OpenNeuro]] (neuroimaging), [[DANDI Archive]] (neurophysiology), [[NCBI GEO]] / [[EGA]] (genomics)
-- Related general-purpose: [[Zenodo]] (CERN/EU counterpart)
-- Implements: [[FAIR Principles]]
+- DMP integration: [[OPIDoR]]
+- Humanities node: [[Huma-Num]] (Nakala)
+- Metadata standards: [[DCAT]], [[Dublin Core]]
+- European discoverability: [[EOSC]], [[OpenAIRE]]
 
 ## Resources
 - https://recherche.data.gouv.fr

@@ -40,14 +40,13 @@ LOINC codes cover CSF and blood biomarkers used in neurodegeneration research, i
 | 72106-1 | MMSE total score |
 
 ## Integration in the Data Ecosystem
-- **[[OMOP CDM]]** uses LOINC as one of its core standard vocabularies for measurement and observation concepts. AP-HP EDS uses LOINC extensively.
+- **[[OMOP CDM]]** uses LOINC as one of its core standard vocabularies for measurement and observation concepts.
 - **[[HL7 FHIR]]** uses LOINC as the primary coding system for Observation resources.
-- **[[Health Data Hub]]** carries LOINC codes in SNDS lab data.
-- **[[AP-HP]]** maps hospital lab results to LOINC in the EDS AP-HP.
+- **[[openEHR]]** archetypes reference LOINC codes for observations.
 
 ## Connections
-- Integrated into: [[OMOP CDM]], [[HL7 FHIR]], [[AP-HP]], [[Health Data Hub]]
-- Complements: [[SNOMED CT]] (procedures and findings), [[ICD-10]] (diagnoses), [[CCAM]] (French procedures)
+- Governed by: Regenstrief Institute
+- Integrated into: [[OMOP CDM]], [[HL7 FHIR]]
 - Used with: [[openEHR]] (archetypes reference LOINC codes)
 
 ## Resources

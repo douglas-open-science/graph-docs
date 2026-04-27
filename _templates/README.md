@@ -101,8 +101,49 @@ Quantitative claims (population counts, network sizes, concept counts) go out of
 - Do not use a figure from a node that has no `sources` field as evidence for a claim in another node.
 - Do not treat a claim as verified because it is plausible or consistent with other vault nodes. Plausibility is not evidence. Every claim must trace back to a primary source independently consulted for that node.
 - Do not mention software tools (analysis libraries, converters, viewers, pipelines) as if they were vault entities. Tools may be named in plain text as contextual illustration (e.g. "converted via dcm2niix") but must not be bolded, wikilinked, or listed in `sources`. If a tool is central enough to warrant its own node, create one in `Platforms`.
+- Do not write from a Paris Brain Institute-centric perspective. The vault is a general open neuroscience resource; ICM is one node among many. Node body text must describe each entity in terms of its own role in the broader ecosystem, not in terms of its relevance to ICM. ICM connections belong exclusively in the `icm/uses` and `icm/participates` frontmatter tags and, where genuinely non-obvious, in a specific Connections line. Never write sentences like "used at the Paris Brain Institute" or "relevant to ICM" in the body of a non-ICM node.
+- Do not add a wikilink unless the relationship is direct and fits one of the types in the Link discipline table. Thematic proximity, domain co-occurrence, shared workflows, and transitive connections through a common third node are not grounds for a wikilink. Comparisons and analogies are not direct relationships. An over-connected graph is no more useful than an unconnected one.
 - Do not use semicolons to join independent clauses. Write two sentences instead. Do not chain three or more semicolon-joined clauses. Do not use em-dashes as parentheticals or list introducers in prose.
 - Do not state a specific fact — a format, a submission requirement, a count, a date — without having verified it from a primary source for that specific claim. General knowledge and plausible inference are not sufficient. If you are not certain, use a hedged form ("typically", "in many cases") or omit the claim and note it needs verification. Never assert specifics confidently if the source is memory or inference.
+
+---
+
+## Link discipline
+
+Wikilinks create edges in the graph. Every edge is a claim that two nodes have a direct relationship. The graph is only useful if that claim is true — an over-connected graph where every thematic neighbour is linked is no more informative than no graph at all.
+
+### The test for a wikilink
+
+Before adding a `[[wikilink]]` anywhere in a node, ask: **does this node have a direct relationship with the target, independent of any intermediary?** Direct means one of the following:
+
+| Relationship type | Label in Connections section | Example |
+|---|---|---|
+| Formal governance or standards body | `Governed by` | BIDS governed by INCF |
+| Produces or maintains | `Produces` / `Maintains` | OME produces OME File Formats |
+| Hard technical dependency | `Requires` | OpenNeuro requires BIDS |
+| Direct technical interoperability | `Integrates with` | NWB integrates with DANDI Archive |
+| Membership or funding | `Part of` | IFB part of ELIXIR |
+| Named national or institutional node | `French node of` / `National node of` | France BioImaging is French node of Euro-BioImaging |
+| Formal endorsement | `Endorsed by` | NWB endorsed by INCF |
+| Named bilateral partnership | `Partners with` | BBMRI-ERIC partners with GA4GH |
+
+If a proposed link does not fit any of these labels, it is not a direct relationship and must not be a wikilink.
+
+### What to do instead
+
+If a relationship is real but indirect — two nodes share a domain, both connect to a common third node, or one is used in workflows that involve the other — write it in plain text without a wikilink, or omit it entirely. A node should be fully intelligible without following any links. If an Overview needs to mention another entity to explain what this one is, either the relationship is direct enough to link properly, or the Overview needs to be rewritten to stand alone.
+
+Comparisons and analogies (`similar to [[AnnData]]`, `the European counterpart of [[France BioImaging]]`) are not direct relationships. Write them in plain text or rewrite the sentence to be self-sufficient.
+
+Contextual co-occurrence is not a direct relationship. Two nodes operating in the same domain, used in the same workflows, or associated through a common parent are not thereby directly connected. Do not link them on that basis.
+
+### The Connections section
+
+The Connections section is the authoritative list of direct relationships for a node. Every line in it should use one of the relationship labels above. If a relationship cannot be labelled, it does not belong in Connections. Lines in Connections without a wikilink are pointless — if there is no direct relationship to assert, remove the line entirely.
+
+### Wikilinks in body prose
+
+Wikilinks in the Overview and descriptive sections are permitted only when the target is a direct dependency or governance relationship intrinsic to explaining the node — for example, "[[BIDS]] is the organising standard" in the OpenNeuro overview, or "governed by [[INCF]]" in the BIDS overview. A link in body prose that could be removed without making the sentence less accurate is a weak link and should be removed.
 
 ---
 
@@ -145,6 +186,18 @@ Before calling `edit_file` on any node, scan the proposed text against each item
 
 **Bold mid-sentence**
 - [ ] Bold used only on first-mention of a proper name or acronym, not on every occurrence of tool/programme names throughout the text
+
+**ICM-centrism**
+- [ ] No sentence in the body of a non-ICM node describes the entity in terms of its relevance to ICM or the Paris Brain Institute
+- [ ] ICM connections are expressed only via `icm/uses` / `icm/participates` tags or a specific Connections line — not in prose
+- [ ] If found: remove the ICM-centric sentence entirely, or move the connection to frontmatter tags
+
+**Link discipline**
+- [ ] Every `[[wikilink]]` in the node represents a direct relationship fitting one of the types in the Link discipline table
+- [ ] No link exists solely because the two nodes share a domain, appear in the same workflows, or are associated through a common third node
+- [ ] No comparison or analogy is expressed as a wikilink (`similar to [[X]]`, `the European counterpart of [[Y]]`) — rewrite in plain text or remove
+- [ ] Every line in the Connections section uses a relationship label from the controlled vocabulary and contains a wikilink — unlabelled or unlinked lines must be removed
+- [ ] If a proposed link does not fit any label in the taxonomy: convert to plain text or remove
 
 **Software tools**
 - [ ] No software tool (library, converter, pipeline, viewer) is bolded, wikilinked, or listed in `sources`

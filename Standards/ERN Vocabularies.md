@@ -32,17 +32,13 @@ ERN-RND coordinates the RND-registry, a federated European patient registry for 
 ERN-EpiCARE coordinates the EpiCARE registry covering rare epilepsy syndromes. It uses [[ORDO]] for rare epilepsy syndrome coding, [[HPO]] for seizure type and phenotype description, ILAE (International League Against Epilepsy) seizure and syndrome classifications, and EEG and imaging data models aligned with [[BIDS]] (EEG-BIDS).
 
 ## Relevance to Neuroscience
-ERN-RND covers rare movement disorders, neurodegenerative diseases, and hereditary neurological diseases. ERN-EpiCARE covers rare and complex epilepsy syndromes. Both ERNs are anchored at Pitié-Salpêtrière Hospital in Paris, which hosts several neurological reference centres and participates via [[AP-HP]].
+ERN-RND covers rare movement disorders, neurodegenerative diseases, and hereditary neurological diseases. ERN-EpiCARE covers rare and complex epilepsy syndromes. Both ERNs are anchored at Pitié-Salpêtrière Hospital in Paris, which hosts several neurological reference centres.
 
 ## Connections
 - Governed by: European Commission / DG SANTE
 - Disease coding: [[ORDO]], [[ICD-10]], [[ICD-11]]
 - Phenotype coding: [[HPO]]
 - Data model: [[OMOP CDM]] (ERN-RND registry)
-- Seizure classification: ILAE (external, not yet in vault)
-- French healthcare partner: [[AP-HP]] (Pitié-Salpêtrière)
-- Policy context: [[EHDS]] (ERN registries are primary use health data sources under EHDS), [[EOSC]]
-- Related standards: [[ORDO]], [[HPO]], [[MONDO]], [[OMOP CDM]]
 
 ## Resources
 - https://ern-rnd.eu (ERN-RND — Rare Neurological Diseases)

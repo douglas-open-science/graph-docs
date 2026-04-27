@@ -48,12 +48,11 @@ The national training portal for research data management best practices, run by
 A legal resources centre for research data management operated within the [[Recherche Data Gouv]] ecosystem. Covers GDPR compliance for research data, intellectual property, consent frameworks, and data sharing agreements.
 
 ## Connections
-- Operated exclusively by: INIST-CNRS (not hosted or operated by IFB)
-- Parallel life sciences DMP tool: [[IFB]] DSW@IFB (https://dsw.france-bioinformatique.fr) — a separate Data Stewardship Wizard instance for life sciences; interoperability with DMP OPIDoR is under development but they are independent tools
-- Part of: [[Recherche Data Gouv]] ecosystem, [[data.gouv.fr]]
-- Implements: [[Ouvrir la Science]], [[ANR Open Science Policy]] mandates
-- FAIR tooling: DMP OPIDoR enforces [[FAIR Principles]] R1.3 (domain standards) and F1 (persistent identifiers) through PID OPIDoR
-- European alignment: [[EOSC]] (DMPs linked to EOSC infrastructure), [[OpenAIRE]] (DMP interoperability)
+- Operated exclusively by: INIST-CNRS
+- Parallel life sciences DMP tool: [[IFB]] (DSW@IFB — separate Data Stewardship Wizard instance)
+- Integrates with: [[Recherche Data Gouv]] (recommended deposit destination from DMP OPIDoR)
+- Implements: [[Ouvrir la Science]], [[ANR Open Science Policy]]
+- FAIR tooling: [[FAIR Principles]] (R1.3 domain standards, F1 persistent identifiers)
 
 ## Resources
 - https://opidor.fr

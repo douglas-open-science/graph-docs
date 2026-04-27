@@ -23,7 +23,7 @@ dg-publish: true
 # NWB — Neurodata Without Borders
 
 ## Overview
-NWB (Neurodata Without Borders) is the community standard for neurophysiology data, covering intracellular and extracellular electrophysiology, calcium imaging, optogenetics, and behavioural data. Initiated in 2015 with funding from the [[NIH BRAIN Initiative]] and co-founded by the [[Allen Institute for Brain Science]], NWB addresses the same problem for neurophysiology that [[BIDS]] addresses for neuroimaging: the absence of a shared data format had made cross-lab reuse and meta-analysis of electrophysiology data essentially impossible.
+NWB (Neurodata Without Borders) is the community standard for neurophysiology data, covering intracellular and extracellular electrophysiology, calcium imaging, optogenetics, and behavioural data. Initiated in 2015 with funding from the [[NIH BRAIN Initiative]] and co-founded by the [[Allen Institute for Brain Science]], NWB addresses the same problem for neurophysiology that BIDS addresses for neuroimaging: the absence of a shared data format had made cross-lab reuse and meta-analysis of electrophysiology data essentially impossible.
 
 NWB uses HDF5 (and optionally Zarr) as its underlying container format, with a rigorously defined schema for organising neural data and all associated metadata, including electrodes, stimulus parameters, trial structure, subject information, and provenance, into a single, self-describing file. It is governed by [[INCF]] and the [[NWB Working Group]], and is the mandatory format for the [[DANDI Archive]].
 
@@ -47,18 +47,17 @@ The **NDX (NWB Data Extension)** mechanism allows community-developed extensions
 NWB and [[BIDS]] serve complementary roles and are designed to interoperate. BIDS organises datasets at the file and directory level across modalities, while NWB is a rich single-file format for neurophysiology recording sessions. BIDS has a dedicated extension proposal (BEP032) for organising NWB files within BIDS structure, and the [[DANDI Archive]] supports both NWB files and BIDS-organised NWB datasets.
 
 ## Key Users and Datasets
-- **[[IBL]]** (International Brain Laboratory) produced the Brain Wide Map, with Neuropixels recordings from 547 brain regions fully available on DANDI.
-- **[[Allen Institute for Brain Science]]** distributes its Visual Coding and Allen Brain Observatory datasets in NWB format.
-- **[[BICAN]]** uses NWB for electrophysiology data from brain atlas projects.
-- The **[[DANDI Archive]]** hosts over 400 public NWB datasets as of 2025.
+- The IBL (International Brain Laboratory) produced the Brain Wide Map, with Neuropixels recordings from 547 brain regions fully available on DANDI.
+- The Allen Institute for Brain Science distributes its Visual Coding and Allen Brain Observatory datasets in NWB format.
+- BICAN uses NWB for electrophysiology data from brain atlas projects.
+- The [[DANDI Archive]] hosts over 400 public NWB datasets as of 2025.
 
 ## Connections
+- Governed by: [[NWB Working Group]], [[INCF]]
+- Funded by: [[NIH BRAIN Initiative]] (original development)
 - Primary archive: [[DANDI Archive]]
-- Endorsed by: [[INCF]], [[Allen Institute for Brain Science]]
-- Funded by: [[NIH BRAIN Initiative]] (original development and DANDI partnership)
+- Endorsed by: [[Allen Institute for Brain Science]]
 - Compatible with: [[BIDS]] (BEP032), [[HED]] (event annotation)
-- Governed by: [[NWB Working Group]]
-- Adopted by: [[EBRAINS]], [[IBL]], [[Allen Institute for Brain Science]], [[BICAN]]
 
 ## Resources
 - https://www.nwb.org

@@ -32,8 +32,7 @@ In [[OMOP CDM]], ChEBI identifiers are used in drug and ingredient concept mappi
 ## Connections
 - Produced by: [[EMBL]]-EBI
 - Part of: [[OBO Foundry]]
-- Complements: [[RxNorm]] (clinical drug formulations), [[LOINC]] (lab tests), [[OMOP CDM]] (drug concepts), [[GO]] (molecular function of chemical agents)
-- Used in: metabolomics, pharmacology, clinical data standardisation
+- Used in: [[OMOP CDM]] (drug concept mapping), [[HL7 FHIR]] (medication resources), [[Phenopackets]] (chemical exposures)
 
 ## Resources
 - https://www.ebi.ac.uk/chebi/

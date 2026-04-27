@@ -38,10 +38,10 @@ The **AMP-AD Knowledge Portal** (https://adknowledgeportal.synapse.org) is a spe
 - Data types: bulk RNA-seq, scRNA-seq, spatial transcriptomics, proteomics, methylation, ATAC-seq; all in [[AnnData]] / h5ad or standard formats
 
 ### CommonMind Consortium (CMC)
-Lead site: [[Mount Sinai Neuroscience]]. Brain transcriptomics and epigenomics from schizophrenia, bipolar disorder, and ALS postmortem brain tissue. Formats: RNA-seq counts, ATAC-seq peaks, Hi-C contact matrices; metadata via [[NCBI GEO]] cross-links.
+Lead site: Mount Sinai Neuroscience. Brain transcriptomics and epigenomics from schizophrenia, bipolar disorder, and ALS postmortem brain tissue.
 
 ### PsychENCODE
-Lead sites include [[Mount Sinai Neuroscience]] and multiple US institutions. Multi-omics atlas of the human brain across psychiatric disorders and developmental stages. All data deposited to Synapse under controlled access aligned with [[dbGaP]].
+Lead sites include Mount Sinai Neuroscience and multiple US institutions. Multi-omics atlas of the human brain across psychiatric disorders and developmental stages. All data deposited to Synapse under controlled access aligned with [[dbGaP]].
 
 ## Platform Features
 - **Controlled access** model: researchers register and agree to data use terms; no DAC approval required for most AMP-AD datasets (open access)
@@ -51,11 +51,8 @@ Lead sites include [[Mount Sinai Neuroscience]] and multiple US institutions. Mu
 - **Challenge platform**: Synapse hosts open ML/data science challenges (DREAM Challenges) for method development on biomedical data
 
 ## Connections
-- Operated by: Sage Bionetworks (non-profit)
-- Key portals: AMP-AD Knowledge Portal (Alzheimer's); CommonMind Consortium; PsychENCODE; DREAM Challenges
-- Lead data contributors: [[Mount Sinai Neuroscience]], Mayo Clinic, Rush University, multiple US academic centres
-- Standards: [[AnnData]], [[VCF]], standard bioinformatics formats
-- Related repositories: [[NCBI GEO]] (cross-linked metadata), [[dbGaP]] (controlled access companion), [[EGA]] (European controlled-access equivalent)
+- Operated by: Sage Bionetworks
+- Standards: [[AnnData]], [[VCF]]
 
 ## Resources
 - https://www.synapse.org (Synapse platform)

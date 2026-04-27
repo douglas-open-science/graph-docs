@@ -41,8 +41,7 @@ MONDO is part of the OBO Foundry ecosystem and is maintained in close alignment 
 
 ## Connections
 - Integrates: [[ICD-10]], [[ICD-11]], [[ORDO]], [[HPO]], OMIM, DOID
-- Used in: [[OMOP CDM]] (disease concepts), [[EBRAINS]], [[BBMRI-ERIC]]
-- Complements: [[HPO]] (phenotypes), [[ORDO]] (rare disease specifics)
+- Used in: [[OMOP CDM]] (disease concepts vocabulary)
 - Part of: [[OBO Foundry]]
 
 ## Resources

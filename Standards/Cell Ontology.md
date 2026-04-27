@@ -22,7 +22,7 @@ dg-publish: true
 # Cell Ontology (CL)
 
 ## Overview
-The Cell Ontology (CL) is the [[OBO Foundry]] standard ontology for describing cell types across all organisms. It provides a controlled vocabulary of approximately 2,500 cell type terms as of 2024, organised in parent-child relationships so that querying a broad term such as "neuron" retrieves all its subtypes. CL has become an important resource for annotating cell type identities in single-cell datasets produced by projects such as [[BICAN]] and [[Human Brain Project]].
+The Cell Ontology (CL) is the [[OBO Foundry]] standard ontology for describing cell types across all organisms. It provides a controlled vocabulary of approximately 2,500 cell type terms as of 2024, organised in parent-child relationships so that querying a broad term such as "neuron" retrieves all its subtypes.
 
 ## Neuroscience Coverage
 CL has detailed coverage of neural and glial cell types. Terms are organised from broad classes down to specific subtypes (examples given for each):
@@ -35,17 +35,14 @@ CL has detailed coverage of neural and glial cell types. Terms are organised fro
 - Vascular cells: endothelial cells, pericytes, smooth muscle cells
 
 ## Integration with Single-Cell Workflows
-CL terms are used for cell type annotation in single-cell data. The CELLxGENE Data Portal (Chan Zuckerberg Initiative) requires CL terms for all cell type annotations. [[BICAN]] uses CL for all annotated cell types in the mammalian brain atlas. [[Human Brain Project]] brain cell types in [[EBRAINS]] data are linked to CL.
+CL terms are required for cell type annotation in the CELLxGENE Data Portal (Chan Zuckerberg Initiative) and used for all annotated cell types in the BICAN mammalian brain atlas.
 
 ## OBO Foundry Integration
 [[UBERON]] provides the anatomical location of cell types. [[GO]] covers biological processes carried out by cell types. [[HPO]] uses cell type changes as phenotypic features. [[MONDO]] links cell type involvement to diseases.
 
 ## Connections
-- Part of: [[OBO Foundry]] (with [[HPO]], [[UBERON]], [[MONDO]], [[GO]])
-- Used by: [[BICAN]] (brain cell atlas), CELLxGENE (CZI data portal)
-- Integrates with: [[UBERON]] (anatomy), [[GO]] (function), [[HPO]] (phenotypes)
-- Format: OWL and OBO; terms identified as `CL:XXXXXXX`
-- Used in: AnnData/h5ad single-cell data, [[EBRAINS]] data deposits
+- Part of: [[OBO Foundry]]
+- Integrates with: [[UBERON]] (anatomy), [[GO]] (molecular function), [[HPO]] (phenotypes)
 
 ## Resources
 - https://cell-ontology.github.io

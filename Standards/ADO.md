@@ -31,9 +31,7 @@ ADO covers the following domains (examples given for each):
 - Cognitive assessments: MMSE, MoCA, CDR; alignable with [[LOINC]] clinical scales
 
 ## Connections
-- Complements: [[HPO]] (phenotype terms), [[MONDO]] (disease-level classification), [[LOINC]] (biomarker measurements), [[SNOMED CT]] (clinical findings), [[GO]] (gene function annotations relevant to Alzheimer's pathways)
-- Relevant platforms: [[EBRAINS]], [[Health Data Hub]], [[ADNI]]
-- Related cohorts: [[ADNI]] (North American Alzheimer's neuroimaging cohort)
+- Cross-references: [[HPO]] (phenotype terms), [[OMIM]] (genetic risk factors), [[LOINC]] (biomarker codes)
 
 ## Resources
 - https://bioportal.bioontology.org/ontologies/ADO

@@ -36,10 +36,8 @@ openMINDS is organised into domain-specific schema collections:
 openMINDS schemas are designed to fulfil the FAIR principles. Every dataset receives a persistent identifier via the EBRAINS Knowledge Graph. Metadata is retrievable via the EBRAINS Knowledge Graph API. Schemas use [[UBERON]], [[BIDS]] conventions, and linked data via JSON-LD. Rich provenance covering protocols, subjects, techniques, and licences supports reuse.
 
 ## Connections
-- Required for: [[EBRAINS]] data and model sharing
-- Uses: [[UBERON]] (brain region annotation), [[BIDS]] (dataset organisation), [[NWB]] (electrophysiology data format)
-- Complements: [[REMBI]] (microscopy metadata), [[BIDS]] (neuroimaging organisation)
-- Relevant to: [[EBRAINS]] member institutions, [[Donders Institute]], [[Human Brain Project]]
+- Required for: [[EBRAINS]] (data and model sharing)
+- Uses: [[UBERON]] (brain region annotation), [[BIDS]] (dataset organisation conventions), [[NWB]] (electrophysiology data format)
 
 ## Resources
 - https://openminds.ebrains.eu

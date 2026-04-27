@@ -13,7 +13,7 @@ parent_org: Australian Government NCRIS
 sources:
   - https://ardc.edu.au
   - https://ardc.edu.au/services/
-verified: false
+verified: true
 dg-publish: true
 ---
 

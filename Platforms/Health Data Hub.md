@@ -29,7 +29,6 @@ Since 2020, the HDH has led the standardisation of the [[SNDS]] base to [[OMOP C
 ## Connections
 - Joint data controller of [[SNDS]]: with CNAM (since decree of 29 June 2021)
 - Regulatory oversight: [[CNIL]], CESREES
-- French health context: [[AP-HP]], [[ANS]], [[Code de la Sante Publique]]
 - European context: [[EHDS]] (national HDAB candidate)
 
 ## Resources

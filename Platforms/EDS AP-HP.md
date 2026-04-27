@@ -25,7 +25,7 @@ dg-publish: true
 # EDS AP-HP — Entrepôt de Données de Santé
 
 ## Overview
-The EDS AP-HP (Entrepôt de Données de Santé de l'Assistance Publique – Hôpitaux de Paris) is one of the largest hospital clinical data warehouses in Europe, integrating administrative and medical data from the 38 establishments of [[AP-HP]]. Authorised by [[CNIL]] since 19 January 2017 (authorisation n°1980120), it provides a unified, standardised research infrastructure for observational studies, cohort building, algorithm development, and AI applications in clinical medicine. For [[Paris Brain Institute]], the EDS AP-HP is a key resource for neurological disease epidemiology and real-world data studies, leveraging the full Pitié-Salpêtrière patient population linked to ICM research cohorts.
+The EDS AP-HP (Entrepôt de Données de Santé de l'Assistance Publique – Hôpitaux de Paris) is one of the largest hospital clinical data warehouses in Europe, integrating administrative and medical data from the 38 establishments of [[AP-HP]]. Authorised by [[CNIL]] since 19 January 2017 (authorisation n°1980120), it provides a unified, standardised research infrastructure for observational studies, cohort building, algorithm development, and AI applications in clinical medicine.
 
 ## Scale (current figure)
 - **19 million patients**
@@ -48,7 +48,7 @@ Data is standardised to international standards: [[OMOP CDM]] as the primary com
 **Cohort360** (https://github.com/aphp/Cohort360) is the primary web interface for the EDS, allowing AP-HP clinicians and researchers to build patient cohorts using inclusion/exclusion criteria. It is open source, built on a [[HL7 FHIR]] API over the [[OMOP CDM]] backend, and is in active production use.
 
 ### i2b2
-The EDS also exposes data through an **[[i2b2]]** interface, enabling federated queries compatible with the broader i2b2/SHRINE network, including the Cancéropôle Île-de-France network (AP-HP, [[Institut Curie]], [[Institut Pasteur]], Gustave Roussy).
+The EDS also exposes data through an **[[i2b2]]** interface, enabling federated queries compatible with the broader i2b2/SHRINE network.
 
 ### Datalab
 The **Datalab** is a secure private workspace for data analysis, providing up to 5 CPU, 16 GB RAM, and 100 GB storage per project. It includes Jupyter notebooks, GitLab, Slurm, and HDFS/Hive, and is accessible remotely from anywhere via double authentication. Additional AI tools are available including EDS-NLP and EDS-Scikit for medical text and tabular data analysis. Described at https://eds.aphp.fr/nos-produits/.
@@ -61,13 +61,11 @@ The **Datalab** is a secure private workspace for data analysis, providing up to
 - **External access** requires an AP-HP medical sponsor, URC feasibility review, CSE approval, and contractualisation before data access is granted.
 
 ## Connections
-- Operated by: [[AP-HP]] Direction des Services Numériques
+- Operated by: [[AP-HP]]
 - Regulatory authorisation: [[CNIL]] (since January 2017)
 - Data model: [[OMOP CDM]] (primary), [[HL7 FHIR]] (API layer)
 - Query tools: Cohort360 (open source), [[i2b2]]
 - Terminologies: [[ICD-10]], [[LOINC]], [[ATC]], [[SNOMED CT]], [[CCAM]]
-- Part of: [[Health Data Hub]] ecosystem (SNDS linkage for national health data access)
-- National standardisation: EDS France 2030 common data model initiative ([[OMOP CDM]], coordinated by [[Health Data Hub]])
 
 ## Resources
 - https://eds.aphp.fr

@@ -37,10 +37,8 @@ GEO is part of the International Nucleotide Sequence Database Collaboration (INS
 
 ## Connections
 - Operated by: NCBI / NIH
-- Part of: INSDC (with [[DDBJ]] and [[ENA]]/EMBL-EBI)
-- Raw data companion: SRA (Sequence Read Archive, NCBI)
-- Controlled-access alternative (human data): [[dbGaP]] (NIH/US), [[EGA]] (European)
-- Standards: [[VCF]] (for variant data), [[GO]] (gene annotation)
+- Part of: INSDC (with [[DDBJ]] and [[ENA]])
+- Standards: [[VCF]], [[GO]]
 
 ## Resources
 - https://www.ncbi.nlm.nih.gov/geo/

@@ -45,20 +45,18 @@ Virtually every open repository in this graph uses DataCite DOIs as persistent i
 - [[HAL]]: DataCite DOIs for data linked from HAL records
 - [[OSF]]: DataCite DOIs for registered projects and datasets
 
-DataCite also operates Make Data Count, a project that tracks dataset views and downloads as equivalent metrics to article citations, relevant for incentivising open data sharing under [[Ouvrir la Science]] and [[EC Open Science Policy]] mandates.
+DataCite also operates Make Data Count, a project that tracks dataset views and downloads as equivalent metrics to article citations.
 
 ## Relationship to EOSC and RDA
 
 DataCite is a key infrastructure component of [[EOSC]], providing the persistent identifier layer that makes datasets findable and citable across the European open science cloud. DataCite participates actively in [[RDA]] working groups, particularly those dealing with data citation, persistent identifiers and the FAIR data maturity model. DataCite's metadata is harvested by [[OpenAIRE]] and exposed through the EOSC catalogue.
 
 ## Connections
-
 - Issues DOIs for: [[Zenodo]], [[DANDI Archive]], [[OpenNeuro]], [[Recherche Data Gouv]], [[OSF]]
 - Metadata schema aligns with: [[Dublin Core]], [[DCAT]]
-- Supports: [[ORCID]] (creator identifiers), ROR (institution identifiers)
+- Supports: [[ORCID]] (creator identifiers)
 - Integrated into: [[EOSC]], [[OpenAIRE]]
-- Participates in: [[RDA]], [[FORCE11]]
-- French node: INIST-CNRS (via [[CNRS Open Science]])
+- Participates in: [[RDA]]
 
 ## Resources
 

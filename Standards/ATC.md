@@ -45,8 +45,7 @@ ATC is a standardised vocabulary in the [[OMOP CDM]] Athena vocabulary browser, 
 
 ## Connections
 - Maintained by: WHO Collaborating Centre for Drug Statistics Methodology (WHOCC, Oslo)
-- Used in: [[OMOP CDM]] (Athena vocabulary), [[SNDS]] (French national health data), [[Health Data Hub]], [[AP-HP]] EDS, [[OSIRIS]] (oncology drug coding)
-- Complementary terminologies: [[RxNorm]] (US clinical drug names), [[ChEBI]] (chemical entities), [[MedDRA]] (adverse events)
+- Used in: [[OMOP CDM]] (Athena vocabulary, supplements RxNorm as drug class hierarchy)
 
 ## Resources
 - ATC classification: https://www.who.int/tools/atc-ddd-toolkit/atc-classification

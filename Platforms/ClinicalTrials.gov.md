@@ -43,9 +43,8 @@ ClinicalTrials.gov data is accessible via a structured API and uses controlled v
 
 ## Connections
 - Operated by: NLM / NIH
-- Complements: EU [[CTIS]] / EudraCT (European registry), WHO ICTRP (global registry)
-- Standards: [[CDISC]] (trial data structure), [[MedDRA]] (adverse events), [[ICD-10]] (condition coding), [[RxNorm]] / [[ChEBI]] (drug coding)
-- French trials: registered here + EudraCT/CTIS; sponsored by [[AP-HP]], [[ECRIN]] for multinational trials
+- Complements: [[CTIS]] (European registry)
+- Standards: [[CDISC]], [[MedDRA]], [[ICD-10]], [[RxNorm]], [[ChEBI]], [[MeSH]]
 
 ## Resources
 - https://clinicaltrials.gov

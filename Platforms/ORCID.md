@@ -49,16 +49,14 @@ ORCID is part of a broader persistent identifier ecosystem. ROR (Research Organi
 
 ## French Context
 
-ORCID France is coordinated by INIST-CNRS (under [[CNRS Open Science]]) and Couperin. French mandates under [[Ouvrir la Science]] and [[ANR Open Science Policy]] increasingly require ORCID for funded researchers. [[HAL]] integration allows French researchers to synchronise their HAL publication list with their ORCID record automatically.
+ORCID France is coordinated by INIST-CNRS and Couperin. French mandates under Ouvrir la Science and ANR Open Science Policy increasingly require ORCID for funded researchers. [[HAL]] integration allows French researchers to synchronise their HAL publication list with their ORCID record automatically.
 
 ## Connections
 
 - Embedded in: [[OpenNeuro]], [[Zenodo]], [[OSF]], [[EGA]], [[DANDI Archive]], [[Recherche Data Gouv]], [[HAL]], [[Preprint Servers]]
 - Required by: [[ANR Open Science Policy]], [[EC Open Science Policy]]
-- Metadata standard alignment: [[DataCite]], [[DCAT]], [[Dublin Core]]
-- Complements: ROR (institution identifiers), [[DataCite]] DOI (output identifiers)
-- French coordination: INIST-CNRS / Couperin (under [[CNRS Open Science]])
-- Participates in: [[RDA]], [[FORCE11]], [[EOSC]]
+- Metadata standards: [[DataCite]], [[DCAT]]
+- Participates in: [[RDA]], [[EOSC]]
 
 ## Resources
 

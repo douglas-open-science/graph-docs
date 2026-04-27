@@ -25,8 +25,6 @@ NeuroML is a community standard for describing biologically detailed computation
 
 ## Connections
 - Endorsed by: [[INCF]]
-- Complements: [[NWB]] (experimental data), [[BIDS]] (dataset organisation)
-- Relevant to: [[EBRAINS]] (Blue Brain Project models)
 
 ## Resources
 - https://neuroml.org

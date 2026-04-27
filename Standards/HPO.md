@@ -39,11 +39,9 @@ HPO's neurological and psychiatric sub-ontologies are among the most detailed, c
 
 ## Connections
 - Integrated into: [[Phenopackets]] (primary phenotype vocabulary)
-- Used by: [[BBMRI-ERIC]], [[ELIXIR]], Orphanet, DECIPHER, ClinVar
-- Governed by: [[GA4GH]] (via Phenopackets Work Stream)
-- Maps to: [[SNOMED CT]], [[OMOP CDM]] (via concept mapping)
-- Complements: [[MONDO]] (disease-level), [[ORDO]] (rare disease specifics)
-- Part of: [[OBO Foundry]] (https://obofoundry.org/ontology/hp.html)
+- Endorsed by: [[GA4GH]] (via Phenopackets Work Stream)
+- Maps to: [[SNOMED CT]], [[OMOP CDM]] (concept mapping)
+- Part of: [[OBO Foundry]]
 
 ## Resources
 - https://hpo.jax.org

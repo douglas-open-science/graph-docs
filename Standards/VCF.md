@@ -30,8 +30,7 @@ VCF is the standard format for storing genomic variant data, including single nu
 - Governed by: [[GA4GH]] (hts-specs)
 - Companion format: [[SAM-BAM-CRAM]] (aligned reads from which variants are called)
 - Used with: [[Phenopackets]] (links variants to phenotype)
-- Deposited in: [[EGA]] (controlled access), [[NCBI GEO]] / [[EVA]] (open)
-- Relevant cohorts: [[UK Biobank]], [[BBMRI-ERIC]], [[ADNI]]
+- Deposited in: [[EGA]] (controlled access), [[EVA]] (open)
 
 ## Resources
 - https://samtools.github.io/hts-specs/VCFv4.4.pdf (VCF 4.4 specification)

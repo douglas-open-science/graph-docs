@@ -30,10 +30,11 @@ Chapter 8 (Diseases of the nervous system) is substantially expanded and restruc
 France has committed to ICD-11 adoption, coordinated by ATIH (Agence Technique de l'Information sur l'Hospitalisation). Following an impact study in 2023, ATIH launched pilot experiments in 2025 with voluntary hospital sites doing dual CIM-10/CIM-11 coding in PMSI. ATIH's roadmap targets full morbidity deployment by 2031. The ANS (through its role as French WHO Collaborating Centre) coordinates the CIM-11 French translation and standards work alongside ATIH, the Health Data Hub, and Inserm CépiDC.
 
 ## Connections
-- Successor to: [[ICD-10]] (replaces CIM-10 in French health systems)
-- Official mapping: [[SNOMED CT]] ↔ ICD-11 (WHO-maintained cross-map)
-- Harmonised by: [[MONDO]] (integrates ICD-11 into unified disease ontology)
-- Used in: [[OMOP CDM]] (ICD-11 vocabulary being integrated in Athena)
+- Governed by: WHO
+- Successor to: [[ICD-10]]
+- Official mapping: [[SNOMED CT]] (WHO-maintained cross-map)
+- Harmonised by: [[MONDO]]
+- Source vocabulary in: [[OMOP CDM]]
 
 ## Resources
 - https://icd.who.int/en (WHO ICD-11 browser)

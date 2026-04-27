@@ -20,7 +20,7 @@ dg-publish: true
 # CDISC — Clinical Data Interchange Standards Consortium
 
 ## Overview
-CDISC is the global standards body for clinical research data, developing and maintaining the data standards required for regulatory submissions to the FDA and EMA (the US and European medicines regulators). It is widely adopted in pharmaceutical clinical trials and increasingly in academic clinical neuroscience, including studies conducted through [[ECRIN]] and at academic hospital centres such as [[AP-HP]]. Its standards ensure that clinical trial data is structured, traceable, and reusable across studies and regulatory jurisdictions.
+CDISC is the global standards body for clinical research data, developing and maintaining the data standards required for regulatory submissions to the FDA and EMA. Its standards ensure that clinical trial data is structured, traceable, and reusable across studies and regulatory jurisdictions.
 
 ## Key Standards
 - **SDTM** (Study Data Tabulation Model) defines the standard structure for submitting tabulated clinical trial data to regulators.
@@ -30,13 +30,12 @@ CDISC is the global standards body for clinical research data, developing and ma
 - **COSMOS** (Controlled Terminology) provides a shared controlled vocabulary for clinical concepts.
 
 ## Neuroscience Relevance
-CDISC standards are required for regulatory submissions in neurological disease trials and are used in studies conducted through [[ECRIN]] and at [[NeurATRIS]] clinical platforms. The CDISC Therapeutic Area Data Standards for Alzheimer's Disease and Parkinson's Disease provide domain-specific extensions.
+CDISC standards are required for regulatory submissions in neurological disease trials. Therapeutic Area Data Standards for Alzheimer's Disease and Parkinson's Disease provide domain-specific extensions.
 
 ## Connections
-- Maps to: [[OMOP CDM]], [[HL7 FHIR]], [[SNOMED CT]]
-- CDISC↔OMOP: the [[OHDSI Clinical Trials Working Group]] has published conventions for converting CDISC SDTM to OMOP CDM v5.4, though SDTM-to-OMOP conversions remain uncommon in practice — see https://www.ohdsi.org/web/wiki/doku.php?id=projects:workgroups:clinicalstudy
-- Adopted by: [[ECRIN]], [[VIVLI]], [[YODA Project]], [[TransCelerate]]
-- Regulatory context: FDA, EMA submission requirements
+- Governed by: CDISC
+- Maps to: [[OMOP CDM]] (SDTM↔OMOP; see [[OHDSI Clinical Trials Working Group]]), [[HL7 FHIR]] (ResearchStudy alignment), [[SNOMED CT]] (controlled terminology)
+- Required by: [[ECRIN]] (multinational EU academic trials)
 
 ## Resources
 - https://www.cdisc.org

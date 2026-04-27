@@ -25,10 +25,7 @@ DANDI is the primary public archive for neurophysiology and systems neuroscience
 
 ## Connections
 - Primary format: [[NWB]]
-- Related platforms: [[OpenNeuro]], [[BrainLife.io]]
 - Funded by: [[NIH BRAIN Initiative]]
-- Key depositors: [[IBL]] (Brain Wide Map), [[Allen Institute for Brain Science]]
-- FAIR access: persistent DOIs, versioned datasets, CC0 licence via [[NWB]] format
 
 ## Resources
 - https://dandiarchive.org

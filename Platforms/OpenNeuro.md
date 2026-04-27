@@ -25,9 +25,9 @@ OpenNeuro is the leading open-access repository for neuroimaging data, covering 
 
 ## Connections
 - Requires: [[BIDS]]
-- Integrates with: [[BrainLife.io]], [[DANDI Archive]], [[NeuroVault]], [[ReproNim]], [[CONP]]
+- Versioning backend: [[DataLad]]
+- Integrates with: [[BrainLife.io]], [[CONP]]
 - Endorsed by: [[INCF]]
-- FAIR compliance: [[BIDS]] format required; CC0/PDDL licences; DataLad versioning; DOI assignment
 
 ## Resources
 - https://openneuro.org

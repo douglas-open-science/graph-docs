@@ -18,14 +18,15 @@ tags:
 sources:
   - https://www.france-bioinformatique.fr
   - https://elixir-europe.org/about-us/who-we-are/nodes/france
-verified: false
+  - https://anr.fr/ProjetIA-11-INBS-0013
+verified: true
 dg-publish: true
 ---
 
 # IFB - Institut Français de Bioinformatique (ELIXIR-FR)
 
 ## Overview
-The Institut Français de Bioinformatique is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). Founded in 2012 under the Investissements d'Avenir programme, IFB federates 20+ bioinformatics platforms across France, providing computing resources, data management tools, training, and FAIR data support to the life sciences research community. [[DAC]] is member platform (https://www.ifb-elixir.fr/ifb-elixir-fr/nos-plateformes/dac/).
+The Institut Français de Bioinformatique is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). Founded in 2012 under the Investissements d'Avenir programme (ANR project 11-INBS-0013), IFB federates 21 member bioinformatics platforms and 8 contributing platforms across France, providing computing resources, data management tools, training, and FAIR data support to the life sciences research community. [[DAC]] is member platform (https://www.ifb-elixir.fr/ifb-elixir-fr/nos-plateformes/dac/).
 
 ## Key Services and Tools
 

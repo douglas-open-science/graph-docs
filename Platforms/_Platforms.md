@@ -12,14 +12,18 @@ This index covers all data platforms, repositories, and data capture systems in 
 
 ## Neuroimaging Repositories
 
-- [[DANDI Archive]] is the [[NIH BRAIN Initiative]] archive for neurophysiology data. All submissions must be in [[NWB]] format.
 - [[EBRAINS]] is the EU brain research infrastructure supporting [[BIDS]], [[NWB]], and [[openMINDS]].
 - [[NeuroVault]] hosts unthresholded statistical maps, parcellations, and atlases, and enables meta-analysis via Neurosynth.
 - [[OpenNeuro]] is the leading open repository for [[BIDS]]-formatted datasets (MRI, EEG, MEG, iEEG, PET) released under CC0/PDDL licences with DataLad versioning.
 
-## Neuroimaging Data Management
+## Neurophysiology Repositories
+
+- [[DANDI Archive]] is the [[NIH BRAIN Initiative]] archive for neurophysiology data. All submissions must be in [[NWB]] format.
+
+## Neuroimaging and Neurophysiology Data Management
 
 - [[BrainLife.io]] is a cloud platform for [[BIDS]] and [[NWB]] analysis with automatic provenance tracking.
+- [[DataLad]] is a distributed data management system built on Git and git-annex, providing version control and provenance tracking for large research datasets. It is the versioning backend for [[OpenNeuro]] and [[CONP]].
 - [[LORIS]] is an open-source platform for multisite neuroimaging data management, developed at McGill/MNI and used by [[ADNI]], [[CONP]], [[TOSI]], and [[Ontario Brain Institute]].
 - [[Neurobagel]] enables federated participant-level cohort search across [[BIDS]] datasets using a DataLad backend.
 - [[XNAT]] is a [[DICOM]] management and pipeline platform used at [[EBRAINS]] member sites.
@@ -42,6 +46,7 @@ This index covers all data platforms, repositories, and data capture systems in 
 ## Bioimaging
 
 - [[BioImage Archive]] is the [[EMBL]]-EBI broad-intake repository for all biological image data accompanying publications, serving as the mandatory deposition point under major funder open access mandates.
+- [[Bio-Formats]] is the [[OME]] Java library for reading over 160 proprietary microscopy file formats and converting them to the OME data model. It is the format I/O layer embedded in [[OMERO]], Fiji, and most open-source bioimaging software.
 - [[IDR]] (Image Data Resource) is the [[EMBL]]-EBI reference image repository built on [[OMERO]], hosting published microscopy datasets.
 - [[OMERO]] is [[OME]]'s institutional image management platform, deployed at [[Euro-BioImaging]] and [[France BioImaging]] nodes worldwide.
 

@@ -49,7 +49,7 @@ The test: what would a domain expert say in conversation? *"Have you deposited i
 
 ### Writing style
 
-Node body text is written in continuous prose rather than bullet lists of `**Term** — explanation` fragments. Connections sections use a label:value format as a structured index, but all descriptive sections (overviews, features, services, outputs) are written as readable paragraphs. Em-dashes are not used as definition separators within prose.
+Node body text is written in continuous prose rather than bullet lists of `**Term** — explanation` fragments. Connections sections use a label:value format as a structured index, but all descriptive sections (overviews, features, services, outputs) are written as readable paragraphs. Em-dashes are not used as definition separators within prose, and effort is taken to write clear sentences that are easy to parse without many comma’s, and without semicolons or listings. If lists are helpful, use bullet points using full sentences without em-dashes.
 
 ## License
 

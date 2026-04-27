@@ -40,10 +40,9 @@ NeMO is the primary repository for [[BICAN]] data. The Human Brain Cell Atlas pr
 
 ## Connections
 - Funded by: [[NIH BRAIN Initiative]]
-- Primary archive for: [[BICAN]] (BRAIN Initiative Cell Atlas)
-- Formats: [[AnnData]] / h5ad, FASTQ (raw reads → [[NCBI GEO]])
+- Primary archive for: [[BICAN]]
+- Formats: [[AnnData]], [[FASTQ]]
 - Annotations use: [[Cell Ontology]], [[UBERON]]
-- Related: [[DANDI Archive]] (electrophysiology), Brain Image Library (microscopy), [[dbGaP]] (controlled-access human genomics)
 
 ## Resources
 - https://nemoarchive.org

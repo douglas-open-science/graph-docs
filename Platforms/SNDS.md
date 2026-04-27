@@ -45,7 +45,7 @@ Diagnoses in PMSI and CépiDC are coded using [[CIM-10]] (ICD-10). Hospital proc
 
 ## Standards and Interoperability
 
-The [[Health Data Hub]] is working on transforming SNDS extracts to [[OMOP CDM]] to support federated research. This is a project-level mapping initiative and not a native SNDS standard. [[HL7 FHIR]] is promoted by [[ANS]] (Agence du Numérique en Santé) for future health system interoperability but is not the native format of SNDS. Under [[EHDS]], the [[Health Data Hub]] is France's candidate Health Data Access Body (HDAB), with the SNDS designated as the reference dataset for French secondary use obligations.
+The [[Health Data Hub]] is working on transforming SNDS extracts to [[OMOP CDM]] to support federated research. This is a project-level mapping initiative and not a native SNDS standard. [[HL7 FHIR]] is promoted by ANS (Agence du Numérique en Santé) for future health system interoperability but is not the native format of SNDS. Under [[EHDS]], the [[Health Data Hub]] is France's candidate Health Data Access Body (HDAB), with the SNDS designated as the reference dataset for French secondary use obligations.
 
 ## Connections
 

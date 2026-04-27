@@ -26,7 +26,6 @@ BrainLife is an open cloud computing platform for FAIR and reproducible neuroima
 ## Connections
 - Standards: [[BIDS]], [[NWB]]
 - Integrates with: [[OpenNeuro]], [[DANDI Archive]]
-- FAIR compliance: via [[BIDS]] format and [[ReproNim]] provenance tracking
 
 ## Resources
 - https://brainlife.io

@@ -28,8 +28,7 @@ NIDM (Neuroimaging Data Model) is a W3C PROV-based semantic data model for repre
 - Extends: [[BIDS]] (semantic provenance layer)
 - Built on: [[PROV-O]] (W3C Provenance Ontology)
 - Endorsed by: [[INCF]] (via NIDASH working group)
-- Used in: [[ReproNim]], [[NeuroVault]] (NIDM-Results), [[CONP]] (NIDM-Experiment)
-- Vocabularies: [[Cognitive Atlas]] (task terms), [[SNOMED CT]] and [[HPO]] (subject terms), [[UBERON]] (anatomy)
+- Vocabularies: [[Cognitive Atlas]] (task terms), [[UBERON]] (anatomy)
 
 ## Resources
 - http://nidm.nidash.org

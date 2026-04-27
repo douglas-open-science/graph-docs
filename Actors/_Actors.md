@@ -17,9 +17,13 @@ This index covers all organisational nodes in the graph: research institutes, in
 - [[CENIR]] is the [[Paris Brain Institute]] neuroimaging centre, equipped with two 3T MRI scanners, a PET-MRI, and a MEG system. It is a [[France Life Imaging]] node and its multisite cohort data passes through [[CATI]].
 - [[CIC Neurosciences]] (INSERM CIC-1422) is the Inserm and [[AP-HP]] clinical trial platform at Pitié-Salpêtrière. It runs approximately 80 studies per year and is an [[ECRIN]] node via F-CRIN.
 - [[DAC]] is the [[Paris Brain Institute]] Data Analysis Core, providing bioinformatics, statistical analysis, and FAIR data workflows. It is the primary interface with [[IFB]] and [[OPIDoR]].
+- ePHYS is the [[Paris Brain Institute]] preclinical electrophysiology platform. It offers in vitro patch-clamp on iPSC-derived neurons, MEA network recordings, and in vivo Neuropixels and video-EEG recording. RRID: SCR_026412.
+- HISTOMICS is the [[Paris Brain Institute]] histology and neuropathology platform. It provides tissue sectioning, immunostaining, digital slide scanning, spatial transcriptomics (10x Visium, Xenium, NanoString GeoMx), and AI-assisted image analysis. Sequencing for spatial experiments is handled by [[iGENSEQ]]. RRID: SCR_028275.
 - [[iCRIN]] is the [[Paris Brain Institute]] translational clinical research programme, organised around 13 disease-area themes and backed operationally by [[CIC Neurosciences]].
 - [[iGENSEQ]] is the [[Paris Brain Institute]] NGS platform offering RNA-seq, scRNA-seq, WGS, and WES. Data is deposited in [[NCBI GEO]] (open access).
 - [[Paris Brain Institute]] (ICM) is the central node of this graph. It hosts [[CENIR]], [[CATI]], [[iGENSEQ]], [[DAC]], [[Banque ADN et Cellules]], and five other core platforms.
+- PRISME is the [[Paris Brain Institute]] behavioural phenotyping platform. It supports cognitive testing (up to 12 parallel participants), eye-tracking, physiological sensors, motorised ergometers, virtual reality, and remote ecological measurement. RRID: SCR_026394.
+- RnD Unit (F.P.Journe Charity Fund) is the [[Paris Brain Institute]] custom scientific instrumentation design and fabrication platform, producing bespoke hardware for ICM research teams, platforms, and incubated start-ups.
 
 ## Paris and French Peer Institutions
 
@@ -53,14 +57,11 @@ This index covers all organisational nodes in the graph: research institutes, in
 - [[ReproNim]] develops reproducibility tools including [[NIDM]], ReproIn, and DataLad, funded by NIH.
 - [[The Florey]] is the largest brain research institute in the southern hemisphere (Melbourne), participates in ENIGMA-Epilepsy, and operates within the [[ARDC]] ecosystem.
 - [[TOSI]] (Tanenbaum Open Science Institute, Montreal) was the first research institute to adopt open science as a founding institutional value.
-
-## Genomics, Health Data and Informatics
-
 - [[UK Biobank]] provides data from 500,000 participants including brain MRI for over 50,000, genomics, and linked NHS records, accessible via the Research Analysis Platform.
 
 ## Molecular Biology
 
-- [[EMBL]] (European Molecular Biology Laboratory) operates EMBL-EBI, which hosts [[EGA]], [[EVA]], [[IDR]], ENA, and Ensembl.
+- [[EMBL]] (European Molecular Biology Laboratory) is an intergovernmental organisation with six sites across Europe. For open neuroscience, its most consequential role is through EMBL-EBI, which operates [[EGA]], [[EVA]], [[IDR]], [[ENA]], [[BioImage Archive]], and Ensembl, and serves as the hub of [[ELIXIR]].
 
 ## Filtering
 

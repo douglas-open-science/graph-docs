@@ -40,7 +40,7 @@ The core BIDS specification covers MRI (structural T1w/T2w/FLAIR, functional BOL
 New modalities and data types are added via **BIDS Extension Proposals (BEPs)**, a community-driven RFC-style process where anyone can propose, discuss, and implement extensions. BEPs are tracked on GitHub with open discussion. Accepted BEPs are merged into the official specification, and the [[BIDS Steering Group]] governs the process and ratifies proposals.
 
 ## BIDS Apps
-BIDS Apps is an ecosystem of containerised (Docker/Singularity) data analysis pipelines that accept BIDS-organised datasets as input and produce BIDS derivatives. Notable examples include fMRIPrep (fMRI preprocessing, used by [[OpenNeuro]] for automated processing), dMRIPrep (diffusion MRI preprocessing), MRIQC (automated MRI quality metrics), and the BIDS Validator (specification compliance checking).
+BIDS Apps is an ecosystem of containerised (Docker/Singularity) data analysis pipelines that accept BIDS-organised datasets as input and produce BIDS derivatives. Notable examples include fMRIPrep (fMRI preprocessing), dMRIPrep (diffusion MRI preprocessing), MRIQC (automated MRI quality metrics), and the BIDS Validator (specification compliance checking).
 
 ## BIDS Raw vs Derivatives
 BIDS distinguishes two dataset layers. **Raw BIDS** is unprocessed data as acquired in the standard structure. **BIDS Derivatives** are processed outputs stored under `derivatives/` with provenance metadata recording which pipeline, version, and parameters were used.
@@ -48,10 +48,8 @@ BIDS distinguishes two dataset layers. **Raw BIDS** is unprocessed data as acqui
 ## Connections
 - Governed by: [[INCF]], [[BIDS Steering Group]]
 - Requires: [[NIfTI]] (mandatory MRI/PET image format within BIDS)
-- Compatible with: [[NIDM]] (provenance layer), [[HED]] (event annotation), [[EDF]] (accepted EEG/iEEG format alongside BrainVision and FIF), [[BrainVision]] (accepted research EEG format alongside EDF and FIF)
-- Required by: [[OpenNeuro]], [[EBRAINS]], [[DANDI Archive]], [[CONP]], [[BrainLife.io]]
-- Adopted by: [[ReproNim]], [[NeuroVault]], [[LORIS]], [[Neurobagel]]
-- Used with: [[DICOM]] (source format, converted via dcm2niix/heudiconv)
+- Compatible with: [[HED]] (event annotation embedded in BIDS event files), [[EDF]] (accepted EEG/iEEG format), [[BrainVision]] (accepted research EEG format)
+- Required by: [[OpenNeuro]], [[EBRAINS]], [[CONP]], [[BrainLife.io]], [[Neurobagel]]
 - Reference publication: Gorgolewski et al. (2016) *Scientific Data* doi:10.1038/sdata.2016.44
 
 ## Resources

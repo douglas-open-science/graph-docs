@@ -19,7 +19,7 @@ dg-publish: true
 # CCAM — Classification Commune des Actes Médicaux
 
 ## Overview
-CCAM is the French national classification of medical procedures, used for billing all medical and surgical acts in French hospitals and outpatient settings. It replaced the older NGAP classification and is maintained by the **ATIH** (Agence Technique de l'Information sur l'Hospitalisation) together with the Assurance Maladie. Every procedure performed at [[AP-HP]] — including brain MRI, EEG, lumbar puncture, neurosurgery — is coded in CCAM, making it a key terminology for any study using French hospital procedure data from the [[Health Data Hub]] SNDS or the AP-HP data warehouse.
+CCAM is the French national classification of medical procedures, used for billing all medical and surgical acts in French hospitals and outpatient settings. It replaced the older NGAP classification and is maintained by the ATIH (Agence Technique de l'Information sur l'Hospitalisation) together with the Assurance Maladie.
 
 ## Key Neurological Procedure Codes
 | CCAM Code | Procedure |
@@ -34,9 +34,9 @@ CCAM is the French national classification of medical procedures, used for billi
 | EALB001 | Nerve conduction study |
 
 ## French Health Data Context
-- **PMSI** (Programme de Médicalisation des Systèmes d'Information) — all hospital billing uses CCAM codes alongside [[ICD-10]] diagnoses
-- **SNDS** at [[Health Data Hub]] — CCAM codes are present in the DCIR (Données de Consommation Inter-Régimes) outpatient billing data
-- **AP-HP EDS** — procedure data in the clinical data warehouse maps to CCAM codes
+- **PMSI** uses CCAM codes alongside ICD-10 diagnoses for French hospital billing.
+- **SNDS** outpatient billing data (DCIR) contains CCAM procedure codes.
+- **OMOP CDM** deployments in France map CCAM to OMOP procedure concepts via the Athena vocabulary.
 
 ## Relationship to Other Standards
 - **[[SNOMED CT]]** — SNOMED provides more granular semantic procedure descriptions; CCAM is French billing classification
@@ -45,9 +45,10 @@ CCAM is the French national classification of medical procedures, used for billi
 - **[[LOINC]]** — LOINC codes lab tests; CCAM codes the clinical procedure
 
 ## Connections
-- Used in: [[Health Data Hub]] (SNDS/DCIR), [[AP-HP]] (PMSI billing)
-- Maps to: [[SNOMED CT]], [[OMOP CDM]] (via Athena CCAM vocabulary)
-- Complements: [[ICD-10]] (diagnoses), [[LOINC]] (lab results)
+- Maintained by: ATIH / Assurance Maladie
+- Source vocabulary in: [[OMOP CDM]] (CCAM procedure concepts via Athena)
+- Coded in: [[HL7 FHIR]] (Procedure resource in French deployments)
+- Maps to: [[SNOMED CT]] (cross-map for procedure semantics)
 
 ## Resources
 - https://www.atih.sante.fr/les-nomenclatures-de-facturation/ccam

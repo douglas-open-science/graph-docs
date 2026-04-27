@@ -36,13 +36,11 @@ Three fundamental classes:
 Key relationships: `wasGeneratedBy`, `used`, `wasAttributedTo`, `wasDerivedFrom`, `wasAssociatedWith`
 
 ## Neuroscience Use Cases
-[[NIDM]] extends PROV-O to describe neuroimaging experiments, results, and workflows with neuroscience-specific semantics. [[ReproNim]] uses PROV-O via NIDM for reproducibility tracking in neuroimaging pipelines. [[EOSC]] data catalogues use PROV-O for provenance metadata.
+[[NIDM]] extends PROV-O to describe neuroimaging experiments, results, and workflows with neuroscience-specific semantics.
 
 ## Connections
+- Governed by: W3C
 - Foundation for: [[NIDM]] (extends PROV-O for neuroimaging)
-- Used by: [[ReproNim]], [[EOSC]]
-- Complements: [[DCAT]] (dataset description), [[Dublin Core]] (basic metadata)
-- Part of: W3C Semantic Web standards stack
 
 ## Resources
 - https://www.w3.org/TR/prov-o/

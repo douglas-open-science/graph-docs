@@ -22,9 +22,9 @@ dg-publish: true
 # OSF — Open Science Framework / Center for Open Science
 
 ## Overview
-OSF (Open Science Framework) is the flagship product of the **Center for Open Science (COS)** (https://www.cos.io), a non-profit organisation dedicated to increasing the openness, integrity, and reproducibility of scientific research. Founded in 2013, COS develops OSF and other open science tools, runs the **Preregistration Challenge** and **Registered Reports** initiatives, and advocates for open science norms across disciplines. OSF itself supports the full research lifecycle: pre-registration, data, code, and materials sharing, preprints (via OSF Preprints), and team collaboration.
+OSF (Open Science Framework) is the flagship product of the Center for Open Science (COS), a non-profit organisation dedicated to increasing the openness, integrity, and reproducibility of scientific research. Founded in 2013, COS develops OSF and other open science tools, runs the Preregistration Challenge and Registered Reports initiatives, and advocates for open science norms across disciplines. OSF itself supports the full research lifecycle: pre-registration, data, code, and materials sharing, preprints (via OSF Preprints), and team collaboration.
 
-Widely used in psychology and increasingly in neuroscience and clinical research, OSF integrates with [[Zenodo]], GitHub, [[LORIS]], and [[ReproNim]] tools.
+Widely used in psychology and increasingly in neuroscience and clinical research, OSF integrates with [[Zenodo]] and [[ReproNim]] tools.
 
 ## COS Initiatives
 - **Preregistration**: OSF Registries; study designs and hypotheses registered before data collection; reduces publication bias
@@ -34,9 +34,8 @@ Widely used in psychology and increasingly in neuroscience and clinical research
 - **SHARE**: metadata aggregator for open scholarship outputs
 
 ## Connections
-- Produced by: Center for Open Science (COS) — https://www.cos.io
-- Integrates with: [[Zenodo]], [[ReproNim]], GitHub, Figshare, Dataverse
-- Related: [[Recherche Data Gouv]], [[OpenAIRE]] (preprint indexing)
+- Produced by: Center for Open Science
+- Integrates with: [[Zenodo]], [[ReproNim]]
 
 ## Resources
 - https://osf.io

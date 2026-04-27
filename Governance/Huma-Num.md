@@ -14,7 +14,7 @@ parent_org: CNRS / Aix-Marseille Université / Campus Condorcet
 sources:
   - https://www.huma-num.fr
   - https://documentation.huma-num.fr/humanum-en/
-verified: false
+verified: true
 dg-publish: true
 ---
 
@@ -29,7 +29,7 @@ While primarily serving humanities disciplines, Huma-Num is relevant to [[Paris 
 Nakala is a persistent storage and publication service for research data and collections that assigns persistent identifiers (handles) and exports to the [[Recherche Data Gouv]] catalogue. Isidore is a search platform aggregating French and European SHS open access publications and data. Sharedocs provides collaborative document management, and Stylo is a semantic text editor for scholarly writing with structured metadata. HumaNum Box offers collaborative file sharing and storage for research teams. Finally, Huma-Num supports 30+ national discipline-specific consortia (CAHIER, CORLI, and others) for data standardisation in their fields.
 
 ## DARIAH and CLARIN Membership
-Huma-Num is the French node of two European ERICs. DARIAH-EU supports digital methods and infrastructure for arts and humanities research across Europe. CLARIN-EU provides language resources and technology infrastructure for linguistics and language-based research.
+Huma-Num is the French node of two European ERICs. France is a founding member of DARIAH-EU, which supports digital methods and infrastructure for arts and humanities research across Europe. France joined CLARIN-EU as an observer member in 2017; CLARIN provides language resources and technology infrastructure for linguistics and language-based research.
 
 ## Relevance to Neuroscience
 The overlap with neuroscience is primarily through cognitive neuroscience studies of language, memory, and behaviour that bridge neuroscience and humanities methodology; through open science alignment, since Huma-Num implements [[FAIR Principles]] and [[Ouvrir la Science]] for SHS and serves as a model for cross-domain open science practice; and through digital humanities tools applicable to qualitative research and patient narrative data in clinical neuroscience contexts.

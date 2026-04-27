@@ -54,16 +54,13 @@ REDCap (Research Electronic Data Capture) is a secure, web-based platform for bu
 - Over 500 community-developed **external modules** extend the platform's functionality.
 
 ## REDCap Consortium and Deployment
-REDCap is free to non-profit institutions that join the REDCap consortium (https://www.project-redcap.org). Each institution hosts its own REDCap server; the consortium provides software updates, documentation, and community support. In France, [[AP-HP]] operates REDCap instances for clinical data collection across its hospitals. [[ECRIN]] operates a GDPR-compliant REDCap instance available to ECRIN-supported multinational clinical studies.
+REDCap is free to non-profit institutions that join the REDCap consortium (https://www.project-redcap.org). Each institution hosts its own REDCap server; the consortium provides software updates, documentation, and community support. In France, AP-HP operates REDCap instances for clinical data collection across its hospitals. ECRIN operates a GDPR-compliant REDCap instance available to ECRIN-supported multinational clinical studies.
 
 ## Standards Alignment
 REDCap exports to [[CDISC]] ODM (Operational Data Model) XML, complementing SDTM/ADaM pipelines. REDCap on FHIR enables bidirectional [[HL7 FHIR]] EHR data exchange. REDCap data can be mapped to [[OMOP CDM]] via ETL pipelines.
 
 ## Connections
-- Deployed at: [[AP-HP]], [[ECRIN]] (multinational trials instance)
-- Standards: [[CDISC]] (ODM XML export), [[HL7 FHIR]] (CDIS module)
-- Complements: [[OMOP CDM]] (downstream ETL from REDCap to OMOP)
-- Related platforms: [[LORIS]] (neuroimaging-specific equivalent), [[XNAT]] (imaging data management), [[CleanWEB]] (regulatory-grade French eClinical alternative)
+- Standards: [[CDISC]] (ODM XML export), [[HL7 FHIR]] (CDIS module), [[OMOP CDM]] (downstream ETL)
 
 ## Resources
 - https://www.project-redcap.org (REDCap consortium, software and documentation)

@@ -20,7 +20,7 @@ dg-publish: true
 # CleanWEB
 
 ## Overview
-CleanWEB is a French electronic clinical trial management platform developed by Telemedicine Technologies (Boulogne-Billancourt). It provides a modular, GDPR-compliant suite for the electronic management of clinical studies and patient registries. Since 2003, AP-HP (Assistance Publique – Hôpitaux de Paris) has contracted with Telemedicine Technologies for institutional use of CleanWEB as the standard eCRF platform for its clinical trials. It is functionally comparable to [[REDCap]] but oriented toward regulatory-grade Phase I–IV clinical trials.
+CleanWEB is a French electronic clinical trial management platform developed by Telemedicine Technologies (Boulogne-Billancourt). It provides a modular, GDPR-compliant suite for the electronic management of clinical studies and patient registries. Since 2003, AP-HP has contracted with Telemedicine Technologies for institutional use of CleanWEB as the standard eCRF platform for its clinical trials.
 
 ## Key Modules
 - **eCRF**: electronic Case Report Form; the core module; supports CDASH/CDISC compliance
@@ -40,11 +40,7 @@ CleanWEB is a French electronic clinical trial management platform developed by 
 - Available as SaaS or on-premise deployment
 
 ## Connections
-- Primary institutional user: [[AP-HP]] (contracted since 2003; standard eCRF for AP-HP DRCD)
-- Clinical research context: [[ECRIN]] (European network uses compatible eCRF standards)
 - Standards: [[CDISC]] (CDASH/SDTM), [[MedDRA]] (adverse event coding)
-- Comparable tools: [[REDCap]] (research/academic), CleanWEB (regulatory-grade trials)
-- French governance: [[Code de la Sante Publique]], CNIL, [[ANS]]
 
 ## Resources
 - https://tentelemed.com/clinical-research/

@@ -21,7 +21,7 @@ dg-publish: true
 # OpenAIRE
 
 ## Overview
-OpenAIRE (Open Access Infrastructure for Research in Europe) is the EU's primary open science and open access infrastructure, operating since 2009 through successive EU-funded projects and now as the OpenAIRE AMKE (Association Membre sans but Lucratif), a legal entity consortium of 50+ research organisations, funders, and infrastructure providers across Europe. OpenAIRE manages the European scholarly communication ecosystem: it aggregates open access publications, research data, and software from repositories worldwide, operates [[Zenodo]] as the flagship open research repository, monitors Horizon Europe open access compliance, and provides the technical services that connect research outputs to ORCID identifiers, funding information, and persistent identifiers.
+OpenAIRE (Open Access Infrastructure for Research in Europe) is the EU's primary open science and open access infrastructure, operating since 2009 and now as the OpenAIRE AMKE, a consortium of 50+ research organisations, funders, and infrastructure providers across Europe. OpenAIRE aggregates open access publications, research data, and software from repositories worldwide, operates [[Zenodo]] as the flagship open research repository, monitors Horizon Europe open access compliance, and provides technical services connecting research outputs to ORCID identifiers, funding information, and persistent identifiers.
 
 ## Key Services
 
@@ -48,16 +48,14 @@ The **OpenAIRE Monitor** (https://monitor.openaire.eu) provides open science mon
 OpenAIRE co-developed **Scholix** (Scholarly Link Exchange), the framework for linking publications to their underlying datasets, enabling research data citation and tracking across publishers and repositories.
 
 ## Horizon Europe Compliance
-All Horizon Europe projects are required to make publications immediately open access and deposit datasets in an [[EOSC]]-compatible repository. OpenAIRE's monitoring infrastructure verifies compliance and feeds into the European Commission's open access reporting.
+All Horizon Europe projects are required to make publications immediately open access and deposit datasets in an EOSC-compatible repository. OpenAIRE's monitoring infrastructure verifies compliance.
 
 ## Connections
-- Operates: [[Zenodo]] (general-purpose repository)
-- Part of: [[EOSC]] (key service provider and governance member)
-- Harvests: [[HAL]], [[Recherche Data Gouv]], [[EGA]], [[OpenNeuro]], 900+ repositories
+- Operates: [[Zenodo]]
+- Part of: [[EOSC]]
+- Harvests: [[HAL]], [[Recherche Data Gouv]], [[EGA]], [[OpenNeuro]]
 - Partners: [[RDA]], [[ELIXIR]]
-- Monitors: Horizon Europe OA compliance, French OA rates (via [[HAL]] metadata)
-- Standards: [[DCAT]] (dataset metadata), [[Dublin Core]] (base metadata), [[FAIR Principles]] (R1.1 licence, F1 PID)
-- French alignment: [[Ouvrir la Science]], [[ANR Open Science Policy]], [[HAL]]
+- Metadata standards: [[DCAT]], [[Dublin Core]], [[FAIR Principles]]
 
 ## Resources
 - https://www.openaire.eu

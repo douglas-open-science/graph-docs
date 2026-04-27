@@ -45,10 +45,8 @@ OSIRIS relies on international standards throughout:
 
 ## Connections
 - Funded by: INCa (Institut National du Cancer)
-- Core contributors: [[Institut Curie]], Institut Bergonié, Centre Léon Bérard; AP-HP HEGP
-- French governance: [[Code de la Sante Publique]], CNIL, [[ANS]]
-- Standards: [[HL7 FHIR]], [[ICD-10]], [[MedDRA]], [[RxNorm]], [[ATC]], [[OMOP CDM]], [[i2b2]]
-- Related French oncology infrastructure: SIRICs, Unicancer, [[Health Data Hub]]
+- Implements: [[HL7 FHIR]] (FHIR R4 Implementation Guide)
+- Uses: [[ICD-10]], [[MedDRA]], [[RxNorm]], [[ATC]], [[VCF]], [[OMOP CDM]]
 
 ## Resources
 - FHIR IG: https://ig-osiris.cancer.fr/ig/osiris/

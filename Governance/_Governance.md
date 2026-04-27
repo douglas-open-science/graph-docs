@@ -21,8 +21,8 @@ This index covers all governance bodies, national and European research infrastr
 
 ## French Research Infrastructures
 
-- [[France Génomique]] is the French national genomics sequencing infrastructure, federating major sequencing platforms including [[iGENSEQ]] across France under the [[INBS]] umbrella.
 - [[France BioImaging]] is the national cellular imaging infrastructure and the French node of [[Euro-BioImaging]], with member nodes across France.
+- [[France Génomique]] is the French national genomics sequencing infrastructure, federating major sequencing platforms including [[iGENSEQ]] across France under the [[INBS]] umbrella.
 - [[France Life Imaging]] is the national in vivo imaging infrastructure. [[CATI]] is its neuroimaging data management node and [[CENIR]] is its Paris Centre hub platform.
 - [[IBiSA]] is the GIS that labels and funds technological platforms and biological resource centres in biology, health, and agronomy. It labels [[CENIR]] and [[iGENSEQ]] among many other national platforms.
 - [[IFB]] (Institut Français de Bioinformatique) is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). It provides FAIR-Checker, usegalaxy.fr, and HPC resources.
@@ -48,6 +48,7 @@ This index covers all governance bodies, national and European research infrastr
 
 ## European Research Infrastructures
 
+- [[ESFRI]] (European Strategy Forum on Research Infrastructures) is the EU advisory body that produces the ESFRI Roadmap and developed the ERIC legal framework underpinning [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], and [[Euro-BioImaging]].
 - [[BBMRI-ERIC]] is the European biobanking infrastructure, promoting [[OMOP CDM]], [[VCF]], and [[Phenopackets]] across its member biobank network.
 - [[EATRIS]] is the European translational medicine infrastructure focused on biomarker development and clinical trial support.
 - [[ECRIN]] (European Clinical Research Infrastructure Network) supports multinational academic clinical trials using [[CDISC]], [[OMOP CDM]], and [[HL7 FHIR]].

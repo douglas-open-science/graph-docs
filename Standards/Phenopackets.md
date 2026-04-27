@@ -40,14 +40,12 @@ The GA4GH Phenopacket Schema is a community standard for the computable exchange
 - Rare neurological disease diagnostics (e.g. rare epilepsies, rare dementias)
 - Neurogenomics cohort phenotyping for GWAS and rare variant studies
 - Patient stratification in precision neurology
-- Data submission to [[BBMRI-ERIC]] biobank network and [[EHDS]] secondary use
+- Data submission to BBMRI-ERIC biobank network and EHDS secondary use contexts.
 
 ## Connections
 - Governed by: [[GA4GH]]
-- Ontology used: [[HPO]] (Human Phenotype Ontology — primary phenotype vocabulary)
-- Variant format: [[VCF]], GA4GH VRS
+- Uses: [[HPO]] (phenotype vocabulary), [[VCF]] (variant format)
 - Interoperates with: [[HL7 FHIR]], [[OMOP CDM]], [[SNOMED CT]]
-- Adopted by: [[BBMRI-ERIC]], [[ELIXIR]], [[EHDS]] (genomic secondary use)
 
 ## Resources
 - https://www.ga4gh.org/product/phenopackets/

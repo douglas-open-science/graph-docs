@@ -32,7 +32,7 @@ ORDO is the Orphanet Rare Disease Ontology, providing the European standard clas
 ORDO organises rare diseases using ORPHA codes at five levels of classification. Disorder denotes a specific rare condition (e.g. ORPHA:899 Rett syndrome). Group of disorders covers clinical or aetiological groupings. Subtype denotes clinical or genetic subtypes. Morphological anomaly covers structural malformations. Biological anomaly covers abnormal biological findings.
 
 ## French Relevance
-Orphanet is headquartered in Paris and coordinated by INSERM. All French Centres de Référence Maladies Rares (CRMR) use ORPHA codes. The [[Health Data Hub]] rare disease module uses ORDO for coding. European Reference Networks, including ERN-RND (rare neurological diseases) and ERN-EpiCARE (rare epilepsies), use ORDO for patient registry coding.
+Orphanet is headquartered in Paris and coordinated by INSERM. All French Centres de Référence Maladies Rares (CRMR) use ORPHA codes. European Reference Networks, including ERN-RND (rare neurological diseases) and ERN-EpiCARE (rare epilepsies), use ORDO for patient registry coding.
 
 ## Key Neurological ORPHA Codes
 | ORPHA Code | Disease |
@@ -46,10 +46,8 @@ Orphanet is headquartered in Paris and coordinated by INSERM. All French Centres
 
 ## Connections
 - Part of: [[MONDO]] (ORDO integrated as MONDO sub-hierarchy)
-- Complements: [[HPO]] (phenotype description alongside ORPHA disease codes)
-- Integrated in: [[Health Data Hub]] (rare disease), [[BBMRI-ERIC]] (biobank coding)
-- French parent: INSERM (→ [[Inserm Open Science]])
-- Part of: [[OBO Foundry]] ecosystem
+- Integrated into: [[Phenopackets]] (via HPO + ORDO pairing)
+- Part of: [[OBO Foundry]]
 
 ## Resources
 - https://www.orpha.net

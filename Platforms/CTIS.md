@@ -22,7 +22,7 @@ dg-publish: true
 # CTIS — EU Clinical Trials Information System
 
 ## Overview
-The Clinical Trials Information System (CTIS) is the EU's centralised portal for the authorisation, supervision, and transparency of clinical trials conducted under EU Clinical Trials Regulation 536/2014 (EU CTR). Operated by the European Medicines Agency (EMA), CTIS replaced the previous EudraCT system and became the mandatory registration and submission platform for all new clinical trials in the EU and EEA from 31 January 2023, with all existing EudraCT trials required to transition by 31 January 2025. For trials conducted at academic neurology centres such as those supported by [[ECRIN]] and [[NeurATRIS]], CTIS is the operational gateway to all EU regulatory authorisation, ethics review, and results submission.
+The Clinical Trials Information System (CTIS) is the EU's centralised portal for the authorisation, supervision, and transparency of clinical trials conducted under EU Clinical Trials Regulation 536/2014. Operated by the European Medicines Agency (EMA), CTIS replaced the previous EudraCT system and became the mandatory registration and submission platform for all new clinical trials in the EU and EEA from 31 January 2023.
 
 ## What CTIS Provides
 
@@ -51,13 +51,8 @@ CTIS data is structured around the EU CTR protocol template, which is aligned wi
 
 ## Connections
 - Operated by: EMA (European Medicines Agency)
-- Replaces: EudraCT (decommissioned January 2025)
-- Legal basis: EU Clinical Trials Regulation 536/2014 (EU CTR)
-- Complementary registry: [[ClinicalTrials.gov]] (US/ICMJE registry; most EU trials registered in both)
+- Complementary registry: [[ClinicalTrials.gov]] (US/ICMJE registry)
 - Standards: [[CDISC]], [[MedDRA]], [[ICD-10]], [[HL7 FHIR]] (API development)
-- Relevant infrastructure: [[ECRIN]] (multinational EU trial coordination), [[NeurATRIS]] (French translational neuroscience trials)
-- French context: [[ANS]] (national CTIS contact point for France), [[AP-HP]] (largest French trial sponsor)
-- Policy context: [[EC Open Science Policy]] (clinical trial transparency mandate), [[EHDS]] (clinical trial data secondary use from 2029)
 
 ## Resources
 - https://euclinicaltrials.eu (CTIS public portal — trial search and results)

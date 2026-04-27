@@ -23,10 +23,10 @@ dg-publish: true
 # UBERON — Uber Anatomy Ontology
 
 ## Overview
-UBERON is a cross-species integrated anatomy ontology covering body parts, organs, tissues, and anatomical structures from multiple organisms. It is the standard for anatomical annotation in the OBO Foundry ecosystem and is particularly relevant to neuroscience for its detailed brain region coverage: UBERON provides species-neutral terms that bridge mouse brain atlas regions with human neuroimaging parcellations, enabling cross-species comparisons. This is the role it plays on [[EBRAINS]], annotating datasets from mouse electrophysiology and human MRI with a common anatomical vocabulary.
+UBERON is a cross-species integrated anatomy ontology covering body parts, organs, tissues, and anatomical structures from multiple organisms. It is the standard for anatomical annotation in the OBO Foundry ecosystem and is particularly relevant to neuroscience for its detailed brain region coverage: UBERON provides species-neutral terms that bridge mouse brain atlas regions with human neuroimaging parcellations, enabling cross-species comparisons.
 
 ## Neuroscience Relevance
-UBERON provides cross-species brain region terms (for example, the term for primary motor cortex applies to both rodent and human data), enabling comparison across species. It bridges multiple atlas systems including Allen Brain Atlas CCF regions, human MNI parcellations, and primate brain regions. [[NWB]] uses UBERON for brain region annotation in electrophysiology datasets. [[EBRAINS]] openMINDS schemas use UBERON for brain region annotation in multimodal neuroscience datasets.
+UBERON provides cross-species brain region terms (for example, the term for primary motor cortex applies to both rodent and human data), enabling comparison across species. It bridges multiple atlas systems including Allen Brain Atlas CCF regions, human MNI parcellations, and primate brain regions. [[NWB]] uses UBERON for brain region annotation in electrophysiology datasets.
 
 ## Key Brain Structure Examples
 | UBERON ID | Structure |
@@ -39,9 +39,8 @@ UBERON provides cross-species brain region terms (for example, the term for prim
 | UBERON:0001133 | Cerebral cortex |
 
 ## Connections
-- Used in: [[EBRAINS]] (openMINDS schemas), [[NWB]] (brain region annotation), [[Allen Institute for Brain Science]] (Atlas alignment)
-- Complements: [[Cognitive Atlas]] (cognitive processes), [[HED]] (events)
-- Part of: [[OBO Foundry]] (alongside [[HPO]], [[MONDO]], [[ORDO]])
+- Part of: [[OBO Foundry]]
+- Used by: [[NWB]] (brain region annotation)
 
 ## Resources
 - https://uberon.org

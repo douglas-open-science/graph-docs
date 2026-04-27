@@ -33,9 +33,7 @@ OMIM is used to identify causative genes for rare neurological diseases includin
 
 ## Connections
 - Produced by: Johns Hopkins University / McKusick-Nathans Institute
-- Maps to / cross-references: [[HPO]], [[MONDO]], [[ORDO]], [[Phenopackets]]
-- Used by: [[ERN Vocabularies]] (ERN-RND, ERN-EpiCARE rare disease registries), clinical genetics labs
-- Related: ClinVar (NCBI clinical variant classifications referencing OMIM)
+- Cross-referenced by: [[HPO]], [[MONDO]], [[ORDO]], [[Phenopackets]]
 
 ## Resources
 - https://omim.org

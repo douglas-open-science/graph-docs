@@ -21,7 +21,7 @@ dg-publish: true
 # MedDRA — Medical Dictionary for Regulatory Activities
 
 ## Overview
-MedDRA is the international medical terminology developed under the auspices of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH). It is the required standard for adverse event coding in clinical trial regulatory submissions to the EMA (European Medicines Agency), FDA, and national agencies including the French **ANSM** (Agence Nationale de Sécurité du Médicament). Any clinical trial conducted at an institution or through [[AP-HP]] that submits to the EU Clinical Trials Regulation (CTR) requires MedDRA coding for adverse events.
+MedDRA is the international medical terminology developed under the auspices of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH). It is the required standard for adverse event coding in clinical trial regulatory submissions to the EMA, FDA, and national agencies including the French ANSM (Agence Nationale de Sécurité du Médicament).
 
 ## Structure
 MedDRA uses a five-level hierarchy:
@@ -35,11 +35,10 @@ MedDRA uses a five-level hierarchy:
 The **Nervous System Disorders** SOC contains terms for dementia and cognitive impairment (AEs in Alzheimer's trials), movement disorders (Parkinson's trials, dyskinesia as AE), seizures and epilepsy events, headache and nausea (common neurological trial AEs), and peripheral neuropathy (chemotherapy-related).
 
 ## Connections
-- Required by: [[ECRIN]] (multinational EU clinical trials), [[AP-HP]] (ANSM submissions)
-- Complements: [[CDISC]] (SDTM format for AE data uses MedDRA coding)
-- Related: [[ICD-10]] (diagnostic coding vs AE coding — different purposes)
-- Implemented in: [[OMOP CDM]] (MedDRA vocabulary available in Athena)
-- Relevant to: clinical trials under EU CTR
+- Governed by: ICH (International Council for Harmonisation)
+- Required by: [[ECRIN]] (multinational EU clinical trial submissions)
+- Integrated into: [[OMOP CDM]] (MedDRA vocabulary in Athena)
+- Used with: [[CDISC]] (SDTM adverse event data uses MedDRA coding)
 
 ## Resources
 - https://www.meddra.org

@@ -64,16 +64,15 @@ Scanner → DICOM (raw) → dcm2niix → NIfTI + JSON sidecar → BIDS
                       → heudiconv (alternative converter with automatic naming)
 ```
 
-Key tools include dcm2niix (the primary DICOM-to-NIfTI converter, produced by Chris Rorden and used by most BIDS converters), heudiconv (a flexible DICOM organiser for automated [[BIDS]] conversion, used in [[ReproNim]] workflows), Orthanc (an open-source DICOM server for local PACS and research DICOM management), and [[XNAT]] (an imaging data management platform built on DICOM).
+Key tools include dcm2niix (the primary DICOM-to-NIfTI converter), heudiconv (a flexible DICOM organiser for automated BIDS conversion), Orthanc (an open-source DICOM server for local PACS and research DICOM management), and [[XNAT]] (an imaging data management platform built on DICOM).
 
 ## DICOM Structured Reports (SR)
 DICOM SR allows machine-readable, coded clinical findings to be embedded directly in the DICOM object alongside images. Used for radiology reports with coded measurements, AI/CAD findings (lesion measurements, segmentation results), and [[HL7 FHIR]] DiagnosticReport which can link to DICOM SR objects via WADO-RS.
 
 ## Connections
-- Converted to: [[NIfTI]] (via dcm2niix, heudiconv), then organised into [[BIDS]]
-- Used by: [[XNAT]], [[LORIS]], [[AP-HP]]
-- Compatible with: [[HL7 FHIR]] (ImagingStudy and DiagnosticReport resources)
-- Tools: dcm2niix, heudiconv, Orthanc, [[XNAT]]
+- Converted to: [[NIfTI]] (standard research image format, via dcm2niix or heudiconv), then organised into [[BIDS]]
+- Compatible with: [[HL7 FHIR]] (ImagingStudy and DiagnosticReport resources via WADO-RS)
+- Managed by: [[XNAT]] (imaging data management platform built on DICOM)
 
 ## Resources
 - https://www.dicomstandard.org

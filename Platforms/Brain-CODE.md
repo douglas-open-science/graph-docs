@@ -62,12 +62,10 @@ Datasets are described using a customised DATS (Data Tags Suite) metadata model 
 - Brain-CODE Governance Policy publicly available
 
 ## Connections
-- Operated by: [[Ontario Brain Institute]] (OBI)
-- Canadian federation: [[CONP]] (all data releases registered; OBI/Rotman is CONP sponsor)
-- Platform interoperability: [[LORIS]] (McGill; federated neuroimaging exchange), [[XNAT]] (imaging integration), [[OSF]], [[Zenodo]] (CONP data sources)
-- International: [[EBRAINS]], [[OpenNeuro]] (CONP developing interoperability)
-- Standards: [[FAIR Principles]], [[BIDS]] (neuroimaging), DATS metadata model
-- Related platforms: [[Synapse AMP-AD]] (comparable open neuroscience data platform), [[NCBI GEO]] (open genomics complement)
+- Operated by: [[Ontario Brain Institute]]
+- Federation: [[CONP]] (all data releases registered)
+- Platform interoperability: [[LORIS]], [[XNAT]]
+- Standards: [[FAIR Principles]], [[BIDS]]
 
 ## Resources
 - https://www.braincode.ca (Brain-CODE portal)

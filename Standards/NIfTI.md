@@ -35,8 +35,6 @@ NIfTI (.nii / .nii.gz) is the standard file format for storing processed neuroim
 ## Connections
 - Converted from: [[DICOM]]
 - Required by: [[BIDS]] (mandatory MRI and PET image format)
-- Used by: [[OpenNeuro]], [[LORIS]], [[XNAT]], [[EBRAINS]], [[BrainLife.io]], [[NeuroVault]]
-- Related formats: [[CIFTI]] (surface and volume combined, Human Connectome Project)
 
 ## Resources
 - https://nifti.nimh.nih.gov

@@ -37,8 +37,6 @@ Each resource type is managed by a dedicated authority database:
 
 ## Connections
 - Produced by: [[NIF]] (Neuroscience Information Framework / SciCrunch)
-- Resolves via: SciCrunch Registry (https://scicrunch.org)
-- Complements: [[ORCID]] (researcher IDs), [[ROR]] (organisation IDs), [[DataCite]] (output DOIs)
 
 ## Resources
 - https://www.rrids.org (RRID initiative)

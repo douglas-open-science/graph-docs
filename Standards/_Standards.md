@@ -26,12 +26,9 @@ This index covers all data format standards, metadata frameworks, terminologies,
 - [[BrainVision]] is the Brain Products three-file EEG format (.vhdr/.vmrk/.eeg), the dominant format for research EEG and one of the formats accepted by [[BIDS]].
 - [[EDF]] (European Data Format) is the universal format for clinical EEG, iEEG, and polysomnography. The EDF+ variant adds a structured annotations channel.
 - [[HED]] (Hierarchical Event Descriptors) provides structured event annotation integrated into [[BIDS]] and [[NWB]].
+- [[NeuroML]] is a simulator-independent XML format for describing computational neuron and network models. It is endorsed by [[INCF]] and used within the [[EBRAINS]] ecosystem.
 - [[NWB]] (Neurodata Without Borders) is the community standard for electrophysiology and calcium imaging data.
 - [[SPARC SDS]] is the SPARC Data Structure, the NIH SPARC programme standard for peripheral nervous system data.
-
-## Computational Neuroscience
-
-- [[NeuroML]] is a simulator-independent XML format for describing computational neuron and network models. It is endorsed by [[INCF]] and used within the [[EBRAINS]] ecosystem.
 
 ## Microscopy and Bioimaging
 
@@ -42,6 +39,7 @@ This index covers all data format standards, metadata frameworks, terminologies,
 
 - [[AnnData]] is the de facto standard format (h5ad) for single-cell genomics data in the Scanpy and scverse ecosystem.
 - [[Cell Ontology]] is the OBO Foundry ontology for cell types, required for single-cell data annotation in CELLxGENE and [[BICAN]].
+- [[Seurat]] is the R-ecosystem counterpart to [[AnnData]], providing the standard data object for single-cell RNA-seq analysis in R. Seurat objects can be converted to and from h5ad for interoperability with the Python scverse ecosystem.
 - [[ClinVar]] is the NCBI authoritative database of clinical variant interpretations and pathogenicity classifications.
 - [[FASTQ]] is the universal format for raw sequencing reads and the primary output of all NGS instruments.
 - [[GO]] (Gene Ontology) covers biological process, molecular function, and cellular component and is used in transcriptomics workflows.

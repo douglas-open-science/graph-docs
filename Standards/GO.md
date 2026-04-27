@@ -30,17 +30,15 @@ The Gene Ontology is a controlled vocabulary for describing gene product attribu
 - **Cellular Component (CC)**: the locations where a gene product is active (e.g. synapse, mitochondrion, nucleus)
 
 ## Usage in Neuroscience
-GO enrichment analysis is used in transcriptomics to identify biological processes dysregulated in neurological disease conditions. In single-cell RNA-seq workflows, GO terms support cell type annotation and cluster functional characterisation. Cross-species functional comparison uses GO annotations from model organisms. GO Molecular Function terms are also used to identify molecular pathways relevant to drug target identification.
+GO enrichment analysis is used in transcriptomics to identify biological processes dysregulated in neurological disease conditions. In single-cell RNA-seq workflows, GO terms support cell type annotation and cluster functional characterisation.
 
 ## Integration with Other Standards
-[[OMOP CDM]] uses GO terms in pharmacogenomics and biomarker modules. GO complements [[HPO]] in rare disease genomics workflows, with GO covering gene function and HPO covering phenotype. Variant functional annotation pipelines map variants to GO terms via affected genes, linking [[VCF]] data to functional context.
+[[OMOP CDM]] uses GO terms in pharmacogenomics and biomarker modules.
 
 ## Connections
-- Produced by: Gene Ontology Consortium (founding members include EBI, ZFIN, MGI, FlyBase, SGD, WormBase)
-- Hosted at: EBI (QuickGO browser), Gene Ontology Consortium (AmiGO browser)
-- Used by: [[IFB]] (bioinformatics pipelines)
-- Complements: [[HPO]] (phenotype), [[MONDO]] (disease), [[ChEBI]] (chemical entities)
-- Part of: [[OBO Foundry]] (https://obofoundry.org)
+- Produced by: Gene Ontology Consortium
+- Part of: [[OBO Foundry]]
+- Used in: [[OMOP CDM]] (pharmacogenomics modules)
 
 ## Resources
 - https://geneontology.org

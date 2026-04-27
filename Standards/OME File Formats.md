@@ -31,7 +31,7 @@ The OME file formats are the open standards for storing and sharing biological m
 ## Created / Governed By
 - [[OME]] Consortium (primary development and governance)
 - Community specification process via GitHub (OME-NGFF)
-- Endorsed by: [[Euro-BioImaging]], [[ELIXIR]], [[EOSC]]
+- Endorsed by: [[Euro-BioImaging]], [[ELIXIR]]
 
 ## OME-TIFF
 The established standard, combining the widely-supported TIFF image format with embedded OME-XML metadata in the image header.
@@ -53,12 +53,8 @@ The next-generation format, designed for cloud storage, streaming access, and ve
 
 ## Connections
 - Governed by: [[OME]]
-- Conversion tool: Bio-Formats (part of [[OME]])
-- Management platform: OMERO (part of [[OME]])
-- Adopted by: [[Euro-BioImaging]], [[France BioImaging]], BioImage Archive
-- Endorsed by: [[ELIXIR]], [[EOSC]]
-- Metadata standards: [[REMBI]], [[QUAREP-LiMi]]
-- Related formats: [[NIfTI]] (MRI), [[DICOM]] (clinical imaging)
+- Endorsed by: [[Euro-BioImaging]], [[ELIXIR]]
+- Metadata standards: [[REMBI]]
 
 ## Resources
 - https://www.openmicroscopy.org/ome-files/ (OME-TIFF)

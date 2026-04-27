@@ -41,9 +41,9 @@ ClinGen (Clinical Genome Resource, https://clinicalgenome.org) is a complementar
 
 ## Connections
 - Operated by: NCBI / NIH
-- Cross-references: [[OMIM]] (disease entries), [[HPO]] (phenotype terms), [[MONDO]] (disease ontology), [[VCF]] (variant format for data download)
-- Related: [[EVA]] (EMBL-EBI open variant archive), ClinGen (expert curation)
-- Standards: [[VCF]] (variant format), [[Phenopackets]] (variant-phenotype linking)
+- Cross-references: [[OMIM]] (disease entries), [[HPO]] (phenotype terms), [[MONDO]] (disease ontology)
+- Variant format: [[VCF]]
+- Related: [[EVA]] (EMBL-EBI open variant archive), [[Phenopackets]] (variant-phenotype linking)
 
 ## Resources
 - https://www.ncbi.nlm.nih.gov/clinvar/

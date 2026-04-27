@@ -26,9 +26,7 @@ HED (Hierarchical Event Descriptors) is a structured annotation system for descr
 
 ## Connections
 - Endorsed by: [[INCF]]
-- Integrated with: [[BIDS]], [[NWB]], [[OpenNeuro]]
-- Complements: [[Cognitive Atlas]] (cognitive task semantics), [[openMINDS]] (EBRAINS metadata), [[UBERON]] (brain region annotation)
-- Clinical extension: SCORE (seizure and clinical EEG annotation)
+- Integrated with: [[BIDS]], [[NWB]]
 
 ## Resources
 - https://www.hedtags.org

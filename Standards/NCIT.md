@@ -34,8 +34,6 @@ NCIt covers diseases and conditions, anatomy, drugs and therapeutic agents, clin
 ## Connections
 - Produced by: NCI / NIH Enterprise Vocabulary Services (EVS)
 - Used in: [[CDISC]] (SDTM controlled terminology), [[OMOP CDM]] (vocabulary)
-- Complements: [[SNOMED CT]] (broader clinical), [[ICD-10]] / [[ICD-11]] (disease classification), [[MedDRA]] (adverse events), [[ChEBI]] / [[RxNorm]] (drugs)
-- Relevant to: clinical trials, neuro-oncology, CDISC submissions
 
 ## Resources
 - https://ncithesaurus.nci.nih.gov

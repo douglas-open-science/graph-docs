@@ -32,18 +32,17 @@ The European Genome-phenome Archive (EGA) is the primary European controlled-acc
 - **Multi-omics** covers integrated datasets combining several data types.
 
 ## Access Model
-EGA uses a two-tier access model. For data submission, researchers deposit data and establish a DAC with defined access conditions (consent-based, IRB-linked). For data access, external researchers apply to the DAC and approved applicants receive secure download credentials. This model complies with GDPR and enables sharing of sensitive health data under controlled conditions, aligned with [[EHDS]] secondary use frameworks.
+EGA uses a two-tier access model. For data submission, researchers deposit data and establish a DAC with defined access conditions (consent-based, IRB-linked). For data access, external researchers apply to the DAC and approved applicants receive secure download credentials. This model complies with GDPR and enables sharing of sensitive health data under controlled conditions.
 
 ## Federated EGA (FEGA)
-The **Federated EGA** initiative extends the EGA model to national nodes, allowing countries to host sensitive genomic data locally while maintaining discoverability in the central EGA catalogue. French sensitive genomic data may eventually be hosted via a French FEGA node aligned with [[Health Data Hub]] and [[EHDS]] requirements.
+The **Federated EGA** initiative extends the EGA model to national nodes, allowing countries to host sensitive genomic data locally while maintaining discoverability in the central EGA catalogue.
 
 ## Connections
-- Operated by: EMBL-EBI + CRG (Barcelona)
-- Part of: [[ELIXIR]] data services, [[BBMRI-ERIC]] (biobank data)
-- Access governance: [[GA4GH]] Data Use Ontology (DUO) for machine-readable consent terms; [[Phenopackets]] for phenotype linkage
-- Standards: [[VCF]], [[GA4GH]] standards (Beacon API, DRS)
-- Complementary open-access: [[NCBI GEO]], [[DDBJ]]
-- French alignment: [[Health Data Hub]] (health data), [[IFB]] (ELIXIR-FR node)
+- Operated by: [[EMBL]]-EBI + CRG (Barcelona)
+- Part of: [[ELIXIR]] data services
+- Access governance: [[GA4GH]] (DUO for machine-readable consent terms)
+- Phenotype linkage: [[Phenopackets]]
+- Variant format: [[VCF]]
 
 ## Resources
 - https://ega-archive.org

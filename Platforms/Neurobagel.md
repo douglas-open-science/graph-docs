@@ -24,7 +24,7 @@ dg-publish: true
 ## Overview
 Neurobagel is an open-source ecosystem of tools for federated neuroscience cohort discovery across decentralised BIDS datasets. Developed at McGill University in collaboration with [[CONP]] and [[ReproNim]], it enables participant-level cohort search across multiple institutions simultaneously, without centralising data or requiring data transfer. Each participating institution deploys a local Neurobagel node. The federation API aggregates query results across all nodes while data files remain under local custody and governance.
 
-Neurobagel complements [[OpenNeuro]] (which centralises open datasets) by providing federated search across both open and restricted datasets, including controlled-access clinical cohorts that cannot be centralised. It is particularly relevant for multi-site clinical neuroimaging studies like those coordinated by [[CATI]].
+Neurobagel complements centralised open repositories by providing federated search across both open and restricted datasets, including controlled-access clinical cohorts that cannot be centralised.
 
 ## Architecture
 Neurobagel uses a hub-and-spoke federated model. Each institution deploys a Neurobagel node (containerised, self-hosted) containing a knowledge graph of harmonised participant-level metadata. The federation API (federate.neurobagel.org) aggregates queries across all public nodes simultaneously. The query tool (query.neurobagel.org) provides a web interface for defining cohort criteria and retrieving matching participant lists.
@@ -45,11 +45,10 @@ Neurobagel uses a hub-and-spoke federated model. Each institution deploys a Neur
 Nipoppy is a Python package that extends [[BIDS]] for managing neuroimaging pipeline tracking and curation. It standardises the management and monitoring of neuroimaging data processing workflows, producing Neurobagel-ready metadata as output. The Neurobagel+Nipoppy stack provides a complete pipeline from raw data curation to federated discovery.
 
 ## Connections
-- Built on: [[BIDS]], [[NIDM]], DataLad
-- Vocabularies: [[SNOMED CT]], [[HPO]] (diagnosis annotation)
-- Complements: [[OpenNeuro]] (centralised open data), [[LORIS]] (site-level data management)
 - Developed by: McGill / [[CONP]] / [[ReproNim]]
-- Deployed at: [[ENIGMA Consortium]] Parkinson's WG, Ontario Brain Institute, others
+- Built on: [[BIDS]], [[NIDM]]
+- Versioning backend: [[DataLad]]
+- Vocabularies: [[SNOMED CT]], [[HPO]]
 
 ## Resources
 - https://neurobagel.org

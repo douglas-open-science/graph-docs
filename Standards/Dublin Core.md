@@ -22,7 +22,7 @@ dg-publish: true
 # Dublin Core — Dublin Core Metadata Initiative
 
 ## Overview
-Dublin Core is the simplest and most widely deployed metadata standard, providing 15 basic elements (title, creator, subject, description, publisher, contributor, date, type, format, identifier, source, language, relation, coverage, rights) for describing any resource. Originating from a 1995 workshop in Dublin, Ohio, it became an ISO standard (ISO 15836) and is now ubiquitous as the base metadata layer in virtually every research data repository, publication archive, and digital library: any dataset deposited in [[Zenodo]], [[Recherche Data Gouv]], or [[OpenNeuro]], and any publication deposited in HAL, will carry Dublin Core metadata, often enriched with more specific standards on top.
+Dublin Core is the simplest and most widely deployed metadata standard, providing 15 basic elements (title, creator, subject, description, publisher, contributor, date, type, format, identifier, source, language, relation, coverage, rights) for describing any resource. Originating from a 1995 workshop in Dublin, Ohio, it became an ISO standard (ISO 15836) and is used as the base metadata layer in many research data repositories, publication archives, and digital libraries.
 
 ## The 15 Dublin Core Elements
 | Element | Description | Example |
@@ -38,12 +38,12 @@ Dublin Core is the simplest and most widely deployed metadata standard, providin
 | `dc:rights` | License | "CC BY 4.0" |
 
 ## Role in the Open Science Ecosystem
-Dublin Core is the base metadata layer beneath [[DCAT]], DataCite, and schema.org in all major repositories. It is used by [[Zenodo]], HAL, [[Recherche Data Gouv]], and institutional repositories. It is automatically generated when depositing data in any major repository and is harvested by aggregators such as [[OpenAIRE]] and [[EOSC]] for cross-portal search.
+Dublin Core is used as the base metadata layer beneath DCAT, DataCite, and schema.org in major repositories. It is automatically generated when depositing data in most repositories and is harvested by aggregators for cross-portal search.
 
 ## Connections
-- Used by: [[Zenodo]], [[Recherche Data Gouv]], [[OpenAIRE]], HAL
-- Enriched by: [[DCAT]] (adds dataset-specific concepts), DataCite (adds citation metadata)
-- Implements: [[FAIR Principles]] F1, F2, F4 (at a basic level)
+- Governed by: Dublin Core Metadata Initiative
+- Extended by: [[DCAT]] (adds dataset-specific concepts)
+- Implements: [[FAIR Principles]] (F1, F2, F4 at a basic level)
 
 ## Resources
 - https://dublincore.org
