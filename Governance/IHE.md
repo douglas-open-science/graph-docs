@@ -36,22 +36,19 @@ IHE profiles are grouped into domain-specific technical frameworks. Key framewor
 
 ## Relationship to HL7 FHIR and DICOM
 
-IHE does not compete with [[HL7 FHIR]] or [[DICOM]] but sits on top of them, specifying how implementations must use these standards to achieve confirmed interoperability. The Connectathon testing events, held annually in Europe and North America, allow vendors and institutions to validate implementations against IHE profiles in a structured environment. Software that passes Connectathon testing receives an IHE Integration Statement, which is increasingly required in public procurement.
+IHE does not compete with [[HL7 FHIR]] or [[DICOM]] but sits on top of them, specifying how implementations must use these standards to achieve confirmed interoperability.
 
 ## IHE Europe and IHE France
 
-IHE Europe coordinates national deployment activities across the continent and contributes European requirements into the global profile development process. IHE France operates under [[ANS]] oversight and is the primary vehicle through which [[HL7 FHIR]] French profiles and [[SNOMED CT]] national release adaptations are aligned with IHE integration profiles in the French health IT ecosystem. [[AP-HP]] deployments of document sharing and patient identity infrastructure are IHE-profiled.
+IHE Europe coordinates national deployment activities across the continent. IHE France operates under [[ANS]] oversight and is the primary vehicle through which [[HL7 FHIR]] French profiles and [[SNOMED CT]] national release adaptations are aligned with IHE integration profiles in the French health IT ecosystem.
 
 ## Relevance to EHDS
 
 The [[EHDS]] regulation (EU 2025/327) mandates [[HL7 FHIR]] for EHR exchange but does not specify which IHE profiles to use. The European Commission's eHealth Network and [[ANS]] are actively working with IHE Europe to identify the required profile set, making IHE the de facto implementation specification layer for EHDS technical compliance.
 
 ## Connections
-
 - Builds on: [[HL7 FHIR]], [[DICOM]], [[SNOMED CT]], [[LOINC]]
-- Relevant to: [[EHDS]], [[ANS]], [[AP-HP]], [[ECRIN]], [[Health Data Hub]]
-- Complements: [[CDISC]] (research data), [[OMOP CDM]] (observational research)
-- Testing mechanism: IHE Connectathon (Europe, North America)
+- Designated by: [[EHDS]] (EHDS technical compliance layer)
 - National node: IHE France (coordinated via [[ANS]])
 
 ## Resources

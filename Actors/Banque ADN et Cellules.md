@@ -50,12 +50,10 @@ The Banque ADN et Cellules is [[Paris Brain Institute]]'s biological resource ce
 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]
-- Regulatory framework: [[Code de la Sante Publique]], CNIL
-- Biobank networks: [[BBMRI-ERIC]] (federated European biobank catalogue), 3C-R (French national CRB network, member since 2006)
+- Regulatory framework: [[Code de la Sante Publique]]
+- Biobank networks: [[BBMRI-ERIC]]
 - Labelled by: [[IBiSA]]
 - Downstream platform: [[iGENSEQ]]
-- Analogous resource: Myobank-AFM at [[Institut de Myologie]]
-- Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]]
 
 ## Resources
 - https://banqueadn.institutducerveau.org

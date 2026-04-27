@@ -24,9 +24,9 @@ CONP is the Canadian infrastructure for open neuroscience data sharing, providin
 - Integration with [[LORIS]] for data management
 
 ## Connections
-- Standards: [[BIDS]], DataLad
+- Standards: [[BIDS]]
 - Platforms: [[OpenNeuro]], [[LORIS]]
-- Partners: [[INCF]], [[ReproNim]], [[TOSI]]
+- Partners: [[INCF]]
 
 ## Resources
 - https://conp.ca

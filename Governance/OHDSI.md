@@ -51,17 +51,12 @@ OHDSI coordinates multi-database **network studies** — analytical studies that
 OHDSI maintains an open **Phenotype Library** of validated ATLAS cohort definitions for hundreds of clinical conditions, enabling researchers to reuse rigorously validated phenotype algorithms for disease cohorts.
 
 ## OHDSI in France
-- [[Health Data Hub]] — all SNDS data in the HDH Datalab is OMOP CDM v5.4; ATLAS is the primary analytical interface for HDH users
-- [[EDS AP-HP]] — [[OMOP CDM]]-based; ATLAS and ACHILLES deployed
-- French OHDSI community — active participation in OHDSI Europe annual symposia
+Health Data Hub and EDS AP-HP have deployed OMOP CDM v5.4 with ATLAS as the primary analytical interface.
 
 ## Connections
-- Maintains: [[OMOP CDM]] (the standard)
-- Adopted by: [[Health Data Hub]], [[EDS AP-HP]], [[ECRIN]], [[BBMRI-ERIC]]
-- Tools: ATLAS, ACHILLES, HADES R packages, DataQualityDashboard
+- Maintains: [[OMOP CDM]]
 - Vocabularies (via Athena): [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[MedDRA]], [[RxNorm]], [[CCAM]], [[HPO]], [[MONDO]]
-- Recommended by: [[EHDS]] (OMOP CDM for secondary use)
-- Working group: [[OHDSI Clinical Trials Working Group]] (SDTM↔OMOP conversion conventions)
+- Working group: [[OHDSI Clinical Trials Working Group]]
 
 ## Resources
 - https://ohdsi.org

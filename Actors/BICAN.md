@@ -46,10 +46,9 @@ BICAN spans several complementary projects:
 
 ## Connections
 - Parent programme: [[NIH BRAIN Initiative]]
-- Data archives: [[NeMO Archive]], [[DANDI Archive]] ([[NWB]]), BIL, AWS Open Data
+- Data archives: [[NeMO Archive]], [[DANDI Archive]]
 - Standards: [[NWB]], [[BIDS]], [[UBERON]], [[Cell Ontology]], [[GA4GH]], [[AnnData]]
-- Annotation: [[GO]] (gene function)
-- Related: [[Allen Institute for Brain Science]] (predecessor atlases), Human Cell Atlas
+- Annotation: [[GO]]
 
 ## Resources
 - https://braininitiative.nih.gov/brain-programs/cell-atlas

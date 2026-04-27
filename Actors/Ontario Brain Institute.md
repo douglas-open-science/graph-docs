@@ -51,12 +51,10 @@ Established in 2023, the **Centre for Analytics** is powered by Brain-CODE and p
 Brain-CODE was designed with Privacy-by-Design principles, including advanced Privacy-Preserving Record Linkage (PPRL) for linking Brain-CODE records with external health administrative data (e.g. ICES — Institute for Clinical Evaluative Sciences), enabling population-level linkage while preserving participant privacy.
 
 ## Connections
-- Own platform: [[Brain-CODE]] (OBI's neuroinformatics data platform)
-- Canadian federation: [[CONP]] (founding sponsor; all data releases registered)
-- Platform integration: [[LORIS]] (federated data exchange), [[XNAT]] (integrated)
-- Open science: [[FAIR Principles]], [[BIDS]] (neuroimaging data)
-- International: [[OpenNeuro]] (CONP developing interoperability)
-- Canadian context: Brain Canada (funder of CONP), Rotman Research Institute
+- Own platform: [[Brain-CODE]]
+- Canadian federation: [[CONP]]
+- Platform integration: [[LORIS]], [[XNAT]]
+- Standards: [[FAIR Principles]], [[BIDS]]
 
 ## Resources
 - https://braininstitute.ca

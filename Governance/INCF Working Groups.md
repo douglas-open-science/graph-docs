@@ -36,7 +36,6 @@ INCF organises multiple working groups on neuroinformatics topics including brai
 ## Connections
 - Under: [[INCF]]
 - Standards produced: [[BIDS]], [[NWB]], [[HED]], [[NIDM]]
-- Related: [[BIDS Steering Group]], [[NWB Working Group]], [[RDA Neuroscience IG]]
 
 ## Resources
 - https://incf.org/activities

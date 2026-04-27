@@ -30,7 +30,7 @@ ReproNim is a NIH-funded centre dedicated to improving reproducibility in neuroi
 
 ## Connections
 - Builds on: [[BIDS]], [[NIDM]], [[NWB]]
-- Partners: [[INCF]], [[OHBM Open Science SIG]], [[OpenNeuro]], [[CONP]]
+- Partners: [[INCF]]
 
 ## Resources
 - https://www.repronim.org

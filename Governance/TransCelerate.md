@@ -40,15 +40,11 @@ TransCelerate has an active programme on digital pathology standards for clinica
 Post-pandemic acceleration of DCT frameworks — guidance on remote patient monitoring, telemedicine visits, and home nursing in clinical trials.
 
 ## Relevance to Neuroscience
-TransCelerate's standardisation work directly affects neurological disease trials:
-- [[CDISC]] Therapeutic Area Standards for Alzheimer's and Parkinson's disease were developed in collaboration with TransCelerate
-- Site qualification sharing reduces burden on neurology sites like [[AP-HP]] Pitié-Salpêtrière participating in industry-sponsored trials
+TransCelerate's standardisation work directly affects neurological disease trials. CDISC Therapeutic Area Standards for Alzheimer's and Parkinson's disease were developed in collaboration with TransCelerate.
 
 ## Connections
-- Standards: [[CDISC]] (SDTM, ADaM, CDASH, CPT)
-- Related: [[VIVLI]] (data sharing), [[YODA Project]] (academic data sharing)
+- Standards: [[CDISC]], [[DICOM]], [[OME File Formats]]
 - Registry: [[ClinicalTrials.gov]]
-- Partners: Major pharmaceutical companies (AZ, BMS, Lilly, GSK, J&J, Novartis, Pfizer, Roche, Sanofi + others)
 
 ## Resources
 - https://www.transceleratebiopharmainc.com

@@ -33,11 +33,9 @@ The BSO uses Unpaywall and OpenAlex for publication open access status, [[HAL]] 
 The BSO methodology has been adapted by individual institutions to create local open science monitors. BSO3 is an institutional version deployed at universities and research organisations including Inserm, CNRS, and Sorbonne Université. Institut Pasteur has its own local adaptation. These local monitors feed into the national BSO aggregation.
 
 ## Connections
-- Produced by: MESR (French Ministry of Higher Education and Research)
-- Measures: [[HAL]] (publication deposits), [[Recherche Data Gouv]] (data), [[Ouvrir la Science]] (policy compliance)
-- Implements: [[FAIR Principles]] (methodology is open and reproducible)
-- Policy context: [[ANR Open Science Policy]], [[CoSO]]
-- Related: [[OpenAIRE]] (European equivalent open science monitoring)
+- Produced by: MESR
+- Measures: [[HAL]], [[Recherche Data Gouv]], [[Ouvrir la Science]]
+- Implements: [[FAIR Principles]]
 
 ## Resources
 - https://frenchopensciencemonitor.esr.gouv.fr

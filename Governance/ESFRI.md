@@ -25,7 +25,6 @@ ESFRI is the strategic advisory body that coordinates European policy on researc
 ## Connections
 - ERIC legal framework underpins: [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[Euro-BioImaging]]
 - Policy context: [[EOSC]], [[EC Open Science Policy]]
-- French participation: France is an ESFRI member state, with [[France BioImaging]], [[France Life Imaging]], [[IFB]], and [[NeurATRIS]] connected to the ESFRI ecosystem
 
 ## Resources
 - https://www.esfri.eu

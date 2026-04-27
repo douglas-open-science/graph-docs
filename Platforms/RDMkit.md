@@ -35,26 +35,18 @@ RDMkit provides tailored guidance for different roles in a research project:
 - **IT support**: infrastructure, storage, security
 
 ### By Domain
-Domain-specific pages provide guidance for particular life science communities:
-- **Bioimaging**: microscopy data, [[OME File Formats]], [[REMBI]] metadata
-- **Genomics**: sequencing data, [[VCF]], [[EGA]]/[[NCBI GEO]] deposition
-- **Proteomics, metabolomics**: omics data standards
-- **Human data**: GDPR compliance, sensitive data, [[EGA]] for restricted data
-- **Rare diseases**: [[ORDO]], [[HPO]], [[ERN Vocabularies]], patient registry data
+Domain-specific pages provide guidance for particular life science communities, covering bioimaging (microscopy data, OME formats, REMBI metadata), genomics (sequencing data, VCF, EGA and NCBI GEO deposition), human data (GDPR compliance, sensitive data, EGA for restricted data), and rare diseases (ORDO, HPO, ERN patient registry data).
 
 ### By Country
-National pages provide country-specific guidance, tools, and contacts:
-- **France**: [[IFB]] tools (FAIR-Checker, DMP OPIDoR), [[OPIDoR]], [[HAL]], [[Recherche Data Gouv]], [[Health Data Hub]] for health data
+National pages provide country-specific guidance, tools, and contacts. The France page covers IFB tools (FAIR-Checker, DMP OPIDoR), OPIDoR, HAL, Recherche Data Gouv, and Health Data Hub for health data.
 
 ### Tool Assembly
 RDMkit's **Tool Assembly** pages describe complete RDM workflows for specific contexts. For example, the IFB Tool Assembly describes the complete French life sciences RDM stack from data production to archive.
 
 ## Connections
-- Produced by: [[ELIXIR]] (all national nodes contribute)
-- French content maintained by: [[IFB]] (ELIXIR-FR)
+- Produced by: [[ELIXIR]]
+- French content maintained by: [[IFB]]
 - Implements: [[FAIR Principles]] (practical guidance)
-- Tool integration: [[OPIDoR]] (DMP), [[Recherche Data Gouv]] (deposit), [[EGA]] (sensitive human data), [[NCBI GEO]] (expression data)
-- Complements: [[OPIDoR]] DORANum (French training), ELIXIR TeSS (training catalogue)
 
 ## Resources
 - https://rdmkit.elixir-europe.org

@@ -30,12 +30,11 @@ Euro-BioImaging has a mandate to promote open access to imaging instrumentation 
 
 ## Connections
 - French node: [[France BioImaging]]
-- Part of: [[EOSC]], ESFRI cluster
-- ESFRI cluster partners: [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]]
+- Part of: [[EOSC]]
+- ESFRI cluster: [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]]
 - Standards: [[OME File Formats]], [[FAIR Principles]]
-- Working groups: [[QUAREP-LiMi]] (QC standards collaboration)
-- Tools: [[OME]] (OMERO deployed at nodes), Bio-Formats
-- Related: [[France Life Imaging]] (in vivo imaging counterpart), [[EBRAINS]] (neuroscience imaging), [[Paris Brain Institute]]
+- QC collaboration: [[QUAREP-LiMi]]
+- Tools: [[OME]] (OMERO deployed at nodes)
 
 ## Resources
 - https://www.eurobioimaging.eu

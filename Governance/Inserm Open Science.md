@@ -24,7 +24,7 @@ dg-publish: true
 # Inserm Open Science
 
 ## Overview
-Inserm is the French national biomedical research institute and a founding partner of [[Paris Brain Institute]]. Its open science policy aligns with [[Ouvrir la Science]] and is operationalised by the **Département de la Science Ouverte (DSO)**, created in July 2023 (https://pro.inserm.fr/rubriques/en-labo/science-ouverte/la-science-ouverte-a-linserm). The DSO drives Inserm's institutional open science policy in line with national ([[CoSO]]) and European ([[cOAlition S]]) orientations, provides tools and services to researchers, and produces bibliometric indicators for scientific evaluation. The policy is formalised in the **Charte de la science ouverte de l'Inserm** (September 2024, https://pro.inserm.fr/wp-content/uploads/2024/12/CharteScienceOuverteInserm-WCAG.pdf).
+Inserm is the French national biomedical research institute. Its open science policy aligns with [[Ouvrir la Science]] and is operationalised by the **Département de la Science Ouverte (DSO)**, created in July 2023.
 
 ## Key Policy Commitments
 - **Open access to publications**: mandatory [[HAL]] deposit of all publications from 2020. The HAL-Inserm institutional portal (https://hal.inserm.fr) has been active since 2006, and approximately 81% of Inserm publications are open access according to the internal barometer.
@@ -42,11 +42,10 @@ Inserm is the French national biomedical research institute and a founding partn
 
 ## Connections
 - Implements: [[Ouvrir la Science]]
-- Part of: [[CoSO]], [[Health Data Hub]] (governance board)
-- Data infrastructure: [[Recherche Data Gouv]] (institutional partition), [[HAL]] (HAL-Inserm portal)
+- Part of: [[CoSO]]
+- Data infrastructure: [[Recherche Data Gouv]], [[HAL]]
 - DMP tools: [[OPIDoR]]
-- Standards: [[MeSH]] (French translation maintained by Inserm)
-- Partner: [[Paris Brain Institute]], [[AP-HP]]
+- Maintains: [[MeSH]] (French translation)
 
 ## Resources
 - https://www.inserm.fr/nos-recherches/science-ouverte/ (Inserm public open science page)

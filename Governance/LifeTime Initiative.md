@@ -27,16 +27,12 @@ LifeTime is a European initiative that aims to use single-cell technologies, mul
 LifeTime's core premise is that disease can be intercepted at the single-cell level before clinical manifestation, if cell states across healthy and diseased human tissues can be characterised at sufficient resolution and scale. Its work focuses on single-cell multi-omics (scRNA-seq, scATAC-seq, spatial transcriptomics, and proteomics applied to human tissue atlases in health and disease), disease interception by identifying cell state transitions that precede clinical disease in neurological, cardiovascular, metabolic, and oncological conditions, personalised medicine using single-cell profiles to stratify patients and predict treatment response, and patient-derived organoid systems for drug testing and mechanistic studies.
 
 ## Relevance to Neuroscience
-Neurological and neuropsychiatric diseases are a central focus area for LifeTime. Alzheimer's and Parkinson's disease research involves single-cell characterisation of disease progression in human brain tissue and alignment with [[BICAN]] cell atlas reference data. Multiple sclerosis work covers single-cell immune and glial profiling. Psychiatric disorders are approached through single-cell genomics of brain circuits.
-
-The LifeTime data infrastructure aligns with [[EBRAINS]] (brain data), [[BBMRI-ERIC]] (tissue biobanks), and [[ELIXIR]] (bioinformatics), and uses AnnData/h5ad format for single-cell data alongside [[VCF]] for associated variant data.
+Neurological and neuropsychiatric diseases are a central focus area for LifeTime. The LifeTime data infrastructure aligns with [[EBRAINS]] (brain data), [[BBMRI-ERIC]] (tissue biobanks), and [[ELIXIR]] (bioinformatics), and uses AnnData/h5ad format for single-cell data alongside [[VCF]] for associated variant data.
 
 ## Connections
 - ESFRI roadmap: 2021 candidate landmark infrastructure
 - Partners: [[EBRAINS]], [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]]
-- Data standards: [[VCF]], [[OMOP CDM]], AnnData/h5ad (scRNA-seq)
-- Related: [[BICAN]] (US brain cell atlas — complementary single-cell effort)
-- Reference: Rajewsky et al. (2020) *Nature* doi:10.1038/s41586-020-2715-9
+- Data standards: [[VCF]], [[OMOP CDM]]
 
 ## Resources
 - https://lifetime-initiative.eu

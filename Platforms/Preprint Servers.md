@@ -34,7 +34,7 @@ dg-publish: true
 - Founded: 2019 by Cold Spring Harbor Laboratory, Yale University, and BMJ
 - Scope: clinical medicine, health sciences, epidemiology, public health
 - Key neuroscience use: clinical neurology, psychiatric epidemiology, clinical trial results, neuroimaging clinical studies, population health
-- Co-founded by Joseph Ross and Harlan Krumholz (also co-founders of [[YODA Project]])
+- Co-founded by Joseph Ross and Harlan Krumholz (also co-founders of the YODA Project at Yale).
 - Rapidly became the dominant preprint server for clinical research; cited in WHO evidence reviews and national clinical guidelines
 
 ## Open Science Role
@@ -48,10 +48,8 @@ Preprint servers are foundational open science infrastructure:
 
 ## Connections
 - Operators: Cold Spring Harbor Laboratory (bioRxiv), CSHL + Yale + BMJ (medRxiv)
-- Yale connection: [[YODA Project]] co-founders co-founded medRxiv
-- Complements: [[HAL]] (French mandatory deposit), [[OpenAIRE]] (harvests preprints for EU open access monitoring), [[Zenodo]] (code/data alongside preprints)
-- Standards: [[Dublin Core]] metadata; DOI; ORCID author identifiers
-- Policy context: [[ANR Open Science Policy]], [[EC Open Science Policy]], [[Ouvrir la Science]]
+- Harvested by: [[OpenAIRE]] (EU open access monitoring)
+- Standards: [[Dublin Core]] metadata, [[ORCID]] author identifiers
 
 ## Resources
 - https://www.biorxiv.org

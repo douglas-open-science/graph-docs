@@ -28,10 +28,10 @@ The CSP is the domestic legal framework that operates alongside several European
 The **Système National des Données de Santé (SNDS)** provisions — consolidated by the loi du 24 juillet 2019 relative à l'organisation et la transformation du système de santé — establish the legal basis for [[Health Data Hub]] operations, including conditions for secondary use of health data for research, requirement for CNIL authorisation for health data processing, and the MR (Méthodologies de Référence) system — standardised CNIL authorisation frameworks enabling research without individual authorisation requests.
 
 ### Biobanking (Articles L. 1243-3 ff.)
-Legal framework for collections of biological samples (biobanques): authorisation requirements for biobank operation, consent requirements for biological sample collection and use, conditions for international sample transfer, and governance of [[Banque ADN et Cellules]] (ICM) and Myobank-AFM operations.
+Legal framework for collections of biological samples (biobanques): authorisation requirements for biobank operation, consent requirements for biological sample collection and use, and conditions for international sample transfer.
 
 ### Clinical Research (Articles L. 1121-1 ff. — loi Jardé)
-The loi Jardé (2012, fully implemented 2017) framework for research involving human subjects, distinguishing three categories: **Catégorie 1** — interventional research with risk > minimal (full RCP approval); **Catégorie 2** — interventional research minimal risk (simplified approval); **Catégorie 3** — non-interventional / observational research (CNIL/IRB declaration). This governs all clinical research at [[Paris Brain Institute]] and clinical platforms at [[NeurATRIS]] and [[Institut de Myologie]].
+The loi Jardé (2012, fully implemented 2017) framework for research involving human subjects, distinguishing three categories: **Catégorie 1** — interventional research with risk > minimal (full RCP approval); **Catégorie 2** — interventional research minimal risk (simplified approval); **Catégorie 3** — non-interventional / observational research (CNIL/IRB declaration).
 
 ### Patient Consent and Data Sharing
 Informed consent requirements for data and sample collection, right to object to use of medical records for research (opt-out mechanisms), and conditions for waiving individual consent in retrospective studies (under CNIL reference methodologies such as MR-007 for non-interventional studies).
@@ -40,11 +40,9 @@ Informed consent requirements for data and sample collection, right to object to
 The CSP creates the legal constraints within which French open science infrastructure operates: [[Health Data Hub]] data access is governed by CSP Articles L. 1460-1 ff.; [[OPIDoR]] JurisDoR legal resource centre interprets CSP requirements for research data management; [[EHDS]] secondary use rights (from 2029) will modify and complement existing CSP provisions under EU primacy.
 
 ## Connections
-- Governs: [[Health Data Hub]], [[AP-HP]] (EDS data access), [[Banque ADN et Cellules]] (biobank)
-- Implements EU law: Clinical Trials Regulation (EU 536/2014), GDPR
-- Interpreted by: CNIL (data protection authority), ANSM (medicines agency), CPP (ethics committees / Comités de Protection des Personnes)
+- Governs: [[Health Data Hub]], [[AP-HP]] (EDS data access)
 - Legal resources: [[OPIDoR]] JurisDoR
-- Complemented by: [[EHDS]] (EU layer from 2025/2029)
+- Complemented by: [[EHDS]]
 
 ## Resources
 - https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665/ (full text)

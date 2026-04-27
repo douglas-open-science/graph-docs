@@ -25,7 +25,6 @@ The NWB Working Group governs the [[NWB]] standard specification and the NWB Dat
 ## Connections
 - Governs: [[NWB]]
 - Under: [[INCF]]
-- Related: [[BIDS Steering Group]], [[DANDI Archive]]
 
 ## Resources
 - https://www.nwb.org/governance/

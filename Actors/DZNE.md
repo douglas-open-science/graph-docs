@@ -20,9 +20,9 @@ dg-publish: true
 # DZNE — German Centre for Neurodegenerative Diseases
 
 ## Overview
-The German Centre for Neurodegenerative Diseases (DZNE) is Germany's national research centre for neurodegenerative diseases, member of the Helmholtz Association of German Research Centres. With sites across nine German cities (Bonn HQ, Berlin, Göttingen, Hamburg, Magdeburg, Munich, Rostock/Greifswald, Tübingen, Witten), DZNE investigates all aspects of neurodegeneration — from molecular mechanisms to epidemiology and clinical care. It is one of the most powerful European counterparts to [[Paris Brain Institute]] in Alzheimer's, Parkinson's, and ALS research.
+The German Centre for Neurodegenerative Diseases (DZNE) is Germany's national research centre for neurodegenerative diseases, member of the Helmholtz Association. With sites across nine German cities, DZNE investigates all aspects of neurodegeneration from molecular mechanisms to epidemiology and clinical care.
 
-DZNE is a **founding member** of the [[CURE-ND]] alliance alongside [[Paris Brain Institute]].
+DZNE is a **founding member** of the [[CURE-ND]] alliance.
 
 ## Open Science Initiatives
 
@@ -49,13 +49,10 @@ DZNE participates in the Helmholtz Metadata Collaboration (https://helmholtz-met
 DZNE is an active participant in [[JPND]] (Joint Programme — Neurodegenerative Disease Research), the primary European transnational funding framework for neurodegeneration.
 
 ## Connections
-- Alliance: [[CURE-ND]] (founding member alongside [[Paris Brain Institute]])
-- European infrastructure: [[EBRAINS]], [[EOSC]], [[BBMRI-ERIC]] (participates in German biobank ecosystem; German BBMRI-ERIC node is coordinated by BBMRI.de/TMF, not DZNE directly)
-- Funding framework: [[JPND]], Horizon Europe, Helmholtz Association
-- Data sharing: [[ENIGMA Consortium]] (multiple working groups), [[UK Biobank]]
+- Alliance: [[CURE-ND]]
+- European infrastructure: [[EBRAINS]], [[EOSC]], [[BBMRI-ERIC]]
+- Funding framework: [[JPND]]
 - Standards: [[BIDS]], [[OMOP CDM]], [[GA4GH]]
-- Helmholtz infrastructure: HMC (Helmholtz Metadata Collaboration)
-- Peer institutes: [[UK DRI]], [[Mission Lucidity]], [[Paris Brain Institute]] (CURE-ND)
 
 ## Resources
 - https://www.dzne.de

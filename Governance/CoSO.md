@@ -46,10 +46,9 @@ CoSO's principal output is the Second National Plan for Open Science (2021–202
 CoSO includes representatives from MESR (Ministry, secretariat), CNRS, Inserm, IRD, INRAE, INRIA, CEA, IFREMER (major research organisations), ANR (national research agency), France Universités (CPU, university network), CDEFI (engineering school network), RENATER (national research network), [[IFB]], and CCSD (HAL operator).
 
 ## Connections
-- Implements: [[Ouvrir la Science]], Second PNSO, FNSO (Fonds National pour la Science Ouverte)
-- Members: [[CNRS Open Science]], [[Inserm Open Science]], [[ANR Open Science Policy]], [[AP-HP]], [[IFB]], [[Sorbonne Universite]]
-- Infrastructure managed/coordinated: [[HAL]], [[Recherche Data Gouv]], [[OPIDoR]]
-- European: [[EOSC]], [[OpenAIRE]], cOAlition S / Plan S
+- Implements: [[Ouvrir la Science]]
+- Infrastructure: [[HAL]], [[Recherche Data Gouv]], [[OPIDoR]]
+- European: [[EOSC]], [[OpenAIRE]]
 - Monitoring: [[Barometre Science Ouverte]]
 
 ## Resources

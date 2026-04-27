@@ -26,9 +26,7 @@ EOSC (European Open Science Cloud) is the EU's federated infrastructure for rese
 ## Connections
 - Integrated: [[EBRAINS]], [[OpenAIRE]], [[ELIXIR]], [[Zenodo]]
 - Implements: [[FAIR Principles]]
-- French alignment: [[Ouvrir la Science]], [[Recherche Data Gouv]], [[ANR Open Science Policy]]
 - Partners: [[RDA]]
-- Related regulation: [[EHDS]] (health sector data space, aligned with EOSC)
 
 ## Resources
 - https://eosc.eu

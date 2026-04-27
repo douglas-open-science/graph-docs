@@ -45,9 +45,7 @@ Software Heritage enables the FORCE11 Software Citation Principles and the CITAT
 ## Connections
 - Founded by: Inria + UNESCO
 - Integrated with: [[HAL]] (French national software archive pathway)
-- Related deposit option: [[Zenodo]] (also accepts software with DOIs, but not as comprehensive in crawling as Software Heritage)
-- Implements: [[Ouvrir la Science]] software pillar, FORCE11 Software Citation Principles
-- Standards: SWHID (persistent identifier), CITATION.cff, CodeMeta (metadata)
+- Implements: [[Ouvrir la Science]] (software pillar)
 - Referenced by: [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]]
 
 ## Resources

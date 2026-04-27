@@ -41,11 +41,9 @@ The Florey leads the **Australian Epilepsy Project** — a $30M national researc
 The Florey and AEP operate within Australia's national research data infrastructure, coordinated by the **[[ARDC]]** (Australian Research Data Commons). ARDC is Australia's FAIR data national infrastructure — the Australian counterpart to [[EOSC]] and [[Recherche Data Gouv]] — and explicitly collaborates with EOSC in international data commons alignment.
 
 ## Connections
-- Open science network: [[ENIGMA Consortium]] (ENIGMA-Epilepsy working group)
-- National infrastructure: [[ARDC]] (Australian Research Data Commons)
-- Neuroimaging standards: [[BIDS]], [[OpenNeuro]] (compatible data structures)
-- Peer institutes: [[Paris Brain Institute]], [[DZNE]], [[UK DRI]] (overlapping neurodegeneration research domains: Alzheimer's, Parkinson's, epilepsy)
-- Australian context: Melbourne Biomedical Precinct, University of Melbourne, Austin Health, Royal Melbourne Hospital
+- Open science network: [[ENIGMA Consortium]]
+- National infrastructure: [[ARDC]]
+- Standards: [[BIDS]]
 
 ## Resources
 - https://florey.edu.au

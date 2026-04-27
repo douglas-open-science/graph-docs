@@ -33,12 +33,11 @@ GT-GeDeM is one of several working groups within RTmfm. The WG-Quality Control /
 
 ## Connections
 - Parent network: RTmfm / CNRS MITI
-- Related working group: [[QUAREP-LiMi]] (RTmfm GT-3M is active in QUAREP-LiMi)
-- Standards alignment: [[OME File Formats]], [[FAIR Principles]] (F and R pillars)
-- Tools: [[OME]] (OMERO recommended for platform data management)
-- French infrastructure: [[France BioImaging]] (RTmfm partner)
-- DMP tools: [[OPIDoR]] (DMP guidelines relevant to platform DMPs)
-- Policy context: [[ANR Open Science Policy]], [[Ouvrir la Science]]
+- Related working group: [[QUAREP-LiMi]]
+- Standards: [[OME File Formats]], [[FAIR Principles]]
+- Tools: [[OME]]
+- French infrastructure: [[France BioImaging]]
+- DMP tools: [[OPIDoR]]
 
 ## Resources
 - https://rtmfm.cnrs.fr/gt/gt-gedem/

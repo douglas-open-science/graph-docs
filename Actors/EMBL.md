@@ -46,11 +46,10 @@ EMBL-EBI operates the core European data infrastructure for life sciences, inclu
 - **PDBe** is the Protein Data Bank in Europe, archiving macromolecular structures.
 
 ## Connections
-- Operates: [[EGA]], [[EVA]], [[IDR]], [[ENA]], UniProt, ChEMBL, Ensembl, [[BioImage Archive]]
+- Operates: [[EGA]], [[EVA]], [[IDR]], [[ENA]], [[BioImage Archive]]
 - Part of: [[ELIXIR]] (EMBL-EBI is the ELIXIR Hub)
-- Hosts: Bio-Hub of [[Euro-BioImaging]] (Heidelberg)
-- Partners: [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]] (ESFRI cluster)
-- French presence: EMBL Grenoble (ESRF beamlines); [[IFB]] is the French ELIXIR node
+- Hosts: Bio-Hub of [[Euro-BioImaging]]
+- Partners: [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]]
 - Standards: [[GA4GH]]
 
 ## Resources

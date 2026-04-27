@@ -54,12 +54,10 @@ The Recommendation defines open science across four interconnected pillars:
 The Recommendation defines open science as an inclusive construct combining various movements and practices aimed at making multilingual scientific knowledge openly available and reusable, increasing scientific collaborations and information sharing for the benefit of science and society, and opening the processes of scientific knowledge creation, evaluation, and communication to societal actors beyond the traditional scientific community.
 
 ## Implementation
-UNESCO monitors implementation through biennial reports from member states. The Global Open Science Conference is a regular ministerial-level meeting UNESCO convenes on open science implementation. France reports implementation via [[CoSO]] and the [[Barometre Science Ouverte]]. The Recommendation explicitly endorses [[FAIR Principles]] as the technical framework for open research data.
+UNESCO monitors implementation through biennial reports from member states. The Global Open Science Conference is a regular ministerial-level meeting UNESCO convenes on open science implementation. France reports implementation via [[CoSO]] and the [[Barometre Science Ouverte]].
 
 ## Connections
 - Aligns with: [[FAIR Principles]], [[Ouvrir la Science]], [[EC Open Science Policy]]
-- French implementation: [[CoSO]], [[Ouvrir la Science]], [[Barometre Science Ouverte]]
-- Partners: [[EOSC]], [[OpenAIRE]], [[RDA]]
 
 ## Resources
 - https://www.unesco.org/en/open-science

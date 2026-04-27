@@ -37,9 +37,7 @@ The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) Initia
 ## Connections
 - Funds: [[DANDI Archive]], [[NWB]], [[Allen Institute for Brain Science]]
 - Data format mandate: [[NWB]]
-- Complementary: [[Human Brain Project]] / [[EBRAINS]] (EU counterpart), [[Human Connectome Project]] (precursor large-scale effort)
-- Policy alignment: NIH DMS Policy connects to [[FAIR Principles]] F1 and A1
-- Related consortia: [[IBL]] (Simons/Wellcome funded, uses BRAIN data standards), [[INCF]] (international standards body partnering with BRAIN)
+- Policy alignment: [[FAIR Principles]]
 
 ## Resources
 - https://braininitiative.nih.gov

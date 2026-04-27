@@ -33,9 +33,7 @@ The RDA Neuroscience Interest Group (IG) is a community of practice within the R
 
 ## Connections
 - Part of: [[RDA]]
-- Connects: [[INCF]], [[BIDS]], [[NWB]], [[EBRAINS]], [[OHBM Open Science SIG]]
-- Contributes to: [[RDMkit]] (neuroscience content), [[FAIR Principles]] implementation
-- Related: [[INCF Working Groups]] (overlapping community)
+- Contributes to: [[RDMkit]], [[FAIR Principles]] implementation
 
 ## Resources
 - https://www.rd-alliance.org/groups/neuroscience-ig

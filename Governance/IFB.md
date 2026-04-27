@@ -26,7 +26,7 @@ dg-publish: true
 # IFB - Institut Français de Bioinformatique (ELIXIR-FR)
 
 ## Overview
-The Institut Français de Bioinformatique is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). Founded in 2012 under the Investissements d'Avenir programme (ANR project 11-INBS-0013), IFB federates 21 member bioinformatics platforms and 8 contributing platforms across France, providing computing resources, data management tools, training, and FAIR data support to the life sciences research community. [[DAC]] is member platform (https://www.ifb-elixir.fr/ifb-elixir-fr/nos-plateformes/dac/).
+The Institut Français de Bioinformatique is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). Founded in 2012 under the Investissements d'Avenir programme, IFB federates 21 member bioinformatics platforms and 8 contributing platforms across France, providing computing resources, data management tools, training, and FAIR data support to the life sciences research community.
 
 ## Key Services and Tools
 
@@ -45,16 +45,15 @@ The Institut Français de Bioinformatique is the French national bioinformatics 
 IFB runs an active training programme in bioinformatics, research data management, and FAIR principles. It is the primary organiser of French bioinformatics training events and contributes to the [[ELIXIR]] TeSS training portal.
 
 ## Position in the French Ecosystem
-IFB is the operational life sciences bioinformatics node sitting between the policy layer ([[Ouvrir la Science]], [[ANR Open Science Policy]]) and individual researchers. It translates FAIR and open science policy into concrete tools and compute infrastructure. It is a Disciplinary Competence Center within the [[Recherche Data Gouv]] ecosystem for life sciences.
+IFB is the operational life sciences bioinformatics node translating FAIR and open science policy into concrete tools and compute infrastructure. It is a Disciplinary Competence Center within the [[Recherche Data Gouv]] ecosystem for life sciences.
 
 ## Connections
-- European node: [[ELIXIR]] (ELIXIR-FR)
+- European node: [[ELIXIR]]
 - Disciplinary node: [[Recherche Data Gouv]] (life sciences competence centre)
-- DMP tools: DSW@IFB (IFB's own Data Stewardship Wizard instance for life sciences DMP template development); recommends [[OPIDoR]] DMP OPIDoR (operated by INIST-CNRS) for general project DMPs; interoperability between the two in development
-- Policy alignment: [[ANR Open Science Policy]], [[Ouvrir la Science]], [[CNRS Open Science]]
-- Umbrella: [[INBS]] (French national biology/health infrastructure network)
-- Partners: [[France BioImaging]], [[France Life Imaging]], [[GA4GH]] (genomics standards adoption)
-- Develops FAIR tools: FAIR-Checker (automated [[FAIR Principles]] assessment), [[OPIDoR]] DMP tooling, usegalaxy.fr reproducible workflows
+- DMP tools: [[OPIDoR]]
+- Umbrella: [[INBS]]
+- Develops FAIR tools: [[FAIR Principles]] (FAIR-Checker assessment tool)
+- Partners: [[GA4GH]]
 
 ## Resources
 - https://www.france-bioinformatique.fr

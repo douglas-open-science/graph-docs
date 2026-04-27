@@ -43,11 +43,9 @@ Institutes that have adopted TOSI-approved Open Science Principles:
 - Baycrest Academy for Research and Education (2025)
 
 ## Connections
-- Operates: [[LORIS]] (C-BIG Repository runs on LORIS)
-- Partners: [[CONP]] (Canadian Open Neuroscience Platform — overlapping community)
-- Standards adopted: [[BIDS]], [[LORIS]] (C-BIG Repository)
-- Open science: institutional mandate — all data and code released per TOSI Open Science Principles
-- Scope: north-american, with growing international reach
+- Operates: [[LORIS]]
+- Partners: [[CONP]]
+- Standards: [[BIDS]]
 
 ## Resources
 - https://www.mcgill.ca/neuro/open-science

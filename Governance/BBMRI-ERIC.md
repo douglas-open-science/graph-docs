@@ -43,12 +43,9 @@ BBMRI-ERIC promotes standardised metadata and data models across its network. **
 BBMRI-ERIC is part of the ESFRI Health and Food Research Infrastructure cluster together with [[ELIXIR]], [[EATRIS]], [[ECRIN]], and [[Euro-BioImaging]]. These five ERICs collaborate on integrated life science research infrastructure for translational medicine.
 
 ## Connections
-- French node: BIOBANQUES (federates French biobanks including [[Banque ADN et Cellules]])
-- Connection to Paris Brain Institute: [[Banque ADN et Cellules]] (neurology biobank), [[Institut de Myologie]] (Myobank-AFM)
 - ESFRI cluster: [[ELIXIR]], [[EATRIS]], [[ECRIN]], [[Euro-BioImaging]]
-- Standards: [[OMOP CDM]], [[HL7 FHIR]], [[VCF]], [[Phenopackets]], MIABIS
-- Access governance: [[GA4GH]] DUO (Data Use Ontology) for consent term machine-reading
-- Partners: [[Health Data Hub]], [[UK Biobank]], [[EOSC]], [[GA4GH]]
+- Standards: [[OMOP CDM]], [[HL7 FHIR]], [[VCF]], [[Phenopackets]]
+- Access governance: [[GA4GH]] (DUO for consent term machine-reading)
 
 ## Resources
 - https://www.bbmri-eric.eu

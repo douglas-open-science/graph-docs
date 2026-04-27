@@ -23,7 +23,7 @@ dg-publish: true
 ## Overview
 Huma-Num is the French national research infrastructure for digital humanities and social sciences (SHS — Sciences Humaines et Sociales), operated by CNRS in partnership with Aix-Marseille Université and Campus Condorcet. Formally established as a TGIR (Très Grande Infrastructure de Recherche) in 2013 and elevated to IR* (Infrastructure de Recherche étoilée) status, it provides digital tools, services, and expertise for managing, preserving, and sharing research data in the humanities and social sciences.
 
-While primarily serving humanities disciplines, Huma-Num is relevant to [[Paris Brain Institute]] through its overlap with cognitive and social neuroscience, its connection to the broader French open science infrastructure, and its role as a French node of the European **DARIAH** (Digital Research Infrastructure for the Arts and Humanities) and **CLARIN** (Common Language Resources and Technology Infrastructure) ERICs.
+While primarily serving humanities disciplines, Huma-Num is relevant to open science through its connection to the broader French open science infrastructure and its role as a French node of the European DARIAH and CLARIN ERICs.
 
 ## Key Services
 Nakala is a persistent storage and publication service for research data and collections that assigns persistent identifiers (handles) and exports to the [[Recherche Data Gouv]] catalogue. Isidore is a search platform aggregating French and European SHS open access publications and data. Sharedocs provides collaborative document management, and Stylo is a semantic text editor for scholarly writing with structured metadata. HumaNum Box offers collaborative file sharing and storage for research teams. Finally, Huma-Num supports 30+ national discipline-specific consortia (CAHIER, CORLI, and others) for data standardisation in their fields.
@@ -36,11 +36,7 @@ The overlap with neuroscience is primarily through cognitive neuroscience studie
 
 ## Connections
 - Operated by: CNRS / Aix-Marseille Université
-- European nodes: DARIAH-EU, CLARIN-EU
 - Storage/publication: Nakala → [[Recherche Data Gouv]] (catalogue integration)
-- Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]], [[CNRS Open Science]]
-- French ecosystem: [[CoSO]], [[data.gouv.fr]]
-- Related: [[INBS]] (analogous umbrella for biology/health)
 
 ## Resources
 - https://www.huma-num.fr

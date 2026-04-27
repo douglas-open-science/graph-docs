@@ -43,12 +43,8 @@ DINUM / Etalab
 ```
 
 ## Connections
-- Manages: [[Recherche Data Gouv]] (within its ecosystem), [[Health Data Hub]] (within its ecosystem)
-- Research DMP tools: [[OPIDoR]] (operated by INIST-CNRS within ecosystem)
-- Policy context: [[Ouvrir la Science]], [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]]
-- European alignment: [[EOSC]], [[OpenAIRE]]
-- Implements: [[FAIR Principles]] (through Recherche Data Gouv and HDH)
-- Related: [[CoSO]] (cross-ministerial open science coordination body)
+- Manages: [[Recherche Data Gouv]], [[Health Data Hub]] (within its ecosystem)
+- DMP tools: [[OPIDoR]]
 
 ## Resources
 - https://www.data.gouv.fr

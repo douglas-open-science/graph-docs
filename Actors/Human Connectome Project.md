@@ -29,9 +29,7 @@ The HCP produced landmark open datasets of high-resolution structural and functi
 
 ## Connections
 - Influenced: [[BIDS]]
-- Produced: [[CIFTI]] (surface+volume greyordinate format)
-- Related: [[ENIGMA Consortium]], [[ADNI]], [[UK Biobank]]
-- Platforms: ConnectomeDB, [[OpenNeuro]] (derivatives)
+- Produced: [[CIFTI]]
 
 ## Resources
 - https://www.humanconnectome.org

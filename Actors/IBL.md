@@ -36,10 +36,6 @@ The International Brain Laboratory is a global consortium of approximately 20 ex
 ## Connections
 - Data archived on: [[DANDI Archive]]
 - Format used: [[NWB]]
-- Data sharing: all data and code released publicly on GitHub and DANDI under open licences
-- Coordinated by: Flatiron Institute (Center for Computational Neuroscience)
-- Funders: Simons Foundation, Wellcome Trust
-- Related: [[Allen Institute for Brain Science]] (complementary large-scale atlas)
 
 ## Resources
 - https://www.internationalbrainlab.com

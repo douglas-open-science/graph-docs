@@ -36,7 +36,7 @@ The **National Fund for Open Science** (https://www.ouvrirlascience.fr/national-
 
 ## Connections
 - Implemented by: [[CoSO]], [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]]
-- Infrastructure: [[Recherche Data Gouv]], [[HAL]], Software Heritage, [[OPIDoR]]
+- Infrastructure: [[Recherche Data Gouv]], [[HAL]], [[OPIDoR]]
 - European alignment: [[EOSC]], [[OpenAIRE]], [[UNESCO Open Science Recommendation]]
 
 ## Resources

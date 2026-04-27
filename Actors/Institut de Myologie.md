@@ -27,9 +27,7 @@ dg-publish: true
 # Institut de Myologie — Institute of Myology
 
 ## Overview
-The Institut de Myologie is an international reference centre for neuromuscular diseases, located at Pitié-Salpêtrière Hospital — the same campus as [[Paris Brain Institute]]. Founded in 1996 by AFM-Téléthon and Généthon, it coordinates medical management, basic research, clinical research, and education in myology. It brings together 300+ experts covering the muscle, the neuromuscular junction, and the motor neuron, with 35,500+ patient records and 7,000+ annual consultations in the clinical neuro-myology department.
-
-Its governance associates five public bodies: [[AP-HP]], Inserm, CNRS, Sorbonne Université, and the CEA. It is directly relevant to [[Paris Brain Institute]] through shared campus, overlapping clinical populations (ALS, Parkinson's with neuromuscular involvement), and joint participation in [[NeurATRIS]].
+The Institut de Myologie is an international reference centre for neuromuscular diseases, located at Pitié-Salpêtrière Hospital. Founded in 1996 by AFM-Téléthon and Généthon, it coordinates medical management, basic research, clinical research, and education in myology. Its governance associates five public bodies: [[AP-HP]], Inserm, CNRS, Sorbonne Université, and the CEA. It is a core node of [[NeurATRIS]].
 
 ## Research Structure
 
@@ -54,14 +52,11 @@ Applied and clinical research infrastructure comprising:
 - **Registers and Databases**: French and European neuromuscular disease registries aligned with [[ERN Vocabularies]] (ERN-NMD)
 
 ## Connections
-- Campus partner: [[Paris Brain Institute]] (same Pitié-Salpêtrière site)
-- Translational infrastructure: [[NeurATRIS]] (IHU-A-ICM is a core NeurATRIS node)
-- Clinical partner: [[AP-HP]] (Pitié-Salpêtrière neurology/neuro-myology)
+- Translational infrastructure: [[NeurATRIS]]
+- Clinical partner: [[AP-HP]]
 - Biobank: Myobank-AFM → [[BBMRI-ERIC]]
-- ERN: ERN-NMD (European Reference Network for Neuromuscular Diseases)
 - Phenotyping: [[HPO]], [[ORDO]], [[MONDO]]
-- Clinical data: [[CDISC]], [[OMOP CDM]] (clinical trial and registry data)
-- French policy: [[Ouvrir la Science]], [[ANR Open Science Policy]]
+- Clinical data: [[CDISC]], [[OMOP CDM]]
 
 ## Resources
 - https://www.institut-myologie.org/en/

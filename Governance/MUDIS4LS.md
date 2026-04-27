@@ -29,7 +29,7 @@ MUDIS4LS (Mutualized Digital Spaces for FAIR data in Life and Health Sciences) i
 ## Key Objectives
 
 ### Data Flow Orchestration
-A central goal is enabling scientists to control biological data flows throughout their lifecycle: from origin at national data-producing infrastructures (France Génomique, [[France BioImaging]], [[France Life Imaging]], etc.) through intermediate analysis phases to public release in repositories such as [[Recherche Data Gouv]], [[EBRAINS]], [[OpenNeuro]], or international archives (EGA, NCBI GEO, ENA).
+A central goal is enabling scientists to control biological data flows throughout their lifecycle: from origin at national data-producing infrastructures (France Génomique, [[France BioImaging]], [[France Life Imaging]], etc.) through intermediate analysis phases to public release in national or international repositories.
 
 ### Shared Computing Infrastructure
 Builds on and extends the NNCR: mutualized HPC and cloud resources across IFB's 21 member platforms in 9 regions of France. Provides hosting, computing, and storage services under a shared governance model with permanent staff from platforms contributing to operations.
@@ -43,14 +43,11 @@ Builds on and extends the NNCR: mutualized HPC and cloud resources across IFB's 
 Five case studies demonstrate the framework across different communities: IS1 covers multi-omics and imaging integration (most relevant to neuroscience); IS2 covers marine ecology (EMBRC France); IS3 addresses health data interfacing with the [[Health Data Hub]] ecosystem; IS4 covers microbial research; and IS5 covers agriculture.
 
 ## Connections
-- Coordinated by: [[IFB]] (IFB manages MUDIS4LS)
+- Coordinated by: [[IFB]]
 - Part of: [[INBS]] ecosystem
-- Data-producing infrastructure partners: France Génomique, [[France BioImaging]], [[France Life Imaging]], EMBRC France, and others
-- Repository alignment: [[Recherche Data Gouv]], [[EOSC]], [[OpenAIRE]]
-- DMP tooling: [[OPIDoR]] (FAIR compliance and data management plans)
+- Data-producing partners: [[France BioImaging]], [[France Life Imaging]]
+- DMP tooling: [[OPIDoR]]
 - Standards: [[FAIR Principles]], [[BIDS]], [[VCF]], [[OME File Formats]]
-- Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]]
-- Funded by: ANR Equipex+ PIA3 (France 2030 programme)
 
 ## Resources
 - https://www.france-bioinformatique.fr/en/mudis4ls/

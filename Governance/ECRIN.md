@@ -37,18 +37,15 @@ Under the EU Clinical Trials Regulation (EU 536/2014), ECRIN is a key actor in t
 ECRIN operates the **ECRIN REDCap Network** — a secure, GDPR-compliant instance of the REDCap electronic data capture system available to ECRIN-supported studies.
 
 ## French Partnership
-The French national partner is **F-CRIN** (French Clinical Research Infrastructure Network), coordinated by **Inserm** and the French CIC (Centre d'Investigation Clinique) network embedded in [[AP-HP]] and other major French university hospitals. F-CRIN connects ECRIN to [[AP-HP]] CICs (including Pitié-Salpêtrière CIC Neurosciences), Inserm CIC network (30+ sites across France), and GIRCI (Groupements Interrégionaux de Recherche Clinique et d'Innovation).
+The French national partner is F-CRIN (French Clinical Research Infrastructure Network), coordinated by Inserm and the French CIC network. F-CRIN connects ECRIN to Inserm CIC network sites across France.
 
 ## ESFRI Cluster
 ECRIN is part of the ESFRI Health Research Infrastructure cluster with [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], and [[Euro-BioImaging]].
 
 ## Connections
-- French partner: F-CRIN / [[AP-HP]] / [[CIC Neurosciences]] (Pitié-Salpêtrière)
 - ESFRI cluster: [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[Euro-BioImaging]]
-- Standards: [[CDISC]] (trial data), [[OMOP CDM]] (observational), [[HL7 FHIR]]
-- Registry: [[ClinicalTrials.gov]], EudraCT / CTIS
-- Data capture: REDCap (ECRIN network instance)
-- Partners: [[EBRAINS]] (neuroscience trial coordination), [[NeurATRIS]]
+- Standards: [[CDISC]], [[OMOP CDM]], [[HL7 FHIR]]
+- Registry: [[ClinicalTrials.gov]], [[CTIS]]
 
 ## Resources
 - https://ecrin.org

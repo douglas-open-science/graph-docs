@@ -35,12 +35,10 @@ PICT-IBiSA (Plateforme d'Imagerie Cellulaire et Tissulaire — Infrastructure en
 - Collaboration with Inria-Serpico (now Inria MathNeuro) on image analysis algorithms for super-resolution microscopy, CLEM, and 4D imaging
 
 ## Connections
-- French node: [[France BioImaging]] (founding Paris-Centre node), [[Euro-BioImaging]], [[INBS]]
-- Standards: [[OME File Formats]], [[QUAREP-LiMi]] (QC metadata)
-- Tools: [[OME]] (OMERO, CID), BioImageIT
-- Working groups: [[QUAREP-LiMi]], [[GT-GeDeM]] (French data management)
-- Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]], [[CNRS Open Science]]
-- Related: [[Paris Brain Institute]] (Paris peer institution, overlapping France BioImaging and CNRS networks), [[Institut Pasteur]]
+- French node: [[France BioImaging]], [[Euro-BioImaging]]
+- Standards: [[OME File Formats]], [[QUAREP-LiMi]]
+- Tools: [[OME]]
+- Working groups: [[QUAREP-LiMi]], [[GT-GeDeM]]
 
 ## Resources
 - https://www.institut-curie.org

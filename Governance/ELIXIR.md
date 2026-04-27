@@ -46,20 +46,19 @@ ELIXIR organises its services into five platforms:
 | **Training** | Life science training coordination | TeSS training portal, Software Carpentry |
 
 ### ELIXIR Communities
-Cross-node thematic communities focus on specific research areas. The **Human Data Community** handles GDPR-compliant sharing of sensitive human genomic and health data, directly relevant to [[EGA]], [[EHDS]], and [[Health Data Hub]] integration. The **Rare Diseases Community** covers rare disease data standards including [[ORDO]], [[HPO]], and [[Phenopackets]], aligned with [[ERN Vocabularies]] and ELIXIR-RD. Other communities cover Marine Metagenomics, Plant Sciences, Metabolomics, and Proteomics.
+Cross-node thematic communities focus on specific research areas. The **Human Data Community** handles GDPR-compliant sharing of sensitive human genomic and health data, directly relevant to EGA, EHDS, and Health Data Hub integration. The **Rare Diseases Community** covers rare disease data standards including ORDO, HPO, and Phenopackets, aligned with ERN patient registries and ELIXIR-RD. Other communities cover Marine Metagenomics, Plant Sciences, Metabolomics, and Proteomics.
 
 ## ELIXIR AAI
 The ELIXIR Authentication and Authorisation Infrastructure (ELIXIR AAI) provides federated identity (researchers log in once using their institutional account via eduGAIN and access all ELIXIR services), group and permission management for controlled-access data (e.g. [[EGA]] access), and the basis for the European Genome-phenome Archive DAC access workflow.
 
 ## Connections
-- Hub: [[EMBL]]-EBI (Hinxton)
-- French node: [[IFB]] (ELIXIR-FR)
-- Core databases: [[EGA]], [[EVA]], [[ENA]], UniProt, Ensembl, [BioStudies](https://www.ebi.ac.uk/biostudies/)
+- Hub: [[EMBL]]-EBI
+- French node: [[IFB]]
+- Core databases: [[EGA]], [[EVA]], [[ENA]]
 - ESFRI cluster: [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[Euro-BioImaging]]
-- Part of: [[EOSC]] (ELIXIR is a key EOSC service provider)
-- Standards: [[FAIR Principles]], [[GA4GH]] (Beacon, DRS, DUO), [[Phenopackets]]
-- Tools: [[RDMkit]], TeSS, bio.tools, OpenEBench
-- French infrastructure: [[IFB]], [[MUDIS4LS]]
+- Part of: [[EOSC]]
+- Standards: [[FAIR Principles]], [[GA4GH]], [[Phenopackets]]
+- Tools: [[RDMkit]]
 
 ## Resources
 - https://elixir-europe.org

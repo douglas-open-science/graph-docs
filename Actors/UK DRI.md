@@ -21,7 +21,7 @@ dg-publish: true
 ## Overview
 The UK Dementia Research Institute is the UK's leading research institute dedicated to neurodegenerative disease, established in 2017 as the single largest investment in dementia research in UK history (£290M). Funded principally by the Medical Research Council, Alzheimer's Society, and Alzheimer's Research UK, it operates across nine centres hosted at leading UK universities: UCL (Hub), Cambridge, Cardiff, Edinburgh, Imperial College London, King's College London, and the University of Surrey, with additional centres for Care Research & Technology, Vascular Dementia Research, and Parkinson's Research. It has more than 750 researchers.
 
-UK DRI is a **founding member** of the [[CURE-ND]] alliance alongside [[Paris Brain Institute]], [[DZNE]], and [[Mission Lucidity]].
+UK DRI is a **founding member** of the [[CURE-ND]] alliance alongside DZNE, Mission Lucidity, and Paris Brain Institute.
 
 ## Open Science Initiatives
 
@@ -47,13 +47,9 @@ UK DRI is a member of the **UK Health Data Research Alliance** ([[HDR UK]]), ena
 UK DRI researchers access the **Dementias Platform UK** (DPUK), an MRC-funded platform providing access to 2M+ individuals across 40+ longitudinal cohort studies, with substantial overlap with [[UK Biobank]] data.
 
 ## Connections
-- Alliance: [[CURE-ND]] (founding member alongside [[Paris Brain Institute]])
-- European framework: [[JPND]], [[EATRIS]] (translational)
-- Health data: [[HDR UK]] (UK Health Data Research Alliance)
-- Cohort data: [[UK Biobank]], [[ADNI]], DPUK
-- Consortia: [[ENIGMA Consortium]] (neurodegeneration working groups)
-- Open data: [[EGA]], [[dbGaP]], [[NCBI GEO]] (data deposition)
-- Peer institutes: [[DZNE]], [[Mission Lucidity]], [[Paris Brain Institute]] (CURE-ND)
+- Alliance: [[CURE-ND]]
+- European framework: [[JPND]], [[EATRIS]]
+- Health data: [[HDR UK]]
 
 ## Resources
 - https://www.ukdri.ac.uk

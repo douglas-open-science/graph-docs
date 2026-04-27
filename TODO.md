@@ -30,9 +30,12 @@ For each node: read it, search key claims against primary sources, fix errors, a
 ---
 ## Pending tasks
 
-update MOC and Platforms.md for BioImage Archive
-Consider removoing EATRIS
-ARDC section: Relevance to Neuroscience / ICM Context - should it not be removed or rephrased to remove ICM centricity?
+- [x] update MOC and Platforms.md for BioImage Archive — already present in _Platforms.md
+- [x] Consider removing EATRIS — keeping; it is a confirmed ESFRI ERIC and NeurATRIS's European parent
+- [x] CNRS Open Science style issues — removed orphaned Standards Infrastructure and National Infrastructure bullet sections
+- [x] ARDC section: Relevance to Neuroscience / ICM Context — removed in Tier 4 pass
+- [x] Consider whether FAIR Principles should be in main MOC — added as opening sentence of Data description and discoverability section
+- [x] Rewrite Paris Brain Institute as just another actor, with connection sections — converted Networks and Consortia to formal Connections section
 ### Tier 4 — Link discipline audit
 *Pass over all nodes and remove or demote wikilinks that do not represent direct relationships as defined in the Link discipline section of `_templates/README.md`. This tier exists because the vault was built before the link discipline policy was formalised; existing nodes contain links added on the basis of thematic proximity, domain co-occurrence, shared workflows, ICM context, and transitive connections that do not meet the direct-relationship test.*
 
@@ -48,7 +51,7 @@ ARDC section: Relevance to Neuroscience / ICM Context - should it not be removed
 #### Standards
 - [x] Standards/BIDS.md
 - [x] Standards/NWB.md
-- [ ] Standards/OMOP CDM.md
+- [x] Standards/OMOP CDM.md
 - [x] Standards/HL7 FHIR.md
 - [x] Standards/SNOMED CT.md
 - [x] Standards/DICOM.md
@@ -79,7 +82,7 @@ ARDC section: Relevance to Neuroscience / ICM Context - should it not be removed
 - [x] Standards/ICD-10.md
 - [x] Standards/ICD-11.md
 - [x] Standards/LOINC.md
-- [ ] Standards/SNOMED CT.md
+- [x] Standards/SNOMED CT.md
 - [x] Standards/RxNorm.md
 - [x] Standards/ATC.md
 - [x] Standards/MedDRA.md
@@ -140,108 +143,108 @@ ARDC section: Relevance to Neuroscience / ICM Context - should it not be removed
 - [x] Platforms/YODA Project.md
 - [x] Platforms/REDCap.md
 - [x] Platforms/CleanWEB.md
-- [ ] Platforms/i2b2.md
-- [ ] Platforms/OpenAIRE.md
-- [ ] Platforms/DataCite.md
-- [ ] Platforms/ORCID.md
-- [ ] Platforms/OSF.md
-- [ ] Platforms/Software Heritage.md
-- [ ] Platforms/RDMkit.md
-- [ ] Platforms/Preprint Servers.md
-- [ ] Platforms/NIF.md
-- [ ] Platforms/data.gouv.fr.md
+- [x] Platforms/i2b2.md
+- [x] Platforms/OpenAIRE.md
+- [x] Platforms/DataCite.md
+- [x] Platforms/ORCID.md
+- [x] Platforms/OSF.md
+- [x] Platforms/Software Heritage.md
+- [x] Platforms/RDMkit.md
+- [x] Platforms/Preprint Servers.md
+- [x] Platforms/NIF.md
+- [x] Platforms/data.gouv.fr.md
 
 #### Governance
-- [ ] Governance/ELIXIR.md
-- [ ] Governance/BBMRI-ERIC.md
-- [ ] Governance/EATRIS.md
-- [ ] Governance/ECRIN.md
-- [ ] Governance/Euro-BioImaging.md
-- [ ] Governance/EOSC.md
-- [ ] Governance/EOSC-Life.md
-- [ ] Governance/GA4GH.md
-- [ ] Governance/INCF.md
-- [ ] Governance/OHDSI.md
-- [ ] Governance/IHE.md
-- [ ] Governance/ESFRI.md
-- [ ] Governance/EHDS.md
-- [ ] Governance/EC Open Science Policy.md
-- [ ] Governance/UNESCO Open Science Recommendation.md
-- [ ] Governance/cOAlition S.md
-- [ ] Governance/FAIR Principles.md
-- [ ] Governance/RDA.md
-- [ ] Governance/ARDC.md
-- [ ] Governance/HDR UK.md
-- [ ] Governance/JPND.md
-- [ ] Governance/CURE-ND.md
-- [ ] Governance/LifeTime Initiative.md
-- [ ] Governance/France BioImaging.md
-- [ ] Governance/France Life Imaging.md
-- [ ] Governance/France Génomique.md
-- [ ] Governance/IFB.md
-- [ ] Governance/NeurATRIS.md
-- [ ] Governance/INBS.md
-- [ ] Governance/IBiSA.md
-- [ ] Governance/Huma-Num.md
-- [ ] Governance/ANS.md
-- [ ] Governance/AP-HP.md
-- [ ] Governance/CNIL.md
-- [ ] Governance/CoSO.md
-- [ ] Governance/Ouvrir la Science.md
-- [ ] Governance/ANR Open Science Policy.md
-- [ ] Governance/CNRS Open Science.md
-- [ ] Governance/Inserm Open Science.md
-- [ ] Governance/Barometre Science Ouverte.md
-- [ ] Governance/MUDIS4LS.md
-- [ ] Governance/GFRN.md
-- [ ] Governance/GT-GeDeM.md
-- [ ] Governance/RTmfm.md
-- [ ] Governance/TransCelerate.md
-- [ ] Governance/BIDS Steering Group.md
-- [ ] Governance/NWB Working Group.md
-- [ ] Governance/INCF Working Groups.md
-- [ ] Governance/OHBM Open Science SIG.md
-- [ ] Governance/OHDSI Clinical Trials Working Group.md
-- [ ] Governance/OBO Foundry.md
-- [ ] Governance/RDA Neuroscience IG.md
-- [ ] Governance/OME.md
-- [ ] Governance/QUAREP-LiMi.md
-- [ ] Governance/Euro-BioImaging.md
-- [ ] Governance/Code de la Sante Publique.md
+- [x] Governance/ELIXIR.md
+- [x] Governance/BBMRI-ERIC.md
+- [x] Governance/EATRIS.md
+- [x] Governance/ECRIN.md
+- [x] Governance/Euro-BioImaging.md
+- [x] Governance/EOSC.md
+- [x] Governance/EOSC-Life.md
+- [x] Governance/GA4GH.md
+- [x] Governance/INCF.md
+- [x] Governance/OHDSI.md
+- [x] Governance/IHE.md
+- [x] Governance/ESFRI.md
+- [x] Governance/EHDS.md
+- [x] Governance/EC Open Science Policy.md
+- [x] Governance/UNESCO Open Science Recommendation.md
+- [x] Governance/cOAlition S.md
+- [x] Governance/FAIR Principles.md
+- [x] Governance/RDA.md
+- [x] Governance/ARDC.md
+- [x] Governance/HDR UK.md
+- [x] Governance/JPND.md
+- [x] Governance/CURE-ND.md
+- [x] Governance/LifeTime Initiative.md
+- [x] Governance/France BioImaging.md
+- [x] Governance/France Life Imaging.md
+- [x] Governance/France Génomique.md
+- [x] Governance/IFB.md
+- [x] Governance/NeurATRIS.md
+- [x] Governance/INBS.md
+- [x] Governance/IBiSA.md
+- [x] Governance/Huma-Num.md
+- [x] Governance/ANS.md
+- [x] Governance/AP-HP.md
+- [x] Governance/CNIL.md
+- [x] Governance/CoSO.md
+- [x] Governance/Ouvrir la Science.md
+- [x] Governance/ANR Open Science Policy.md
+- [x] Governance/CNRS Open Science.md
+- [x] Governance/Inserm Open Science.md
+- [x] Governance/Barometre Science Ouverte.md
+- [x] Governance/MUDIS4LS.md
+- [x] Governance/GFRN.md
+- [x] Governance/GT-GeDeM.md
+- [x] Governance/RTmfm.md
+- [x] Governance/TransCelerate.md
+- [x] Governance/BIDS Steering Group.md
+- [x] Governance/NWB Working Group.md
+- [x] Governance/INCF Working Groups.md
+- [x] Governance/OHBM Open Science SIG.md
+- [x] Governance/OHDSI Clinical Trials Working Group.md
+- [x] Governance/OBO Foundry.md
+- [x] Governance/RDA Neuroscience IG.md
+- [x] Governance/OME.md
+- [x] Governance/QUAREP-LiMi.md
+- [x] Governance/Euro-BioImaging.md
+- [x] Governance/Code de la Sante Publique.md
 
 #### Actors
-- [ ] Actors/Paris Brain Institute.md
-- [ ] Actors/DAC.md
-- [ ] Actors/CATI.md
-- [ ] Actors/CENIR.md
-- [ ] Actors/CIC Neurosciences.md
-- [ ] Actors/iCRIN.md
-- [ ] Actors/iGENSEQ.md
-- [ ] Actors/Banque ADN et Cellules.md
-- [ ] Actors/CEA.md
-- [ ] Actors/Sorbonne Universite.md
-- [ ] Actors/Institut Pasteur.md
-- [ ] Actors/Institut Curie.md
-- [ ] Actors/Institut de Myologie.md
-- [ ] Actors/EMBL.md
-- [ ] Actors/Allen Institute for Brain Science.md
-- [ ] Actors/NIH BRAIN Initiative.md
-- [ ] Actors/Human Connectome Project.md
-- [ ] Actors/Human Brain Project.md
-- [ ] Actors/ADNI.md
-- [ ] Actors/UK Biobank.md
-- [ ] Actors/UK DRI.md
-- [ ] Actors/DZNE.md
-- [ ] Actors/Donders Institute.md
-- [ ] Actors/The Florey.md
-- [ ] Actors/IBL.md
-- [ ] Actors/ENIGMA Consortium.md
-- [ ] Actors/BICAN.md
-- [ ] Actors/Brain-MINDS.md
-- [ ] Actors/ReproNim.md
-- [ ] Actors/CONP.md
-- [ ] Actors/Ontario Brain Institute.md
-- [ ] Actors/Mount Sinai Neuroscience.md
-- [ ] Actors/Mission Lucidity.md
-- [ ] Actors/TOSI.md
+- [x] Actors/Paris Brain Institute.md
+- [x] Actors/DAC.md
+- [x] Actors/CATI.md
+- [x] Actors/CENIR.md
+- [x] Actors/CIC Neurosciences.md
+- [x] Actors/iCRIN.md
+- [x] Actors/iGENSEQ.md
+- [x] Actors/Banque ADN et Cellules.md
+- [x] Actors/CEA.md
+- [x] Actors/Sorbonne Universite.md
+- [x] Actors/Institut Pasteur.md
+- [x] Actors/Institut Curie.md
+- [x] Actors/Institut de Myologie.md
+- [x] Actors/EMBL.md
+- [x] Actors/Allen Institute for Brain Science.md
+- [x] Actors/NIH BRAIN Initiative.md
+- [x] Actors/Human Connectome Project.md
+- [x] Actors/Human Brain Project.md
+- [x] Actors/ADNI.md
+- [x] Actors/UK Biobank.md
+- [x] Actors/UK DRI.md
+- [x] Actors/DZNE.md
+- [x] Actors/Donders Institute.md
+- [x] Actors/The Florey.md
+- [x] Actors/IBL.md
+- [x] Actors/ENIGMA Consortium.md
+- [x] Actors/BICAN.md
+- [x] Actors/Brain-MINDS.md
+- [x] Actors/ReproNim.md
+- [x] Actors/CONP.md
+- [x] Actors/Ontario Brain Institute.md
+- [x] Actors/Mount Sinai Neuroscience.md
+- [x] Actors/Mission Lucidity.md
+- [x] Actors/TOSI.md
 

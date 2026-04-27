@@ -57,9 +57,6 @@ The following OBO Foundry member ontologies have dedicated nodes:
 
 ## Connections
 - Member ontologies: [[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], [[Cell Ontology]], [[ChEBI]]
-- Complements: [[GA4GH]] (genomics data standards), [[INCF]] (neuroscience data standards), [[HL7 FHIR]] (clinical interoperability)
-- Adopted by: [[OMOP CDM]] (Athena vocabulary includes OBO terms), [[BBMRI-ERIC]], [[ELIXIR]], [[EBRAINS]]
-- Reference publication: Ashburner et al. (2001) *Gene Ontology*; Smith et al. (2007) *Nature Biotechnology* doi:10.1038/nbt1346
 
 ## Resources
 - https://obofoundry.org (OBO Foundry portal — full ontology list)

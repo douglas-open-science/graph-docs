@@ -28,7 +28,7 @@ EOSC-Life was a Horizon 2020 project (2019–2023) that brought together 13 of E
 
 ## Key Outputs
 
-**Cloud-based analysis infrastructure**: EOSC-Life developed the Life Science Login (LS Login), a federated identity and access management system allowing researchers to use a single login across participating infrastructures. This is directly relevant to controlled-access data in [[EGA]], [[BBMRI-ERIC]] and clinical research contexts.
+**Cloud-based analysis infrastructure**: EOSC-Life developed the Life Science Login (LS Login), a federated identity and access management system allowing researchers to use a single login across participating infrastructures.
 
 **WorkflowHub**: a FAIR workflow registry (https://workflowhub.eu) allowing researchers to publish, share and reuse computational workflows with metadata, versioning and DOIs. WorkflowHub is developed with [[ELIXIR]] and supports CWL (Common Workflow Language), Nextflow, Galaxy and Snakemake workflows. It integrates with [[Zenodo]] for DOI minting and with [[ORCID]] for contributor attribution.
 

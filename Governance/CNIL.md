@@ -36,7 +36,7 @@ Access to the [[SNDS]] via the [[Health Data Hub]] is conditional on CNIL author
 
 ## Relationship to Biobanks and Genomics
 
-[[Banque ADN et Cellules]] and all French biobanks operating under the [[Code de la Sante Publique]] must comply with CNIL requirements for the collection, storage and reuse of biological samples and associated personal data. Genomic data, as a special subcategory of health data, is subject to specific reference methodology requirements or individual authorisation. Data transfers to international repositories such as [[EGA]] or [[dbGaP]] require additional CNIL consideration under GDPR Chapter V provisions on international data transfers.
+[[Banque ADN et Cellules]] and all French biobanks operating under the [[Code de la Sante Publique]] must comply with CNIL requirements for the collection, storage and reuse of biological samples and associated personal data.
 
 ## Relationship to GDPR and EHDS
 
@@ -47,12 +47,10 @@ CNIL is France's designated supervisory authority under GDPR and participates in
 CNIL works in close coordination with [[ANS]] on health IT standardisation and data security requirements. The [[Code de la Sante Publique]] provides the legislative framework within which CNIL operates for health research, defining the categories of research that require ethics committee approval (CPP or CESREES) alongside CNIL clearance.
 
 ## Connections
-
-- Oversees: [[Health Data Hub]], [[SNDS]], [[Banque ADN et Cellules]], all French health research data processing
-- GDPR supervisory authority relevant to: [[EGA]] data transfers, [[dbGaP]] data transfers, [[OMOP CDM]] deployments at [[AP-HP]]
-- Coordinates with: [[ANS]], [[Health Data Hub]], CESREES, CPP (Comités de Protection des Personnes)
-- Legislative basis: [[Code de la Sante Publique]], Loi Informatique et Libertés, GDPR
-- European coordination: European Data Protection Board (EDPB)
+- Oversees: [[Health Data Hub]], [[SNDS]]
+- Relevant to: [[EGA]] data transfers, [[dbGaP]] data transfers
+- Coordinates with: [[ANS]], [[Health Data Hub]]
+- Legislative basis: [[Code de la Sante Publique]]
 
 ## Resources
 

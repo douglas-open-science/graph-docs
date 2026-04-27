@@ -48,12 +48,10 @@ Sorbonne Université is one of [[Paris Brain Institute|ICM]]'s five founding and
 - **Multiple UMR units** — joint CNRS/Inserm research units (UMR) hosted at Sorbonne Université campuses
 
 ## Connections
-- Governing body: [[Paris Brain Institute]] (co-supervisor)
+- Governing body: [[Paris Brain Institute]]
 - Partners: [[CNRS Open Science]], [[Inserm Open Science]], [[AP-HP]]
-- Open access: HAL-Sorbonne → [[HAL]] ecosystem
 - Data management: [[OPIDoR]], [[Recherche Data Gouv]]
-- Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]]
-- European: member of League of European Research Universities (LERU), Sorbonne University Alliance
+- Publications: [[HAL]]
 
 ## Resources
 - https://www.sorbonne-universite.fr

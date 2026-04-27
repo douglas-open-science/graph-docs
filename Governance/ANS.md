@@ -38,13 +38,10 @@ ANS operates France's national patient health portal (**Mon Espace Santé**) and
 ANS is the national contact point for the MyHealth@EU primary use infrastructure under [[EHDS]], operating the Sesali service that enables French healthcare professionals to consult a European patient's medical summary. France has not yet formally designated an HDAB for the secondary use pillar of the EHDS as of 2025; the Délégation au numérique en santé (DNS) is coordinating national preparations, with ANS and [[Health Data Hub]] both likely to play roles.
 
 ## Connections
-- Manages: French [[SNOMED CT]] NRC (National Release Centre)
-- Publishes: French [[HL7 FHIR]] IGs (CI-SIS FHIR profiles)
-- Operates: Mon Espace Santé (French national health portal, FHIR-based)
-- Framework: CI-SIS (French health IT interoperability framework)
-- Partners: [[Health Data Hub]] (SNDS data access), [[AP-HP]] (largest French hospital)
-- European: [[EHDS]] national digital health contact point (MyHealth@EU); European eHealth Network
-- Standards managed: [[SNOMED CT]] (French NRC), [[HL7 FHIR]] (French profiles), [[LOINC]], [[ICD-10]] (CIM-10 French version)
+- Manages: French [[SNOMED CT]] NRC
+- Publishes: French [[HL7 FHIR]] IGs (CI-SIS profiles)
+- Designated by: [[EHDS]] (national digital health contact point, MyHealth@EU)
+- Standards managed: [[SNOMED CT]], [[HL7 FHIR]], [[LOINC]], [[ICD-10]]
 
 ## Resources
 - https://esante.gouv.fr

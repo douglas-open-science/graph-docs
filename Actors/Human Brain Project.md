@@ -19,11 +19,7 @@ dg-publish: true
 # Human Brain Project (HBP)
 
 ## Overview
-The Human Brain Project was a 10-year EU FET (Future and Emerging Technologies) Flagship initiative (2013–2023), one of the two largest scientific projects ever funded by the European Union with a total budget of approximately €600 million. Its mission was to build a collaborative European research infrastructure for neuroscience, medicine, and computing, using neuroinformatics, simulation, and high-performance computing to advance understanding of the human brain.
-
-[[Paris Brain Institute]] was a participating institution throughout the HBP, contributing neuroimaging, clinical, and computational neuroscience expertise.
-
-The HBP's most significant legacy is [[EBRAINS]] — the open neuroscience research infrastructure it created and which continues to operate beyond the project's end.
+The Human Brain Project was a 10-year EU FET Flagship initiative (2013–2023), one of the two largest scientific projects ever funded by the European Union. Its mission was to build a collaborative European research infrastructure for neuroscience, medicine, and computing. The HBP's most significant legacy is [[EBRAINS]] — the open neuroscience research infrastructure it created.
 
 ## Key Achievements and Legacy
 
@@ -57,11 +53,10 @@ The HBP established FAIR data sharing practices in neuroscience at a European sc
 - **2023**: HBP project concluded; EBRAINS continues as independent ERIC candidate
 
 ## Connections
-- Created: [[EBRAINS]] (primary legacy infrastructure)
-- Developed: [[openMINDS]] (metadata framework, required for EBRAINS)
-- Contributed to: [[UBERON]] (brain region annotation), Julich Brain Atlas
-- Partners included: [[Paris Brain Institute]], [[INCF]], [[ELIXIR]], Forschungszentrum Jülich, EPFL, University of Amsterdam, KTH Stockholm, and 130+ others
-- Funded by: EU Horizon 2020 FET Flagship programme
+- Created: [[EBRAINS]]
+- Developed: [[openMINDS]], [[UBERON]] (brain region annotation)
+- Promoted: [[BIDS]], [[NWB]]
+- Partners: [[INCF]], [[ELIXIR]]
 
 ## Resources
 - https://www.humanbrainproject.eu

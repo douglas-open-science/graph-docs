@@ -60,14 +60,11 @@ The DAC is [[Paris Brain Institute|ICM]]'s primary interface with the French and
 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]
-- Member of: [[IFB]] (participates in IFB missions and executive committee)
-- Participates in: [[MUDIS4LS]] initiative (managed by [[IFB]])
-- REDCap support: [[REDCap]] (instance management, training, helpdesk for clinical data collection)
+- Member of: [[IFB]]
+- Participates in: [[MUDIS4LS]]
 - DMP tools: [[OPIDoR]]
-- Affiliated to: Sorbonne Université Omics network (Réseau Omique)
-- Upstream platforms: [[iGENSEQ]] (omics data production), [[CENIR]] (neuroimaging)
+- Upstream platforms: [[iGENSEQ]], [[CENIR]]
 - Standards: [[VCF]], [[FAIR Principles]], [[BIDS]], [[FASTQ]]
-- Policy: [[ANR Open Science Policy]], [[Ouvrir la Science]]
 
 ## Resources
 - https://dac.institutducerveau.org

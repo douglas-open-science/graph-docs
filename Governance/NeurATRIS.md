@@ -25,10 +25,10 @@ dg-publish: true
 # NeurATRIS
 
 ## Overview
-NeurATRIS (Infrastructure de Recherche Translationnelle pour les Biothérapies en Neurosciences) is the French national translational research infrastructure for neuroscience, coordinated by the [[CEA]]. Founded in 2012 under the Investissements d'Avenir programme with €31.3M over 2012–2024, it is designed to accelerate the translation of basic neuroscience discoveries into medical innovations for neurological and neurodegenerative diseases, including Alzheimer's, Parkinson's, Huntington's, multiple sclerosis, and neurodevelopmental disorders. It is the French component of [[EATRIS]]-ERIC and the only EATRIS infrastructure offering a structured, specialised offer in neuroscience and neurology. Organised as a distributed one-stop network of 7 hospitals and public research institutes in the Paris region, it provides access to the full continuum of translational research from in vitro models to Phase II clinical trials. [[Paris Brain Institute]] (Hôpital Pitié-Salpêtrière) is one of NeurATRIS's core member nodes, alongside CEA Paris-Saclay (MIRCen and SHFJ).
+NeurATRIS (Infrastructure de Recherche Translationnelle pour les Biothérapies en Neurosciences) is the French national translational research infrastructure for neuroscience, coordinated by [[CEA]]. Founded in 2012 under the Investissements d'Avenir programme, it is designed to accelerate the translation of basic neuroscience discoveries into medical innovations for neurological and neurodegenerative diseases. It is the French component of [[EATRIS]]-ERIC.
 
 ## Member Nodes
-NeurATRIS federates 6 research centres. CEA Paris-Saclay MIRCen (Fontenay-aux-Roses) provides preclinical primate models, AAV gene therapy, and PET imaging. CEA Paris-Saclay SHFJ (Orsay) covers radiopharmaceuticals, PET tracers, and pharmacokinetics. Hôpital Pitié-Salpêtrière / [[Paris Brain Institute|ICM]] contributes [[CENIR]] neuroimaging (3T MRI, PET-MRI, MEG), clinical neurology, [[CATI]] data management, and [[CIC Neurosciences]] for Phase I/II trials. The Institut de Myologie / IHU-A-ICM covers neuromuscular disease and biotherapy. Hôpital Henri Mondor covers psychiatry and neurodevelopmental disorders. Hôpital Bicêtre covers gene therapy and rare neurological diseases. An Institute of Rare Disease Biotherapies (AFM-Téléthon-Inserm, Évry) participates in gene therapy translational activities.
+NeurATRIS federates 6 research centres. CEA Paris-Saclay MIRCen provides preclinical primate models, AAV gene therapy, and PET imaging. CEA Paris-Saclay SHFJ covers radiopharmaceuticals, PET tracers, and pharmacokinetics. The Institut de Myologie / IHU-A-ICM covers neuromuscular disease and biotherapy. Pitié-Salpêtrière provides neuroimaging, clinical neurology, and Phase I/II trials.
 
 ## Services Offered
 NeurATRIS provides a one-stop access model for academic and industrial researchers:
@@ -51,13 +51,10 @@ NeurATRIS provides a one-stop access model for academic and industrial researche
 - iPSC derivation and neural differentiation are supported at multiple sites.
 
 ## Connections
-- European parent: [[EATRIS]] (French neuroscience node)
-- Core member: [[Paris Brain Institute]] (Pitié-Salpêtrière / CENIR / CATI)
-- Core member: [[Institut de Myologie]] (IHU-A-ICM)
-- French infrastructure partners: [[France Life Imaging]] (co-organises Translational Neuroscience Days with NeurATRIS), [[France BioImaging]]
-- Part of: [[INBS]] (French national biology/health infrastructure network)
-- Policy: [[Ouvrir la Science]], [[ANR Open Science Policy]]
-- Funded by: Investissements d'Avenir ([[CEA]] coordination)
+- European parent: [[EATRIS]]
+- Core member: [[Institut de Myologie]]
+- Part of: [[INBS]]
+- Coordinated by: [[CEA]]
 
 ## Resources
 - https://www.neuratris.com

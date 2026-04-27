@@ -25,7 +25,7 @@ Mission Lucidity is a Belgian neurodegenerative disease research consortium, fou
 
 This unique combination of biomedical research (KU Leuven / VIB), clinical expertise (UZ Leuven), and advanced neurotechnology (imec) is Mission Lucidity's defining characteristic — applying nanoscale and digital technologies to decode neurodegenerative diseases. It operates a 10-year initiative with technology roadmaps and clear research horizons aimed at curing or preventing neurodegeneration.
 
-Mission Lucidity is a **founding member** of the [[CURE-ND]] alliance alongside [[Paris Brain Institute]], [[DZNE]], and [[UK DRI]].
+Mission Lucidity is a **founding member** of the [[CURE-ND]] alliance.
 
 ## Research Approach
 Mission Lucidity takes a three-sided innovation platform:
@@ -39,11 +39,7 @@ Key research areas include Alzheimer's disease (spatial transcriptomics, single-
 As a CURE-ND member, Mission Lucidity participates in shared ECR training, joint scientific workshops, and cross-institutional data and expertise exchange. VIB — one of Mission Lucidity's founding partners — has a strong open science tradition, including open-access publishing mandates and contribution to international consortia.
 
 ## Connections
-- Alliance: [[CURE-ND]] (founding member alongside [[Paris Brain Institute]])
-- Founding partners: imec, KU Leuven, VIB, UZ Leuven
-- European framework: [[JPND]] (via CURE-ND partner DZNE's participation; Mission Lucidity itself is not a confirmed direct JPND member)
-- Consortia: [[ENIGMA Consortium]] (via KU Leuven / VIB researchers)
-- Peer institutes: [[DZNE]], [[UK DRI]], [[Paris Brain Institute]] (CURE-ND)
+- Alliance: [[CURE-ND]]
 
 ## Resources
 - https://www.missionlucidity.com

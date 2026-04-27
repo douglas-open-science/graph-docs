@@ -41,8 +41,8 @@ INCF governs [[BIDS]] as its primary governing body, and endorses [[NWB]], [[HED
 
 ## Connections
 - Standards governed: [[BIDS]], [[NWB]], [[HED]], [[NIDM]]
-- French national node: based at NeuroPSI (CNRS-Université Paris-Saclay), operating under ITMO Neurosciences authority
-- Partners: [[OHBM Open Science SIG]], [[RDA]], [[EBRAINS]], [[ReproNim]], [[GA4GH]]
+- Working groups: [[BIDS Steering Group]], [[NWB Working Group]], [[INCF Working Groups]]
+- Partners: [[OHBM Open Science SIG]], [[RDA]], [[GA4GH]]
 
 ## Resources
 - https://incf.org

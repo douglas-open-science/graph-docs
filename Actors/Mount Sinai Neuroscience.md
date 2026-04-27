@@ -30,7 +30,7 @@ The neuroscience enterprise at the Icahn School of Medicine at Mount Sinai (New 
 ## Open Science Initiatives
 
 ### CommonMind Consortium (CMC)
-Mount Sinai is the **lead site** of the CommonMind Consortium, a NIMH-funded multi-institutional project generating and openly sharing multimodal brain genomics data from postmortem brain tissue. Data types include bulk RNA-seq, single-cell RNA-seq, ATAC-seq (chromatin accessibility), and Hi-C (chromatin conformation) from donors with schizophrenia, bipolar disorder, and ALS, compared to healthy controls. All CMC data are deposited to **[[Synapse AMP-AD]]** (Sage Bionetworks) and [[dbGaP]] under controlled access, with metadata in [[AnnData]] / h5ad format. Directly accessible and relevant to [[iGENSEQ]] and [[DAC]] workflows at ICM.
+Mount Sinai is the **lead site** of the CommonMind Consortium, a NIMH-funded multi-institutional project generating and openly sharing multimodal brain genomics data from postmortem brain tissue. Data types include bulk RNA-seq, single-cell RNA-seq, ATAC-seq (chromatin accessibility), and Hi-C (chromatin conformation) from donors with schizophrenia, bipolar disorder, and ALS, compared to healthy controls. All CMC data are deposited to **[[Synapse AMP-AD]]** and [[dbGaP]] under controlled access, with metadata in [[AnnData]] / h5ad format.
 
 ### PsychENCODE Consortium
 Mount Sinai serves as a **lead site** in the NIMH-funded **PsychENCODE Consortium**, a 15-institution collaboration generating a comprehensive multi-omics atlas of the human brain in autism spectrum disorder, schizophrenia, and bipolar disorder. Data include RNA-seq, ATAC-seq, Hi-C, methylation, and single-cell multiomics across developmental stages and brain regions. Findings published in a coordinated set of 10 *Science* papers (2018). All data are shared via **[[Synapse AMP-AD]]**.
@@ -44,11 +44,10 @@ Large-scale multi-ethnic genomic studies using population biobanks:
 - BioMe (Mount Sinai's own biobank, ~60,000 participants)
 
 ## Connections
-- Open data platforms: [[Synapse AMP-AD]] (CommonMind, PsychENCODE data); [[dbGaP]], [[NCBI GEO]], [[EGA]] (controlled access genomics)
-- Consortia: [[ENIGMA Consortium]], CommonMind Consortium, PsychENCODE
-- Data formats: [[AnnData]], [[VCF]], [[NCBI GEO]] formats
+- Open data platforms: [[Synapse AMP-AD]], [[dbGaP]], [[NCBI GEO]], [[EGA]]
+- Consortia: [[ENIGMA Consortium]]
+- Data formats: [[AnnData]], [[VCF]]
 - Cohorts: [[UK Biobank]]
-- CURE-ND peers: [[Paris Brain Institute]], [[DZNE]], [[UK DRI]] (neurodegeneration overlap)
 
 ## Resources
 - https://icahn.mssm.edu/research/friedman

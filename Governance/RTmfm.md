@@ -36,13 +36,11 @@ RTmfm and [[France BioImaging]] are complementary: France BioImaging is an ESFRI
 [[GT-GeDeM]] emerged from RTmfm as the community needed a dedicated space to address the growing complexity of microscopy data management: file format diversity ([[OME File Formats]]), metadata standards ([[REMBI]], [[QUAREP-LiMi]]), FAIR deposit practices, and the specific requirements of French open science mandates under [[Ouvrir la Science]].
 
 ## Connections
-
 - Parent organisation: CNRS (MITI)
-- Working groups: [[GT-GeDeM]] (data management)
+- Working groups: [[GT-GeDeM]]
 - Closely aligned with: [[France BioImaging]], [[Euro-BioImaging]]
 - International counterpart: [[QUAREP-LiMi]]
 - Relevant standards: [[OME File Formats]], [[REMBI]]
-- French policy context: [[Ouvrir la Science]], [[CNRS Open Science]]
 
 ## Resources
 

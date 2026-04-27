@@ -32,13 +32,9 @@ CATI is the French national neuroimaging data centre. Its headquarters are hoste
 
 ## Connections
 - Headquarters: [[CEA]] NeuroSpin (Saclay)
-- Also hosted at: [[Paris Brain Institute]] (manages neuroimaging data for associated multisite cohort studies)
+- Also hosted at: [[Paris Brain Institute]]
 - Part of: [[France Life Imaging]]
 - Standards: [[BIDS]], [[DICOM]], [[NIfTI]]
-- Clinical annotation: [[ICD-10]] (diagnostic coding), [[LOINC]] (biomarker results)
-- Cognitive annotation: [[Cognitive Atlas]] (task metadata in BIDS datasets)
-- Tools: [[OME]] (OMERO for image management)
-- Collaborates: [[INCF]], [[EBRAINS]], [[OpenNeuro]], [[AP-HP]], [[ENIGMA Consortium]], [[ADNI]]
 
 ## Resources
 - https://cati-neuroimaging.com

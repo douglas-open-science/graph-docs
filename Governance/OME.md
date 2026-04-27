@@ -19,7 +19,7 @@ dg-publish: true
 # OME — Open Microscopy Environment
 
 ## Overview
-The Open Microscopy Environment is a consortium of universities, research laboratories, industry partners, and developers producing open-source software and data format standards for biological microscopy. Founded in 2001 by Jason Swedlow, Ilya Goldberg, and Peter Sorger, OME is the central community body for microscopy data formatting and sharing, analogous to [[INCF]] for neuroscience informatics. Its products underpin the data infrastructure of [[Euro-BioImaging]], [[France BioImaging]], and all major bioimaging repositories. Core development is led by the University of Dundee and German BioImaging.
+The Open Microscopy Environment is a consortium of universities, research laboratories, industry partners, and developers producing open-source software and data format standards for biological microscopy. Founded in 2001, it is the central community body for microscopy data formatting and sharing. Core development is led by the University of Dundee and German BioImaging.
 
 ## Standards Produced
 - [[OME File Formats]]: the OME file format family, including OME-TIFF (metadata-rich TIFF) and OME-Zarr (cloud-native next-generation format)
@@ -36,11 +36,9 @@ The Open Microscopy Environment is a consortium of universities, research labora
 
 ## Connections
 - Standards produced: [[OME File Formats]]
-- Platform produced: [[OMERO]] (institutional image management server)
-- Deployed by: [[Euro-BioImaging]] (OMERO at all nodes), [[France BioImaging]] (OMERO instances)
+- Platform produced: [[OMERO]]
 - Endorsed by: [[ELIXIR]], [[EOSC]]
-- Integrates with: [[QUAREP-LiMi]] (metadata and QC standards), [[REMBI]] (metadata framework), BioImage Archive (EMBL-EBI)
-- Related: [[INCF]] (equivalent body for neuroscience data standards), [[NIfTI]] (analogous role for MRI data)
+- Integrates with: [[QUAREP-LiMi]], [[REMBI]]
 
 ## Resources
 - https://www.openmicroscopy.org

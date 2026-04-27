@@ -27,8 +27,6 @@ UK Biobank is a large-scale biomedical database with in-depth genetic and health
 
 ## Connections
 - Standards: [[OMOP CDM]], [[BIDS]], [[DICOM]], [[VCF]]
-- Partners: [[BBMRI-ERIC]], [[ENIGMA Consortium]], [[EOSC]], [[ELIXIR]], [[GA4GH]]
-- Related: [[ADNI]], [[CONP]]
 
 ## Resources
 - https://www.ukbiobank.ac.uk

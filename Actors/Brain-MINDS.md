@@ -44,11 +44,8 @@ The programme explicitly adopts **open data principles**: all datasets are publi
 - **AMED policy** — AMED open science mandate requires open data deposit for publicly funded research outputs
 
 ## Connections
-- Funded by: AMED (Japan Agency for Medical Research and Development)
-- Standards: [[BIDS]], [[INCF]] (Japan node)
-- Data sharing: [[OpenNeuro]] (SRPBS dataset confirmed); [[DANDI Archive]] (potential future electrophysiology; not yet confirmed as active Brain/MINDS deposit point)
-- Lead institutions: RIKEN Center for Brain Science, Kyoto University, ATR, University of Tokyo
-- International alignment: [[Human Connectome Project]] (comparable human imaging goals), [[EBRAINS]] (European brain atlas counterpart), [[NIH BRAIN Initiative]] (US counterpart)
+- Standards: [[BIDS]], [[INCF]]
+- Data sharing: [[OpenNeuro]]
 
 ## Resources
 - https://brainminds.jp/en/ (programme overview)

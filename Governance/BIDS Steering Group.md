@@ -25,7 +25,6 @@ The BIDS Steering Group governs the [[BIDS]] specification, overseeing the BEP (
 ## Connections
 - Governs: [[BIDS]]
 - Under: [[INCF]]
-- Related: [[NWB Working Group]], [[INCF Working Groups]]
 
 ## Resources
 - https://bids.neuroimaging.io/governance
