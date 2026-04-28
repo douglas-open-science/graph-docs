@@ -14,6 +14,12 @@ founded: 2009
 parent_org: OHDSI
 tags:
   - icm/uses
+sources:
+  - https://ohdsi.org
+  - https://ohdsi.github.io/CommonDataModel/
+  - https://www.ohdsi.org/wp-content/uploads/2024/10/OurJourney-2024.pdf
+  - https://doi.org/10.1093/jamia/ocad247
+verified: true
 icon: https://ohdsi.org/wp-content/uploads/2023/02/OHDSI_logo_flat.png
 dg-publish: true
 ---
@@ -21,7 +27,7 @@ dg-publish: true
 # OMOP CDM — Observational Medical Outcomes Partnership Common Data Model
 
 ## Overview
-The OMOP Common Data Model (CDM) is the open standard for structuring observational health data — EHR records, insurance claims, registries — into a common format that enables federated analytical studies across institutions without sharing raw patient data. Developed within the OMOP initiative (a public-private partnership involving the FDA, academic institutions, and pharmaceutical companies) and now maintained by OHDSI, the OMOP CDM is one of the world's largest distributed health data networks, with over 500 data sources covering more than 2 billion patient records across 40+ countries as of 2024.
+The OMOP Common Data Model (CDM) is the open standard for structuring observational health data — EHR records, insurance claims, registries — into a common format that enables federated analytical studies across institutions without sharing raw patient data. Developed within the OMOP initiative (a public-private partnership involving the FDA, academic institutions, and pharmaceutical companies) and now maintained by OHDSI, the OMOP CDM is one of the world's largest distributed health data networks, with 544 data sources representing approximately 974 million unique patient records across 54 countries, as of late 2024.
 
 ## CDM Structure
 The OMOP CDM organises clinical data into standardised **domain tables**:
@@ -49,14 +55,14 @@ The OMOP vocabulary system is managed via **Athena** (https://athena.ohdsi.org).
 The OHDSI community develops open-source analytical tools that run on OMOP CDM. ATLAS is a web-based cohort definition, characterisation, and analysis tool requiring no coding, which creates reproducible phenotype algorithms. ACHILLES provides automated data quality characterisation, generating statistics on CDM contents to identify data quality issues. HADES is an R package library for epidemiology, population-level estimation, and patient-level prediction on OMOP data. White Rabbit and Rabbit in a Hat are ETL design tools for profiling source data and designing source-to-CDM mappings.
 
 ## Federated Network Analysis
-The OMOP CDM's key innovation is enabling federated distributed network studies: each site runs the same analytical code locally on their OMOP database, and only aggregate results are shared — no raw patient data is transferred. This enables large effective sample sizes; OHDSI network studies have included hundreds of millions of patients across dozens of databases. The EHDS designates OMOP CDM as the recommended standard for secondary use data standardisation across Member States.
+The OMOP CDM's key innovation is enabling federated distributed network studies: each site runs the same analytical code locally on their OMOP database, and only aggregate results are shared — no raw patient data is transferred. This enables large effective sample sizes; OHDSI network studies have included hundreds of millions of patients across dozens of databases. The EHDS secondary use framework and TEHDAS joint actions recommend OMOP CDM as the common data format for secondary use across EU Member States.
 
 ## OMOP CDM in France
-Health Data Hub has completed EHDEN-validated OMOP standardisation of a 3-million-patient SNDS cohort (2015–2021), with mapping rules and transformation scripts published openly. AP-HP's EDS AP-HP is OMOP CDM-based and covers data from 38 AP-HP hospitals. Many French hospitals are migrating from i2b2 to OMOP CDM for better international interoperability.
+Health Data Hub has completed OMOP standardisation of a 3-million-patient SNDS cohort (2015–2021), with mapping rules and transformation scripts published openly. AP-HP's EDS AP-HP is OMOP CDM-based and covers data from 38 AP-HP hospitals. Many French hospitals are migrating from i2b2 to OMOP CDM for better international interoperability.
 
 ## Connections
 - Maintained by: [[OHDSI]]
-- Designated by: [[EHDS]] (recommended standard for secondary use data standardisation across EU Member States)
+- Recommended by: [[EHDS]] (OMOP CDM recommended for secondary use through TEHDAS joint actions and implementing guidance)
 - Maps to: [[HL7 FHIR]] (OMOP-on-FHIR bidirectional mapping), [[CDISC]] (OMOP↔SDTM mapping; see [[OHDSI Clinical Trials Working Group]])
 - Vocabularies: [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]], [[CCAM]], [[RxNorm]], [[MeSH]], [[HPO]], [[MONDO]], [[ORDO]]
 
@@ -66,3 +72,5 @@ Health Data Hub has completed EHDEN-validated OMOP standardisation of a 3-millio
 - https://github.com/OHDSI/CommonDataModel (GitHub)
 - https://athena.ohdsi.org (OMOP vocabulary browser and download)
 - https://atlas-demo.ohdsi.org (ATLAS demo instance)
+- https://www.ohdsi.org/wp-content/uploads/2024/10/OurJourney-2024.pdf (OHDSI Our Journey 2024, network size figures)
+- https://doi.org/10.1093/jamia/ocad247 (Reich et al. 2024, JAMIA, OHDSI vocabularies)

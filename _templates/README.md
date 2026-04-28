@@ -127,6 +127,8 @@ Before adding a `[[wikilink]]` anywhere in a node, ask: **does this node have a 
 | Formal endorsement | `Endorsed by` | NWB endorsed by INCF |
 | Named bilateral partnership | `Partners with` | BBMRI-ERIC partners with GA4GH |
 
+The table is exemplary, not exhaustive. Additional labels are permitted — for example, `Funded by`, `Maintained by`, `Operated by`, `Maps to` — provided the relationship is genuinely direct and passes the test above. If a relationship cannot be labelled without sounding like contextual usage, it is not a direct relationship.
+
 If a proposed link does not fit any of these labels, it is not a direct relationship and must not be a wikilink.
 
 ### What to do instead
@@ -136,6 +138,14 @@ If a relationship is real but indirect — two nodes share a domain, both connec
 Comparisons and analogies (`similar to [[AnnData]]`, `the European counterpart of [[France BioImaging]]`) are not direct relationships. Write them in plain text or rewrite the sentence to be self-sufficient.
 
 Contextual co-occurrence is not a direct relationship. Two nodes operating in the same domain, used in the same workflows, or associated through a common parent are not thereby directly connected. Do not link them on that basis.
+
+### Directionality and the contextual user antipattern
+
+Links are added from the node that depends on or is governed by the target, not from the target node to all the nodes that use it. A standard does not depend on its users; its users depend on it. A platform does not depend on the projects that deposit to it; those projects depend on the platform.
+
+This means: if OpenNeuro requires BIDS, add `[[BIDS]]` to the OpenNeuro Connections section. Do not add `[[OpenNeuro]]` to the BIDS Connections section on that basis alone. The edge exists in the graph via backlinks without needing to be written in both directions.
+
+The most common failure mode is the contextual user antipattern: a Connections section that lists the institutions, projects, or workflows that use the node. Any line of the form `Used by: [[X]]`, `Adopted by: [[X]]`, `Deployed at: [[X]]`, or `Members: [[X]], [[Y]]` almost always fails this test. Remove it. The relationship is correctly expressed from the dependent node’s Connections section, not from this one.
 
 ### The Connections section
 
@@ -191,6 +201,7 @@ Before calling `edit_file` on any node, scan the proposed text against each item
 - [ ] No sentence in the body of a non-ICM node describes the entity in terms of its relevance to ICM or the Paris Brain Institute
 - [ ] ICM connections are expressed only via `icm/uses` / `icm/participates` tags or a specific Connections line — not in prose
 - [ ] If found: remove the ICM-centric sentence entirely, or move the connection to frontmatter tags
+- [ ] ICM-related entities in Connections lines of non-ICM nodes must also meet the link discipline test — a line like `Partner: [[Paris Brain Institute]]` is not valid unless the relationship is a named direct dependency that passes the directionality test, not contextual usage
 
 **Link discipline**
 - [ ] Every `[[wikilink]]` in the node represents a direct relationship fitting one of the types in the Link discipline table
