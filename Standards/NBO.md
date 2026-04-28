@@ -11,8 +11,6 @@ domain:
 status: active
 founded: 2009
 parent_org: OBO Foundry / NBO Consortium
-sources:
-  - https://obofoundry.org/ontology/nbo.html
 verified: true
 dg-publish: true
 ---

@@ -12,9 +12,6 @@ domain:
 status: active
 founded: 2010
 parent_org: INCF
-sources:
-  - https://www.hedtags.org
-  - https://doi.org/10.1038/s41597-021-00988-0
 verified: true
 dg-publish: true
 ---

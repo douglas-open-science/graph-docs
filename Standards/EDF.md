@@ -15,9 +15,6 @@ founded: 1992
 parent_org: EDF+ community (Bob Kemp / Josip Värri; no formal governance body)
 tags:
   - icm/uses
-sources:
-  - https://www.edfplus.info/specs/edf.html
-  - https://www.edfplus.info/specs/edfplus.html
 verified: true
 dg-publish: true
 ---

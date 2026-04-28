@@ -12,9 +12,6 @@ domain:
 status: active
 founded: 1998
 parent_org: Gene Ontology Consortium
-sources:
-  - https://geneontology.org
-  - https://doi.org/10.1038/s41586-023-06424-z
 verified: true
 dg-publish: true
 ---
@@ -45,3 +42,4 @@ GO enrichment analysis is used in transcriptomics to identify biological process
 - https://amigo.geneontology.org (AmiGO browser)
 - https://www.ebi.ac.uk/QuickGO (QuickGO browser, EBI)
 - https://obofoundry.org/ontology/go.html (OBO Foundry entry)
+- https://doi.org/10.1038/s41586-023-06424-z (Gene Ontology Consortium 2023, Nature)

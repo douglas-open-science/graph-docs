@@ -19,10 +19,6 @@ parent_org:
   - CNRS
   - Inserm
   - AP-HP
-sources:
-  - https://institutducerveau-icm.org
-  - https://parisbraininstitute.org/our-story
-  - https://parisbraininstitute.org/our-commitments
 verified: true
 dg-publish: true
 ---

@@ -14,11 +14,6 @@ founded: 2009
 parent_org: OHDSI
 tags:
   - icm/uses
-sources:
-  - https://ohdsi.org
-  - https://ohdsi.github.io/CommonDataModel/
-  - https://www.ohdsi.org/wp-content/uploads/2024/10/OurJourney-2024.pdf
-  - https://doi.org/10.1093/jamia/ocad247
 verified: true
 icon: https://ohdsi.org/wp-content/uploads/2023/02/OHDSI_logo_flat.png
 dg-publish: true

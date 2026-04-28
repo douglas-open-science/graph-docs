@@ -11,8 +11,6 @@ status: active
 founded: 1997
 tags:
   - icm/uses
-sources:
-  - https://www.cdisc.org/standards
 verified: true
 dg-publish: true
 ---

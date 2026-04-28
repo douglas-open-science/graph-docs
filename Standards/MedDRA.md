@@ -12,8 +12,6 @@ founded: 1994
 parent_org: International Council for Harmonisation of Technical Requirements (ICH)
 tags:
   - icm/uses
-sources:
-  - https://www.meddra.org
 verified: true
 dg-publish: true
 ---

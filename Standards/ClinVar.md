@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2013
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
-sources:
-  - https://www.ncbi.nlm.nih.gov/clinvar/
-  - https://www.ncbi.nlm.nih.gov/clinvar/docs/ftp_primer/
 verified: true
 dg-publish: true
 ---

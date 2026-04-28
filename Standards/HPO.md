@@ -12,9 +12,6 @@ status: active
 founded: 2008
 parent_org: The Jackson Laboratory / Monarch Initiative
 icon: https://hpo.jax.org/favicon.ico
-sources:
-  - https://hpo.jax.org
-  - https://obofoundry.org/ontology/hp.html
 verified: true
 dg-publish: true
 ---

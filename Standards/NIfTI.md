@@ -17,9 +17,6 @@ parent_org: NIfTI Data Format Working Group (NIH / NIMH)
 tags:
   - icm/uses
 icon: https://nifti.nimh.nih.gov/favicon.ico
-sources:
-  - https://nifti.nimh.nih.gov
-  - https://nifti.nimh.nih.gov/nifti-1
 verified: true
 dg-publish: true
 ---

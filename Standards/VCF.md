@@ -14,9 +14,6 @@ parent_org: GA4GH / hts-specs community
 icon: https://www.ga4gh.org/favicon.ico
 tags:
   - icm/uses
-sources:
-  - https://samtools.github.io/hts-specs/VCFv4.4.pdf
-  - https://github.com/samtools/hts-specs
 verified: true
 dg-publish: true
 ---

@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2011
 parent_org: Poldrack Lab / Stanford University
-sources:
-  - https://www.cognitiveatlas.org
-  - https://doi.org/10.3389/fninf.2011.00017
 verified: true
 dg-publish: true
 ---

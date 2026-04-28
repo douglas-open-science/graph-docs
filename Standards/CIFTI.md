@@ -15,9 +15,6 @@ status: active
 founded: 2013
 parent_org: Human Connectome Project / WU-Minn HCP Consortium
 tags:
-sources:
-  - https://www.nitrc.org/projects/cifti/
-  - https://github.com/CIFTI/CIFTI-2
 verified: true
 dg-publish: true
 ---

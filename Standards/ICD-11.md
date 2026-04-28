@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2022
 parent_org: World Health Organization (WHO)
-sources:
-  - https://icd.who.int/en
-  - https://www.atih.sante.fr/nomenclatures-de-recueil-de-linformation/cim-11
 verified: true
 dg-publish: true
 ---

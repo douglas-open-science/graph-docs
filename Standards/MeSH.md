@@ -12,8 +12,6 @@ domain:
 status: active
 founded: 1960
 parent_org: National Library of Medicine (NLM) / NIH
-sources:
-  - https://www.nlm.nih.gov/mesh/
 verified: true
 dg-publish: true
 ---

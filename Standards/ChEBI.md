@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2004
 parent_org: EMBL-EBI
-sources:
-  - https://www.ebi.ac.uk/chebi/
-  - https://obofoundry.org/ontology/chebi.html
 verified: true
 dg-publish: true
 ---

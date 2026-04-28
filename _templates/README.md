@@ -40,7 +40,6 @@ The standard template for all new vault nodes. Use this for any new entry in
 | `founded` | recommended | Year as integer (e.g. `2014`) |
 | `parent_org` | optional | Plain text only, no `[[wikilinks]]` in YAML |
 | `tags` | conditional | Add `icm/uses` or `icm/participates` only if confirmed |
-| `sources` | recommended | One or more URLs actually consulted when writing the node. Omitting this field signals the node has not been verified against a primary source. |
 | `verified` | optional | Set to `true` only after an active fact-check pass against primary sources. Remove or set `false` after any substantive factual edit until re-verified. |
 | `dg-publish` | ✅ | Always `true` for published nodes |
 
@@ -67,11 +66,8 @@ Only add these tags when the connection is confirmed and substantive.
 
 ## Accuracy and Verification
 
-### The `sources` field
-Every node should list in frontmatter the primary URLs that were actually consulted when writing it. One or two authoritative links is sufficient — this is not a bibliography. Its purpose is to make the verification gap visible: a node without `sources` is explicitly unverified. Acceptable sources are official documentation, legislation (Légifrance, EUR-Lex), organisation websites, and peer-reviewed publications. Secondary sources (Wikipedia, news articles) are acceptable only for stable historical facts, not for regulatory or governance claims.
-
 ### The `verified` flag
-Set `verified: true` only after an active fact-check pass against primary sources — reading the actual legislation, the organisation's own documentation, or the standard specification. Remove the flag (or set `false`) after any edit that changes a substantive claim, until that edit is itself verified. The flag is optional; its absence simply means unverified.
+Set `verified: true` only after an active fact-check pass against primary sources — reading the actual legislation, the organisation's own documentation, or the standard specification. The `## Resources` section should reflect the primary sources consulted: if a URL was important enough to verify a claim, it belongs in Resources. Remove the flag (or set `false`) after any edit that changes a substantive claim, until that edit is itself verified. The flag is optional; its absence simply means unverified.
 
 A Dataview query to surface all unverified nodes:
 ```dataview
@@ -279,7 +275,6 @@ Before publishing a new node via the Digital Garden or Obsidian Publish plugin:
 - [ ] Node added to the relevant section of `MOC.md`
 - [ ] Regulatory and governance claims use precise epistemic vocabulary: **mandated** / **designated** / **recommended** / **used by** / **aligned with** (see Accuracy and Verification section)
 - [ ] All quantitative figures include an approximate date (e.g. "as of 2024")
-- [ ] `sources` field in frontmatter lists at least one primary URL consulted
-- [ ] `verified: true` set if a full fact-check pass was completed
+- [ ] `verified: true` set after fact-check pass; Resources section contains the primary URLs consulted
 - [ ] No software tools appear as bolded terms, wikilinks, or `sources` entries — tool names in plain prose are acceptable, vault entities are not
 - [ ] Every specific claim has been verified against a primary source — no specifics asserted on the basis of memory or inference alone

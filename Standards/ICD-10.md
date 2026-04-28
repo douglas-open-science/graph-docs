@@ -15,7 +15,7 @@ founded: 1994
 parent_org: World Health Organization (WHO)
 tags:
   - icm/uses
-icon: https://www.who.int/images/default-source/infographics/who-emblem.png
+verified: true
 dg-publish: true
 ---
 

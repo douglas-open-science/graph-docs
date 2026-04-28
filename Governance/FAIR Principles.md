@@ -10,10 +10,6 @@ domain:
   - multimodal
 status: active
 founded: 2016
-sources:
-  - https://doi.org/10.1038/sdata.2016.18
-  - https://www.go-fair.org/fair-principles/
-  - https://www.rd-alliance.org/group/fair-data-maturity-model-wg
 verified: true
 dg-publish: true
 ---

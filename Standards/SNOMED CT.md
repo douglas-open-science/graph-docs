@@ -15,6 +15,7 @@ parent_org: SNOMED International
 tags:
   - icm/uses
 icon: https://www.snomed.org/favicon.ico
+verified: true
 dg-publish: true
 ---
 

@@ -16,10 +16,6 @@ founded: 2016
 parent_org: INCF
 tags:
   - icm/uses
-sources:
-  - https://www.nature.com/articles/sdata201644
-  - https://bids-specification.readthedocs.io/en/stable/
-  - https://bids.neuroimaging.io
 verified: true
 dg-publish: true
 icon: https://bids.neuroimaging.io/assets/img/bids-logo.png

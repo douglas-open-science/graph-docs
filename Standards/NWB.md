@@ -13,9 +13,6 @@ status: active
 founded: 2015
 parent_org: INCF
 icon: https://www.nwb.org/wp-content/uploads/2022/01/NWB-favicon.png
-sources:
-  - https://www.nwb.org
-  - https://doi.org/10.7554/eLife.78362
 verified: true
 dg-publish: true
 ---

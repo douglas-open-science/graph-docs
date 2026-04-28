@@ -16,6 +16,7 @@ parent_org: WHO Collaborating Centre for Drug Statistics Methodology (Norwegian 
 dg-publish: true
 tags:
   - icm/uses
+verified: true
 ---
 
 # ATC

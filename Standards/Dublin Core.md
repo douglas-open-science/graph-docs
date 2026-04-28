@@ -12,9 +12,6 @@ domain:
 status: active
 founded: 1995
 parent_org: Dublin Core Metadata Initiative
-sources:
-  - https://dublincore.org
-  - https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
 verified: true
 dg-publish: true
 ---

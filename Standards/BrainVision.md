@@ -16,8 +16,6 @@ founded: 1996
 parent_org: Brain Products GmbH
 tags:
   - icm/uses
-sources:
-  - https://www.brainproducts.com/support-resources/brainvision-core-data-format-1-0/
 verified: true
 dg-publish: true
 ---

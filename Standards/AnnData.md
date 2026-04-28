@@ -13,9 +13,6 @@ domain:
 status: active
 founded: 2017
 parent_org: Theislab / Helmholtz Munich / Broad Institute
-sources:
-  - https://anndata.readthedocs.io
-  - https://doi.org/10.1101/2021.12.16.473007
 verified: true
 dg-publish: true
 ---

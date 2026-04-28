@@ -14,8 +14,6 @@ parent_org: NEMA / DICOM Standards Committee
 tags:
   - icm/uses
 icon: https://www.dicomstandard.org/favicon.ico
-sources:
-  - https://www.dicomstandard.org
 verified: true
 dg-publish: true
 ---

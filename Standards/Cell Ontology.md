@@ -12,9 +12,6 @@ domain:
 status: active
 founded: 2004
 parent_org: OBO Foundry
-sources:
-  - https://cell-ontology.github.io
-  - https://obofoundry.org/ontology/cl.html
 verified: true
 dg-publish: true
 ---

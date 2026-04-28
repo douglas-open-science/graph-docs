@@ -14,10 +14,6 @@ founded: 2018
 parent_org: Monarch Initiative (EMBL-EBI, Jackson Laboratory, Oregon Health and Science University)
 tags:
   - icm/uses
-icon: https://monarchinitiative.org/favicon.ico
-sources:
-  - https://monarchinitiative.org/disease
-  - https://mondo.monarchinitiative.org
 verified: true
 dg-publish: true
 ---

@@ -13,9 +13,6 @@ founded: 1994
 parent_org: Regenstrief Institute
 tags:
   - icm/uses
-icon: https://loinc.org/favicon.ico
-sources:
-  - https://loinc.org
 verified: true
 dg-publish: true
 ---

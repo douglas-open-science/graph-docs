@@ -12,20 +12,21 @@ domain:
   - clinical
   - health
 status: active
-founded: 2011
+founded: 2014
 parent_org: HL7 International
 tags:
 icon: https://hl7.org/favicon.ico
+verified: true
 dg-publish: true
 ---
 
 # HL7 FHIR — Fast Healthcare Interoperability Resources
 
 ## Overview
-HL7 FHIR (Fast Healthcare Interoperability Resources) is the modern standard for electronic health data exchange, developed by HL7 International and first published in 2011. FHIR uses RESTful APIs, JSON/XML/Turtle serialisation, and a modular **resource** model to enable systems to exchange health data in a standardised, machine-readable way. It is now the dominant health interoperability standard globally and is designated by the [[EHDS]] as the interoperability standard for European EHR data exchange, mandated by the US ONC 21st Century Cures Act, and required by national health IT agencies in France ([[ANS]]), the UK (NHS England), and Australia (ADHA).
+HL7 FHIR (Fast Healthcare Interoperability Resources) is the modern standard for electronic health data exchange, developed by HL7 International. Development began in 2011 and the first published specification (DSTU1) was released in January 2014. FHIR uses RESTful APIs, JSON/XML/Turtle serialisation, and a modular resource model to enable systems to exchange health data in a standardised, machine-readable way. It is now the dominant health interoperability standard globally and is designated by the [[EHDS]] as the interoperability standard for European EHR data exchange, mandated by the US ONC 21st Century Cures Act, and required by national health IT agencies in France ([[ANS]]), the UK (NHS England), and Australia (ADHA).
 
 ## Resource Model
-FHIR organises all health information into **Resources** — discrete units of clinical information, each with a defined structure, mandatory and optional fields, and a REST API endpoint. R4 defines over 140 resource types; R5 adds further coverage. Key resources relevant to neuroscience research: [[SNOMED CT]] and [[ICD-10]] are used to code diagnoses in the Condition resource; [[LOINC]] codes lab results and cognitive assessments in the Observation resource; [[CCAM]] codes procedures in French deployments; [[DICOM]] imaging studies are linked via the ImagingStudy resource using WADO-RS endpoints; ResearchStudy and ResearchSubject carry clinical trial metadata with alignment to [[CDISC]]; the Consent resource records patient consent, relevant for [[EHDS]] secondary use scenarios; and DocumentReference links to unstructured documents such as discharge summaries.
+FHIR organises all health information into Resources, discrete units of clinical information each with a defined structure, mandatory and optional fields, and a REST API endpoint. R4 defines over 140 resource types; R5 adds further coverage. Key resources relevant to neuroscience research: [[SNOMED CT]] and [[ICD-10]] are used to code diagnoses in the Condition resource; [[LOINC]] codes lab results and cognitive assessments in the Observation resource; [[CCAM]] codes procedures in French deployments; [[DICOM]] imaging studies are linked via the ImagingStudy resource using WADO-RS endpoints; ResearchStudy and ResearchSubject carry clinical trial metadata with alignment to [[CDISC]]; the Consent resource records patient consent, relevant for [[EHDS]] secondary use scenarios; and DocumentReference links to unstructured documents such as discharge summaries.
 
 ## Versioning
 FHIR has gone through several major versions. DSTU2 and STU3 are widely deployed legacy versions. R4 (2019) is the current stable international baseline used by the EHDS, NHS, and ANS. R4B (2022) is a minor update adding medication knowledge and clinical reasoning resources. R5 (2023) is the latest version with improved data modelling, subscriptions, and cross-version mapping. Most production deployments in France use R4.

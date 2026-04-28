@@ -13,6 +13,7 @@ founded: 2005
 parent_org: ATIH / Assurance Maladie (French Ministry of Health)
 tags:
   - icm/uses
+verified: true
 dg-publish: true
 ---
 

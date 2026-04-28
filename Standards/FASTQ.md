@@ -14,8 +14,6 @@ founded: 2004
 parent_org: Wellcome Sanger Institute (Cock et al. 2010; informal community standard)
 tags:
   - icm/uses
-sources:
-  - https://doi.org/10.1093/nar/gkp1137
 verified: true
 dg-publish: true
 ---

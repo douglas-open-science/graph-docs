@@ -13,9 +13,6 @@ domain:
 status: active
 founded: 2017
 parent_org: European Commission / DG SANTE
-sources:
-  - https://ern-rnd.eu
-  - https://epi-care.eu
 verified: true
 dg-publish: true
 ---

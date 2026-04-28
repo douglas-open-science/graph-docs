@@ -11,8 +11,6 @@ domain:
 status: active
 founded: 2016
 parent_org: University of Michigan / BioPortal community
-sources:
-  - https://bioportal.bioontology.org/ontologies/ADO
 verified: true
 dg-publish: true
 ---
