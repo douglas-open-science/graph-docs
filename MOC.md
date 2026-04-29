@@ -11,9 +11,16 @@ dg-home: true
 
 # Open Neuroscience Graph
 
-Welcome! This graph maps the open science ecosystem for neuroscience, covering the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today. Open science is the scope of this vault, and [[FAIR Principles]] (Findable, Accessible, Interoperable, Reusable) are the shared technical framework that the standards, platforms, and infrastructure in the vault implement. The aim is to make this landscape navigable by mapping the connections and dependencies between its many components as explicit nodes, with clear and consistent descriptions of each one.
+Welcome to the Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today, with [[FAIR Principles]] as the shared technical framework running through all of them. Whether you are a researcher, data steward, or infrastructure developer, the aim is to make this landscape navigable by representing each component as a node with clear connections and a consistent description. The graph covers the full international open neuroscience ecosystem, with particular depth in the French and European context.
 
-Whether you're a researcher, data steward, or infrastructure developer, this map is for anyone trying to find their bearings in open neuroscience. The graph covers the full international open neuroscience ecosystem, with particular depth in the French and European context.
+## Browse by directory
+
+The graph is organised across four directories, each with a dedicated sub-MOC with a full alphabetical index of its nodes.
+
+- [[_Actors]] covers research institutes, consortia, initiatives, biobanks and core facilities.
+- [[_Standards]] covers data format standards, terminologies, ontologies and metadata frameworks.
+- [[_Platforms]] covers repositories, data platforms and clinical data capture systems.
+- [[_Governance]] covers national and European infrastructures, policies, working groups and frameworks.
 
 ## Structural axes
 
@@ -36,7 +43,7 @@ Cognitive and behavioural neuroscience lacks the unified data standard that [[BI
 [[OME File Formats]] (OME-TIFF and OME-Zarr) are the open standards for biological microscopy data, produced by the [[OME]] consortium and implemented through the [[OMERO]] image management platform. Data quality and metadata are governed through [[QUAREP-LiMi]] and [[REMBI]]. Reference datasets from published studies are curated in [[IDR]], while [[BioImage Archive]] serves as the broad-intake archive for all biological image data submitted under open access mandates. National platforms are federated through [[France BioImaging]] and its European counterpart [[Euro-BioImaging]], with [[GT-GeDeM]] coordinating FAIR data management practices for microscopy platforms in France.
 
 ### Genomics and single-cell data
-Genomic sequencing produces data at three successive levels, each with its own formats and repositories. Raw reads ([[FASTQ]]) are the direct sequencer output and are deposited in open archives ([[ENA]], [[DDBJ]], [[SRA]]) or in controlled-access repositories ([[EGA]], [[dbGaP]]) for sensitive human data. Aligned reads ([[SAM-BAM-CRAM]]) are produced by mapping FASTQ reads to a reference genome and are the working format for all downstream analyses. Human BAM/CRAM is typically archived in [[EGA]] or [[dbGaP]] under controlled access. Variants ([[VCF]]) are derived from aligned reads by variant calling and represent an anonymised, aggregate summary that can usually be shared openly. They are deposited in [[EVA]] (Europe) or dbSNP (US). [[VRS]] (Variant Representation Specification) is the [[GA4GH]] standard for computationally precise, globally unique variant identifiers that complement VCF notation across genome builds. For expression studies, the endpoint is count matrices rather than VCF, deposited in [[NCBI GEO]] (open) or [[EGA]] (controlled access). All of these are governed by [[GA4GH]] standards for data access and interoperability. Single-cell data uses [[AnnData]] as the exchange format and [[Cell Ontology]] for cell type annotation, with [[BICAN]] providing the international cell atlas reference and [[CELLxGENE]] the primary open portal for exploration and download.
+Genomic sequencing produces data at three successive levels, each with its own formats and repositories. Raw reads ([[FASTQ]]) are the direct sequencer output and are deposited in open archives ([[ENA]], [[DDBJ]], [[SRA]]) or in controlled-access repositories ([[EGA]], [[dbGaP]]) for sensitive human data. Aligned reads ([[SAM-BAM-CRAM]]) are produced by mapping FASTQ reads to a reference genome and are the working format for all downstream analyses. Human BAM/CRAM is typically archived in [[EGA]] or [[dbGaP]] under controlled access. Variants ([[VCF]]) are derived from aligned reads by variant calling and represent an anonymised, aggregate summary that can usually be shared openly. They are deposited in [[EVA]] (Europe) or [[dbSNP]] (US). [[VRS]] (Variant Representation Specification) is the [[GA4GH]] standard for computationally precise, globally unique variant identifiers that complement VCF notation across genome builds. For expression studies, the endpoint is count matrices rather than VCF, deposited in [[NCBI GEO]] (open) or [[EGA]] (controlled access). All of these are governed by [[GA4GH]] standards for data access and interoperability. Single-cell data uses [[AnnData]] as the exchange format and [[Cell Ontology]] for cell type annotation, with [[BICAN]] providing the international cell atlas reference and [[CELLxGENE]] the primary open portal for exploration and download.
 
 ### Rare disease and phenotyping
 [[HPO]] and [[ORDO]] are the primary phenotyping standards for rare neurological disease. [[HPO]] is the primary phenotype vocabulary in [[Phenopackets]], the [[GA4GH]] standard for computable genotype-phenotype data exchange. [[ClinVar]] is the primary reference database for variant pathogenicity classifications, curated by [[ClinGen]] expert panels covering hereditary neurological diseases. [[MONDO]] harmonises disease classifications across [[ICD-10]], [[OMIM]], and [[ORDO]] into a single hierarchy. [[BBMRI-ERIC]] promotes [[Phenopackets]] and [[OMOP CDM]] for cross-biobank discoverability across European biobank networks.
@@ -53,10 +60,6 @@ Making data FAIR requires description at two levels: the experiment and the repo
 ### Study registration and data management planning
 Open science mandates require that studies are registered and data management planned before data collection begins. [[OSF]] supports pre-registration and registered reports, reducing publication bias by committing hypotheses and analysis plans in advance. For clinical trials, registration in [[ClinicalTrials.gov]] or the EU [[CTIS]] is legally mandatory. [[OPIDoR]] provides the French national infrastructure for data management plans, aligned with [[ANR Open Science Policy]] and [[FAIR Principles]].
 
-
-## Browse by directory
-
-The graph is organised across four directories, each with a dedicated sub-MOC with a full alphabetical index of its nodes. [[_Actors]] covers research institutes, consortia, initiatives, biobanks and core facilities. [[_Standards]] covers data format standards, terminologies, ontologies and metadata frameworks. [[_Platforms]] covers repositories, data platforms and clinical data capture systems. [[_Governance]] covers national and European infrastructures, policies, working groups and frameworks.
 
 ## Node structure
 

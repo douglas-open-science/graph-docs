@@ -26,6 +26,21 @@ The standard template for all new vault nodes. Use this for any new entry in
 
 ---
 
+## Directory Assignment
+
+When creating a new node, place it in the directory that best matches its primary function:
+
+| Directory | Primary function | Examples |
+|---|---|---|
+| **Actors** | Entities whose primary activity is conducting or funding research: they produce data, run studies, employ researchers, or host core facilities. | Research institutes, cohort projects, biobanks, core facilities, research alliances of institutes |
+| **Standards** | Specifications, terminologies, ontologies, metadata schemas, and file formats. | BIDS, NWB, SNOMED CT, OMOP CDM, VCF |
+| **Platforms** | Repositories, data portals, clinical data capture systems, and analysis environments. | OpenNeuro, EGA, REDCap, EBRAINS, OPIDoR |
+| **Governance** | Entities whose primary activity is governing, standardising, regulating, or providing shared infrastructure for research: they set rules, issue mandates, operate shared services, or run working groups. | Policy bodies, ERICs, national research infrastructures, standards consortia, working groups, legal frameworks, shared infrastructure initiatives |
+
+Borderline cases: when an entity both conducts research and governs infrastructure (e.g. EMBL), place it where its primary role in this vault is — usually determined by whether it appears in the vault primarily as a data producer or as an infrastructure/standards operator.
+
+---
+
 ## Frontmatter Field Reference
 
 | Field | Required | Values / Notes |

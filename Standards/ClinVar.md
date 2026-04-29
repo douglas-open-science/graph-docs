@@ -34,6 +34,7 @@ Clinical significance uses a five-tier classification: Pathogenic, Likely pathog
 ## Connections
 - Operated by: NCBI / NIH
 - Expert curation upstream: [[ClinGen]]
+- Accessions forwarded to: [[dbSNP]] (for genome mapping and rs number assignment)
 - Cross-references: [[OMIM]] (disease entries), [[HPO]] (phenotype terms), [[MONDO]] (disease ontology)
 - Variant formats: [[VCF]], [[VRS]] (computed identifiers)
 - Related: [[EVA]] (EMBL-EBI open variant archive), [[Phenopackets]] (variant-phenotype linking)
