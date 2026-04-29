@@ -9,8 +9,6 @@ domain:
   - clinical
 status: active
 founded: 2012
-sources:
-  - https://www.transceleratebiopharmainc.com
 verified: true
 dg-publish: true
 ---

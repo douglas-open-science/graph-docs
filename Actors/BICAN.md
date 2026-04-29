@@ -46,7 +46,7 @@ BICAN spans several complementary projects:
 
 ## Connections
 - Parent programme: [[NIH BRAIN Initiative]]
-- Data archives: [[NeMO Archive]], [[DANDI Archive]]
+- Data archives: [[NeMO Archive]], [[DANDI Archive]], [[CELLxGENE]]
 - Standards: [[NWB]], [[BIDS]], [[UBERON]], [[Cell Ontology]], [[GA4GH]], [[AnnData]]
 - Annotation: [[GO]]
 

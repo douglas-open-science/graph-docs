@@ -13,8 +13,6 @@ status: active
 founded: 2013
 parent_org: W3C (World Wide Web Consortium)
 icon: https://www.w3.org/favicon.ico
-sources:
-  - https://www.w3.org/TR/prov-o/
 verified: true
 dg-publish: true
 ---

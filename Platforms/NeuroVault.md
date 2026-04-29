@@ -10,9 +10,6 @@ domain:
 status: active
 founded: 2013
 parent_org: Stanford University / Poldrack Lab
-sources:
-  - https://neurovault.org
-  - https://doi.org/10.3389/fninf.2015.00008
 verified: true
 dg-publish: true
 ---

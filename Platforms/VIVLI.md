@@ -9,8 +9,6 @@ domain:
   - clinical
 status: active
 founded: 2016
-sources:
-  - https://vivli.org
 verified: true
 dg-publish: true
 ---

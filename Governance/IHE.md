@@ -12,9 +12,6 @@ status: active
 founded: 1998
 parent_org: HIMSS / RSNA (founding sponsors; now independent)
 tags:
-sources:
-  - https://www.ihe.net
-  - https://www.ihe-europe.net
 verified: true
 dg-publish: true
 ---

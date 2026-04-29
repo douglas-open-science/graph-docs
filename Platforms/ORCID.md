@@ -13,9 +13,6 @@ founded: 2012
 parent_org: Independent non-profit membership organisation
 tags:
   - icm/uses
-sources:
-  - https://orcid.org
-  - https://info.orcid.org/what-is-orcid/
 verified: true
 dg-publish: true
 ---
@@ -38,10 +35,10 @@ A key mechanism is the "push" workflow used by publishers, funders and repositor
 
 ORCID iDs are embedded throughout the infrastructure in this graph:
 
-- **Repositories**: [[OpenNeuro]], [[Zenodo]], [[OSF]], [[EGA]], [[DANDI Archive]], [[Recherche Data Gouv]] all collect ORCID iDs at deposit and embed them in dataset metadata
-- **Publications**: [[Preprint Servers]] (bioRxiv, medRxiv), [[HAL]] and all major journals collect ORCID at submission
-- **Funding**: [[ANR Open Science Policy]] and [[EC Open Science Policy]] require ORCID for grant applications through their respective systems; the EC uses ORCID in the Horizon Europe participant portal
-- **Identifiers**: [[DataCite]] metadata schema includes ORCID as the preferred creator identifier; [[DCAT]] profiles in [[EOSC]] and [[Recherche Data Gouv]] recommend ORCID for contributor identification
+- Repositories: [[OpenNeuro]], [[Zenodo]], [[OSF]], [[EGA]], [[DANDI Archive]], [[Recherche Data Gouv]] all collect ORCID iDs at deposit and embed them in dataset metadata
+- Publications: [[Preprint Servers]] (bioRxiv, medRxiv), [[HAL]] and all major journals collect ORCID at submission
+- Funding: [[ANR Open Science Policy]] and [[EC Open Science Policy]] require ORCID for grant applications through their respective systems; the EC uses ORCID in the Horizon Europe participant portal
+- Identifiers: [[DataCite]] metadata schema includes ORCID as the preferred creator identifier; [[DCAT]] profiles in [[EOSC]] and [[Recherche Data Gouv]] recommend ORCID for contributor identification
 
 ## Relationship to ROR and Other Identifiers
 

@@ -12,9 +12,6 @@ domain:
 status: active
 founded: 2011
 parent_org: Etalab / Direction interministérielle du numérique (DINUM)
-sources:
-  - https://www.data.gouv.fr
-  - https://www.etalab.gouv.fr
 verified: true
 dg-publish: true
 ---

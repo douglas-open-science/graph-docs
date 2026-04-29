@@ -11,8 +11,6 @@ domain:
 status: active
 founded: 2013
 parent_org: Yale University
-sources:
-  - https://yoda.yale.edu
 verified: true
 dg-publish: true
 ---

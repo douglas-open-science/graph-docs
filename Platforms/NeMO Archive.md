@@ -11,8 +11,6 @@ domain:
 status: active
 founded: 2017
 parent_org: University of Maryland / NIH BRAIN Initiative
-sources:
-  - https://nemoarchive.org
 verified: true
 dg-publish: true
 ---

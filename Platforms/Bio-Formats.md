@@ -10,9 +10,6 @@ domain:
 status: active
 founded: 2005
 parent_org: Open Microscopy Environment / University of Dundee
-sources:
-  - https://www.openmicroscopy.org/bio-formats/
-  - https://bio-formats.readthedocs.io/en/stable/about/index.html
 verified: true
 dg-publish: true
 ---

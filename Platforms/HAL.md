@@ -15,9 +15,6 @@ founded: 2001
 parent_org: CCSD (Centre pour la Communication Scientifique Directe) / CNRS
 tags:
   - icm/uses
-sources:
-  - https://hal.science
-  - https://www.ccsd.cnrs.fr
 verified: true
 dg-publish: true
 ---

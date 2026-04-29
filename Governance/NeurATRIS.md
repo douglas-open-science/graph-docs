@@ -15,9 +15,6 @@ founded: 2012
 parent_org: CEA / Investissements d'Avenir PIA
 tags:
   - icm/participates
-sources:
-  - https://www.neuratris.com
-  - https://anr.fr/ProjetIA-11-INBS-0011
 verified: true
 dg-publish: true
 ---

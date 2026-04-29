@@ -15,8 +15,6 @@ founded: 2010
 parent_org: Paris Brain Institute
 tags:
   - icm/participates
-sources:
-  - https://banqueadn.institutducerveau.org
 verified: true
 dg-publish: true
 ---

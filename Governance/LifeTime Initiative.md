@@ -11,9 +11,6 @@ domain:
   - multimodal
 status: active
 founded: 2020
-sources:
-  - https://lifetime-initiative.eu
-  - https://doi.org/10.1038/s41586-020-2715-9
 verified: true
 dg-publish: true
 ---

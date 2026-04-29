@@ -10,9 +10,6 @@ domain:
 status: active
 founded: 2002
 parent_org: European Commission / EU Member States
-sources:
-  - https://www.esfri.eu/background
-  - https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/european-research-infrastructures/esfri_en
 verified: true
 dg-publish: true
 ---

@@ -13,9 +13,6 @@ founded: 2009
 parent_org: Independent non-profit membership organisation
 tags:
   - icm/uses
-sources:
-  - https://datacite.org
-  - https://schema.datacite.org
 verified: true
 dg-publish: true
 ---

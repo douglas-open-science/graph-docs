@@ -10,9 +10,6 @@ domain:
   - clinical
 status: active
 founded: 2013
-sources:
-  - https://www.ga4gh.org/about-us/
-  - https://www.ga4gh.org/genomic-data-toolkit/
 verified: true
 dg-publish: true
 ---

@@ -11,9 +11,6 @@ founded: 2016
 parent_org: Stanford Center for Reproducible Neuroscience
 tags:
   - icm/uses
-icon: https://openneuro.org/favicon.ico
-sources:
-  - https://openneuro.org
 verified: true
 dg-publish: true
 ---

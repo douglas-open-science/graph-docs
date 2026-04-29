@@ -12,9 +12,6 @@ domain:
 status: active
 founded: 2021
 parent_org: McGill University / CONP / ReproNim
-sources:
-  - https://neurobagel.org
-  - https://github.com/neurobagel
 verified: true
 dg-publish: true
 ---
@@ -35,11 +32,11 @@ Neurobagel uses a hub-and-spoke federated model. Each institution deploys a Neur
 - Linked data / semantic web representation (JSON-LD, knowledge graphs)
 - DataLad backend for imaging data download from participating nodes
 
-## Public Nodes (as of 2025)
-- **OpenNeuro**: growing subset of OpenNeuro datasets annotated by community
-- **INDI**: International Neuroimaging Data-sharing Initiative datasets
-- **Quebec Parkinson Network**: federated access (discovery only, no download)
-- **ENIGMA-Parkinson's WG**: pilot deployment across 4 Dutch sites (2025)
+## Public Nodes
+As documented at https://neurobagel.org/user_guide/public_nodes/, three public nodes are currently available:
+- OpenNeuro: a growing subset of OpenNeuro datasets annotated by the community
+- INDI: public datasets from the International Neuroimaging Data-sharing Initiative
+- Quebec Parkinson Network: federated access for discovery only; no participant-level details or data download
 
 ## Companion Tool: Nipoppy
 Nipoppy is a Python package that extends [[BIDS]] for managing neuroimaging pipeline tracking and curation. It standardises the management and monitoring of neuroimaging data processing workflows, producing Neurobagel-ready metadata as output. The Neurobagel+Nipoppy stack provides a complete pipeline from raw data curation to federated discovery.
@@ -53,5 +50,6 @@ Nipoppy is a Python package that extends [[BIDS]] for managing neuroimaging pipe
 ## Resources
 - https://neurobagel.org
 - https://query.neurobagel.org (public query tool)
+- https://neurobagel.org/user_guide/public_nodes/ (current public nodes list)
 - https://github.com/neurobagel (source code)
 - https://neurobagel.org/nipoppy/overview/ (Nipoppy documentation)

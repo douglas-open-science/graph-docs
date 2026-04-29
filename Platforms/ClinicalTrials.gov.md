@@ -12,8 +12,6 @@ founded: 2000
 parent_org: National Library of Medicine (NLM) / NIH
 tags:
   - icm/uses
-sources:
-  - https://clinicaltrials.gov
 verified: true
 dg-publish: true
 ---

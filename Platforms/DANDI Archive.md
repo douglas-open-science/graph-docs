@@ -12,8 +12,6 @@ status: active
 founded: 2020
 parent_org: NIH BRAIN Initiative / Simons Foundation
 icon: https://dandiarchive.org/favicon.ico
-sources:
-  - https://dandiarchive.org
 verified: true
 dg-publish: true
 ---

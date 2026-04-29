@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2015
 parent_org: Satija Lab / New York Genome Center
-sources:
-  - https://satijalab.org/seurat/
-  - https://doi.org/10.1038/nbt.3192
 verified: true
 dg-publish: true
 ---

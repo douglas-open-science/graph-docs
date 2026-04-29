@@ -12,8 +12,6 @@ founded: 2013
 parent_org: CNRS (Mission pour les Initiatives Transverses et Interdisciplinaires)
 tags:
   - icm/participates
-sources:
-  - https://rtmfm.cnrs.fr
 verified: true
 dg-publish: true
 ---

@@ -16,9 +16,6 @@ founded: 2005
 parent_org: OME Consortium
 tags:
   - icm/uses
-sources:
-  - https://www.openmicroscopy.org/ome-files/
-  - https://ngff.openmicroscopy.org
 verified: true
 dg-publish: true
 ---

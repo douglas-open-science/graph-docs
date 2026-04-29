@@ -11,8 +11,6 @@ domain:
 status: active
 founded: 2016
 parent_org: European Commission — DG Research and Innovation (DG RTD)
-sources:
-  - https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/open-science_en
 verified: true
 dg-publish: true
 ---

@@ -10,8 +10,6 @@ domain:
 status: active
 founded: 2021
 parent_org: EMBL-EBI
-sources:
-  - https://www.ebi.ac.uk/bioimage-archive/
 verified: true
 dg-publish: true
 ---

@@ -13,10 +13,6 @@ founded: 2020
 parent_org: Human Brain Project / EU Horizon
 tags:
   - icm/participates
-icon: https://ebrains.eu/favicon.ico
-sources:
-  - https://ebrains.eu
-  - https://ebrains.eu/services/data-and-knowledge
 verified: true
 dg-publish: true
 ---

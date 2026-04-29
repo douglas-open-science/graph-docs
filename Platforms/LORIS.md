@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2002
 parent_org: McGill University / MCIN
-sources:
-  - https://loris.ca
-  - https://mcin.ca/technology/loris/
 verified: true
 dg-publish: true
 ---

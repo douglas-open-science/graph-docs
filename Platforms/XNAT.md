@@ -12,9 +12,6 @@ founded: 2004
 parent_org: Washington University School of Medicine
 tags:
   - icm/uses
-sources:
-  - https://www.xnat.org
-  - https://doi.org/10.1385/NI:5:1:11
 verified: true
 dg-publish: true
 ---

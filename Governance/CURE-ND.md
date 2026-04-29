@@ -13,8 +13,6 @@ founded: 2020
 parent_org: DZNE / Paris Brain Institute / Mission Lucidity / UK DRI
 tags:
   - icm/participates
-sources:
-  - https://www.ukdri.ac.uk/partners/cure-nd
 verified: true
 dg-publish: true
 ---

@@ -11,9 +11,6 @@ status: active
 founded: 2018
 parent_org: European Commission
 icon: https://eosc.eu/favicon.ico
-sources:
-  - https://eosc.eu
-  - https://eosc.eu/eosc-association
 verified: true
 dg-publish: true
 ---

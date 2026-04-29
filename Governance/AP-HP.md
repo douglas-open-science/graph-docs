@@ -13,10 +13,6 @@ founded: 1849
 parent_org: French Ministry of Health
 tags:
   - icm/participates
-sources:
-  - https://www.aphp.fr
-  - https://eds.aphp.fr
-  - https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000034131750
 verified: true
 dg-publish: true
 ---

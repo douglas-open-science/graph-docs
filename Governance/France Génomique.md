@@ -10,9 +10,6 @@ domain:
 status: active
 founded: 2012
 parent_org: ANR / Investissements d'Avenir PIA
-sources:
-  - https://www.france-genomique.org/france-genomique/?lang=en
-  - https://anr.fr/ProjetIA-10-INBS-0009
 verified: true
 dg-publish: true
 ---

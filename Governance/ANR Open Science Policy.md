@@ -13,8 +13,6 @@ founded: 2019
 parent_org: Agence Nationale de la Recherche
 tags:
   - icm/uses
-sources:
-  - https://anr.fr/fr/lanr-et-la-recherche/engagements-et-valeurs/la-science-ouverte/
 verified: true
 dg-publish: true
 ---

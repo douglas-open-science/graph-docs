@@ -12,8 +12,6 @@ founded: 2006
 parent_org: OME Consortium (University of Dundee)
 tags:
   - icm/uses
-sources:
-  - https://www.openmicroscopy.org/omero/
 verified: true
 dg-publish: true
 ---

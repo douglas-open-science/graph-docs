@@ -12,9 +12,6 @@ founded: 2014
 parent_org: NIF / SciCrunch (UCSD)
 tags:
   - icm/uses
-sources:
-  - https://www.rrids.org
-  - https://scicrunch.org
 verified: true
 dg-publish: true
 ---

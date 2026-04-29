@@ -12,9 +12,6 @@ status: active
 founded: 2015
 parent_org: INCa (Institut National du Cancer)
 tags:
-sources:
-  - https://ig-osiris.cancer.fr/ig/osiris/
-  - https://pmc.ncbi.nlm.nih.gov/articles/PMC8140800/
 verified: true
 dg-publish: true
 ---
@@ -46,7 +43,7 @@ OSIRIS relies on international standards throughout:
 ## Connections
 - Funded by: INCa (Institut National du Cancer)
 - Implements: [[HL7 FHIR]] (FHIR R4 Implementation Guide)
-- Uses: [[ICD-10]], [[MedDRA]], [[RxNorm]], [[ATC]], [[VCF]], [[OMOP CDM]]
+- Uses: [[ICD-10]], [[ICD-O-3]] (tumour morphology), [[MedDRA]], [[RxNorm]], [[ATC]], [[VCF]], [[OMOP CDM]]
 
 ## Resources
 - FHIR IG: https://ig-osiris.cancer.fr/ig/osiris/

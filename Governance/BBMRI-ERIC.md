@@ -14,9 +14,6 @@ founded: 2013
 parent_org: ESFRI / EU Member States
 tags:
   - icm/participates
-sources:
-  - https://www.bbmri-eric.eu
-  - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013D0701
 verified: true
 dg-publish: true
 ---

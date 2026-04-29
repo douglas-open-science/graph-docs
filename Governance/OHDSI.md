@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2014
 parent_org: Columbia University (coordinating)
-sources:
-  - https://ohdsi.org
-  - https://www.ohdsi.org/data-standardization/
 verified: true
 dg-publish: true
 ---

@@ -15,8 +15,6 @@ founded: 2021
 parent_org: IFB / ANR Equipex+ PIA3
 tags:
   - icm/participates
-sources:
-  - https://www.france-bioinformatique.fr/en/mudis4ls/
 verified: true
 dg-publish: true
 ---

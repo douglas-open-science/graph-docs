@@ -12,10 +12,6 @@ founded: 2012
 parent_org: Investissements d'Avenir PIA / ANR
 tags:
   - icm/participates
-sources:
-  - https://france-bioimaging.org/
-  - https://france-bioimaging.org/access/
-  - https://france-bioimaging.org/community/international-partners-cooperation/euro-bioimaging/
 verified: true
 dg-publish: true
 ---

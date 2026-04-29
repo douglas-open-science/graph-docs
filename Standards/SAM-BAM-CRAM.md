@@ -16,9 +16,6 @@ founded: 2009
 parent_org: GA4GH / hts-specs community (Heng Li / Sanger Institute)
 tags:
   - icm/uses
-sources:
-  - https://samtools.github.io/hts-specs/SAMv1.pdf
-  - https://samtools.github.io/hts-specs/CRAMv3.pdf
 verified: true
 dg-publish: true
 ---

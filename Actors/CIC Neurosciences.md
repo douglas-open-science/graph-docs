@@ -16,8 +16,6 @@ founded: 1995
 parent_org: Inserm / AP-HP
 tags:
   - icm/participates
-sources:
-  - https://www.cic-neurosciences.com
 verified: true
 dg-publish: true
 ---

@@ -14,9 +14,6 @@ status: completed
 founded: 2019
 parent_org: European Commission (Horizon 2020)
 tags:
-sources:
-  - https://www.eosc-life.eu
-  - https://workflowhub.eu
 verified: true
 dg-publish: true
 ---

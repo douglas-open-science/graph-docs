@@ -12,9 +12,6 @@ founded: 2019
 parent_org: ROR Community (California Digital Library / Crossref / DataCite / ISNI)
 tags:
   - icm/uses
-sources:
-  - https://ror.org
-  - https://ror.org/about
 verified: true
 dg-publish: true
 ---

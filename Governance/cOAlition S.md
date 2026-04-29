@@ -13,8 +13,6 @@ status: active
 founded: 2018
 parent_org: Science Europe (secretariat)
 tags:
-sources:
-  - https://www.coalition-s.org
 verified: true
 dg-publish: true
 ---

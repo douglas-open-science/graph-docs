@@ -11,12 +11,8 @@ domain:
 status: active
 founded: 2005
 tags:
-sources:
-  - https://incf.org/about-incf
-  - https://www.incf.org/network/nodes/france
 verified: true
 dg-publish: true
-icon: https://summerofcode.withgoogle.com/media/org/incf/gnryoa8kunjogh9a-360.png
 ---
 
 # INCF — International Neuroinformatics Coordinating Facility

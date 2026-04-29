@@ -12,9 +12,6 @@ domain:
 status: active
 founded: 2019
 parent_org: Independent / University of Bristol (founding secretariat)
-sources:
-  - https://www.reproducibilitynetwork.com
-  - https://www.recherche-reproductible.fr
 verified: true
 dg-publish: true
 ---

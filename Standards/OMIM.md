@@ -11,8 +11,6 @@ domain:
 status: active
 founded: 1966
 parent_org: Johns Hopkins University / McKusick-Nathans Institute of Genetic Medicine
-sources:
-  - https://omim.org
 verified: true
 dg-publish: true
 ---

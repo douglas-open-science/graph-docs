@@ -14,9 +14,6 @@ domain:
 status: active
 founded: 2019
 parent_org: NIH SPARC Program / SPARC Consortium
-sources:
-  - https://docs.sparc.science/docs/sparc-data-structure
-  - https://sparc.science
 verified: true
 dg-publish: true
 ---

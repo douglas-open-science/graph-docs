@@ -10,9 +10,6 @@ domain:
 status: active
 founded: 2016
 parent_org: Inria / UNESCO
-sources:
-  - https://www.softwareheritage.org
-  - https://www.softwareheritage.org/save
 verified: true
 dg-publish: true
 ---
@@ -25,7 +22,7 @@ Software Heritage is a non-profit initiative launched by Inria (France) in 2016 
 For research software, Software Heritage provides long-term archival and persistent identifiers (SWHIDs) for software code, directly addressing the reproducibility problem where cited software disappears when repositories are deleted or renamed. Under [[Ouvrir la Science]] and the Second PNSO ([[Ouvrir la Science]]), French publicly funded researchers are encouraged to deposit their research software in Software Heritage as part of open science compliance.
 
 ## SWHID — Software Hash Identifiers
-The **SWHID** (Software Heritage persistent Identifier) is a content-addressed, intrinsic identifier for software objects:
+The SWHID (Software Heritage persistent Identifier) is a content-addressed, intrinsic identifier for software objects:
 - `swh:1:snp:...`: snapshot of a repository at a point in time
 - `swh:1:rev:...`: a specific commit/revision
 - `swh:1:dir:...`: a directory tree
@@ -37,7 +34,7 @@ SWHIDs are computed from the content itself (like a cryptographic hash), meaning
 Software Heritage is deeply integrated with [[HAL]], France's national open access archive:
 - HAL automatically archives source code referenced in software deposits
 - Researchers can deposit software via HAL and receive a HAL identifier + a SWHID for the archived code
-- This integration implements the **software citation** pillar of [[Ouvrir la Science]]
+- This integration implements the software citation pillar of [[Ouvrir la Science]]
 
 ## Research Software Citation
 Software Heritage enables the FORCE11 Software Citation Principles and the CITATION.cff format. CITATION.cff is a machine-readable citation file in YAML placed at the root of a repository, specifying how to cite the software. CodeMeta is a JSON-LD metadata format for research software, supported by Software Heritage and [[Zenodo]].

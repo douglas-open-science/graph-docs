@@ -12,9 +12,6 @@ domain:
 status: active
 founded: 2023
 parent_org: European Medicines Agency (EMA) / European Commission
-sources:
-  - https://euclinicaltrials.eu
-  - https://www.ema.europa.eu/en/human-regulatory-overview/research-and-development/clinical-trials-human-medicines/clinical-trials-regulation
 verified: true
 dg-publish: true
 ---

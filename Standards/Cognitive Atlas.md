@@ -28,6 +28,7 @@ The ontology has two main branches. Cognitive concepts are mental processes with
 
 ## Connections
 - Used with: [[BIDS]] (task field references Cognitive Atlas identifiers)
+- Used by: [[Neurosynth]] (Cognitive Atlas terms drive text-mining and meta-analysis)
 
 ## Resources
 - https://www.cognitiveatlas.org

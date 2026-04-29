@@ -15,10 +15,6 @@ founded: 2012
 parent_org: Investissements d'Avenir PIA / ANR
 tags:
   - icm/participates
-sources:
-  - https://www.france-bioinformatique.fr
-  - https://elixir-europe.org/about-us/who-we-are/nodes/france
-  - https://anr.fr/ProjetIA-11-INBS-0013
 verified: true
 dg-publish: true
 ---

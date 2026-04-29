@@ -12,10 +12,6 @@ domain:
 status: active
 founded: 2018
 parent_org: UKRI / DHSC / Wellcome Trust / BHF / Cancer Research UK / ESRC / EPSRC (9 funders total)
-sources:
-  - https://www.hdruk.ac.uk
-  - https://healthdatagateway.org
-  - https://www.hdruk.ac.uk/about-us/funders/
 verified: true
 dg-publish: true
 ---

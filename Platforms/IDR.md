@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2016
 parent_org: EMBL-EBI / University of Dundee / OME Consortium
-sources:
-  - https://idr.openmicroscopy.org
-  - https://doi.org/10.1038/nmeth.4326
 verified: true
 dg-publish: true
 ---

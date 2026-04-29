@@ -12,8 +12,6 @@ domain:
 status: active
 founded: 2001
 parent_org: US National Library of Medicine (NLM)
-sources:
-  - https://www.nlm.nih.gov/research/umls/rxnorm/
 verified: true
 dg-publish: true
 ---
@@ -24,7 +22,7 @@ dg-publish: true
 RxNorm is a normalised naming system for clinical drugs produced and maintained by the US National Library of Medicine (NLM). It provides standard names and identifiers for medications at the clinical level, covering drug ingredients, strengths, dose forms, and branded and generic names, and links them to many drug vocabularies commonly used in pharmacy management and drug interaction software. RxNorm is the primary drug terminology used in [[OMOP CDM]] medication records.
 
 ## Concept Hierarchy
-RxNorm organises drug concepts into a hierarchy from most general to most specific. An **Ingredient** is the active moiety (e.g. levodopa, carbidopa). A **Clinical Drug Component** adds strength (e.g. levodopa 100 mg). A **Clinical Drug Form** adds dose form (e.g. levodopa oral tablet). A **Clinical Drug** specifies ingredient, strength, and dose form together (e.g. levodopa 100 mg oral tablet). A **Branded Drug** is the trade name version (e.g. Sinemet). **Clinical Pack** and **Branded Pack** represent multi-drug combination products.
+RxNorm organises drug concepts into a hierarchy from most general to most specific. An ingredient is the active moiety (e.g. levodopa, carbidopa). A clinical drug component adds strength (e.g. levodopa 100 mg). A clinical drug form adds dose form (e.g. levodopa oral tablet). A clinical drug specifies ingredient, strength, and dose form together (e.g. levodopa 100 mg oral tablet). A branded drug is the trade name version (e.g. Sinemet). Clinical pack and branded pack represent multi-drug combination products.
 
 ## Role in Clinical Data Standards
 [[OMOP CDM]] uses RxNorm as its standard drug vocabulary; all medication records are mapped to RxNorm concept IDs via the OMOP Vocabulary (browsable at https://athena.ohdsi.org), with [[ATC]] used alongside RxNorm for drug class grouping. [[HL7 FHIR]] uses RxNorm codes in Medication and MedicationRequest resources as the standard US drug terminology.

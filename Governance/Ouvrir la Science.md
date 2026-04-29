@@ -16,9 +16,6 @@ founded: 2018
 parent_org: Ministere de l'Enseignement Superieur et de la Recherche
 tags:
   - icm/uses
-sources:
-  - https://www.ouvrirlascience.fr
-  - https://www.ouvrirlascience.fr/second-national-plan-for-open-science-npos/
 verified: true
 dg-publish: true
 ---

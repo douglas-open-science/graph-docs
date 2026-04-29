@@ -10,9 +10,6 @@ domain:
 status: active
 founded: 2021
 parent_org: UNESCO
-sources:
-  - https://www.unesco.org/en/open-science
-  - https://doi.org/10.54677/MNMH8546
 verified: true
 dg-publish: true
 ---

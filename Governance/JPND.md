@@ -12,8 +12,6 @@ domain:
 status: active
 founded: 2009
 parent_org: EU Member States / European Commission
-sources:
-  - https://neurodegenerationresearch.eu
 verified: true
 dg-publish: true
 ---

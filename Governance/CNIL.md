@@ -13,9 +13,6 @@ status: active
 founded: 1978
 parent_org: French State (independent administrative authority)
 tags:
-sources:
-  - https://www.cnil.fr/fr/le-cadre-national/la-loi-informatique-et-libertes
-  - https://www.cnil.fr/fr/cnil-direct/question/la-cnil-cest-quoi
 verified: true
 dg-publish: true
 ---

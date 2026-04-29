@@ -11,8 +11,6 @@ domain:
 status: active
 founded: 1999
 parent_org: Telemedicine Technologies (Boulogne-Billancourt, France)
-sources:
-  - https://tentelemed.com/clinical-research/
 verified: true
 dg-publish: true
 ---
@@ -23,15 +21,15 @@ dg-publish: true
 CleanWEB is a French electronic clinical trial management platform developed by Telemedicine Technologies (Boulogne-Billancourt). It provides a modular, GDPR-compliant suite for the electronic management of clinical studies and patient registries. Since 2003, AP-HP has contracted with Telemedicine Technologies for institutional use of CleanWEB as the standard eCRF platform for its clinical trials.
 
 ## Key Modules
-- **eCRF**: electronic Case Report Form; the core module; supports CDASH/CDISC compliance
-- **CTMS**: Clinical Trial Management System; project monitoring portal
-- **eTMF**: electronic Trial Master File
-- **eConsent**: electronic informed consent
-- **Medical Imaging**: DICOM and non-DICOM upload, anonymisation, viewer; integrates with eCRF
-- **IWRS/RTSM**: Interactive Web/Voice Response System; randomisation and trial supply management
-- **Vigilance**: pharmacovigilance and adverse event reporting
-- **Managed Access Programmes (MAP)**: compassionate use tracking
-- **CT-SCOUT**: AI-assisted patient pre-screening and trial matching module
+- eCRF: electronic Case Report Form; the core module; supports CDASH/CDISC compliance
+- CTMS: Clinical Trial Management System; project monitoring portal
+- eTMF: electronic Trial Master File
+- eConsent: electronic informed consent
+- Medical Imaging: DICOM and non-DICOM upload, anonymisation, viewer; integrates with eCRF
+- IWRS/RTSM: Interactive Web/Voice Response System; randomisation and trial supply management
+- Vigilance: pharmacovigilance and adverse event reporting
+- Managed Access Programmes (MAP): compassionate use tracking
+- CT-SCOUT: AI-assisted patient pre-screening and trial matching module
 
 ## Standards and Interoperability
 - Regulatory: CDISC (CDASH, SDTM) compliance; supports direct SAS export

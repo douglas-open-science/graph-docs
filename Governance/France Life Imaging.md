@@ -13,10 +13,6 @@ founded: 2012
 parent_org: Investissements d'Avenir PIA / ANR (coordinated by CEA)
 tags:
   - icm/participates
-sources:
-  - https://francelifeimaging.fr/about/?lang=en
-  - https://francelifeimaging.fr/about/hubs/?lang=en
-  - https://francelifeimaging.fr/about/hubs/iam-analyse-management-de-linformation/?lang=en
 verified: true
 dg-publish: true
 ---

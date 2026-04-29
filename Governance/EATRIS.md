@@ -13,9 +13,6 @@ founded: 2013
 parent_org: ESFRI
 tags:
   - icm/participates
-sources:
-  - https://eatris.eu/about/
-  - https://eatris.eu/services/
 verified: true
 dg-publish: true
 ---

@@ -10,9 +10,6 @@ domain:
 status: active
 founded: 2013
 parent_org: Forschungszentrum Jülich / Dartmouth College
-sources:
-  - https://www.datalad.org
-  - https://doi.org/10.21105/joss.03834
 verified: true
 dg-publish: true
 ---

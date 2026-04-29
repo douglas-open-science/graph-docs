@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2009
 parent_org: EU / OpenAIRE consortium (50+ organisations)
-sources:
-  - https://www.openaire.eu
-  - https://graph.openaire.eu
 verified: true
 dg-publish: true
 ---
@@ -26,12 +23,7 @@ OpenAIRE (Open Access Infrastructure for Research in Europe) is the EU's primary
 ## Key Services
 
 ### OpenAIRE Graph
-The **OpenAIRE Research Graph** (https://graph.openaire.eu) is a massive open knowledge graph connecting:
-- 160+ million publications, datasets, and software objects
-- Linked to funding information (grants from EC, ANR, ERC, Wellcome, etc.)
-- Linked to ORCID researcher identifiers
-- Linked to organisations and projects
-- Fully open and downloadable (CC0 licence)
+The OpenAIRE Research Graph (https://graph.openaire.eu) is a massive open knowledge graph. As of 2025, it covers approximately 217 million publications, 98 million research data objects, and 896K software items from 162K data sources, all linked to funding information, ORCID identifiers, and organisations. It is fully open and downloadable under a CC0 licence.
 
 The Graph powers literature search (https://explore.openaire.eu), open access monitoring, and impact tracking. It harvests metadata from [[HAL]], [[Recherche Data Gouv]], [[EGA]], [[OpenNeuro]], and hundreds of other repositories via OAI-PMH, SWORD, and REST APIs.
 
@@ -39,13 +31,13 @@ The Graph powers literature search (https://explore.openaire.eu), open access mo
 [[Zenodo]] (https://zenodo.org) is operated by OpenAIRE and CERN as the general-purpose open research repository. It accepts any research output (datasets, code, publications, presentations), assigns DOIs, and is the recommended deposit destination for EU-funded projects that lack a domain-specific repository.
 
 ### Monitor
-The **OpenAIRE Monitor** (https://monitor.openaire.eu) provides open science monitoring dashboards for institutional open access rates, funder compliance (Horizon Europe), and country and repository-level statistics.
+The OpenAIRE Monitor (https://monitor.openaire.eu) provides open science monitoring dashboards for institutional open access rates, funder compliance (Horizon Europe), and country and repository-level statistics.
 
 ### Amnesia
-**Amnesia** (https://amnesia.openaire.eu) is OpenAIRE's anonymisation tool for research datasets, designed to help researchers share sensitive data by applying k-anonymisation and other privacy-preserving transformations. It is directly relevant to health and genomics data sharing under [[EHDS]] and GDPR.
+Amnesia (https://amnesia.openaire.eu) is OpenAIRE's anonymisation tool for research datasets, designed to help researchers share sensitive data by applying k-anonymisation and other privacy-preserving transformations. It is directly relevant to health and genomics data sharing under [[EHDS]] and GDPR.
 
 ### Scholix
-OpenAIRE co-developed **Scholix** (Scholarly Link Exchange), the framework for linking publications to their underlying datasets, enabling research data citation and tracking across publishers and repositories.
+OpenAIRE co-developed Scholix (Scholarly Link Exchange), the framework for linking publications to their underlying datasets, enabling research data citation and tracking across publishers and repositories.
 
 ## Horizon Europe Compliance
 All Horizon Europe projects are required to make publications immediately open access and deposit datasets in an EOSC-compatible repository. OpenAIRE's monitoring infrastructure verifies compliance.
@@ -64,3 +56,4 @@ All Horizon Europe projects are required to make publications immediately open a
 - https://monitor.openaire.eu (OpenAIRE Monitor)
 - https://amnesia.openaire.eu (Amnesia — anonymisation tool)
 - https://graph.openaire.eu (OpenAIRE Research Graph)
+- https://www.openaire.eu/openaire-graph-year-in-review-2025 (OpenAIRE Graph 2025 year in review — graph size figures)

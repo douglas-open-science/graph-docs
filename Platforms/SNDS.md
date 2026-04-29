@@ -14,6 +14,7 @@ founded: 2016
 parent_org: CNAM (Caisse Nationale de l'Assurance Maladie)
 tags:
   - icm/uses
+verified: true
 dg-publish: true
 ---
 
@@ -45,7 +46,7 @@ Diagnoses in PMSI and CépiDC are coded using [[CIM-10]] (ICD-10). Hospital proc
 
 ## Standards and Interoperability
 
-The [[Health Data Hub]] is working on transforming SNDS extracts to [[OMOP CDM]] to support federated research. This is a project-level mapping initiative and not a native SNDS standard. [[HL7 FHIR]] is promoted by ANS (Agence du Numérique en Santé) for future health system interoperability but is not the native format of SNDS. Under [[EHDS]], the [[Health Data Hub]] is France's candidate Health Data Access Body (HDAB), with the SNDS designated as the reference dataset for French secondary use obligations.
+The [[Health Data Hub]] is working on transforming SNDS extracts to [[OMOP CDM]] to support federated research. This is a project-level mapping initiative and not a native SNDS standard. [[HL7 FHIR]] is promoted by ANS (Agence du Numérique en Santé) for future health system interoperability but is not the native format of SNDS. Under [[EHDS]], which was published in the EU Official Journal on 5 March 2025 and requires member states to designate Health Data Access Bodies by March 2027, the [[Health Data Hub]] is France's expected HDAB candidate, and the SNDS is the primary reference dataset for French secondary use obligations.
 
 ## Connections
 
@@ -62,3 +63,4 @@ The [[Health Data Hub]] is working on transforming SNDS extracts to [[OMOP CDM]]
 - Community documentation portal: https://documentation-snds.health-data-hub.fr
 - HDH access page: https://www.health-data-hub.fr/page/acces-aux-donnees-du-snds
 - CNAM statistics and open data: https://www.assurance-maladie.ameli.fr/etudes-et-statistiques/open-data
+- https://www.health-data-hub.fr/actualites/publication-reglement-sur-lespace-europeen-des-donnees-de-sante-ehds (HDH on EHDS regulation published March 2025)

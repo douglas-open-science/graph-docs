@@ -12,8 +12,6 @@ domain:
 status: active
 founded: 2021
 parent_org: ELIXIR Europe
-sources:
-  - https://rdmkit.elixir-europe.org
 verified: true
 dg-publish: true
 ---
@@ -29,10 +27,10 @@ RDMkit serves as the practical implementation guide for [[FAIR Principles]] in l
 
 ### By Role
 RDMkit provides tailored guidance for different roles in a research project:
-- **Principal Investigators**: DMP writing, data governance, funder compliance
-- **Data Stewards**: FAIR implementation, metadata, repository selection
-- **Researchers**: day-to-day data organisation, file naming, documentation
-- **IT support**: infrastructure, storage, security
+- Principal Investigators: DMP writing, data governance, funder compliance
+- Data Stewards: FAIR implementation, metadata, repository selection
+- Researchers: day-to-day data organisation, file naming, documentation
+- IT support: infrastructure, storage, security
 
 ### By Domain
 Domain-specific pages provide guidance for particular life science communities, covering bioimaging (microscopy data, OME formats, REMBI metadata), genomics (sequencing data, VCF, EGA and NCBI GEO deposition), human data (GDPR compliance, sensitive data, EGA for restricted data), and rare diseases (ORDO, HPO, ERN patient registry data).
@@ -41,7 +39,7 @@ Domain-specific pages provide guidance for particular life science communities, 
 National pages provide country-specific guidance, tools, and contacts. The France page covers IFB tools (FAIR-Checker, DMP OPIDoR), OPIDoR, HAL, Recherche Data Gouv, and Health Data Hub for health data.
 
 ### Tool Assembly
-RDMkit's **Tool Assembly** pages describe complete RDM workflows for specific contexts. For example, the IFB Tool Assembly describes the complete French life sciences RDM stack from data production to archive.
+RDMkit's Tool Assembly pages describe complete RDM workflows for specific contexts. For example, the IFB Tool Assembly describes the complete French life sciences RDM stack from data production to archive.
 
 ## Connections
 - Produced by: [[ELIXIR]]

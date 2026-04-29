@@ -13,8 +13,6 @@ founded: 2011
 parent_org: CEA NeuroSpin / Paris Brain Institute
 tags:
   - icm/uses
-sources:
-  - https://cati-neuroimaging.com
 verified: true
 dg-publish: true
 ---

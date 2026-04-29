@@ -13,9 +13,6 @@ founded: 2010
 parent_org: OBO Foundry / Monarch Initiative
 tags:
   - icm/uses
-sources:
-  - https://uberon.org
-  - https://obofoundry.org/ontology/uberon.html
 verified: true
 dg-publish: true
 ---

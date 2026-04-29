@@ -10,9 +10,6 @@ domain:
 status: active
 founded: 2018
 parent_org: Australian Government NCRIS
-sources:
-  - https://ardc.edu.au
-  - https://ardc.edu.au/services/
 verified: true
 dg-publish: true
 ---

@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2001
 parent_org: NeuroML Editorial Board / Scientific Committee
-sources:
-  - https://neuroml.org
-  - https://doi.org/10.7554/eLife.95135
 verified: true
 dg-publish: true
 ---

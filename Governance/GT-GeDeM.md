@@ -14,8 +14,6 @@ founded: 2017
 parent_org: RTmfm (Réseau Technologique Microscopie Fluorescence Multidimensionnelle) / CNRS MITI
 tags:
   - icm/participates
-sources:
-  - https://rtmfm.cnrs.fr/gt/gt-gedem/
 verified: true
 dg-publish: true
 ---

@@ -13,8 +13,6 @@ founded: 2000
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
 tags:
   - icm/uses
-sources:
-  - https://www.ncbi.nlm.nih.gov/geo/
 verified: true
 dg-publish: true
 ---

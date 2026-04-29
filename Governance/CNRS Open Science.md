@@ -12,10 +12,6 @@ founded: 2019
 parent_org: CNRS
 tags:
   - icm/uses
-sources:
-  - https://www.cnrs.fr/fr/cnrsinfo/la-science-ouverte-au-cnrs
-  - https://www.ouvrirlascience.fr/research-data-alliance-rda/
-  - https://www.incf.org/network/nodes/france
 verified: true
 dg-publish: true
 ---

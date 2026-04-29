@@ -13,9 +13,6 @@ domain:
 status: active
 founded: 2003
 parent_org: National Cancer Institute (NCI) / US National Institutes of Health
-sources:
-  - https://evs.nci.nih.gov
-  - https://ncithesaurus.nci.nih.gov
 verified: true
 dg-publish: true
 ---

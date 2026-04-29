@@ -12,9 +12,6 @@ domain:
 status: active
 founded: 2013
 parent_org: ReproNim / INCF
-sources:
-  - http://nidm.nidash.org
-  - https://doi.org/10.1038/sdata2016102
 verified: true
 dg-publish: true
 ---
@@ -32,5 +29,5 @@ NIDM (Neuroimaging Data Model) is a W3C PROV-based semantic data model for repre
 
 ## Resources
 - http://nidm.nidash.org
-- https://doi.org/10.1038/sdata2016102 (Maumet et al. 2016, Scientific Data)
+- https://doi.org/10.1038/sdata.2016.10 (Maumet et al. 2016, Scientific Data)
 - https://github.com/incf-nidash/nidm-specs

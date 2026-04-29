@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2013
 parent_org: CNRS / Aix-Marseille Université / Campus Condorcet
-sources:
-  - https://www.huma-num.fr
-  - https://documentation.huma-num.fr/humanum-en/
 verified: true
 dg-publish: true
 ---

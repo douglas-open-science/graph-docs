@@ -10,9 +10,6 @@ domain:
 status: active
 founded: 2004
 parent_org: ESFRI / EU Member States
-sources:
-  - https://ecrin.org/organisation
-  - https://ecrin.org/services
 verified: true
 dg-publish: true
 ---

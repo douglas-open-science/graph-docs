@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2007
 parent_org: OBO Foundry
-sources:
-  - https://obi-ontology.org
-  - https://obofoundry.org/ontology/obi.html
 verified: true
 dg-publish: true
 ---

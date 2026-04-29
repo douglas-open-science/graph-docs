@@ -15,10 +15,6 @@ founded: 2012
 parent_org: Orphanet (INSERM / European Commission)
 tags:
   - icm/uses
-icon: https://www.orpha.net/favicon.ico
-sources:
-  - https://www.orpha.net
-  - https://www.orphadata.com
 verified: true
 dg-publish: true
 ---

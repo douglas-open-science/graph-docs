@@ -13,8 +13,6 @@ founded: 2018
 parent_org: Ministere de l'Enseignement Superieur et de la Recherche
 tags:
   - icm/participates
-sources:
-  - https://www.ouvrirlascience.fr/the-committee-for-open-science/
 verified: true
 dg-publish: true
 ---

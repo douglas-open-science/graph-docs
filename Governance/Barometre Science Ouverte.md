@@ -11,9 +11,6 @@ domain:
 status: active
 founded: 2019
 parent_org: Ministère de l'Enseignement Supérieur et de la Recherche (MESR)
-sources:
-  - https://frenchopensciencemonitor.esr.gouv.fr
-  - https://www.ouvrirlascience.fr/the-open-science-monitor/
 verified: true
 dg-publish: true
 ---
