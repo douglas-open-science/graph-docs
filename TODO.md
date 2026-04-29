@@ -49,7 +49,9 @@ All 19 nodes completed ✅
 - [x] Software Heritage.md
 - [x] Synapse AMP-AD.md
 
-conside rermoving ## Integration in the Data Ecosystem in LOINC, per link  requirements
+- conside rermoving ## Integration in the Data Ecosystem in LOINC, per link  requirements
+- In SAM-BAM-CRAM node: "Controlled-access human genomic data is typically submitted to repositories such as EGA and dbGaP as BAM or CRAM files." But what about open access submissions?  Is it different? 
+- Consider adding a SRA platform node
 ## Completed work
 
 - **Tier 4 link discipline audit** — all 192 nodes across Standards, Platforms, Governance, and Actors audited and cleaned. Completed April 2026.
