@@ -19,34 +19,15 @@ dg-publish: true
 # Preprint Servers — bioRxiv and medRxiv
 
 ## Overview
-bioRxiv and medRxiv are the two primary preprint servers for the life sciences and clinical/health research respectively. Together they form the dominant preprint infrastructure for neuroscience and biomedical research, enabling researchers to share manuscripts publicly before (or alongside) formal peer review. Both are operated as free, not-for-profit services.
+bioRxiv and medRxiv are the two primary preprint servers for the life sciences and clinical research respectively, enabling researchers to share manuscripts publicly before or alongside formal peer review. bioRxiv was founded in 2013 by Cold Spring Harbor Laboratory (CSHL) and covers all biological sciences including neuroscience, genomics, cell biology, and bioinformatics. medRxiv was founded in 2019 by CSHL, Yale University, and BMJ and covers clinical medicine, epidemiology, and public health. Both operate as free, not-for-profit services and make all preprints immediately and openly accessible.
 
-### bioRxiv
-- Founded: 2013 by Cold Spring Harbor Laboratory (CSHL)
-- Scope: all biological sciences including neuroscience, genomics, cell biology, bioinformatics, ecology
-- Key neuroscience use: preprints of neuroimaging studies, electrophysiology, systems neuroscience, computational neuroscience, genomics
-- Many landmark open science papers in neuroscience appeared first on bioRxiv (BIDS, fMRIPrep, NWB, OpenNeuro papers)
-
-### medRxiv
-- Founded: 2019 by Cold Spring Harbor Laboratory, Yale University, and BMJ
-- Scope: clinical medicine, health sciences, epidemiology, public health
-- Key neuroscience use: clinical neurology, psychiatric epidemiology, clinical trial results, neuroimaging clinical studies, population health
-- Co-founded by Joseph Ross and Harlan Krumholz (also co-founders of the YODA Project at Yale).
-- Rapidly became the dominant preprint server for clinical research; cited in WHO evidence reviews and national clinical guidelines
-
-## Open Science Role
-Preprint servers are foundational open science infrastructure:
-- open access by default: all preprints freely available immediately
-- accelerated dissemination: manuscripts shared months before journal publication
-- DOI assignment: persistent identifiers for citation and data linking
-- version history: all revisions preserved with distinct DOIs
-- ORCID integration: author identification aligned with FAIR principles
-- recommended by journals: Nature, PLOS, eLife, BMJ, and many others encourage or require preprint posting
+## Role in open science
+Preprint servers accelerate scientific communication by making manuscripts available months before formal publication. All submissions receive DOIs for persistent citation, preserve a full version history so revisions remain traceable, and integrate [[ORCID]] identifiers for author attribution. Major journals including Nature, PLOS, eLife, and BMJ encourage or require preprint posting as part of open science practice.
 
 ## Connections
-- Operators: Cold Spring Harbor Laboratory (bioRxiv), CSHL + Yale + BMJ (medRxiv)
-- Harvested by: [[OpenAIRE]] (EU open access monitoring)
-- Standards: [[Dublin Core]] metadata, [[ORCID]] author identifiers
+- Operated by: Cold Spring Harbor Laboratory (bioRxiv), Cold Spring Harbor Laboratory / Yale University / BMJ (medRxiv)
+- Metadata standard: [[Dublin Core]]
+- Author identification: [[ORCID]]
 
 ## Resources
 - https://www.biorxiv.org

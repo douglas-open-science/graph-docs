@@ -24,7 +24,7 @@ ReproNim is a NIH-funded centre dedicated to improving reproducibility in neuroi
 
 ## Key Tools
 - ReproIn - BIDS-compatible data acquisition
-- DataLad - distributed data management
+- [[DataLad]]: distributed data management
 - ReproMan - computational environment management
 - NIDM-Terms - shared neuroimaging vocabulary
 

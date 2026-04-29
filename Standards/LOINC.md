@@ -36,15 +36,8 @@ LOINC codes cover CSF and blood biomarkers used in neurodegeneration research, i
 | 36643-5 | Brain MRI |
 | 72106-1 | MMSE total score |
 
-## Integration in the Data Ecosystem
-- **[[OMOP CDM]]** uses LOINC as one of its core standard vocabularies for measurement and observation concepts.
-- **[[HL7 FHIR]]** uses LOINC as the primary coding system for Observation resources.
-- **[[openEHR]]** archetypes reference LOINC codes for observations.
-
 ## Connections
 - Governed by: Regenstrief Institute
-- Integrated into: [[OMOP CDM]], [[HL7 FHIR]]
-- Used with: [[openEHR]] (archetypes reference LOINC codes)
 
 ## Resources
 - https://loinc.org

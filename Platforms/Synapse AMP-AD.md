@@ -22,30 +22,23 @@ dg-publish: true
 # Synapse / AMP-AD Knowledge Portal
 
 ## Overview
-Synapse is an open science platform developed and operated by Sage Bionetworks, a non-profit biomedical research organisation based in Seattle. Synapse provides infrastructure for storing, sharing, and collaborating on scientific data, code, and analyses, with a strong emphasis on reproducibility and FAIR data practices. It hosts some of the most important open multiomics datasets in neuroscience and psychiatry, including the outputs of the CommonMind Consortium, PsychENCODE, and the AMP-AD Knowledge Portal.
+Synapse is an open science platform for storing, sharing, and collaborating on biomedical research data, code, and analyses, operated by Sage Bionetworks, a non-profit based in Seattle. It is a general-purpose platform used across many disease domains, and its relevance to this vault is primarily through the AMP-AD Knowledge Portal, which makes it the main open-access hub for Alzheimer's disease multiomics data. It supports provenance tracking, versioned workflows, DOI assignment for datasets and analyses, and hosts open ML challenges (DREAM Challenges) for method development on biomedical data. It is the primary data sharing infrastructure for several large US-funded multiomics consortia in neuroscience and psychiatry, with [[AnnData]] as the standard format for expression data across these resources.
 
-The AMP-AD Knowledge Portal (https://adknowledgeportal.synapse.org) is a specialised Synapse portal for the Accelerating Medicines Partnership for Alzheimer's Disease (AMP-AD), a public-private partnership between NIH, the FDA, and pharmaceutical companies. It hosts multiomics data from postmortem human brain tissue across multiple Alzheimer's disease cohorts.
+## AMP-AD Knowledge Portal
+The AMP-AD Knowledge Portal (https://adknowledgeportal.synapse.org) is a dedicated portal for the Accelerating Medicines Partnership for Alzheimer's Disease, a public-private partnership between NIH, the FDA, and pharmaceutical companies. It hosts multiomics data from postmortem human brain tissue across multiple Alzheimer's disease cohorts, most of which are openly accessible without a data access committee approval.
 
-## Hosted Datasets Relevant to Neuroscience
+## Key Neuroscience Datasets
 
-### AMP-AD / Alzheimer's Multiomics
-- ROSMAP (Religious Orders Study and Memory and Aging Project): longitudinal Alzheimer's cohort; RNA-seq, methylation, proteomics, metabolomics
-- MSBB (Mount Sinai Brain Bank): postmortem brain transcriptomics by brain region
-- Mayo RNAseq: temporal cortex and cerebellum RNA-seq from AD and controls
-- Data types: bulk RNA-seq, scRNA-seq, spatial transcriptomics, proteomics, methylation, ATAC-seq; all in [[AnnData]] / h5ad or standard formats
+The AMP-AD portal hosts several flagship cohorts:
 
-### CommonMind Consortium (CMC)
-Lead site: Mount Sinai Neuroscience. Brain transcriptomics and epigenomics from schizophrenia, bipolar disorder, and ALS postmortem brain tissue.
+- ROSMAP (Religious Orders Study and Memory and Aging Project): longitudinal Alzheimer's cohort with bulk RNA-seq, methylation, proteomics, metabolomics, and spatial transcriptomics
+- MSBB (Mount Sinai Brain Bank): postmortem transcriptomics across multiple brain regions
+- Mayo RNAseq: temporal cortex and cerebellum RNA-seq from Alzheimer's disease cases and controls
 
-### PsychENCODE
-Lead sites include Mount Sinai Neuroscience and multiple US institutions. Multi-omics atlas of the human brain across psychiatric disorders and developmental stages. All data deposited to Synapse under controlled access aligned with [[dbGaP]].
+Beyond Alzheimer's, Synapse hosts:
 
-## Platform Features
-- Controlled access model: researchers register and agree to data use terms; no DAC approval required for most AMP-AD datasets (open access)
-- Reproducible analysis: Synapse supports provenance tracking and versioned analysis workflows via the Synapse Python/R clients
-- DOI assignment: every dataset and analysis on Synapse receives a persistent identifier
-- FAIR alignment: Synapse implements findability (metadata, DOIs), accessibility (open API), interoperability (standard formats), and reusability (clear licences)
-- Challenge platform: Synapse hosts open ML/data science challenges (DREAM Challenges) for method development on biomedical data
+- CommonMind Consortium: brain transcriptomics and epigenomics from schizophrenia, bipolar disorder, and ALS postmortem tissue
+- PsychENCODE: multi-omics atlas of the human brain across psychiatric disorders and developmental stages
 
 ## Connections
 - Operated by: Sage Bionetworks

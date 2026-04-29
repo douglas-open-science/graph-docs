@@ -17,37 +17,22 @@ dg-publish: true
 # Software Heritage
 
 ## Overview
-Software Heritage is a non-profit initiative launched by Inria (France) in 2016 under UNESCO auspices, with the mission to collect, preserve, and share all publicly available software source code. It is among the largest archives of software source code, containing 16+ billion unique source files from 250+ million software projects as of 2024, crawled from GitHub, GitLab, PyPI, npm, CRAN, and dozens of other forges and package registries.
+Software Heritage is a non-profit initiative launched by Inria in 2016 under UNESCO auspices, with the mission to collect, preserve, and share all publicly available software source code. It is one of the largest software archives in the world, containing over 16 billion unique source files from 250+ million projects as of 2024, crawled continuously from GitHub, GitLab, PyPI, npm, CRAN, and other code repositories. For research, it addresses a reproducibility problem: cited software often disappears when repositories are deleted, moved, or renamed, breaking references in publications. Software Heritage solves this by providing long-term archival and permanent identifiers that remain valid regardless of what happens to the original hosting location.
 
-For research software, Software Heritage provides long-term archival and persistent identifiers (SWHIDs) for software code, directly addressing the reproducibility problem where cited software disappears when repositories are deleted or renamed. Under [[Ouvrir la Science]] and the Second PNSO ([[Ouvrir la Science]]), French publicly funded researchers are encouraged to deposit their research software in Software Heritage as part of open science compliance.
+## Persistent identifiers for software
+When a piece of software is archived in Software Heritage, it receives a SWHID (Software Heritage persistent Identifier), a unique, permanent reference computed from the content itself rather than from its hosting location. This means the identifier stays valid even if the original repository is moved, deleted, or renamed. Researchers can include a SWHID in a publication to permanently identify the exact version of code they used, making their work reproducible long after the original repository may have changed. SWHIDs can be embedded in a CITATION.cff file, a machine-readable citation metadata file placed at the root of a repository that tells others how to cite the software.
 
-## SWHID — Software Hash Identifiers
-The SWHID (Software Heritage persistent Identifier) is a content-addressed, intrinsic identifier for software objects:
-- `swh:1:snp:...`: snapshot of a repository at a point in time
-- `swh:1:rev:...`: a specific commit/revision
-- `swh:1:dir:...`: a directory tree
-- `swh:1:cnt:...`: a single source file
-
-SWHIDs are computed from the content itself (like a cryptographic hash), meaning they are independent of the hosting location. The identifier stays valid even if the original repository is moved, deleted, or renamed. They can be cited in publications to permanently identify the exact version of software used.
-
-## HAL-Software Heritage Integration
-Software Heritage is deeply integrated with [[HAL]], France's national open access archive:
-- HAL automatically archives source code referenced in software deposits
-- Researchers can deposit software via HAL and receive a HAL identifier + a SWHID for the archived code
-- This integration implements the software citation pillar of [[Ouvrir la Science]]
-
-## Research Software Citation
-Software Heritage enables the FORCE11 Software Citation Principles and the CITATION.cff format. CITATION.cff is a machine-readable citation file in YAML placed at the root of a repository, specifying how to cite the software. CodeMeta is a JSON-LD metadata format for research software, supported by Software Heritage and [[Zenodo]].
+## Integration with French open science
+Software Heritage is integrated with [[HAL]], France's national open access archive. Researchers depositing software via HAL automatically have their source code archived in Software Heritage and receive a persistent SWHID alongside their HAL identifier. This pathway implements the software citation pillar of [[Ouvrir la Science]], which encourages French publicly funded researchers to archive and cite research software as a first-class research output.
 
 ## Connections
 - Founded by: Inria + UNESCO
 - Integrated with: [[HAL]] (French national software archive pathway)
 - Implements: [[Ouvrir la Science]] (software pillar)
-- Referenced by: [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]]
 
 ## Resources
 - https://www.softwareheritage.org
-- https://archive.softwareheritage.org (Software Heritage Archive — search and browse)
+- https://archive.softwareheritage.org (archive — search and browse)
 - https://www.softwareheritage.org/save (Save Code Now — deposit a repository)
 - https://hal.science (HAL — French integrated deposit pathway)
 - https://citation-file-format.github.io (CITATION.cff format)

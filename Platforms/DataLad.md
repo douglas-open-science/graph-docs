@@ -17,14 +17,10 @@ dg-publish: true
 # DataLad
 
 ## Overview
-DataLad is a free and open-source distributed data management system for the joint version control of code, data, and the relationships between them, built on top of Git and git-annex. Developed from 2013 through a collaboration between the Institute of Neuroscience and Medicine at Forschungszentrum Jülich and the Center for Open Neuroscience at Dartmouth College, it was initially designed for neuroscience but has since expanded to any domain requiring reproducible data workflows. A DataLad dataset is a Git repository extended with git-annex to support large file versioning without centralised infrastructure. Datasets can be nested into superdataset-subdataset hierarchies, enabling modular composition of research projects while preserving precise version linkage between components. DataLad supports actionable provenance capture — recording not just what data exists but the exact commands that produced it, enabling re-execution.
-
-## Role in the Ecosystem
-DataLad is the versioning and distribution backend for [[OpenNeuro]], where all datasets are published as DataLad datasets and accessible at github.com/OpenNeuroDatasets. [[CONP]] uses DataLad as its distributed data management backend. [[ReproNim]] develops and integrates DataLad into its reproducibility toolchain alongside [[NIDM]]. [[Neurobagel]] uses DataLad to manage the [[BIDS]] datasets it indexes for federated cohort search.
+DataLad is a free and open-source data management system that brings version control to scientific data. Developed from 2013 through a collaboration between Forschungszentrum Jülich and Dartmouth College, it was initially designed for neuroscience but has since been adopted across research domains. It tracks not just what data exists, but the exact steps and commands that produced it, making analyses re-executable and results reproducible. Large datasets can be distributed across institutions and linked together into modular project structures without requiring centralised storage infrastructure.
 
 ## Connections
-- Versioning backend for: [[OpenNeuro]], [[CONP]]
-- Integrated with: [[ReproNim]], [[Neurobagel]]
+- Built on: Git / git-annex
 
 ## Resources
 - https://www.datalad.org
