@@ -19,6 +19,8 @@ See `_templates/README.md` for the full editing workflow, pre-edit gate, link di
 
 ## Tasks
 
-- Consider creating dbSNP node
-- Integration dbSNP platform in MOC (genetics)
+- Improve header "International neuroscience community" in MOC 
+- Creating dbSNP node
+- Integration dbSNP platform and SRA in MOC (genetics)
 - Ensure dbSNP is linked properly (only when depending on them, no antilinks) 
+- Add CDISC links in CleanWeb node
