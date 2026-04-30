@@ -11,7 +11,6 @@ domain:
 status: active
 founded: 2021
 parent_org: Ministere de l'Enseignement Superieur et de la Recherche (MESR)
-tags:
 icon: https://www.recherche.data.gouv.fr/favicon.ico
 verified: true
 ---

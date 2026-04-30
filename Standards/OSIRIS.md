@@ -11,7 +11,6 @@ domain:
 status: active
 founded: 2015
 parent_org: INCa (Institut National du Cancer)
-tags:
 verified: true
 ---
 

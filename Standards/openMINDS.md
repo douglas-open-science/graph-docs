@@ -11,7 +11,6 @@ domain:
 status: active
 founded: 2020
 parent_org: EBRAINS / Human Brain Project
-tags:
 verified: true
 ---
 

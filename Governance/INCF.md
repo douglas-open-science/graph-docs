@@ -10,7 +10,6 @@ domain:
   - multimodal
 status: active
 founded: 2005
-tags:
 verified: true
 ---
 
