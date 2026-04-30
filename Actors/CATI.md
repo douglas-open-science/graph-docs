@@ -28,7 +28,7 @@ CATI (Centre d'Acquisition et de Traitement des Images) is a French national ser
 - Training and support for neuroimaging teams across France
 
 ## Connections
-- Hosted at: [[CEA]] NeuroSpin (Saclay)
+- Hosted at: [[CEA]] NeuroSpin (Saclay) and [[Paris Brain Institute]]
 - Part of: [[France Life Imaging]]
 - Standards: [[BIDS]], [[DICOM]], [[NIfTI]]
 
