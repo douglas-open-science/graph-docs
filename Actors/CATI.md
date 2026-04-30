@@ -9,8 +9,8 @@ scope: french
 domain:
   - neuroimaging
 status: active
-founded: 2011
-parent_org: CEA NeuroSpin / Paris Brain Institute
+founded: 2010
+parent_org: CEA NeuroSpin
 tags:
   - icm/uses
 verified: true
@@ -19,7 +19,7 @@ verified: true
 # CATI — Centre d'Acquisition et de Traitement des Images
 
 ## Overview
-CATI is the French national neuroimaging data centre. Its headquarters are hosted at [[CEA]] NeuroSpin (Saclay), with a node also hosted at [[Paris Brain Institute]] where it manages neuroimaging data for [[Paris Brain Institute|ICM]]-associated multisite cohort studies. It provides multi-site MRI harmonisation, automated quality control, [[BIDS]] conversion (CATIconv pipeline), and data management for multicenter longitudinal studies including MEMENTO, INSIGHT-preAD, and iShare.
+CATI (Centre d'Acquisition et de Traitement des Images) is a French national service platform for multisite neuroimaging studies, founded in 2010 at CEA NeuroSpin (Saclay) as a consortium of neuroimaging research teams from NeuroSpin and Pitié-Salpêtrière Hospital, initiated through the French Alzheimer's plan (2008–2012). It supports more than 30 multicentre studies in neurodegenerative diseases and psychiatry by providing standardised MRI acquisition protocols, automated quality control, image processing pipelines, and [[BIDS]] conversion across a harmonised network of over 40 French imaging sites. Its core mission is to reduce the complexity of large-scale neuroimaging projects and promote data sharing across studies, operating as a service infrastructure like an academic industrial partner.
 
 ## Key Services
 - Multi-site MRI harmonisation and automated QC
@@ -28,10 +28,10 @@ CATI is the French national neuroimaging data centre. Its headquarters are hoste
 - Training and support for neuroimaging teams across France
 
 ## Connections
-- Headquarters: [[CEA]] NeuroSpin (Saclay)
-- Also hosted at: [[Paris Brain Institute]]
+- Hosted at: [[CEA]] NeuroSpin (Saclay)
 - Part of: [[France Life Imaging]]
 - Standards: [[BIDS]], [[DICOM]], [[NIfTI]]
 
 ## Resources
 - https://cati-neuroimaging.com
+- https://doi.org/10.1007/s12021-016-9295-8 (Operto et al. 2016, Neuroinformatics)
