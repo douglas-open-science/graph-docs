@@ -7,9 +7,9 @@ publish: false
 
 ## How to work on a node
 
-See `_templates/README.md` for the full editing workflow, pre-edit gate, link discipline rules, and accuracy standards. In brief:
+See `_templates/STYLE.md` for the full editing workflow, pre-edit gate, link discipline rules, and accuracy standards. In brief:
 
-1. Read `_templates/README.md` — load the pre-edit gate into working memory
+1. Read `_templates/STYLE.md` — load the pre-edit gate into working memory
 2. Read the node
 3. Identify claims needing verification (regulatory status, figures, governance relationships)
 4. Search primary sources
@@ -19,7 +19,3 @@ See `_templates/README.md` for the full editing workflow, pre-edit gate, link di
 
 ## Tasks
 
-- Create dbSNP node
-- Integrate dbSNP and SRA in main MOC (genetics)
-- Ensure dbSNP is linked properly (only when depending on them, no antilinks) 
-- Add CDISC links in CleanWeb node

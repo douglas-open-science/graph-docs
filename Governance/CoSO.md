@@ -38,7 +38,7 @@ The Europe and International college coordinates French participation in [[EOSC]
 The Competences and Training college covers open science literacy in researcher training at doctoral schools, the development of the data steward profession, training resources via [[RDMkit]] and [[OPIDoR]], and evaluation reform aligned with the San Francisco Declaration on Research Assessment.
 
 ## Key Outputs
-CoSO's principal output is the Second National Plan for Open Science (2021–2024), which it drafted and monitors the implementation of (see [[Ouvrir la Science]]). It manages the FNSO (Fonds National pour la Science Ouverte), through which it funds diamond open access journals, open software, and open science training initiatives. CoSO also coordinates with [[Barometre Science Ouverte]] for policy monitoring and leads French participation in [[EOSC]] governance.
+CoSO's principal output is the Second National Plan for Open Science (2021–2024), which it drafted and monitors the implementation of (see [[Ouvrir la Science]]). It manages the FNSO (Fonds National pour la Science Ouverte), through which it funds diamond open access journals, open software, and open science training initiatives. CoSO also runs a current project on transparency and publication of health research results (Transparence et publicité des résultats de la recherche en santé), addressing trial result reporting obligations relevant to [[ClinicalTrials.gov]] and [[CTIS]] registration requirements.
 
 ## Membership
 CoSO includes representatives from MESR (Ministry, secretariat), CNRS, Inserm, IRD, INRAE, INRIA, CEA, IFREMER (major research organisations), ANR (national research agency), France Universités (CPU, university network), CDEFI (engineering school network), RENATER (national research network), [[IFB]], and CCSD (HAL operator).
@@ -53,3 +53,5 @@ CoSO includes representatives from MESR (Ministry, secretariat), CNRS, Inserm, I
 - https://www.ouvrirlascience.fr/le-comite-pour-la-science-ouverte/
 - https://www.ouvrirlascience.fr/second-national-plan-for-open-science-npos/
 - https://www.ouvrirlascience.fr/national-fund-for-open-science/ (FNSO)
+- https://www.ouvrirlascience.fr/category/groupes/ (Collèges, groupes et projets)
+- https://www.ouvrirlascience.fr/transparence-et-publicite-des-resultats-de-la-recherche-en-sante/ (Projet transparence des résultats de recherche en santé)

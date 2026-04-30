@@ -3,26 +3,9 @@ dg-publish: false
 publish: false
 ---
 
-# _templates — Node Template Directory
+# STYLE.md — Node Style and Editorial Guide
 
-This folder contains Obsidian templates for creating new vault nodes consistently.
-It is **not published** to either the Digital Garden or Obsidian Publish site.
-
----
-
-## How to Use
-
-In Obsidian, go to **Settings → Templates → Template folder location** and set it
-to `_templates`. Then use **Cmd/Ctrl+P → Insert template** to insert a template
-into a new note.
-
----
-
-## Available Templates
-
-### `node-template.md`
-The standard template for all new vault nodes. Use this for any new entry in
-`Actors`, `Standards`, `Platforms`, or `Governance`.
+This is the authoritative reference for creating and editing nodes in the vault. It covers the pre-edit gate, frontmatter schema, link discipline rules, accuracy standards, and controlled vocabulary. It is not published.
 
 ---
 
@@ -181,7 +164,7 @@ Before calling `edit_file` on any node, scan the proposed text against each item
 
 **Bold + em-dash bullet pattern**
 - [ ] No `**Term** — explanation` anywhere in the text (search for `**` followed by `—`)
-- [ ] If found: rewrite as a complete prose sentence or a `- **Term**: explanation` colon form
+- [ ] If found: rewrite as a complete prose sentence
 
 **Bullet lists**
 - [ ] Descriptive sections (Overview, services, outputs, features, missions, structure) contain no bullet lists
@@ -232,9 +215,7 @@ Before calling `edit_file` on any node, scan the proposed text against each item
 Write a prose paragraph of 3-6 sentences covering: what the entity is, who runs it, its founding context, its core purpose, and why it matters for open neuroscience or the ICM context. Do not use bullet points here.
 
 ### Descriptive sections (recommended)
-Sections covering features, services, scope, outputs, or structure should be written as continuous prose. Do not use the `**Term** — explanation; more` bullet pattern. If a list is genuinely the clearest form (e.g. a short enumeration of sub-units), write each item as a complete sentence: `- **ICV-iPS** handles the generation and genetic engineering of human iPSC.` rather than `- **ICV-iPS** — iPSC generation and differentiation`.
-
-Em-dashes are not used as definition separators within prose. Use commas, colons, or new sentences instead.
+Sections covering features, services, scope, outputs, or structure should be written as continuous prose. If a list is genuinely the clearest form (e.g. a short enumeration of named sub-units), write each item as a complete sentence with the name bolded for scannability: `- **ICV-iPS** handles the generation and genetic engineering of human iPSC.` Do not use colons as definition separators within bullet items.
 
 ### Connections (mandatory)
 The most important section for graph connectivity. Use label:value format with `[[wikilinks]]` throughout. Always include:
@@ -283,7 +264,7 @@ Before publishing a new node via the Digital Garden or Obsidian Publish plugin:
 - [ ] `dg-publish: true` is set
 - [ ] Title follows the naming convention (abbreviation-primary or name-primary)
 - [ ] Overview is written in prose, not bullet points
-- [ ] Descriptive sections use prose sentences, not `**Term** — explanation` bullets
+- [ ] Descriptive sections use prose sentences, not `**Term** — explanation` or `**Term**: explanation` bullets
 - [ ] `## Connections` section includes wikilinks to related vault nodes
 - [ ] All cross-references use `[[wikilinks]]` to existing vault nodes
 - [ ] `icm/uses` or `icm/participates` tag added only if substantiated

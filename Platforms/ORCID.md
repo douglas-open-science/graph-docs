@@ -60,3 +60,5 @@ ORCID France is coordinated by INIST-CNRS and Couperin. French mandates under Ou
 - https://orcid.org
 - ORCID public API: https://pub.orcid.org
 - ORCID France: https://www.orcid-france.fr
+- https://www.ouvrirlascience.fr/recommandations-pour-ladoption-des-identifiants-persistants-dans-lenseignement-superieur-et-la-recherche-2/ (CoSO PID recommendations, 2025, FR)
+- https://www.ouvrirlascience.fr/recommendations-for-the-adoption-of-persistent-identifiers-in-higher-education-and-research-in-france/ (CoSO PID recommendations, 2025, EN)

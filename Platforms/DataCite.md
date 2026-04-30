@@ -60,3 +60,5 @@ DataCite is a key infrastructure component of [[EOSC]], providing the persistent
 - https://datacite.org
 - DataCite Metadata Schema: https://schema.datacite.org
 - Make Data Count: https://makedatacount.org
+- https://www.ouvrirlascience.fr/recommandations-pour-ladoption-des-identifiants-persistants-dans-lenseignement-superieur-et-la-recherche-2/ (CoSO PID recommendations, 2025, FR)
+- https://www.ouvrirlascience.fr/recommendations-for-the-adoption-of-persistent-identifiers-in-higher-education-and-research-in-france/ (CoSO PID recommendations, 2025, EN)
