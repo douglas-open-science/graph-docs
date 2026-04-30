@@ -67,7 +67,7 @@ International bodies that govern technical data standards, interoperability fram
 
 - [[FAIR Principles]] are the 15 Findable, Accessible, Interoperable, and Reusable principles published by Wilkinson et al. in 2016.
 - [[GA4GH]] (Global Alliance for Genomics and Health) governs [[VCF]], [[VRS]], [[Phenopackets]], [[SAM-BAM-CRAM]], and other genomic data sharing standards.
-- [[INCF]] (International Neuroinformatics Coordinating Facility) governs [[BIDS]] and endorses [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]].
+- [[INCF]] (International Neuroinformatics Coordinating Facility) coordinates and facilitates open neuroscience standards, endorsing [[BIDS]], [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]]. Its own products include Neurostars and the INCF TrainingSpace.
 - [[OBO Foundry]] is the governing consortium for interoperable biomedical ontologies including [[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], and [[Cell Ontology]].
 - [[OHDSI]] maintains [[OMOP CDM]] and provides the ATLAS, ACHILLES, and HADES analytical tools across a global observational health data network.
 - [[OME]] (Open Microscopy Environment) produces [[OME File Formats]], Bio-Formats, and [[OMERO]], underpinning the data infrastructure of [[Euro-BioImaging]] and [[France BioImaging]].
@@ -88,11 +88,11 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 
 Sub-bodies and expert groups operating within larger standards organisations or infrastructures.
 
-- [[BIDS Steering Group]] governs the [[BIDS]] specification and the BEP extension process under [[INCF]].
+- [[BIDS Steering Group]] is the independent community governance body for the [[BIDS]] specification and the BEP extension process, endorsed by [[INCF]].
 - [[ClinGen]] (Clinical Genome Resource) is an NIH NHGRI-funded programme defining the clinical relevance of genes and variants through expert panel curation, submitting curated classifications to [[ClinVar]].
 - [[GT-GeDeM]] is the [[RTmfm]] and CNRS working group on microscopy data management.
-- [[INCF Working Groups]] are the [[INCF]] task forces that produced [[BIDS]], [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]].
-- [[NWB Working Group]] governs the [[NWB]] specification and NDX extensions under [[INCF]].
+- [[INCF Working Groups]] are [[INCF]]-convened community task forces that facilitated the development of [[BIDS]], [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]].
+- [[NWB Working Group]] is the independent community governance body for the [[NWB]] specification and NDX extensions, endorsed by [[INCF]].
 - [[OHDSI Clinical Trials Working Group]] is developing conventions for converting CDISC SDTM data to [[OMOP CDM]].
 - [[OHBM Open Science SIG]] promotes open science within OHBM and organises annual Brainhack events.
 - [[QUAREP-LiMi]] is the Quality Assessment and Reproducibility initiative for light microscopy, with 590+ members working toward ISO standards.

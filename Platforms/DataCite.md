@@ -20,15 +20,13 @@ verified: true
 
 ## Overview
 
-DataCite is an international non-profit organisation that provides persistent identifier infrastructure for research outputs, primarily through DOI (Digital Object Identifier) registration for research datasets, software, preprints, samples and other non-publication scholarly outputs. Founded in 2009 by a consortium of national research libraries and data centres, it now has over 50 member organisations worldwide and has registered hundreds of millions of DOIs for research objects.
+DataCite is an international non-profit organisation providing persistent identifier infrastructure for research outputs, founded in 2009 by a consortium of national research libraries and data centres. It is the primary DOI registration agency for research data, occupying a distinct role from CrossRef, which handles journal articles and book chapters.
 
-DataCite is the primary DOI registration agency for research data in the open science ecosystem, occupying a distinct role from CrossRef, which handles journal articles and book chapters. The two agencies cooperate and their metadata is interoperable, allowing citation relationships between datasets and publications to be expressed and tracked.
+## Services
 
-## DataCite Metadata Schema
-
-The DataCite Metadata Schema defines the required and recommended metadata fields for a DataCite DOI. The current version (4.x) includes mandatory fields (identifier, creator, title, publisher, publication year, resource type) and an extensive set of recommended fields covering funding, geolocation, related identifiers, subjects, contributors and rights. The schema is aligned with [[Dublin Core]] and [[DCAT]], and supports [[ORCID]] identifiers for creators and contributors and ROR (Research Organization Registry) identifiers for institutions.
-
-The related identifier field is particularly important for open science: it allows datasets to be linked to the associated publication, software, protocol or other dataset using typed relationships (IsSupplementTo, IsDerivedFrom, IsVersionOf, etc.), enabling machine-readable scholarly knowledge graphs.
+- **Fabrica** (doi.datacite.org): the DOI registration service used by repositories and data centres to mint and manage DOIs for datasets, software, and other non-publication scholarly outputs.
+- **Metadata Schema** (schema.datacite.org): the specification defining required and recommended metadata fields for DataCite DOIs. It is aligned with [[Dublin Core]] and [[DCAT]], supports [[ORCID]] for creator identification and [[ROR]] for institutions, and includes typed relationship fields (IsSupplementTo, IsDerivedFrom, IsVersionOf, etc.) that enable machine-readable links between datasets and associated publications or software.
+- **Commons** (commons.datacite.org): the public search interface for discovering all DataCite-registered research outputs.
 
 ## Role in the Repository Ecosystem
 
@@ -57,7 +55,9 @@ DataCite is a key infrastructure component of [[EOSC]], providing the persistent
 ## Resources
 
 - https://datacite.org
+- DataCite Fabrica (DOI registration): https://doi.datacite.org
 - DataCite Metadata Schema: https://schema.datacite.org
+- DataCite Commons (search): https://commons.datacite.org
 - Make Data Count: https://makedatacount.org
 - https://www.ouvrirlascience.fr/recommandations-pour-ladoption-des-identifiants-persistants-dans-lenseignement-superieur-et-la-recherche-2/ (CoSO PID recommendations, 2025, FR)
 - https://www.ouvrirlascience.fr/recommendations-for-the-adoption-of-persistent-identifiers-in-higher-education-and-research-in-france/ (CoSO PID recommendations, 2025, EN)

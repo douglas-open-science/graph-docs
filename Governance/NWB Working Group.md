@@ -10,20 +10,17 @@ domain:
   - multimodal
 status: active
 founded: 2015
-parent_org: INCF
+dg-publish: true
 ---
 
 # NWB Working Group
 
-## Standard Governed
-- [[NWB]] — specification and NDX extension process
-
 ## Overview
-The NWB Working Group governs the [[NWB]] standard specification and the NWB Data Extensions (NDX) process under the oversight of [[INCF]].
+The NWB Working Group is the independent community governance body for the [[NWB]] standard, overseeing the specification and the NWB Data Extensions (NDX) process. It is a community-driven body; [[INCF]] endorses NWB but does not oversee its governance.
 
 ## Connections
 - Governs: [[NWB]]
-- Under: [[INCF]]
+- Endorsed by: [[INCF]]
 
 ## Resources
 - https://www.nwb.org/governance/

@@ -9,21 +9,18 @@ domain:
   - neuroimaging
   - multimodal
 status: active
-founded: 2016
-parent_org: INCF
+founded: 2019
+dg-publish: true
 ---
 
 # BIDS Steering Group
 
-## Standard Governed
-- [[BIDS]] — specification and BEP extension process
-
 ## Overview
-The BIDS Steering Group governs the [[BIDS]] specification, overseeing the BEP (BIDS Extension Proposal) process, maintaining the specification, and coordinating with [[INCF]] as the endorsing organisation.
+The BIDS Steering Group is the independent community governance body for the [[BIDS]] specification, established in October 2019. It oversees the BEP (BIDS Extension Proposal) process, ratifies accepted proposals, maintains the specification, and sets the strategic direction for BIDS development. It is a community-driven body, not a substructure of [[INCF]]; INCF endorses and supports BIDS but does not govern it.
 
 ## Connections
 - Governs: [[BIDS]]
-- Under: [[INCF]]
+- Endorsed by: [[INCF]]
 
 ## Resources
 - https://bids.neuroimaging.io/governance

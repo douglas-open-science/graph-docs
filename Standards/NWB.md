@@ -11,7 +11,7 @@ domain:
   - multimodal
 status: active
 founded: 2015
-parent_org: INCF
+parent_org: NWB Working Group / NIH BRAIN Initiative
 icon: https://www.nwb.org/wp-content/uploads/2022/01/NWB-favicon.png
 verified: true
 ---
@@ -21,7 +21,7 @@ verified: true
 ## Overview
 NWB (Neurodata Without Borders) is the community standard for neurophysiology data, covering intracellular and extracellular electrophysiology, calcium imaging, optogenetics, and behavioural data. Initiated in 2015 with funding from the [[NIH BRAIN Initiative]] and co-founded by the [[Allen Institute for Brain Science]], NWB addresses the same problem for neurophysiology that BIDS addresses for neuroimaging: the absence of a shared data format had made cross-lab reuse and meta-analysis of electrophysiology data essentially impossible.
 
-NWB uses HDF5 (and optionally Zarr) as its underlying container format, with a rigorously defined schema for organising neural data and all associated metadata, including electrodes, stimulus parameters, trial structure, subject information, and provenance, into a single, self-describing file. It is governed by [[INCF]] and the [[NWB Working Group]], and is the mandatory format for the [[DANDI Archive]].
+NWB uses HDF5 (and optionally Zarr) as its underlying container format, with a rigorously defined schema for organising neural data and all associated metadata, including electrodes, stimulus parameters, trial structure, subject information, and provenance, into a single, self-describing file. It is governed by the [[NWB Working Group]] and is the mandatory format for the [[DANDI Archive]].
 
 ## Data Types Covered
 NWB handles the full range of neurophysiology and systems neuroscience data:
@@ -49,7 +49,8 @@ NWB and [[BIDS]] serve complementary roles and are designed to interoperate. BID
 - The [[DANDI Archive]] hosts over 400 public NWB datasets as of 2025.
 
 ## Connections
-- Governed by: [[NWB Working Group]], [[INCF]]
+- Governed by: [[NWB Working Group]]
+- Endorsed by: [[INCF]]
 - Funded by: [[NIH BRAIN Initiative]] (original development)
 - Primary archive: [[DANDI Archive]]
 - Endorsed by: [[Allen Institute for Brain Science]]

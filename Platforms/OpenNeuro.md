@@ -23,6 +23,7 @@ OpenNeuro is the leading open-access repository for neuroimaging data, covering 
 - Requires: [[BIDS]]
 - Versioning backend: [[DataLad]]
 - Integrates with: [[BrainLife.io]], [[CONP]]
+- Gateway for EEG/MEG: [[NEMAR]]
 - Endorsed by: [[INCF]]
 
 ## Resources
