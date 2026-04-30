@@ -14,7 +14,6 @@ parent_org: DZNE / Paris Brain Institute / Mission Lucidity / UK DRI
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # CURE-ND — Catalysing a United Response in Europe to Neurodegenerative Diseases

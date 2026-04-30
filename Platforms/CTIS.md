@@ -13,7 +13,6 @@ status: active
 founded: 2023
 parent_org: European Medicines Agency (EMA) / European Commission
 verified: true
-dg-publish: true
 ---
 
 # CTIS — EU Clinical Trials Information System

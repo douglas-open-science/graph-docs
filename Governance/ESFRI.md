@@ -11,7 +11,6 @@ status: active
 founded: 2002
 parent_org: European Commission / EU Member States
 verified: true
-dg-publish: true
 ---
 
 # ESFRI — European Strategy Forum on Research Infrastructures

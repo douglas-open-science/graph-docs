@@ -13,7 +13,6 @@ parent_org: CNRS
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # CNRS Open Science

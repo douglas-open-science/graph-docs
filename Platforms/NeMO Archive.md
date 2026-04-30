@@ -12,7 +12,6 @@ status: active
 founded: 2017
 parent_org: University of Maryland / NIH BRAIN Initiative
 verified: true
-dg-publish: true
 ---
 
 # NeMO Archive — Neuroscience Multi-Omic Archive

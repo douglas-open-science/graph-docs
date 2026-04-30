@@ -12,7 +12,6 @@ status: active
 founded: 2008
 parent_org: EMBL-EBI / Centre for Genomic Regulation (CRG)
 verified: true
-dg-publish: true
 ---
 
 # EGA — European Genome-phenome Archive

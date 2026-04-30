@@ -16,7 +16,6 @@ founded: 2013
 parent_org: Human Connectome Project / WU-Minn HCP Consortium
 tags:
 verified: true
-dg-publish: true
 ---
 
 # CIFTI — Connectivity Informatics Technology Initiative File Format

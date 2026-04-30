@@ -13,7 +13,6 @@ founded: 2020
 parent_org: EBRAINS / Human Brain Project
 tags:
 verified: true
-dg-publish: true
 ---
 
 # openMINDS — Open Metadata Initiative for Neuroscience Data Structures

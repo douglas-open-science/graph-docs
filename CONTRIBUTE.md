@@ -1,6 +1,3 @@
----
-dg-publish: true
----
 
 # Contributing to the Open Neuroscience Graph
 

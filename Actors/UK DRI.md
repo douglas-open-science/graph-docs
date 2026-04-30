@@ -13,7 +13,6 @@ domain:
 status: active
 founded: 2017
 parent_org: Medical Research Council / Alzheimer's Society / Alzheimer's Research UK
-dg-publish: true
 ---
 
 # UK DRI — UK Dementia Research Institute

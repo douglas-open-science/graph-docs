@@ -14,7 +14,6 @@ parent_org: OBO Foundry / Monarch Initiative
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # UBERON — Uber Anatomy Ontology

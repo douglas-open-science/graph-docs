@@ -2,7 +2,6 @@
 type: MOC
 tags:
   - MOC
-dg-publish: true
 ---
 # Governance, Infrastructure and Frameworks
 

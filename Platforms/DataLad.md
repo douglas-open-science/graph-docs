@@ -11,7 +11,6 @@ status: active
 founded: 2013
 parent_org: Forschungszentrum Jülich / Dartmouth College
 verified: true
-dg-publish: true
 ---
 
 # DataLad

@@ -14,7 +14,6 @@ status: active
 founded: 2003
 parent_org: National Cancer Institute (NCI) / US National Institutes of Health
 verified: true
-dg-publish: true
 ---
 
 # NCIT — NCI Thesaurus

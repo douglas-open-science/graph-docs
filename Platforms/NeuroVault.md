@@ -11,7 +11,6 @@ status: active
 founded: 2013
 parent_org: Stanford University / Poldrack Lab
 verified: true
-dg-publish: true
 ---
 
 # NeuroVault

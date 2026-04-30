@@ -17,7 +17,6 @@ parent_org: Brain Products GmbH
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # BrainVision Data Format

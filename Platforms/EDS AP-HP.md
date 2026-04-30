@@ -17,7 +17,6 @@ parent_org: AP-HP / Direction des Services Numériques
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # EDS AP-HP — Entrepôt de Données de Santé

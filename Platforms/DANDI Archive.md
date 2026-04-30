@@ -13,7 +13,6 @@ founded: 2020
 parent_org: NIH BRAIN Initiative / Simons Foundation
 icon: https://dandiarchive.org/favicon.ico
 verified: true
-dg-publish: true
 ---
 
 # DANDI Archive

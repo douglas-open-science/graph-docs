@@ -10,7 +10,6 @@ domain:
 status: active
 founded: 2013
 parent_org: EU, NSF, NIH, Australian Government
-dg-publish: true
 ---
 
 # RDA — Research Data Alliance

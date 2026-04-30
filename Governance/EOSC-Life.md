@@ -15,7 +15,6 @@ founded: 2019
 parent_org: European Commission (Horizon 2020)
 tags:
 verified: true
-dg-publish: true
 ---
 
 # EOSC-Life

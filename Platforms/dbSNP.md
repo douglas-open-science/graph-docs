@@ -12,7 +12,6 @@ status: active
 founded: 1998
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
 verified: true
-dg-publish: true
 ---
 
 # dbSNP — NCBI Database of Single Nucleotide Polymorphisms

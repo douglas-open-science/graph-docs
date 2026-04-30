@@ -11,7 +11,6 @@ status: active
 founded: 2004
 parent_org: ESFRI / EU Member States
 verified: true
-dg-publish: true
 ---
 
 # ECRIN — European Clinical Research Infrastructure Network

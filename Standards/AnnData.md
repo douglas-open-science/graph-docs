@@ -14,7 +14,6 @@ status: active
 founded: 2017
 parent_org: Theislab / Helmholtz Munich / Broad Institute
 verified: true
-dg-publish: true
 ---
 # AnnData — Annotated Data (h5ad format)
 

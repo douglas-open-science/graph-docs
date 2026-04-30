@@ -12,7 +12,6 @@ status: active
 founded: 2004
 parent_org: EMBL-EBI
 verified: true
-dg-publish: true
 ---
 
 # ChEBI — Chemical Entities of Biological Interest

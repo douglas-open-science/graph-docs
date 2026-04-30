@@ -15,7 +15,6 @@ parent_org: CNAM (Caisse Nationale de l'Assurance Maladie)
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # SNDS — Système National des Données de Santé

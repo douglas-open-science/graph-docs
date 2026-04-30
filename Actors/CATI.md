@@ -14,7 +14,6 @@ parent_org: CEA NeuroSpin / Paris Brain Institute
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # CATI — Centre d'Acquisition et de Traitement des Images

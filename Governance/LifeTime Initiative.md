@@ -12,7 +12,6 @@ domain:
 status: active
 founded: 2020
 verified: true
-dg-publish: true
 ---
 
 # LifeTime Initiative

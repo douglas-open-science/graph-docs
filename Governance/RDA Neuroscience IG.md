@@ -11,7 +11,6 @@ domain:
 status: active
 founded: 2015
 parent_org: RDA
-dg-publish: true
 ---
 
 # RDA Neuroscience Interest Group

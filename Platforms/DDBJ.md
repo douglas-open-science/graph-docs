@@ -11,7 +11,6 @@ status: active
 founded: 1986
 parent_org: National Institute of Genetics (NIG) / Research Organization of Information and Systems (ROIS), Japan
 verified: true
-dg-publish: true
 ---
 
 # DDBJ — DNA Data Bank of Japan

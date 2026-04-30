@@ -13,7 +13,6 @@ status: active
 founded: 2019
 parent_org: Independent / University of Bristol (founding secretariat)
 verified: true
-dg-publish: true
 ---
 
 # Global Federation of Reproducibility Networks

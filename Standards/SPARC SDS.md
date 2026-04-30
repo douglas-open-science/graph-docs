@@ -15,7 +15,6 @@ status: active
 founded: 2019
 parent_org: NIH SPARC Program / SPARC Consortium
 verified: true
-dg-publish: true
 ---
 
 # SPARC Data Structure (SDS)

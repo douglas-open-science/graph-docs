@@ -16,7 +16,6 @@ tags:
   - icm/uses
 icon: https://www.snomed.org/favicon.ico
 verified: true
-dg-publish: true
 ---
 
 # SNOMED CT — Systematized Nomenclature of Medicine Clinical Terms

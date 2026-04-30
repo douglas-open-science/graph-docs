@@ -13,7 +13,6 @@ domain:
 status: active
 founded: 1976
 parent_org: WHO Collaborating Centre for Drug Statistics Methodology (Norwegian Institute of Public Health)
-dg-publish: true
 tags:
   - icm/uses
 ---

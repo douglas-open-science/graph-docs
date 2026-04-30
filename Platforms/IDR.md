@@ -12,7 +12,6 @@ status: active
 founded: 2016
 parent_org: EMBL-EBI / University of Dundee / OME Consortium
 verified: true
-dg-publish: true
 ---
 
 # IDR — Image Data Resource

@@ -12,7 +12,6 @@ domain:
 status: active
 founded: 2017
 parent_org: Flatiron Institute / Simons Foundation (coordinating)
-dg-publish: true
 ---
 
 # IBL — International Brain Laboratory

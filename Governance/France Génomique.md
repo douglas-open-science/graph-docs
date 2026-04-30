@@ -11,7 +11,6 @@ status: active
 founded: 2012
 parent_org: ANR / Investissements d'Avenir PIA
 verified: true
-dg-publish: true
 ---
 
 # France Génomique

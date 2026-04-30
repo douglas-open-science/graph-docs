@@ -15,7 +15,6 @@ domain:
 status: active
 founded: 2010
 parent_org: Icahn School of Medicine at Mount Sinai
-dg-publish: true
 ---
 
 # Mount Sinai Neuroscience — Friedman Brain Institute / Nash Family Department

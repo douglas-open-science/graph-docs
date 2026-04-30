@@ -14,7 +14,6 @@ parent_org: CNRS / INSERM / INRAE / CEA / INRIA / INCa / France Universités / M
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # IBiSA — Infrastructures en Biologie Santé et Agronomie

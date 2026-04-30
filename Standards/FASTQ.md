@@ -15,7 +15,6 @@ parent_org: Wellcome Sanger Institute (Cock et al. 2010; informal community stan
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # FASTQ — Raw Sequencing Read Format

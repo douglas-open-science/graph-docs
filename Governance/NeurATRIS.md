@@ -16,7 +16,6 @@ parent_org: CEA / Investissements d'Avenir PIA
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # NeurATRIS

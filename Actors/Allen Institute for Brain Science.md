@@ -12,7 +12,6 @@ domain:
   - multimodal
 status: active
 founded: 2003
-dg-publish: true
 ---
 
 # Allen Institute for Brain Science

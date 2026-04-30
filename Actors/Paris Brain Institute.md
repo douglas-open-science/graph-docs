@@ -20,7 +20,6 @@ parent_org:
   - Inserm
   - AP-HP
 verified: true
-dg-publish: true
 ---
 
 # Paris Brain Institute

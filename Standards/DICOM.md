@@ -15,7 +15,6 @@ tags:
   - icm/uses
 icon: https://www.dicomstandard.org/favicon.ico
 verified: true
-dg-publish: true
 ---
 
 # DICOM — Digital Imaging and Communications in Medicine

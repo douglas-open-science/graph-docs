@@ -10,7 +10,6 @@ domain:
   - multimodal
 status: active
 founded: 2020
-dg-publish: true
 ---
 
 # QUAREP-LiMi

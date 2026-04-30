@@ -1,5 +1,4 @@
 ---
-dg-publish: false
 publish: false
 ---
 
@@ -20,7 +19,6 @@ tags:
 sources:
   - <URL of primary source consulted — official docs, legislation, organisation site>
 verified: false
-dg-publish: true
 ---
 
 # <Title — see naming conventions in README>

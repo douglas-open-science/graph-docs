@@ -14,7 +14,6 @@ parent_org: UCSD / NIH Blueprint for Neuroscience Research
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # NIF — Neuroscience Information Framework

@@ -15,7 +15,6 @@ parent_org: ESFRI / EU Member States
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # BBMRI-ERIC — Biobanking and Biomolecular Resources Research Infrastructure

@@ -14,7 +14,6 @@ status: active
 founded: 2021
 parent_org: Chan Zuckerberg Initiative (CZI)
 verified: true
-dg-publish: true
 ---
 
 # CZ CELLxGENE Discover

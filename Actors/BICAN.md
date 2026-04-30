@@ -12,7 +12,6 @@ domain:
 status: active
 founded: 2021
 parent_org: NIH BRAIN Initiative
-dg-publish: true
 ---
 
 # BICAN — BRAIN Initiative Cell Atlas Network

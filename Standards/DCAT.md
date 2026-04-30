@@ -13,7 +13,6 @@ founded: 2014
 parent_org: W3C (World Wide Web Consortium)
 icon: https://www.w3.org/favicon.ico
 verified: true
-dg-publish: true
 ---
 
 # DCAT — Data Catalog Vocabulary

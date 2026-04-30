@@ -12,7 +12,6 @@ domain:
 status: active
 founded: 2019
 parent_org: French Ministry of Health (Direction Générale de l'Offre de Soins)
-dg-publish: true
 ---
 
 # ANS — Agence du Numérique en Santé

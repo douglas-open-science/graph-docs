@@ -13,7 +13,6 @@ status: active
 founded: 2004
 parent_org: OBO Foundry
 verified: true
-dg-publish: true
 ---
 
 # Cell Ontology (CL)

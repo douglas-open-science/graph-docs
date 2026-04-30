@@ -16,7 +16,6 @@ parent_org: Investissements d'Avenir PIA / ANR
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # IFB - Institut Français de Bioinformatique (ELIXIR-FR)

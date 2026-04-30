@@ -12,7 +12,6 @@ status: active
 founded: 2019
 parent_org: GA4GH (Genomic Knowledge Standards Work Stream)
 verified: true
-dg-publish: true
 ---
 
 # VRS — GA4GH Variation Representation Specification

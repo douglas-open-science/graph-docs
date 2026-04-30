@@ -13,7 +13,6 @@ domain:
 status: active
 founded: 2001
 parent_org: OBO Foundry Operations Committee
-dg-publish: true
 ---
 
 # OBO Foundry

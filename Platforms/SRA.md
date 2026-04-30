@@ -13,7 +13,6 @@ status: active
 founded: 2009
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
 verified: true
-dg-publish: true
 ---
 
 # SRA — NCBI Sequence Read Archive

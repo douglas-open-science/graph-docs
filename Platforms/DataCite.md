@@ -14,7 +14,6 @@ parent_org: Independent non-profit membership organisation
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # DataCite

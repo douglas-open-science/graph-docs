@@ -16,7 +16,6 @@ parent_org: CCSD (Centre pour la Communication Scientifique Directe) / CNRS
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # HAL — Hyper Articles en Ligne

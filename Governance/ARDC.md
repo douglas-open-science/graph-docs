@@ -11,7 +11,6 @@ status: active
 founded: 2018
 parent_org: Australian Government NCRIS
 verified: true
-dg-publish: true
 ---
 
 # ARDC — Australian Research Data Commons

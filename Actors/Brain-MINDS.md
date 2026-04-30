@@ -13,7 +13,6 @@ domain:
 status: active
 founded: 2014
 parent_org: AMED (Japan Agency for Medical Research and Development)
-dg-publish: true
 ---
 
 # Brain/MINDS

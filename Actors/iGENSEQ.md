@@ -13,7 +13,6 @@ founded: 2010
 parent_org: Paris Brain Institute
 tags:
   - icm/participates
-dg-publish: true
 ---
 
 # iGENSEQ — Genomics and Sequencing Platform

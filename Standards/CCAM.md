@@ -13,7 +13,6 @@ founded: 2005
 parent_org: ATIH / Assurance Maladie (French Ministry of Health)
 tags:
   - icm/uses
-dg-publish: true
 ---
 
 # CCAM — Classification Commune des Actes Médicaux

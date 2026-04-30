@@ -13,7 +13,6 @@ founded: 2009
 parent_org: University of Southern California / Keck School of Medicine
 tags:
   - icm/participates
-dg-publish: true
 ---
 
 # ENIGMA Consortium

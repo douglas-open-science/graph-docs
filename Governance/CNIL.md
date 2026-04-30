@@ -14,7 +14,6 @@ founded: 1978
 parent_org: French State (independent administrative authority)
 tags:
 verified: true
-dg-publish: true
 ---
 
 # CNIL — Commission Nationale de l'Informatique et des Libertés

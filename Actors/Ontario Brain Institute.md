@@ -13,7 +13,6 @@ domain:
 status: active
 founded: 2010
 parent_org: Government of Ontario
-dg-publish: true
 ---
 
 # Ontario Brain Institute (OBI)

@@ -17,7 +17,6 @@ parent_org: Ministere de l'Enseignement Superieur et de la Recherche
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # Ouvrir la Science — French National Open Science Plan

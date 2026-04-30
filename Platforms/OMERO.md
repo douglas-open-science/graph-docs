@@ -13,7 +13,6 @@ parent_org: OME Consortium (University of Dundee)
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # OMERO — OME Remote Objects

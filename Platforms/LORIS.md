@@ -12,7 +12,6 @@ status: active
 founded: 2002
 parent_org: McGill University / MCIN
 verified: true
-dg-publish: true
 ---
 
 # LORIS — Longitudinal Online Research and Imaging System

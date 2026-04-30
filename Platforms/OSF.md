@@ -13,7 +13,6 @@ founded: 2013
 parent_org: Center for Open Science
 icon: https://osf.io/static/img/favicon.ico
 verified: true
-dg-publish: true
 ---
 
 # OSF — Open Science Framework / Center for Open Science

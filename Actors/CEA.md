@@ -13,7 +13,6 @@ domain:
 status: active
 founded: 1945
 parent_org: French Ministry of Higher Education, Research and Innovation
-dg-publish: true
 ---
 
 # CEA — Commissariat à l'énergie atomique et aux énergies alternatives

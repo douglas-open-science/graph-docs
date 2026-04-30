@@ -13,7 +13,6 @@ parent_org: ROR Community (California Digital Library / Crossref / DataCite / IS
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # ROR — Research Organization Registry

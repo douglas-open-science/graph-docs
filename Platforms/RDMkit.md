@@ -13,7 +13,6 @@ status: active
 founded: 2021
 parent_org: ELIXIR Europe
 verified: true
-dg-publish: true
 ---
 
 # RDMkit — ELIXIR Research Data Management Toolkit

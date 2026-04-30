@@ -10,7 +10,6 @@ domain:
   - multimodal
 status: active
 founded: 2018
-dg-publish: true
 ---
 
 # CONP — Canadian Open Neuroscience Platform

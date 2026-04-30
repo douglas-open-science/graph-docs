@@ -14,7 +14,6 @@ parent_org: ESFRI / EU Member States
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # ELIXIR Europe

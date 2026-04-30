@@ -14,7 +14,6 @@ domain:
 status: active
 founded: 2004
 parent_org: Radboud University / Radboud University Medical Centre, Nijmegen, Netherlands
-dg-publish: true
 ---
 
 # Donders Institute for Brain, Cognition and Behaviour

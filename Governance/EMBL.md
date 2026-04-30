@@ -15,7 +15,6 @@ domain:
 status: active
 founded: 1974
 parent_org: EMBL Member States (27 countries)
-dg-publish: true
 ---
 
 # EMBL — European Molecular Biology Laboratory

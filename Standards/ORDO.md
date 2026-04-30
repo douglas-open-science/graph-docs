@@ -16,7 +16,6 @@ parent_org: Orphanet (INSERM / European Commission)
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # ORDO — Orphanet Rare Disease Ontology

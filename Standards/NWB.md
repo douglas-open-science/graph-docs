@@ -14,7 +14,6 @@ founded: 2015
 parent_org: INCF
 icon: https://www.nwb.org/wp-content/uploads/2022/01/NWB-favicon.png
 verified: true
-dg-publish: true
 ---
 
 # NWB — Neurodata Without Borders

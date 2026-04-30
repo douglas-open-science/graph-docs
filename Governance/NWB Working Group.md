@@ -11,7 +11,6 @@ domain:
 status: active
 founded: 2015
 parent_org: INCF
-dg-publish: true
 ---
 
 # NWB Working Group

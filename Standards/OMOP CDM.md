@@ -16,7 +16,6 @@ tags:
   - icm/uses
 verified: true
 icon: https://ohdsi.org/wp-content/uploads/2023/02/OHDSI_logo_flat.png
-dg-publish: true
 ---
 
 # OMOP CDM — Observational Medical Outcomes Partnership Common Data Model

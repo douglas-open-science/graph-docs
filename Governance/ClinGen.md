@@ -12,7 +12,6 @@ status: active
 founded: 2013
 parent_org: NIH / NHGRI (National Human Genome Research Institute)
 verified: true
-dg-publish: true
 ---
 
 # ClinGen — Clinical Genome Resource

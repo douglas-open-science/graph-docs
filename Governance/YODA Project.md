@@ -12,7 +12,6 @@ status: active
 founded: 2013
 parent_org: Yale University
 verified: true
-dg-publish: true
 ---
 
 # YODA Project — Yale Open Data Access

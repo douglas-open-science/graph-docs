@@ -14,7 +14,6 @@ founded: 2018
 parent_org: Science Europe (secretariat)
 tags:
 verified: true
-dg-publish: true
 ---
 
 # cOAlition S — Plan S

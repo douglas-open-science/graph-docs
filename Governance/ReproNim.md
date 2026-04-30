@@ -10,7 +10,6 @@ domain:
 status: active
 founded: 2015
 parent_org: NIH
-dg-publish: true
 ---
 
 # ReproNim — Reproducible Neuroimaging

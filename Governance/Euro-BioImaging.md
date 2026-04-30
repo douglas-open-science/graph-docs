@@ -14,7 +14,6 @@ founded: 2019
 parent_org: ESFRI / European Commission
 tags:
   - icm/participates
-dg-publish: true
 ---
 
 # Euro-BioImaging ERIC

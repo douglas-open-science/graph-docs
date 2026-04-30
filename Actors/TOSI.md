@@ -13,7 +13,6 @@ domain:
 status: active
 founded: 2016
 parent_org: Montreal Neurological Institute-Hospital (The Neuro) / McGill University
-dg-publish: true
 ---
 
 # TOSI — Tanenbaum Open Science Institute

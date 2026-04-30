@@ -14,7 +14,6 @@ parent_org: Vanderbilt University
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # REDCap — Research Electronic Data Capture

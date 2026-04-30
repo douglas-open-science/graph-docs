@@ -17,7 +17,6 @@ parent_org: Inserm / AP-HP
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # CIC Neurosciences — Centre d'Investigation Clinique (INSERM CIC-1422)

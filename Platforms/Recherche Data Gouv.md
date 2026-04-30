@@ -14,7 +14,6 @@ parent_org: Ministere de l'Enseignement Superieur et de la Recherche (MESR)
 tags:
 icon: https://www.recherche.data.gouv.fr/favicon.ico
 verified: true
-dg-publish: true
 ---
 
 # Recherche Data Gouv

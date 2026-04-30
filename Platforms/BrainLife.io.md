@@ -12,7 +12,6 @@ founded: 2017
 parent_org: Indiana University / NIH
 icon: https://brainlife.io/favicon.ico
 verified: true
-dg-publish: true
 ---
 
 # BrainLife.io

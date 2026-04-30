@@ -12,7 +12,6 @@ parent_org: Stanford Center for Reproducible Neuroscience
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # OpenNeuro

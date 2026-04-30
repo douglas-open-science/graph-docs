@@ -13,7 +13,6 @@ domain:
 status: active
 founded: 2013
 parent_org: National Institutes of Health (NIH)
-dg-publish: true
 ---
 
 # NIH BRAIN Initiative

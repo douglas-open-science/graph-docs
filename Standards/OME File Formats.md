@@ -17,7 +17,6 @@ parent_org: OME Consortium
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # OME File Formats — OME-TIFF and OME-NGFF (OME-Zarr)

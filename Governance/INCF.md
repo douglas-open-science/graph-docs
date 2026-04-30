@@ -12,7 +12,6 @@ status: active
 founded: 2005
 tags:
 verified: true
-dg-publish: true
 ---
 
 # INCF — International Neuroinformatics Coordinating Facility

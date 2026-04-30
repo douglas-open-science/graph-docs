@@ -14,7 +14,6 @@ domain:
 status: active
 founded: 2025
 parent_org: European Commission / European Parliament / Council of the EU
-dg-publish: true
 ---
 
 # EHDS — European Health Data Space Regulation

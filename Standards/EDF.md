@@ -16,7 +16,6 @@ parent_org: EDF+ community (Bob Kemp / Josip Värri; no formal governance body)
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # EDF / EDF+ — European Data Format

@@ -16,7 +16,6 @@ parent_org: Paris Brain Institute
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # Banque ADN et Cellules — [[Paris Brain Institute|ICM]] DNA and Cell Bank

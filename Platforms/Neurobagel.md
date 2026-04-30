@@ -13,7 +13,6 @@ status: active
 founded: 2021
 parent_org: McGill University / CONP / ReproNim
 verified: true
-dg-publish: true
 ---
 
 # Neurobagel

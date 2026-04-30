@@ -13,7 +13,6 @@ status: active
 founded: 2018
 parent_org: UKRI / DHSC / Wellcome Trust / BHF / Cancer Research UK / ESRC / EPSRC (9 funders total)
 verified: true
-dg-publish: true
 ---
 
 # HDR UK — Health Data Research UK

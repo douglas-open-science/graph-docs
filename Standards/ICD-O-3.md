@@ -14,7 +14,6 @@ status: active
 founded: 2000
 parent_org: WHO / IARC (International Agency for Research on Cancer)
 verified: true
-dg-publish: true
 ---
 
 # ICD-O-3 — International Classification of Diseases for Oncology, 3rd Edition

@@ -14,7 +14,6 @@ parent_org: Ministere de l'Enseignement Superieur et de la Recherche
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # CoSO — Comité pour la Science Ouverte

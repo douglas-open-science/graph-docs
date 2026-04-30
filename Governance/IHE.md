@@ -13,7 +13,6 @@ founded: 1998
 parent_org: HIMSS / RSNA (founding sponsors; now independent)
 tags:
 verified: true
-dg-publish: true
 ---
 
 # IHE — Integrating the Healthcare Enterprise

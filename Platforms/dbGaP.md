@@ -12,7 +12,6 @@ status: active
 founded: 2006
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
 verified: true
-dg-publish: true
 ---
 
 # dbGaP — Database of Genotypes and Phenotypes

@@ -13,7 +13,6 @@ status: active
 founded: 2010
 parent_org: INCF
 verified: true
-dg-publish: true
 ---
 
 # HED — Hierarchical Event Descriptors

@@ -14,7 +14,6 @@ domain:
 status: active
 founded: 2012
 parent_org: University of Melbourne
-dg-publish: true
 ---
 
 # The Florey — Florey Institute of Neuroscience and Mental Health

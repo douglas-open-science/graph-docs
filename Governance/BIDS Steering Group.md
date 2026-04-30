@@ -11,7 +11,6 @@ domain:
 status: active
 founded: 2016
 parent_org: INCF
-dg-publish: true
 ---
 
 # BIDS Steering Group

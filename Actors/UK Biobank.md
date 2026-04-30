@@ -12,7 +12,6 @@ domain:
 status: active
 founded: 2006
 parent_org: UK Research and Innovation / Wellcome Trust / British Heart Foundation
-dg-publish: true
 ---
 
 # UK Biobank

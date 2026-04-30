@@ -14,7 +14,6 @@ domain:
 status: active
 founded: 2009
 parent_org: Helmholtz Association
-dg-publish: true
 ---
 
 # DZNE — German Centre for Neurodegenerative Diseases

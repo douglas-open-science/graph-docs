@@ -12,7 +12,6 @@ domain:
 status: active
 founded: 2020
 parent_org: OHDSI
-dg-publish: true
 ---
 
 # OHDSI Clinical Trials Working Group

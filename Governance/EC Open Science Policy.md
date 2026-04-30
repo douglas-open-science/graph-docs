@@ -12,7 +12,6 @@ status: active
 founded: 2016
 parent_org: European Commission — DG Research and Innovation (DG RTD)
 verified: true
-dg-publish: true
 ---
 
 # European Commission Open Science Policy

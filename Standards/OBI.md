@@ -12,7 +12,6 @@ status: active
 founded: 2007
 parent_org: OBO Foundry
 verified: true
-dg-publish: true
 ---
 
 # Ontology for Biomedical Investigations (OBI)

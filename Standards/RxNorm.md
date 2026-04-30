@@ -13,7 +13,6 @@ status: active
 founded: 2001
 parent_org: US National Library of Medicine (NLM)
 verified: true
-dg-publish: true
 ---
 
 # RxNorm — NLM Drug Terminology

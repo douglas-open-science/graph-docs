@@ -11,7 +11,6 @@ status: active
 founded: 2021
 parent_org: EMBL-EBI
 verified: true
-dg-publish: true
 ---
 
 # BioImage Archive

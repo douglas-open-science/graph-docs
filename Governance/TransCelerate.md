@@ -10,7 +10,6 @@ domain:
 status: active
 founded: 2012
 verified: true
-dg-publish: true
 ---
 
 # TransCelerate BioPharma

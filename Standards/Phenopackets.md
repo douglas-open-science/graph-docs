@@ -13,7 +13,6 @@ status: active
 founded: 2019
 parent_org: GA4GH
 verified: true
-dg-publish: true
 ---
 
 # Phenopackets — GA4GH Phenopacket Schema

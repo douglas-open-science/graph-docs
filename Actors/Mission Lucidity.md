@@ -12,7 +12,6 @@ status: active
 founded: 2018
 parent_org: VIB / KU Leuven / UZ Leuven / imec
 verified: true
-dg-publish: true
 ---
 
 # Mission Lucidity

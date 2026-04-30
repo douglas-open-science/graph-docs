@@ -13,7 +13,6 @@ status: active
 founded: 2013
 parent_org: ReproNim / INCF
 verified: true
-dg-publish: true
 ---
 
 # NIDM — Neuroimaging Data Model

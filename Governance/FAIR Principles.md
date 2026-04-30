@@ -11,7 +11,6 @@ domain:
 status: active
 founded: 2016
 verified: true
-dg-publish: true
 ---
 
 # FAIR Principles

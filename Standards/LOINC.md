@@ -14,7 +14,6 @@ parent_org: Regenstrief Institute
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # LOINC — Logical Observation Identifiers Names and Codes

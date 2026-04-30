@@ -16,7 +16,6 @@ parent_org: IFB / ANR Equipex+ PIA3
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # MUDIS4LS — Mutualised Digital Spaces for FAIR Data in Life and Health Sciences

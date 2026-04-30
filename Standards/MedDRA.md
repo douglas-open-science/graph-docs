@@ -13,7 +13,6 @@ parent_org: International Council for Harmonisation of Technical Requirements (I
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # MedDRA — Medical Dictionary for Regulatory Activities

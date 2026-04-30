@@ -17,7 +17,6 @@ parent_org: INCF
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 icon: https://bids.neuroimaging.io/assets/img/bids-logo.png
 ---
 

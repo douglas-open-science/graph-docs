@@ -12,7 +12,6 @@ status: active
 founded: 2014
 parent_org: Columbia University (coordinating)
 verified: true
-dg-publish: true
 ---
 
 # OHDSI — Observational Health Data Sciences and Informatics

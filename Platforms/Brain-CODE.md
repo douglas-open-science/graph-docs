@@ -15,7 +15,6 @@ status: active
 founded: 2012
 parent_org: Ontario Brain Institute
 verified: true
-dg-publish: true
 ---
 
 # Brain-CODE

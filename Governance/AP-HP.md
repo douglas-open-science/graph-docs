@@ -14,7 +14,6 @@ parent_org: French Ministry of Health
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # AP-HP — Assistance Publique Hôpitaux de Paris

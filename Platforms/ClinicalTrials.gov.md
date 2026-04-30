@@ -13,7 +13,6 @@ parent_org: National Library of Medicine (NLM) / NIH
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # ClinicalTrials.gov

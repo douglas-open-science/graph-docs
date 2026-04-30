@@ -13,7 +13,6 @@ parent_org: CNRS (Mission pour les Initiatives Transverses et Interdisciplinaire
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # RTmfm — Réseau Thématique de Microscopie Fonctionnelle Multi-échelles

@@ -16,7 +16,6 @@ parent_org: Paris Brain Institute
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 ![[DAC.png|400]]
 # DAC — Data Analysis Core

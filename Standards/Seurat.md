@@ -12,7 +12,6 @@ status: active
 founded: 2015
 parent_org: Satija Lab / New York Genome Center
 verified: true
-dg-publish: true
 ---
 
 # Seurat

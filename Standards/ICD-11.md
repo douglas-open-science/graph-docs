@@ -12,7 +12,6 @@ status: active
 founded: 2022
 parent_org: World Health Organization (WHO)
 verified: true
-dg-publish: true
 ---
 
 # ICD-11 — International Classification of Diseases, 11th Revision

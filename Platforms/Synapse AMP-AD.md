@@ -16,7 +16,6 @@ status: active
 founded: 2012
 parent_org: Sage Bionetworks
 verified: true
-dg-publish: true
 ---
 
 # Synapse / AMP-AD Knowledge Portal

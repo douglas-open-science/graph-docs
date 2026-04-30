@@ -13,7 +13,6 @@ status: active
 founded: 2013
 parent_org: Cold Spring Harbor Laboratory / Yale University
 verified: true
-dg-publish: true
 ---
 
 # Preprint Servers — bioRxiv and medRxiv

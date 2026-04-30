@@ -14,7 +14,6 @@ parent_org: Investissements d'Avenir PIA / ANR (coordinated by CEA)
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # France Life Imaging (FLI)

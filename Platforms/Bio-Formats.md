@@ -11,7 +11,6 @@ status: active
 founded: 2005
 parent_org: Open Microscopy Environment / University of Dundee
 verified: true
-dg-publish: true
 ---
 
 # Bio-Formats

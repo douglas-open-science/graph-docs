@@ -14,7 +14,6 @@ parent_org: Agence Nationale de la Recherche
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # ANR Open Science Policy

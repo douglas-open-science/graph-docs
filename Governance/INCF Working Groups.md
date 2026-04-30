@@ -12,7 +12,6 @@ domain:
 status: active
 founded: 2005
 parent_org: INCF
-dg-publish: true
 ---
 
 # INCF Working Groups and Task Forces

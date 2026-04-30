@@ -11,7 +11,6 @@ domain:
 status: active
 founded: 2013
 parent_org: Organization for Human Brain Mapping
-dg-publish: true
 ---
 
 # OHBM Open Science SIG

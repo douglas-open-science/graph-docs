@@ -14,7 +14,6 @@ parent_org: Human Brain Project / EU Horizon
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # EBRAINS

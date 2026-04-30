@@ -16,7 +16,6 @@ parent_org: CNRS / Investissements d'Avenir PIA
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # INBS — Infrastructures Nationales en Biologie Santé

@@ -1,5 +1,4 @@
 ---
-dg-publish: false
 publish: false
 ---
 
@@ -26,20 +25,20 @@ Borderline cases: when an entity both conducts research and governs infrastructu
 
 ## Frontmatter Field Reference
 
-| Field | Required | Values / Notes |
-|---|---|---|
-| `name` | ✅ | Full official name |
-| `aliases` | recommended | Acronym, alternate names, used by Obsidian for link resolution |
-| `website` | ✅ | Primary URL |
-| `type` | ✅ | See controlled vocabulary below |
-| `scope` | ✅ | `french` / `european` / `international` |
-| `domain` | ✅ | One or more from controlled vocabulary below |
-| `status` | recommended | `active` / `legacy` / `proposed` |
-| `founded` | recommended | Year as integer (e.g. `2014`) |
-| `parent_org` | optional | Plain text only, no `[[wikilinks]]` in YAML |
-| `tags` | conditional | Add `icm/uses` or `icm/participates` only if confirmed |
-| `verified` | optional | Set to `true` only after an active fact-check pass against primary sources. Remove or set `false` after any substantive factual edit until re-verified. |
-| `dg-publish` | ✅ | Always `true` for published nodes |
+| Field        | Required    | Values / Notes                                                                                                                                          |
+| ------------ | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `name`       | ✅           | Full official name                                                                                                                                      |
+| `aliases`    | recommended | Acronym, alternate names, used by Obsidian for link resolution                                                                                          |
+| `website`    | ✅           | Primary URL                                                                                                                                             |
+| `type`       | ✅           | See controlled vocabulary below                                                                                                                         |
+| `scope`      | ✅           | `french` / `european` / `international`                                                                                                                 |
+| `domain`     | ✅           | One or more from controlled vocabulary below                                                                                                            |
+| `status`     | recommended | `active` / `legacy` / `proposed`                                                                                                                        |
+| `founded`    | recommended | Year as integer (e.g. `2014`)                                                                                                                           |
+| `parent_org` | optional    | Plain text only, no `[[wikilinks]]` in YAML                                                                                                             |
+| `tags`       | conditional | Add `icm/uses` or `icm/participates` only if confirmed                                                                                                  |
+| `verified`   | optional    | Set to `true` only after an active fact-check pass against primary sources. Remove or set `false` after any substantive factual edit until re-verified. |
+
 
 ### `type` — controlled vocabulary
 `standard` · `terminology` · `framework` · `platform` · `repository` ·
@@ -261,7 +260,6 @@ The test: what would a domain expert say in conversation?
 Before publishing a new node via the Digital Garden or Obsidian Publish plugin:
 
 - [ ] Frontmatter is complete and valid YAML (no wikilinks in YAML values)
-- [ ] `dg-publish: true` is set
 - [ ] Title follows the naming convention (abbreviation-primary or name-primary)
 - [ ] Overview is written in prose, not bullet points
 - [ ] Descriptive sections use prose sentences, not `**Term** — explanation` or `**Term**: explanation` bullets
