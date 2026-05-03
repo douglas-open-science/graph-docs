@@ -18,5 +18,5 @@ See `_templates/STYLE.md` for the full editing workflow, pre-edit gate, link dis
 
 ## Tasks
 
-- consider removing [[LifeTime Initiative]] - unclear how it connects to rest of vault
-- reformat [[OHBM Open Science SIG]] - or consider removing
+- consider adding a node for NEO https://neo.readthedocs.io/
+- nconsider adding a node for SWC https://www.incf.org/swc

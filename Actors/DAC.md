@@ -53,7 +53,7 @@ The Training division runs a regular programme spanning bioinformatics, biostati
 DAC activities run on [[Paris Brain Institute|ICM]] IT-managed high-performance computing equipment including an Illumina DRAGEN Bio-IT Platform, an 800-core compute cluster, high-performance storage and database servers, and application servers.
 
 ## Open Science Role
-The DAC is [[Paris Brain Institute|ICM]]'s primary interface with the French and European open science infrastructure. It is a member of [[IFB]] and participates in the [[MUDIS4LS]] initiative managed by IFB. DAC participates in [[GT-GeDeM]], [[INCF Working Groups]], and [[GFRN]] working groups. DMP training and support is provided using [[OPIDoR]] tools. The Data Management division implements FAIR data management across [[Paris Brain Institute|ICM]] through databases, data models, and policy development. Omics pipelines use Snakemake, Conda, and open-source tools throughout.
+The DAC is [[Paris Brain Institute|ICM]]'s primary interface with the French and European open science infrastructure. It is a member of [[IFB]] and participates in the [[MUDIS4LS]] initiative managed by IFB. DAC participates in [[GT-GeDeM]], [[INCF]] and [[GFRN]] working groups. DMP training and support is provided using [[OPIDoR]] tools. The Data Management division implements FAIR data management across [[Paris Brain Institute|ICM]] through databases, data models, and policy development. Omics pipelines use Snakemake, Conda, and open-source tools throughout.
 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]

@@ -89,7 +89,7 @@ Sub-bodies and expert groups operating within larger standards organisations or 
 - [[BIDS Steering Group]] is the independent community governance body for the [[BIDS]] specification and the BEP extension process, endorsed by [[INCF]].
 - [[ClinGen]] (Clinical Genome Resource) is an NIH NHGRI-funded programme defining the clinical relevance of genes and variants through expert panel curation, submitting curated classifications to [[ClinVar]].
 - [[GT-GeDeM]] is the [[RTmfm]] and CNRS working group on microscopy data management.
-- [[INCF Working Groups]] are [[INCF]]-convened community task forces that facilitated the development of [[BIDS]], [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]].
+- [[INCF]] working groups are community task forces that facilitate development of standards and best practices.
 - [[NWB Working Group]] is the independent community governance body for the [[NWB]] specification and NDX extensions, endorsed by [[INCF]].
 - [[OHDSI Clinical Trials Working Group]] is developing conventions for converting CDISC SDTM data to [[OMOP CDM]].
 - [[QUAREP-LiMi]] is the Quality Assessment and Reproducibility initiative for light microscopy, with 590+ members working toward ISO standards.
