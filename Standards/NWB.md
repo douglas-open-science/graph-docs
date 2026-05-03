@@ -8,7 +8,7 @@ type: standard
 scope: international
 domain:
   - electrophysiology
-  - multimodal
+  - behavior
 status: active
 founded: 2015
 parent_org: NWB Working Group / NIH BRAIN Initiative

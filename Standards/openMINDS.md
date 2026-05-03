@@ -6,7 +6,6 @@ website: https://openminds.ebrains.eu
 type: framework
 scope: european
 domain:
-  - neuroimaging
   - multimodal
 status: active
 founded: 2020

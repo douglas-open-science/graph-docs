@@ -6,7 +6,6 @@ website: https://ebrains.eu
 type: infrastructure
 scope: european
 domain:
-  - neuroimaging
   - multimodal
 status: active
 founded: 2020

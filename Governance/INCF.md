@@ -6,7 +6,6 @@ website: https://incf.org
 type: consortium
 scope: international
 domain:
-  - neuroimaging
   - multimodal
 status: active
 founded: 2005
@@ -30,7 +29,7 @@ INCF formally endorses the following community-developed standards, meaning it h
 ## Connections
 - Endorsed standards: [[BIDS]], [[NWB]], [[HED]], [[NIDM]], [[NeuroML]]
 - Working groups: [[BIDS Steering Group]], [[NWB Working Group]], [[INCF Working Groups]]
-- Partners: [[OHBM Open Science SIG]], [[RDA]], [[GA4GH]]
+- Partners: [[RDA]], [[GA4GH]]
 
 ## Resources
 - https://incf.org

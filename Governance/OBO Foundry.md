@@ -7,8 +7,6 @@ website: https://obofoundry.org
 type: consortium
 scope: international
 domain:
-  - genomics
-  - clinical
   - multimodal
 status: active
 founded: 2001

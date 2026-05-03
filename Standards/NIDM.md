@@ -11,7 +11,7 @@ domain:
   - neuroimaging
 status: active
 founded: 2013
-parent_org: ReproNim / INCF
+parent_org: ReproNim
 verified: true
 ---
 

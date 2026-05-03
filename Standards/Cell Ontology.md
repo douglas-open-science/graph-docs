@@ -8,7 +8,6 @@ type: terminology
 scope: international
 domain:
   - genomics
-  - multimodal
 status: active
 founded: 2004
 parent_org: OBO Foundry

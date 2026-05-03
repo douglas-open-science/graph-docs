@@ -6,8 +6,6 @@ website: https://neurobagel.org
 type: platform
 scope: international
 domain:
-  - neuroimaging
-  - clinical
   - multimodal
 status: active
 founded: 2021

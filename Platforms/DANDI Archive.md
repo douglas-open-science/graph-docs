@@ -6,7 +6,6 @@ website: https://dandiarchive.org
 type: repository
 scope: international
 domain:
-  - electrophysiology
   - multimodal
 status: active
 founded: 2020

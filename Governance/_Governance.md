@@ -36,7 +36,6 @@ National and European research infrastructure networks, ERICs, data commons, and
 - [[ELIXIR]] is the European life science data infrastructure with 23 national nodes. The French node is [[IFB]].
 - [[EMBL]] (European Molecular Biology Laboratory) is an intergovernmental organisation whose EMBL-EBI branch operates [[EGA]], [[EVA]], [[IDR]], [[ENA]], and [[BioImage Archive]], and serves as the hub of [[ELIXIR]].
 - [[EOSC]] mandates [[FAIR Principles]] compliance for all EU-funded research and federates open science services across Europe.
-- [[EOSC-Life]] was a Horizon 2020 consortium of 13 ESFRI life science infrastructures that produced WorkflowHub, LS Login, and [[RDMkit]].
 - [[ESFRI]] is the EU advisory body that produced the ESFRI Roadmap and developed the ERIC legal framework underpinning [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], and [[Euro-BioImaging]].
 - [[Euro-BioImaging]] is the European bioimaging infrastructure. The French national node is [[France BioImaging]].
 - [[France BioImaging]] is the French national cellular imaging infrastructure and the French node of [[Euro-BioImaging]].
@@ -80,7 +79,6 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 
 - [[CURE-ND]] is the alliance for neurodegenerative disease research linking [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]].
 - [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration.
-- [[LifeTime Initiative]] aims to use single-cell technologies and multi-omics imaging for early disease interception.
 - [[TransCelerate]] is a pharmaceutical industry consortium promoting [[CDISC]] standards and clinical trial data sharing.
 - [[YODA Project]] (Yale Open Data Access) is an independent third-party platform for clinical trial data sharing.
 
@@ -94,9 +92,7 @@ Sub-bodies and expert groups operating within larger standards organisations or 
 - [[INCF Working Groups]] are [[INCF]]-convened community task forces that facilitated the development of [[BIDS]], [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]].
 - [[NWB Working Group]] is the independent community governance body for the [[NWB]] specification and NDX extensions, endorsed by [[INCF]].
 - [[OHDSI Clinical Trials Working Group]] is developing conventions for converting CDISC SDTM data to [[OMOP CDM]].
-- [[OHBM Open Science SIG]] promotes open science within OHBM and organises annual Brainhack events.
 - [[QUAREP-LiMi]] is the Quality Assessment and Reproducibility initiative for light microscopy, with 590+ members working toward ISO standards.
-- [[RDA Neuroscience IG]] bridges the [[RDA]] data management community with neuroscience standards bodies such as [[INCF]] and [[EBRAINS]].
 - [[RTmfm]] is the CNRS thematic network for functional multi-scale microscopy and the parent body of [[GT-GeDeM]].
 
 ## Filtering

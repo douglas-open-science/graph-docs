@@ -8,9 +8,6 @@ website: https://icahn.mssm.edu/research/friedman
 type: institute
 scope: international
 domain:
-  - genomics
-  - clinical
-  - neuroimaging
   - multimodal
 status: active
 founded: 2010

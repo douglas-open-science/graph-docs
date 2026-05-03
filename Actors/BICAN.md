@@ -7,8 +7,6 @@ type: consortium
 scope: international
 domain:
   - multimodal
-  - genomics
-  - neuroimaging
 status: active
 founded: 2021
 parent_org: NIH BRAIN Initiative

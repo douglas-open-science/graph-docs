@@ -7,7 +7,6 @@ type: repository
 scope: international
 domain:
   - genomics
-  - multimodal
 status: active
 founded: 2017
 parent_org: University of Maryland / NIH BRAIN Initiative

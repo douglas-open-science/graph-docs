@@ -6,8 +6,6 @@ website: https://incf.org/activities
 type: working-group
 scope: international
 domain:
-  - neuroimaging
-  - electrophysiology
   - multimodal
 status: active
 founded: 2005

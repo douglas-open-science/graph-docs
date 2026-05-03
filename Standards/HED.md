@@ -6,12 +6,10 @@ website: https://www.hedtags.org
 type: standard
 scope: international
 domain:
-  - neuroimaging
-  - electrophysiology
-  - behavior
+  - multimodal
 status: active
 founded: 2010
-parent_org: INCF
+parent_org: HED Working Group
 verified: true
 ---
 

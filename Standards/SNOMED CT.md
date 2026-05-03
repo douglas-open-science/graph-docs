@@ -21,7 +21,7 @@ verified: true
 # SNOMED CT — Systematized Nomenclature of Medicine Clinical Terms
 
 ## Overview
-SNOMED CT is the world's most comprehensive and widely used clinical healthcare terminology, maintained by SNOMED International (an international non-profit organisation). It contains over 370,000 active concepts covering diseases, clinical findings, procedures, body structures, substances, organisms, and observable entities — all described with formal, machine-readable definitions and organised in a polyhierarchical structure.
+SNOMED CT is the world's most comprehensive and widely used clinical healthcare terminology, maintained by SNOMED International (an international non-profit organisation). It contains over 350,000 active concepts as of 2024, covering diseases, clinical findings, procedures, body structures, substances, organisms, and observable entities, all described with formal, machine-readable definitions and organised in a polyhierarchical structure.
 
 SNOMED CT is the core clinical terminology for [[OMOP CDM]], [[HL7 FHIR]], and [[openEHR]], making it the foundational vocabulary layer for health data interoperability globally. France joined SNOMED International in 2023, enabling French health organisations to use SNOMED CT under the international licence.
 

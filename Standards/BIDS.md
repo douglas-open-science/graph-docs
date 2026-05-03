@@ -6,10 +6,6 @@ website: https://bids.neuroimaging.io
 type: standard
 scope: international
 domain:
-  - neuroimaging
-  - electrophysiology
-  - behavior
-  - genomics
   - multimodal
 status: active
 founded: 2016

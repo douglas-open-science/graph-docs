@@ -6,8 +6,6 @@ website: https://www.internationalbrainlab.com
 type: consortium
 scope: international
 domain:
-  - electrophysiology
-  - behavior
   - multimodal
 status: active
 founded: 2017

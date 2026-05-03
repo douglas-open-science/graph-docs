@@ -6,7 +6,6 @@ website: https://elixir-europe.org
 type: infrastructure
 scope: european
 domain:
-  - genomics
   - multimodal
 status: active
 founded: 2013

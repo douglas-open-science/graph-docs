@@ -9,7 +9,6 @@ type: platform
 scope: international
 domain:
   - genomics
-  - multimodal
 status: active
 founded: 2021
 parent_org: Chan Zuckerberg Initiative (CZI)

@@ -9,7 +9,6 @@ type: standard
 scope: international
 domain:
   - genomics
-  - multimodal
 status: active
 founded: 2017
 parent_org: Theislab / Helmholtz Munich / Broad Institute

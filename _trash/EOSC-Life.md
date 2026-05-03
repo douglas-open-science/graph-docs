@@ -7,14 +7,11 @@ type: initiative
 scope: european
 domain:
   - multimodal
-  - health
-  - genomics
-  - bioimaging
 status: completed
 founded: 2019
 parent_org: European Commission (Horizon 2020)
-tags:
 verified: true
+dg-publish: true
 ---
 
 # EOSC-Life
@@ -24,13 +21,17 @@ EOSC-Life was a Horizon 2020 project (2019–2023) that brought together 13 of E
 
 ## Key Outputs
 
-**Cloud-based analysis infrastructure**: EOSC-Life developed the Life Science Login (LS Login), a federated identity and access management system allowing researchers to use a single login across participating infrastructures.
+### Cloud-based analysis infrastructure
+EOSC-Life developed the Life Science Login (LS Login), a federated identity and access management system allowing researchers to use a single login across participating infrastructures.
 
-**WorkflowHub**: a FAIR workflow registry (https://workflowhub.eu) allowing researchers to publish, share and reuse computational workflows with metadata, versioning and DOIs. WorkflowHub is developed with [[ELIXIR]] and supports CWL (Common Workflow Language), Nextflow, Galaxy and Snakemake workflows. It integrates with [[Zenodo]] for DOI minting and with [[ORCID]] for contributor attribution.
+### WorkflowHub
+A FAIR workflow registry (https://workflowhub.eu) allowing researchers to publish, share and reuse computational workflows with metadata, versioning and DOIs. WorkflowHub supports CWL (Common Workflow Language), Nextflow, Galaxy and Snakemake workflows, integrates with [[Zenodo]] for DOI minting and with [[ORCID]] for contributor attribution, and is developed jointly with [[ELIXIR]].
 
-**FAIR data management tools**: EOSC-Life produced the Research Data Management Kit ([[RDMkit]]) in collaboration with [[ELIXIR]], a community-maintained guide to FAIR data management for life scientists covering all stages of the data lifecycle. RDMkit is now maintained by [[ELIXIR]] as a long-term resource.
+### FAIR data management tools
+EOSC-Life produced [[RDMkit]] in collaboration with [[ELIXIR]], a community-maintained guide to FAIR data management for life scientists covering all stages of the data lifecycle. RDMkit is now maintained by [[ELIXIR]] as a long-term resource.
 
-**Cross-infrastructure demonstrators**: the project ran a series of cross-infrastructure use cases demonstrating end-to-end FAIR data sharing across participating infrastructures, including rare disease genomics ([[BBMRI-ERIC]] + [[ELIXIR]] + [[ECRIN]]), COVID-19 data ([[ELIXIR]] + [[BBMRI-ERIC]]) and bioimaging ([[Euro-BioImaging]] + [[EMBL]]).
+### Cross-infrastructure demonstrators
+The project ran cross-infrastructure use cases demonstrating end-to-end FAIR data sharing, including rare disease genomics ([[BBMRI-ERIC]] + [[ELIXIR]] + [[ECRIN]]), COVID-19 data ([[ELIXIR]] + [[BBMRI-ERIC]]), and bioimaging ([[Euro-BioImaging]] + [[EMBL]]).
 
 ## Continuation
 

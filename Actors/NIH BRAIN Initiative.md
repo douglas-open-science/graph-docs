@@ -7,8 +7,6 @@ website: https://braininitiative.nih.gov
 type: initiative
 scope: international
 domain:
-  - neuroimaging
-  - electrophysiology
   - multimodal
 status: active
 founded: 2013

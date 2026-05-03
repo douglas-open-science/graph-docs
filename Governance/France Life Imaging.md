@@ -6,7 +6,6 @@ website: https://www.francelifeimaging.fr
 type: infrastructure
 scope: french
 domain:
-  - neuroimaging
   - multimodal
 status: active
 founded: 2012

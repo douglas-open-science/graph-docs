@@ -7,8 +7,6 @@ website: https://alleninstitute.org/division/brain-science/
 type: institute
 scope: international
 domain:
-  - neuroimaging
-  - electrophysiology
   - multimodal
 status: active
 founded: 2003

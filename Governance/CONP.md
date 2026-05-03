@@ -6,7 +6,6 @@ website: https://conp.ca
 type: consortium
 scope: international
 domain:
-  - neuroimaging
   - multimodal
 status: active
 founded: 2018

@@ -8,7 +8,6 @@ website: https://www.france-bioinformatique.fr
 type: infrastructure
 scope: french
 domain:
-  - genomics
   - multimodal
 status: active
 founded: 2012

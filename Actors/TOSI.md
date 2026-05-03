@@ -7,8 +7,6 @@ website: https://www.mcgill.ca/neuro/open-science/tanenbaum-open-science-institu
 type: institute
 scope: international
 domain:
-  - neuroimaging
-  - clinical
   - multimodal
 status: active
 founded: 2016

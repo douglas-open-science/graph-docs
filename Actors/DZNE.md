@@ -7,9 +7,6 @@ website: https://www.dzne.de
 type: institute
 scope: international
 domain:
-  - clinical
-  - genomics
-  - neuroimaging
   - multimodal
 status: active
 founded: 2009

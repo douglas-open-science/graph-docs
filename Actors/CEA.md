@@ -7,8 +7,6 @@ website: https://www.cea.fr
 type: institute
 scope: french
 domain:
-  - neuroimaging
-  - clinical
   - multimodal
 status: active
 founded: 1945

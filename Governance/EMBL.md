@@ -9,8 +9,6 @@ website: https://www.embl.org
 type: institute
 scope: european
 domain:
-  - genomics
-  - bioimaging
   - multimodal
 status: active
 founded: 1974

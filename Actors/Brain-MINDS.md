@@ -7,8 +7,6 @@ website: https://brainminds.jp/en/
 type: initiative
 scope: international
 domain:
-  - neuroimaging
-  - computational
   - multimodal
 status: active
 founded: 2014

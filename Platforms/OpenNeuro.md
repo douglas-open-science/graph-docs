@@ -6,6 +6,7 @@ type: repository
 scope: international
 domain:
   - neuroimaging
+  - electrophysiology
 status: active
 founded: 2016
 parent_org: Stanford Center for Reproducible Neuroscience

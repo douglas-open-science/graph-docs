@@ -9,9 +9,7 @@ website: https://www.synapse.org
 type: platform
 scope: international
 domain:
-  - genomics
   - multimodal
-  - clinical
 status: active
 founded: 2012
 parent_org: Sage Bionetworks

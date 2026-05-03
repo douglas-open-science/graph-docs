@@ -7,9 +7,6 @@ website: https://florey.edu.au
 type: institute
 scope: international
 domain:
-  - neuroimaging
-  - clinical
-  - genomics
   - multimodal
 status: active
 founded: 2012

@@ -6,8 +6,6 @@ website: https://lifetime-initiative.eu
 type: initiative
 scope: european
 domain:
-  - clinical
-  - genomics
   - multimodal
 status: active
 founded: 2020

@@ -7,7 +7,6 @@ type: repository
 scope: international
 domain:
   - bioimaging
-  - multimodal
 status: active
 founded: 2016
 parent_org: EMBL-EBI / University of Dundee / OME Consortium

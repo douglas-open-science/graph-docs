@@ -51,6 +51,8 @@ Borderline cases: when an entity both conducts research and governs infrastructu
 
 **Rule**: use `health` for administrative/EHR/public health data; use `clinical` for research trials and clinical research infrastructure.
 
+**Rule for `multimodal`**: use `multimodal` when an entity genuinely covers three or more specific data modalities, or when it is entirely domain-agnostic (e.g. a general-purpose repository like Zenodo). Do **not** combine `multimodal` with specific domain tags — `multimodal` already implies breadth. For entities covering exactly one or two specific domains, list those domains explicitly instead.
+
 ### `tags` — semantic ICM tags
 | Tag | Meaning |
 |---|---|
@@ -63,7 +65,16 @@ Only add these tags when the connection is confirmed and substantive.
 
 ## Accuracy and Verification
 
-### The `verified` flag
+### Governance claims require verification
+
+Governance claims are among the most error-prone in the vault. The distinction between **governing** and **endorsing** is critical and must be verified against the entity's own documentation before writing:
+
+- **`Governed by`** means the body sets the rules, owns the specification, and controls the process. Only use this if verified from the governing body's own documentation.
+- **`Endorsed by`** means the body has formally recognised the standard as meeting its criteria, but does not control it. INCF endorses BIDS, NWB, HED, NIDM, and NeuroML — it does not govern any of them.
+- **`parent_org`** in frontmatter should reflect the primary developing or hosting organisation, not endorsing bodies. Do not list INCF as `parent_org` for BIDS, NWB, or HED.
+
+The INCF mistake (assuming INCF governs BIDS and NWB because it endorsed them and hosted early working groups) is a canonical example of this error. When in doubt, search the entity's own governance page before writing a governance claim.
+
 Set `verified: true` only after an active fact-check pass against primary sources — reading the actual legislation, the organisation's own documentation, or the standard specification. The `## Resources` section should reflect the primary sources consulted: if a URL was important enough to verify a claim, it belongs in Resources. Remove the flag (or set `false`) after any edit that changes a substantive claim, until that edit is itself verified. The flag is optional; its absence simply means unverified.
 
 A Dataview query to surface all unverified nodes:

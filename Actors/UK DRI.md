@@ -6,9 +6,6 @@ website: https://www.ukdri.ac.uk
 type: institute
 scope: international
 domain:
-  - clinical
-  - genomics
-  - neuroimaging
   - multimodal
 status: active
 founded: 2017

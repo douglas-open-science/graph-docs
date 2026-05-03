@@ -6,9 +6,7 @@ website: https://www.ukbiobank.ac.uk
 type: biobank
 scope: international
 domain:
-  - neuroimaging
-  - clinical
-  - genomics
+  - multimodal
 status: active
 founded: 2006
 parent_org: UK Research and Innovation / Wellcome Trust / British Heart Foundation

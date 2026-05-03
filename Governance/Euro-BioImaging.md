@@ -8,7 +8,6 @@ type: infrastructure
 scope: european
 domain:
   - bioimaging
-  - neuroimaging
 status: active
 founded: 2019
 parent_org: ESFRI / European Commission

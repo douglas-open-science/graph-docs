@@ -6,7 +6,6 @@ website: https://obi-ontology.org
 type: terminology
 scope: international
 domain:
-  - clinical
   - multimodal
 status: active
 founded: 2007

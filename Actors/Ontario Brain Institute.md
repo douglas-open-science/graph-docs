@@ -6,9 +6,6 @@ website: https://braininstitute.ca
 type: institute
 scope: international
 domain:
-  - neuroimaging
-  - clinical
-  - genomics
   - multimodal
 status: active
 founded: 2010

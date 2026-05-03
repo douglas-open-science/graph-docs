@@ -7,9 +7,6 @@ website: https://www.braincode.ca
 type: platform
 scope: international
 domain:
-  - neuroimaging
-  - clinical
-  - genomics
   - multimodal
 status: active
 founded: 2012

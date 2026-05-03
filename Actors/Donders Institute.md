@@ -8,8 +8,6 @@ website: https://www.ru.nl/en/donders-institute
 type: institute
 scope: european
 domain:
-  - neuroimaging
-  - electrophysiology
   - multimodal
 status: active
 founded: 2004

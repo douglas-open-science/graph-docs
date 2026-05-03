@@ -6,7 +6,6 @@ website: https://www.humanbrainproject.eu
 type: initiative
 scope: european
 domain:
-  - neuroimaging
   - multimodal
 status: completed
 founded: 2013
