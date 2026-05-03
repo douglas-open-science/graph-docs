@@ -1,6 +1,6 @@
 Creative Commons Attribution 4.0 International License (CC BY 4.0)
 
-Copyright (c) 2024 Stephen Whitmarsh, Paris Brain Institute
+Copyright (c) 2026 Stephen Whitmarsh, Paris Brain Institute
 
 This work is licensed under the Creative Commons Attribution 4.0 International License.
 
