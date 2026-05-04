@@ -8,8 +8,6 @@ website: https://docs.sparc.science/docs/sparc-data-structure
 type: standard
 scope: international
 domain:
-  - electrophysiology
-  - behavior
   - multimodal
 status: active
 founded: 2019
@@ -48,11 +46,7 @@ SDS and BIDS are complementary standards addressing different nervous system dom
 
 Convergence efforts are underway to harmonise BIDS and SDS metadata schemas for studies that span central and peripheral nervous systems.
 
-## Relevance to Neuroscience
-SDS/SPARC is relevant to peripheral nervous system research programmes (autonomic neurology, enteric nervous system) and cross-domain studies combining CNS (BIDS) and PNS (SDS) data.
-
 ## Connections
-- Funded by: NIH SPARC Programme
 - Uses: [[NWB]] (electrophysiology data files within SDS datasets)
 
 ## Resources

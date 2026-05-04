@@ -18,6 +18,5 @@ See `_templates/STYLE.md` for the full editing workflow, pre-edit gate, link dis
 
 ## Tasks
 
-- consider adding a node for https://cbigr-open.loris.ca/
-- consider adding a node for NEO https://neo.readthedocs.io/
-- consider adding a node for SWC https://www.incf.org/swc
+
+- consider adding a node for SWC https://www.incf.org/swc ✅

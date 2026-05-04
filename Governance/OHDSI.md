@@ -17,9 +17,7 @@ verified: true
 # OHDSI — Observational Health Data Sciences and Informatics
 
 ## Overview
-OHDSI (pronounced "Odyssey") is an international, open-science collaborative established in 2014 that generates evidence from observational health data through transparent, reproducible, and multi-database analytics. OHDSI maintains the [[OMOP CDM]] standard, develops the open-source tools that run on it, and coordinates a global network of 300+ data sources covering nearly 1 billion patient records across 30+ countries as of 2024, enabling large-scale pharmacoepidemiological and outcomes research that no single institution could conduct alone.
-
-While [[OMOP CDM]] is the *standard*, OHDSI is the *community and network* that makes it operationally useful.
+OHDSI (pronounced "Odyssey") is an international, open-science collaborative established in 2014 that generates evidence from observational health data through transparent, reproducible, and multi-database analytics. It maintains the [[OMOP CDM]] standard, develops the open-source tools that run on it, and coordinates a global network of 300+ data sources covering nearly 1 billion patient records across 30+ countries as of 2024, enabling large-scale pharmacoepidemiological and outcomes research. Where [[OMOP CDM]] is the data standard, OHDSI is the community and network that makes it operationally useful.
 
 ## What OHDSI Produces
 
@@ -46,13 +44,9 @@ OHDSI coordinates multi-database **network studies** — analytical studies that
 ### Phenotype Library
 OHDSI maintains an open **Phenotype Library** of validated ATLAS cohort definitions for hundreds of clinical conditions, enabling researchers to reuse rigorously validated phenotype algorithms for disease cohorts.
 
-## OHDSI in France
-Health Data Hub and EDS AP-HP have deployed OMOP CDM v5.4 with ATLAS as the primary analytical interface.
-
 ## Connections
 - Maintains: [[OMOP CDM]]
 - Vocabularies (via Athena): [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[MedDRA]], [[RxNorm]], [[CCAM]], [[HPO]], [[MONDO]]
-- Working group: [[OHDSI Clinical Trials Working Group]]
 
 ## Resources
 - https://ohdsi.org

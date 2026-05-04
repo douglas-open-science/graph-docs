@@ -14,16 +14,13 @@ domain:
 status: active
 founded: 2014
 parent_org: HL7 International
-tags:
-icon: https://hl7.org/favicon.ico
 verified: true
-dg-publish: true
 ---
 
 # HL7 FHIR — Fast Healthcare Interoperability Resources
 
 ## Overview
-HL7 FHIR (Fast Healthcare Interoperability Resources) is the modern standard for electronic health data exchange, developed by HL7 International. Development began in 2011 and the first published specification (DSTU1) was released in January 2014. FHIR uses RESTful APIs, JSON/XML/Turtle serialisation, and a modular resource model to enable systems to exchange health data in a standardised, machine-readable way. It is now the dominant health interoperability standard globally and is designated by the [[EHDS]] as the interoperability standard for European EHR data exchange, mandated by the US ONC 21st Century Cures Act, and required by national health IT agencies in France ([[ANS]]), the UK (NHS England), and Australia (ADHA).
+HL7 FHIR (Fast Healthcare Interoperability Resources) is the modern standard for electronic health data exchange, developed by HL7 International. Development began in 2011 and the first published specification (DSTU1) was released in January 2014. FHIR uses RESTful APIs, JSON/XML/Turtle serialisation, and a modular resource model to enable systems to exchange health data in a standardised, machine-readable way. It is designated by the [[EHDS]] as the interoperability standard for European EHR data exchange, mandated by the US ONC 21st Century Cures Act, and required by national health IT agencies in France ([[ANS]]), the UK (NHS England), and Australia (ADHA).
 
 ## Resource Model
 FHIR organises all health information into Resources, discrete units of clinical information each with a defined structure, mandatory and optional fields, and a REST API endpoint. R4 defines over 140 resource types; R5 adds further coverage. Key resources relevant to neuroscience research: [[SNOMED CT]] and [[ICD-10]] are used to code diagnoses in the Condition resource; [[LOINC]] codes lab results and cognitive assessments in the Observation resource; [[CCAM]] codes procedures in French deployments; [[DICOM]] imaging studies are linked via the ImagingStudy resource using WADO-RS endpoints; ResearchStudy and ResearchSubject carry clinical trial metadata with alignment to [[CDISC]]; the Consent resource records patient consent, relevant for [[EHDS]] secondary use scenarios; and DocumentReference links to unstructured documents such as discharge summaries.
@@ -34,14 +31,10 @@ FHIR has gone through several major versions. DSTU2 and STU3 are widely deployed
 ## SMART on FHIR
 **SMART on FHIR** (Substitutable Medical Applications, Reusable Technologies) is the OAuth2/OpenID Connect-based authorisation framework built on top of FHIR. It enables third-party applications to securely access patient data from FHIR servers with patient or clinician consent, and is the standard for EHR app ecosystems (Epic, Cerner, Oracle Health) and clinical research portal applications.
 
-## FHIR in France
-ANS (Agence du Numérique en Santé) publishes French national FHIR Implementation Guides that constrain FHIR resources to the French healthcare context. EDS AP-HP exposes some data via FHIR R4 endpoints, and the Hôpital Numérique programme requires FHIR compliance. The Health Data Hub uses FHIR as part of its interoperability framework alongside OMOP CDM for secondary data use.
-
 ## FHIR and OMOP
 FHIR and [[OMOP CDM]] serve complementary roles. FHIR is the operational and clinical data exchange standard enabling real-time API access, while OMOP CDM is the analytical standard for retrospective research using batch ETL from EHR systems. ETL pipelines convert FHIR resources to OMOP tables (OHDSI provides FHIR-to-OMOP mapping tools). The EHDS designates FHIR for primary use EHR exchange and aligns with OMOP CDM for secondary use data standardisation.
 
 ## Connections
-- Governed by: HL7 International
 - Mandated by: [[EHDS]] (designated standard for primary EHR data exchange across EU)
 - French coordination: [[ANS]] (national FHIR implementation guides and profiles)
 - Maps to: [[OMOP CDM]] (ETL pathway), [[openEHR]] (bidirectional mapping), [[DICOM]] (ImagingStudy resource), [[CDISC]] (ResearchStudy / clinical trial data)

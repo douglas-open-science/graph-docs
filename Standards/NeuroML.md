@@ -7,12 +7,11 @@ website: https://neuroml.org
 type: standard
 scope: international
 domain:
-  - electrophysiology
+  - computational
 status: active
 founded: 2001
 parent_org: NeuroML Editorial Board / Scientific Committee
 verified: true
-dg-publish: true
 ---
 
 # NeuroML — Neural Open Markup Language

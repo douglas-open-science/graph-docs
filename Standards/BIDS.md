@@ -19,7 +19,7 @@ icon: https://bids.neuroimaging.io/assets/img/bids-logo.png
 # BIDS — Brain Imaging Data Structure
 
 ## Overview
-BIDS (Brain Imaging Data Structure) is the community standard for organising and describing neuroimaging and electrophysiology datasets in a consistent, machine-readable directory and file naming structure. Published in 2016 in *Scientific Data* (Gorgolewski et al., doi:10.1038/sdata.2016.44), BIDS emerged from an INCF-sponsored data sharing working group at Stanford and addressed the lab-specific, idiosyncratic dataset organisation that made sharing and reuse of neuroimaging data difficult. The project is now governed by the BIDS Steering Group (since October 2019) with INCF as an endorsing and supporting body; it is widely required or recommended by neuroscience data repositories and is the primary format for open neuroimaging data worldwide.
+BIDS (Brain Imaging Data Structure) is the community standard for organising and describing neuroimaging and electrophysiology datasets in a consistent, machine-readable directory and file naming structure. Published in 2016 in *Scientific Data* (Gorgolewski et al., doi:10.1038/sdata.2016.44), BIDS emerged from an INCF-sponsored data sharing working group at Stanford and addressed the lab-specific, idiosyncratic dataset organisation that made sharing and reuse of neuroimaging data difficult. The project is now governed by the BIDS Steering Group (since October 2019) with INCF as an endorsing and supporting body; it is widely required or recommended by neuroscience data repositories and is a widely adopted format for open neuroimaging data.
 
 ## What BIDS Defines
 BIDS specifies a directory structure that organises files into `sub-`, `ses-`, `task-`, and `run-` folders, with deterministic key-value file naming (e.g. `sub-01_ses-01_task-rest_bold.nii.gz`). Each data file is accompanied by a sidecar JSON metadata file with standardised fields describing acquisition parameters. Dataset-level description files (`dataset_description.json`, `participants.tsv`, `README`, `CHANGES`) sit at the root level. Processed outputs are stored under `derivatives/` with provenance metadata using the BIDS Derivatives convention.
@@ -40,9 +40,7 @@ BIDS distinguishes two dataset layers. **Raw BIDS** is unprocessed data as acqui
 - Governed by: [[BIDS Steering Group]]
 - Endorsed by: [[INCF]]
 - Requires: [[NIfTI]] (mandatory MRI/PET image format within BIDS)
-- Compatible with: [[HED]] (event annotation embedded in BIDS event files), [[EDF]] (accepted EEG/iEEG format), [[BrainVision]] (accepted research EEG format)
-- Required by: [[OpenNeuro]], [[EBRAINS]], [[CONP]], [[BrainLife.io]], [[Neurobagel]]
-- Reference publication: Gorgolewski et al. (2016) *Scientific Data* doi:10.1038/sdata.2016.44
+- Compatible with: [[HED]] (event annotation), [[EDF]] (accepted EEG/iEEG format), [[BrainVision]] (accepted EEG format)
 
 ## Resources
 - https://bids.neuroimaging.io

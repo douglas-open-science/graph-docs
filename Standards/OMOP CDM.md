@@ -21,7 +21,7 @@ icon: https://ohdsi.org/wp-content/uploads/2023/02/OHDSI_logo_flat.png
 # OMOP CDM — Observational Medical Outcomes Partnership Common Data Model
 
 ## Overview
-The OMOP Common Data Model (CDM) is the open standard for structuring observational health data — EHR records, insurance claims, registries — into a common format that enables federated analytical studies across institutions without sharing raw patient data. Developed within the OMOP initiative (a public-private partnership involving the FDA, academic institutions, and pharmaceutical companies) and now maintained by OHDSI, the OMOP CDM is one of the world's largest distributed health data networks, with 544 data sources representing approximately 974 million unique patient records across 54 countries, as of late 2024.
+The OMOP Common Data Model (CDM) is the open standard for structuring observational health data — EHR records, insurance claims, registries — into a common format that enables federated analytical studies across institutions without sharing raw patient data. Developed within the OMOP initiative (a public-private partnership involving the FDA, academic institutions, and pharmaceutical companies) and now maintained by OHDSI, the OMOP CDM has one of the largest distributed health data networks, with 544 data sources representing approximately 974 million unique patient records across 54 countries, as of late 2024.
 
 ## CDM Structure
 The OMOP CDM organises clinical data into standardised **domain tables**:
@@ -50,9 +50,6 @@ The OHDSI community develops open-source analytical tools that run on OMOP CDM. 
 
 ## Federated Network Analysis
 The OMOP CDM's key innovation is enabling federated distributed network studies: each site runs the same analytical code locally on their OMOP database, and only aggregate results are shared — no raw patient data is transferred. This enables large effective sample sizes; OHDSI network studies have included hundreds of millions of patients across dozens of databases. The EHDS secondary use framework and TEHDAS joint actions recommend OMOP CDM as the common data format for secondary use across EU Member States.
-
-## OMOP CDM in France
-Health Data Hub has completed OMOP standardisation of a 3-million-patient SNDS cohort (2015–2021), with mapping rules and transformation scripts published openly. AP-HP's EDS AP-HP is OMOP CDM-based and covers data from 38 AP-HP hospitals. Many French hospitals are migrating from i2b2 to OMOP CDM for better international interoperability.
 
 ## Connections
 - Maintained by: [[OHDSI]]

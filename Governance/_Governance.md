@@ -66,7 +66,7 @@ International bodies that govern technical data standards, interoperability fram
 
 - [[FAIR Principles]] are the 15 Findable, Accessible, Interoperable, and Reusable principles published by Wilkinson et al. in 2016.
 - [[GA4GH]] (Global Alliance for Genomics and Health) governs [[VCF]], [[VRS]], [[Phenopackets]], [[SAM-BAM-CRAM]], and other genomic data sharing standards.
-- [[INCF]] (International Neuroinformatics Coordinating Facility) coordinates and facilitates open neuroscience standards, endorsing [[BIDS]], [[NWB]], [[HED]], [[NIDM]], and [[NeuroML]]. Its own products include Neurostars and the INCF TrainingSpace.
+- [[INCF]] (International Neuroinformatics Coordinating Facility) coordinates and facilitates open neuroscience standards, endorsing [[BIDS]], [[NWB]], [[HED]], [[NIDM]], [[NeuroML]], [[Neo]], and [[SWC]]. Its own products include Neurostars and the INCF TrainingSpace.
 - [[OBO Foundry]] is the governing consortium for interoperable biomedical ontologies including [[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], and [[Cell Ontology]].
 - [[OHDSI]] maintains [[OMOP CDM]] and provides the ATLAS, ACHILLES, and HADES analytical tools across a global observational health data network.
 - [[OME]] (Open Microscopy Environment) produces [[OME File Formats]], Bio-Formats, and [[OMERO]], underpinning the data infrastructure of [[Euro-BioImaging]] and [[France BioImaging]].

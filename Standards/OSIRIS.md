@@ -12,8 +12,8 @@ status: active
 founded: 2015
 parent_org: INCa (Institut National du Cancer)
 tags:
+  - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # OSIRIS
@@ -23,15 +23,6 @@ OSIRIS (Interoperability and data sharing of clinical and biological data in Onc
 
 ## Scope and Model
 The OSIRIS event-based data model organises data around Treatment Plan Episodes (TPEs), clinical moments anchored to treatment decisions. It captures patient characteristics (demographics, family history, clinical trial participation), disease characteristics (ICD-O-3 tumour histology, ICD-10 diagnosis coding), treatment (drug administration, surgical procedures, radiotherapy, adverse events), genomics (sequencing analysis, SNVs, copy number variants, fusions, annotations), response evaluation (RECIST, biomarker measurements), and imaging (radiomics, imaging study metadata).
-
-## Terminologies Used
-OSIRIS relies on international standards throughout:
-- Diagnosis: [[ICD-10]] (CIM-10), ICD-O-3
-- Drugs: [[RxNorm]], [[ATC]] (Anatomical Therapeutic Chemical)
-- Adverse events: [[MedDRA]]
-- Clinical data exchange: [[HL7 FHIR]] R4
-- Genomics: [[VCF]], [[OMOP CDM]] (ETL mapping underway)
-- Interoperability: [[i2b2]] CDM (ETL demonstrated in proof-of-concept)
 
 ## Key Features
 - The model is modular and extensible: the core oncology model can be extended to specific cancer types.

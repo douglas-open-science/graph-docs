@@ -12,7 +12,7 @@ domain:
 status: active
 founded: 2020
 parent_org: OHDSI
-dg-publish: true
+verified: true
 ---
 
 # OHDSI Clinical Trials Working Group
@@ -26,7 +26,7 @@ The working group advocates minimal changes to the OMOP CDM to ensure compatibil
 SDTM-to-OMOP conversion remains uncommon in practice. The working group's output should be understood as community guidance and feasibility work rather than a mature, standardised ETL pipeline in widespread use.
 
 ## Connections
-- Under: [[OHDSI]]
+- Part of: [[OHDSI]]
 - Interoperability work: [[CDISC]] (SDTM) ↔ [[OMOP CDM]]
 
 ## Resources

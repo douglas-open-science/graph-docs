@@ -9,10 +9,10 @@ domain:
   - clinical
 status: active
 founded: 1997
+parent_org: Clinical Data Interchange Standards Consortium
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # CDISC — Clinical Data Interchange Standards Consortium
@@ -27,13 +27,8 @@ CDISC is the global standards body for clinical research data, developing and ma
 - **Define-XML** is a machine-readable metadata specification linking datasets to their definitions.
 - **COSMOS** (Controlled Terminology) provides a shared controlled vocabulary for clinical concepts.
 
-## Neuroscience Relevance
-CDISC standards are required for regulatory submissions in neurological disease trials. Therapeutic Area Data Standards for Alzheimer's Disease and Parkinson's Disease provide domain-specific extensions.
-
 ## Connections
-- Governed by: CDISC
-- Maps to: [[OMOP CDM]] (SDTM↔OMOP; see [[OHDSI Clinical Trials Working Group]]), [[HL7 FHIR]] (ResearchStudy alignment), [[SNOMED CT]] (controlled terminology)
-- Required by: [[ECRIN]] (multinational EU academic trials)
+- Maps to: [[OMOP CDM]] (SDTM↔OMOP mapping), [[HL7 FHIR]] (ResearchStudy alignment), [[SNOMED CT]] (controlled terminology)
 
 ## Resources
 - https://www.cdisc.org

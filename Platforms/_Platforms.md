@@ -35,6 +35,7 @@ Cross-domain tools for data management planning, persistent identification, and 
 
 Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related modalities.
 
+- [[C-BIG]] is the Montreal Neurological Institute's institutional open science repository for clinical, neuroimaging, genomic, and biospecimen data, built on [[LORIS]] and part of [[TOSI]].
 - [[EBRAINS]] is the EU brain research infrastructure supporting [[BIDS]], [[NWB]], and [[openMINDS]], with brain atlas services and simulation environments.
 - [[NEMAR]] is an open-access EEG, MEG, and iEEG data portal and compute gateway that automatically mirrors relevant datasets from [[OpenNeuro]] and adds quality checks and HPC processing via the Neuroscience Gateway.
 - [[Neurosynth]] is a platform for large-scale automated fMRI meta-analysis, mapping activation coordinates from thousands of publications to [[Cognitive Atlas]] terms.

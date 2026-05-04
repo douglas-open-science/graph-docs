@@ -13,15 +13,14 @@ founded: 1983
 parent_org: NEMA / DICOM Standards Committee
 tags:
   - icm/uses
-icon: https://www.dicomstandard.org/favicon.ico
+icon:
 verified: true
-dg-publish: true
 ---
 
 # DICOM — Digital Imaging and Communications in Medicine
 
 ## Overview
-DICOM is the universal standard for storing, transmitting, and displaying medical imaging data. Developed jointly by the ACR (American College of Radiology) and NEMA (National Electrical Manufacturers Association) from 1983, DICOM defines both the file format for medical images and the network protocol for communicating between imaging devices, PACS systems, and clinical applications. Every clinical MRI, CT, PET, ultrasound, and X-ray scanner in the world produces DICOM files. All imaging data at neuroimaging research centres originates as DICOM and is subsequently converted to [[NIfTI]] and organised into [[BIDS]] for research use.
+DICOM is the standard for storing, transmitting, and displaying medical imaging data. Developed jointly by the ACR (American College of Radiology) and NEMA (National Electrical Manufacturers Association) from 1983, DICOM defines both the file format for medical images and the network protocol for communicating between imaging devices, PACS systems, and clinical applications. Imaging data at neuroimaging research centres typically originates as DICOM and is converted to [[NIfTI]] and organised into [[BIDS]] for research use.
 
 ## DICOM Object Model
 A DICOM dataset is organised hierarchically:
@@ -68,9 +67,8 @@ Key tools include dcm2niix (the primary DICOM-to-NIfTI converter), heudiconv (a 
 DICOM SR allows machine-readable, coded clinical findings to be embedded directly in the DICOM object alongside images. Used for radiology reports with coded measurements, AI/CAD findings (lesion measurements, segmentation results), and [[HL7 FHIR]] DiagnosticReport which can link to DICOM SR objects via WADO-RS.
 
 ## Connections
-- Converted to: [[NIfTI]] (standard research image format, via dcm2niix or heudiconv), then organised into [[BIDS]]
+- Converted to: [[NIfTI]] (standard research image format)
 - Compatible with: [[HL7 FHIR]] (ImagingStudy and DiagnosticReport resources via WADO-RS)
-- Managed by: [[XNAT]] (imaging data management platform built on DICOM)
 
 ## Resources
 - https://www.dicomstandard.org
