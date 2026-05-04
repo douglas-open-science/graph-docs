@@ -16,7 +16,7 @@ dg-publish: true
 # BIDS Steering Group
 
 ## Overview
-The BIDS Steering Group is the independent community governance body for the [[BIDS]] specification, established in October 2019. It oversees the BEP (BIDS Extension Proposal) process, ratifies accepted proposals, maintains the specification, and sets the strategic direction for BIDS development. It is a community-driven body, not a substructure of [[INCF]]; INCF endorses and supports BIDS but does not govern it.
+The BIDS Steering Group is the independent community governance body for the [[BIDS]] specification, established in October 2019. It oversees the BEP (BIDS Extension Proposal) process, ratifies accepted proposals, maintains the specification, and sets the strategic direction for BIDS development.
 
 ## Connections
 - Governs: [[BIDS]]
