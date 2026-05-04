@@ -12,6 +12,7 @@ status: active
 founded: 2011
 parent_org: Poldrack Lab / Stanford University
 verified: true
+dg-publish: true
 ---
 
 # Cognitive Atlas

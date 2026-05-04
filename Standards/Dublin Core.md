@@ -13,6 +13,7 @@ status: active
 founded: 1995
 parent_org: Dublin Core Metadata Initiative
 verified: true
+dg-publish: true
 ---
 
 # Dublin Core — Dublin Core Metadata Initiative

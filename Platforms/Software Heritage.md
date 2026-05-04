@@ -11,6 +11,7 @@ status: active
 founded: 2016
 parent_org: Inria / UNESCO
 verified: true
+dg-publish: true
 ---
 
 # Software Heritage

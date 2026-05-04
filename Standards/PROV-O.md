@@ -14,6 +14,7 @@ founded: 2013
 parent_org: W3C (World Wide Web Consortium)
 icon: https://www.w3.org/favicon.ico
 verified: true
+dg-publish: true
 ---
 
 # PROV-O — W3C Provenance Ontology

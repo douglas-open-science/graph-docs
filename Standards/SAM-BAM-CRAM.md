@@ -17,6 +17,7 @@ parent_org: GA4GH / hts-specs community (Heng Li / Sanger Institute)
 tags:
   - icm/uses
 verified: true
+dg-publish: true
 ---
 # SAM / BAM / CRAM — Sequence Alignment Formats
 

@@ -13,6 +13,7 @@ parent_org: CERN / OpenAIRE / EU
 tags:
   - icm/uses
 verified: true
+dg-publish: true
 ---
 
 # Zenodo

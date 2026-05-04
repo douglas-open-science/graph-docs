@@ -13,6 +13,7 @@ status: active
 founded: 1998
 parent_org: Gene Ontology Consortium
 verified: true
+dg-publish: true
 ---
 
 # GO — Gene Ontology

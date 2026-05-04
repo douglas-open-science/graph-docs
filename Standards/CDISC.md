@@ -12,6 +12,7 @@ founded: 1997
 tags:
   - icm/uses
 verified: true
+dg-publish: true
 ---
 
 # CDISC — Clinical Data Interchange Standards Consortium

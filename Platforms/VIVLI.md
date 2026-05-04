@@ -10,6 +10,7 @@ domain:
 status: active
 founded: 2016
 verified: true
+dg-publish: true
 ---
 
 # VIVLI — Center for Global Clinical Research Data

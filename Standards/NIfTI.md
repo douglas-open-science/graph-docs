@@ -18,6 +18,7 @@ tags:
   - icm/uses
 icon: https://nifti.nimh.nih.gov/favicon.ico
 verified: true
+dg-publish: true
 ---
 
 # NIfTI — Neuroimaging Informatics Technology Initiative File Format

@@ -14,6 +14,7 @@ parent_org: National Center for Biotechnology Information (NCBI) / NIH
 tags:
   - icm/uses
 verified: true
+dg-publish: true
 ---
 
 # NCBI GEO — Gene Expression Omnibus

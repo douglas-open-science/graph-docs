@@ -14,6 +14,7 @@ status: active
 founded: 2017
 parent_org: European Commission / DG SANTE
 verified: true
+dg-publish: true
 ---
 
 # ERN Vocabularies — European Reference Network Terminologies

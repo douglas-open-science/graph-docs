@@ -12,6 +12,7 @@ status: active
 founded: 1966
 parent_org: Johns Hopkins University / McKusick-Nathans Institute of Genetic Medicine
 verified: true
+dg-publish: true
 ---
 
 # OMIM — Online Mendelian Inheritance in Man

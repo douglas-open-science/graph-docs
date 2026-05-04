@@ -12,6 +12,7 @@ status: active
 founded: 2016
 parent_org: University of Michigan / BioPortal community
 verified: true
+dg-publish: true
 ---
 
 # Alzheimer's Disease Ontology (ADO)

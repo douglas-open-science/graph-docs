@@ -14,6 +14,7 @@ parent_org: ESFRI
 tags:
   - icm/participates
 verified: true
+dg-publish: true
 ---
 
 # EATRIS — European Advanced Translational Research Infrastructure

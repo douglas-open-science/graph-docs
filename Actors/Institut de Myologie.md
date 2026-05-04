@@ -21,6 +21,7 @@ parent_org:
   - CNRS
   - Sorbonne Universite
   - CEA
+dg-publish: true
 ---
 
 # Institut de Myologie — Institute of Myology

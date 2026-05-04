@@ -16,6 +16,7 @@ parent_org: INIST-CNRS / Ministère de l'Enseignement Supérieur et de la Recher
 tags:
   - icm/uses
 verified: true
+dg-publish: true
 ---
 
 # OPIDoR

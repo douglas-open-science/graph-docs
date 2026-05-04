@@ -15,6 +15,7 @@ founded: 2018
 parent_org: French Ministry of Higher Education and Research
 tags:
   - icm/participates
+dg-publish: true
 ---
 
 # Sorbonne Université

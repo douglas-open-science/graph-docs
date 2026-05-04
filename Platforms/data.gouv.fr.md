@@ -13,6 +13,7 @@ status: active
 founded: 2011
 parent_org: Etalab / Direction interministérielle du numérique (DINUM)
 verified: true
+dg-publish: true
 ---
 
 # data.gouv.fr

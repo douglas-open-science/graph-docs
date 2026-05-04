@@ -10,6 +10,7 @@ domain:
 status: active
 founded: 2010
 parent_org: NIH / WU-Minn Consortium (Washington University / University of Minnesota)
+dg-publish: true
 ---
 
 # Human Connectome Project (HCP)

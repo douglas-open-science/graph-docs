@@ -13,6 +13,7 @@ status: active
 founded: 1999
 parent_org: openEHR Foundation
 verified: true
+dg-publish: true
 ---
 
 # openEHR

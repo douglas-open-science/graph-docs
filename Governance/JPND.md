@@ -13,6 +13,7 @@ status: active
 founded: 2009
 parent_org: EU Member States / European Commission
 verified: true
+dg-publish: true
 ---
 
 # JPND — Joint Programme Neurodegenerative Disease Research

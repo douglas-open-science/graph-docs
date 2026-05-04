@@ -16,6 +16,7 @@ parent_org: Paris Brain Institute
 tags:
   - icm/participates
 verified: true
+dg-publish: true
 ---
 
 # CENIR — Centre de NeuroImagerie de Recherche

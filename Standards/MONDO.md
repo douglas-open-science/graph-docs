@@ -15,6 +15,7 @@ parent_org: Monarch Initiative (EMBL-EBI, Jackson Laboratory, Oregon Health and 
 tags:
   - icm/uses
 verified: true
+dg-publish: true
 ---
 
 # MONDO — Monarch Disease Ontology

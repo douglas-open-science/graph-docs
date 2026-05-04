@@ -10,6 +10,7 @@ domain:
   - clinical
 status: active
 founded: 2004
+dg-publish: true
 ---
 
 # ADNI — Alzheimer's Disease Neuroimaging Initiative

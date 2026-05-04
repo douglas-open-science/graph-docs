@@ -17,6 +17,7 @@ parent_org: HL7 International
 tags:
 icon: https://hl7.org/favicon.ico
 verified: true
+dg-publish: true
 ---
 
 # HL7 FHIR — Fast Healthcare Interoperability Resources

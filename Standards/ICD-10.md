@@ -15,6 +15,7 @@ founded: 1994
 parent_org: World Health Organization (WHO)
 tags:
   - icm/uses
+dg-publish: true
 ---
 
 # ICD-10 / CIM-10 — International Classification of Diseases, 10th Revision

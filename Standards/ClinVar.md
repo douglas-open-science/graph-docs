@@ -12,6 +12,7 @@ status: active
 founded: 2013
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
 verified: true
+dg-publish: true
 ---
 
 # ClinVar — NCBI Clinical Variant Database

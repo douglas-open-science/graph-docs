@@ -15,6 +15,7 @@ icon: https://www.ga4gh.org/favicon.ico
 tags:
   - icm/uses
 verified: true
+dg-publish: true
 ---
 
 # VCF — Variant Call Format

@@ -11,6 +11,7 @@ status: active
 founded: 2008
 parent_org: EMBL-EBI
 verified: true
+dg-publish: true
 ---
 
 # ENA — European Nucleotide Archive

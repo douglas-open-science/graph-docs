@@ -12,6 +12,7 @@ status: active
 founded: 2009
 parent_org: EU / OpenAIRE consortium (50+ organisations)
 verified: true
+dg-publish: true
 ---
 
 # OpenAIRE

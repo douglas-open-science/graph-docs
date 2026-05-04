@@ -2,6 +2,7 @@
 type: MOC
 tags:
   - MOC
+dg-publish: true
 ---
 # Actors
 

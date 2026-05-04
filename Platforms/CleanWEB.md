@@ -12,6 +12,7 @@ status: active
 founded: 1999
 parent_org: Telemedicine Technologies (Boulogne-Billancourt, France)
 verified: true
+dg-publish: true
 ---
 
 # CleanWEB

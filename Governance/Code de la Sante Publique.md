@@ -12,6 +12,7 @@ domain:
 status: active
 founded: 1953
 parent_org: French Government / Ministère de la Santé
+dg-publish: true
 ---
 
 # Code de la Santé Publique — French Public Health Code

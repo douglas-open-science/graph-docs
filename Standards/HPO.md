@@ -13,6 +13,7 @@ founded: 2008
 parent_org: The Jackson Laboratory / Monarch Initiative
 icon: https://hpo.jax.org/favicon.ico
 verified: true
+dg-publish: true
 ---
 
 # HPO — Human Phenotype Ontology

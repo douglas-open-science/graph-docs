@@ -15,6 +15,7 @@ parent_org: Inserm
 tags:
   - icm/uses
 verified: true
+dg-publish: true
 ---
 
 # Inserm Open Science

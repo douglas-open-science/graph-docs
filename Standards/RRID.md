@@ -13,6 +13,7 @@ parent_org: NIF / SciCrunch (UCSD)
 tags:
   - icm/uses
 verified: true
+dg-publish: true
 ---
 
 # RRID — Research Resource Identifiers

@@ -13,6 +13,7 @@ domain:
 status: active
 founded: 1887
 parent_org: Fondation privée reconnue d'utilité publique
+dg-publish: true
 ---
 
 # Institut Pasteur

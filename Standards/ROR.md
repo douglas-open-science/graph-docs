@@ -13,6 +13,7 @@ parent_org: ROR Community (California Digital Library / Crossref / DataCite / IS
 tags:
   - icm/uses
 verified: true
+dg-publish: true
 ---
 
 # ROR — Research Organization Registry
@@ -32,5 +33,3 @@ ROR is becoming the standard for affiliation metadata in the scholarly communica
 ## Resources
 - https://ror.org
 - https://ror.org/about (ROR overview and governance)
-- https://www.ouvrirlascience.fr/recommandations-pour-ladoption-des-identifiants-persistants-dans-lenseignement-superieur-et-la-recherche-2/ (CoSO PID recommendations, 2025, FR)
-- https://www.ouvrirlascience.fr/recommendations-for-the-adoption-of-persistent-identifiers-in-higher-education-and-research-in-france/ (CoSO PID recommendations, 2025, EN)

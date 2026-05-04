@@ -13,6 +13,7 @@ parent_org: Investissements d'Avenir PIA / ANR
 tags:
   - icm/participates
 verified: true
+dg-publish: true
 ---
 
 # France BioImaging (FBI)

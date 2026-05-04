@@ -13,6 +13,7 @@ founded: 2001
 parent_org: University of Dundee (core development team)
 tags:
   - icm/uses
+dg-publish: true
 ---
 
 # OME — Open Microscopy Environment

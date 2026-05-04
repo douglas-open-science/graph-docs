@@ -15,6 +15,7 @@ parent_org: RTmfm (Réseau Technologique Microscopie Fluorescence Multidimension
 tags:
   - icm/participates
 verified: true
+dg-publish: true
 ---
 
 # GT-GeDeM — Groupe de Travail Gestion des Données en Microscopie

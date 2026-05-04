@@ -12,6 +12,7 @@ status: active
 founded: 2013
 parent_org: CNRS / Aix-Marseille Université / Campus Condorcet
 verified: true
+dg-publish: true
 ---
 
 # Huma-Num — Infrastructure Nationale de Recherche en Sciences Humaines et Sociales

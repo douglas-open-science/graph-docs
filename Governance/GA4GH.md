@@ -11,6 +11,7 @@ domain:
 status: active
 founded: 2013
 verified: true
+dg-publish: true
 ---
 
 # GA4GH — Global Alliance for Genomics and Health

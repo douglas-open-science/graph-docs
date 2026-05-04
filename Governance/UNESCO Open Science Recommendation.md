@@ -11,6 +11,7 @@ status: active
 founded: 2021
 parent_org: UNESCO
 verified: true
+dg-publish: true
 ---
 
 # UNESCO Recommendation on Open Science (2021)

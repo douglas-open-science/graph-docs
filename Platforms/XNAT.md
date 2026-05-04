@@ -13,6 +13,7 @@ parent_org: Washington University School of Medicine
 tags:
   - icm/uses
 verified: true
+dg-publish: true
 ---
 
 # XNAT — Extensible Neuroimaging Archive Toolkit

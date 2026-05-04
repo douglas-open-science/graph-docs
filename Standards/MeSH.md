@@ -13,6 +13,7 @@ status: active
 founded: 1960
 parent_org: National Library of Medicine (NLM) / NIH
 verified: true
+dg-publish: true
 ---
 
 # MeSH — Medical Subject Headings

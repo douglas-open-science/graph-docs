@@ -12,6 +12,7 @@ status: active
 founded: 2019
 parent_org: Ministère de l'Enseignement Supérieur et de la Recherche (MESR)
 verified: true
+dg-publish: true
 ---
 
 # Baromètre Français de la Science Ouverte
