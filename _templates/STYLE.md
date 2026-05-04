@@ -241,7 +241,7 @@ At minimum, the primary website URL. Add documentation portals or DOIs where ava
 
 ## Naming Conventions
 
-Node titles follow one of two patterns. See the root `README.md` for the full explanation. In brief:
+Node titles follow one of two patterns:
 
 - **Abbreviation-primary** (entity known by its abbreviation in practice): `# ABBREVIATION — Full Name`
 - **Name-primary** (entity known by its full name in practice): `# Full Name` or `# Full Name (ABBREV)`
