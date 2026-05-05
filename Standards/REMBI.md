@@ -11,18 +11,14 @@ status: active
 founded: 2021
 parent_org: EMBL-EBI / BioImage Archive community
 verified: true
-dg-publish: true
 ---
 
 # REMBI — Recommended Metadata for Biological Images
 
 ## Overview
-REMBI is a community-developed metadata framework for biological image data, published in 2021 (Sarkans et al., *Nature Methods*) as a consensus output of a broad working group spanning the BioImage Archive (EMBL-EBI), [[Euro-BioImaging]], [[OME]], and the wider bioimaging community. It provides a structured set of recommended metadata fields covering study, biosample, specimen, acquisition, image data, and image analysis — applicable across all biological microscopy modalities.
-
-REMBI defines eight metadata sections covering study context, study components, biosample, specimen, image acquisition, image data, image correlation, and image analysis.
+REMBI is a community-developed metadata framework for biological image data, published in 2021 (Sarkans et al., Nature Methods) as a consensus output of a working group spanning the BioImage Archive (EMBL-EBI), [[Euro-BioImaging]], [[OME]], and the wider bioimaging community. It defines eight metadata sections covering study context, study components, biosample, specimen, image acquisition, image data, image correlation, and image analysis, applicable across all biological microscopy modalities.
 
 ## Connections
-- Developed by: [[Euro-BioImaging]], [[OME]], BioImage Archive community
 - Integrated with: [[OME File Formats]] (OME-Zarr RO-Crate metadata)
 
 ## Resources

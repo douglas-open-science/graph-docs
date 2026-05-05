@@ -6,7 +6,6 @@ website: https://uberon.org
 type: terminology
 scope: international
 domain:
-  - neuroimaging
   - multimodal
 status: active
 founded: 2010
@@ -14,7 +13,6 @@ parent_org: OBO Foundry / Monarch Initiative
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # UBERON — Uber Anatomy Ontology
@@ -22,8 +20,8 @@ dg-publish: true
 ## Overview
 UBERON is a cross-species integrated anatomy ontology covering body parts, organs, tissues, and anatomical structures from multiple organisms. It is the standard for anatomical annotation in the OBO Foundry ecosystem and is particularly relevant to neuroscience for its detailed brain region coverage: UBERON provides species-neutral terms that bridge mouse brain atlas regions with human neuroimaging parcellations, enabling cross-species comparisons.
 
-## Neuroscience Relevance
-UBERON provides cross-species brain region terms (for example, the term for primary motor cortex applies to both rodent and human data), enabling comparison across species. It bridges multiple atlas systems including Allen Brain Atlas CCF regions, human MNI parcellations, and primate brain regions. [[NWB]] uses UBERON for brain region annotation in electrophysiology datasets.
+## Brain Region Coverage
+UBERON provides cross-species brain region terms, enabling comparison across species. It bridges multiple atlas systems including Allen Brain Atlas CCF regions, human MNI parcellations, and primate brain regions.
 
 ## Key Brain Structure Examples
 | UBERON ID | Structure |
@@ -37,7 +35,6 @@ UBERON provides cross-species brain region terms (for example, the term for prim
 
 ## Connections
 - Part of: [[OBO Foundry]]
-- Used by: [[NWB]] (brain region annotation)
 
 ## Resources
 - https://uberon.org

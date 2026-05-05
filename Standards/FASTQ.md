@@ -15,7 +15,6 @@ parent_org: Wellcome Sanger Institute (Cock et al. 2010; informal community stan
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # FASTQ — Raw Sequencing Read Format
@@ -28,7 +27,6 @@ FASTQ is the upstream input to alignment, which produces [[SAM-BAM-CRAM]] files.
 
 ## Connections
 - Downstream format: [[SAM-BAM-CRAM]] (after alignment)
-- Deposited in: [[ENA]] and NCBI SRA (open access), [[EGA]] and [[dbGaP]] (controlled access)
 
 ## Resources
 - https://doi.org/10.1093/nar/gkp1137 (Cock et al. 2010, Nucleic Acids Research)

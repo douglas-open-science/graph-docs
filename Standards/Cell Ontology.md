@@ -29,12 +29,6 @@ CL has detailed coverage of neural and glial cell types. Terms are organised fro
 - Ependymal cells, radial glia, neural stem cells
 - Vascular cells: endothelial cells, pericytes, smooth muscle cells
 
-## Integration with Single-Cell Workflows
-CL terms are required for cell type annotation in the CELLxGENE Data Portal (Chan Zuckerberg Initiative) and used for all annotated cell types in the BICAN mammalian brain atlas.
-
-## OBO Foundry Integration
-[[UBERON]] provides the anatomical location of cell types. [[GO]] covers biological processes carried out by cell types. [[HPO]] uses cell type changes as phenotypic features. [[MONDO]] links cell type involvement to diseases.
-
 ## Connections
 - Part of: [[OBO Foundry]]
 - Integrates with: [[UBERON]] (anatomy), [[GO]] (molecular function), [[HPO]] (phenotypes)

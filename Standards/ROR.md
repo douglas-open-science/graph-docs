@@ -9,11 +9,10 @@ domain:
   - multimodal
 status: active
 founded: 2019
-parent_org: ROR Community (California Digital Library / Crossref / DataCite / ISNI)
+parent_org:
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # ROR — Research Organization Registry
@@ -23,12 +22,6 @@ ROR (Research Organization Registry) is a community-led registry that provides p
 
 ## How ROR Works
 Each organisation receives a unique ROR ID in the format `https://ror.org/XXXXXXXXX`. ROR records include the official name, aliases, country, organisation type, external identifiers (ISNI, GRID, Wikidata), and relationships to parent and child organisations. The full ROR dataset is openly available under CC0. ROR IDs are resolved at `https://ror.org/<id>` and via a public API.
-
-## Adoption
-ROR is becoming the standard for affiliation metadata in the scholarly communication infrastructure. DataCite uses ROR for funder and organisation metadata in DOI records. ORCID integrates ROR for institutional affiliation in researcher profiles. OpenAIRE uses ROR for organisation disambiguation across EU publications. Crossref uses ROR for its funder registry. Recherche Data Gouv uses ROR for depositing institution metadata.
-
-## Connections
-- Governed by: California Digital Library, Crossref, DataCite, ISNI (joint stewardship)
 
 ## Resources
 - https://ror.org

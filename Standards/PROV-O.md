@@ -12,9 +12,8 @@ domain:
 status: active
 founded: 2013
 parent_org: W3C (World Wide Web Consortium)
-icon: https://www.w3.org/favicon.ico
+icon:
 verified: true
-dg-publish: true
 ---
 
 # PROV-O — W3C Provenance Ontology
@@ -33,12 +32,7 @@ Three fundamental classes:
 
 Key relationships: `wasGeneratedBy`, `used`, `wasAttributedTo`, `wasDerivedFrom`, `wasAssociatedWith`
 
-## Neuroscience Use Cases
-[[NIDM]] extends PROV-O to describe neuroimaging experiments, results, and workflows with neuroscience-specific semantics.
-
 ## Connections
-- Governed by: W3C
-- Foundation for: [[NIDM]] (extends PROV-O for neuroimaging)
 
 ## Resources
 - https://www.w3.org/TR/prov-o/

@@ -16,18 +16,14 @@ founded: 2004
 parent_org: NIfTI Data Format Working Group (NIH / NIMH)
 tags:
   - icm/uses
-icon: https://nifti.nimh.nih.gov/favicon.ico
+icon:
 verified: true
-dg-publish: true
 ---
 
 # NIfTI — Neuroimaging Informatics Technology Initiative File Format
 
 ## Overview
-NIfTI (.nii / .nii.gz) is the standard file format for storing processed neuroimaging data, including structural MRI, functional MRI, diffusion MRI, and PET volumes. Developed in 2004 by a NIH-convened working group to replace the fragmented ANALYZE 7.5 format, NIfTI is the format expected by virtually every neuroimaging analysis tool. It carries spatial coordinate and orientation information essential for cross-study alignment to standard brain spaces, has no proprietary dependencies, and is produced from [[DICOM]] scanner output. NIfTI-2 (2011) extended the format to support the large array dimensions required by high-resolution and high-temporal-resolution datasets.
-
-## Role in the Research Pipeline
-[[BIDS]] requires NIfTI as the image format for MRI and PET data. When researchers organise a dataset in BIDS, NIfTI files are placed in the standardised directory structure alongside JSON sidecar files describing acquisition parameters.
+NIfTI (.nii / .nii.gz) is the standard file format for storing processed neuroimaging data, including structural MRI, functional MRI, diffusion MRI, and PET volumes. Developed in 2004 by a NIH-convened working group to replace the fragmented ANALYZE 7.5 format, NIfTI is widely supported across neuroimaging analysis tools. It carries spatial coordinate and orientation information essential for cross-study alignment to standard brain spaces, has no proprietary dependencies, and is produced from [[DICOM]] scanner output. NIfTI-2 (2011) extended the format to support the large array dimensions required by high-resolution and high-temporal-resolution datasets.
 
 ## Connections
 - Converted from: [[DICOM]]

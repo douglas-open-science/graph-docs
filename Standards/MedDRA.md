@@ -13,7 +13,6 @@ parent_org: International Council for Harmonisation of Technical Requirements (I
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # MedDRA — Medical Dictionary for Regulatory Activities
@@ -29,12 +28,7 @@ MedDRA uses a five-level hierarchy:
 4. **PT** (Preferred Term) — the primary coding level for adverse events
 5. **LLT** (Lowest Level Term) — most granular, maps to verbatim terms
 
-## Neuroscience Relevance
-The **Nervous System Disorders** SOC contains terms for dementia and cognitive impairment (AEs in Alzheimer's trials), movement disorders (Parkinson's trials, dyskinesia as AE), seizures and epilepsy events, headache and nausea (common neurological trial AEs), and peripheral neuropathy (chemotherapy-related).
-
 ## Connections
-- Governed by: ICH (International Council for Harmonisation)
-- Required by: [[ECRIN]] (multinational EU clinical trial submissions)
 - Integrated into: [[OMOP CDM]] (MedDRA vocabulary in Athena)
 - Used with: [[CDISC]] (SDTM adverse event data uses MedDRA coding)
 

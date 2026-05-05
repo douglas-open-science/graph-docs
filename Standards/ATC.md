@@ -13,7 +13,6 @@ domain:
 status: active
 founded: 1976
 parent_org: WHO Collaborating Centre for Drug Statistics Methodology (Norwegian Institute of Public Health)
-dg-publish: true
 tags:
   - icm/uses
 ---
@@ -28,24 +27,16 @@ ATC codes have a five-level hierarchy:
 
 | Level | Type | Example |
 |---|---|---|
-| 1st | Anatomical main group (letter) | `N` — Nervous System |
-| 2nd | Therapeutic subgroup (2 digits) | `N05` — Psycholeptics |
-| 3rd | Therapeutic/pharmacological subgroup (letter) | `N05A` — Antipsychotics |
-| 4th | Chemical/pharmacological subgroup (letter) | `N05AH` — Diazepines, oxazepines… |
-| 5th | Chemical substance (2 digits) | `N05AH03` — Olanzapine |
+| 1st | Anatomical main group (letter) | `N` (Nervous System) |
+| 2nd | Therapeutic subgroup (2 digits) | `N05` (Psycholeptics) |
+| 3rd | Therapeutic/pharmacological subgroup (letter) | `N05A` (Antipsychotics) |
+| 4th | Chemical/pharmacological subgroup (letter) | `N05AH` (Diazepines, oxazepines...) |
+| 5th | Chemical substance (2 digits) | `N05AH03` (Olanzapine) |
 
 There are 14 anatomical main groups (A–V). The index is updated annually each January 1st. A substance can have multiple ATC codes for different routes of administration or indications.
 
-## ATC and DDD in OMOP CDM
-ATC is a standardised vocabulary in the [[OMOP CDM]] Athena vocabulary browser, where it supplements [[RxNorm]] as a drug classification hierarchy. ATC codes are used for:
-- Drug utilisation studies and pharmacoepidemiology
-- Imputing drug exposure duration (via DDD-based calculations)
-- Mapping across different national drug coding systems
-- SNDS and AP-HP EDS drug coding (France uses ATC for population-level pharmacovigilance)
-
-## Connections
-- Maintained by: WHO Collaborating Centre for Drug Statistics Methodology (WHOCC, Oslo)
-- Used in: [[OMOP CDM]] (Athena vocabulary, supplements RxNorm as drug class hierarchy)
+## ATC and DDD in Drug Utilisation Research
+ATC is a standardised vocabulary in the [[OMOP CDM]] Athena vocabulary browser, where it supplements [[RxNorm]] as a drug classification hierarchy. It is used for drug utilisation studies and pharmacoepidemiology, imputing drug exposure duration via DDD-based calculations, and mapping across different national drug coding systems.
 
 ## Resources
 - ATC classification: https://www.who.int/tools/atc-ddd-toolkit/atc-classification

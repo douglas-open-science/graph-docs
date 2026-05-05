@@ -37,12 +37,12 @@ FHIR and [[OMOP CDM]] serve complementary roles. FHIR is the operational and cli
 ## Connections
 - Mandated by: [[EHDS]] (designated standard for primary EHR data exchange across EU)
 - French coordination: [[ANS]] (national FHIR implementation guides and profiles)
-- Maps to: [[OMOP CDM]] (ETL pathway), [[openEHR]] (bidirectional mapping), [[DICOM]] (ImagingStudy resource), [[CDISC]] (ResearchStudy / clinical trial data)
-- Coded values use: [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]]
+- Maps to: [[OMOP CDM]] (ETL pathway under active development via OHDSI and the HL7 Vulcan Accelerator), [[openEHR]] (bidirectional mapping), [[DICOM]] (ImagingStudy resource), [[CDISC]] (ResearchStudy / clinical trial data)
+- Coded values use: [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]], [[RxNorm]]
 
 ## Resources
 - https://hl7.org/fhir/ (FHIR R4 specification)
 - https://hl7.org/fhir/R5/ (FHIR R5 specification)
 - https://smarthealthit.org (SMART on FHIR)
 - https://esante.gouv.fr/ans-nationale/convergences-fhir (ANS French FHIR IGs)
-- https://github.com/OHDSI/ETL-CDMBuilder (FHIR to OMOP ETL)
+- https://hl7vulcan.org/projects/fhir-to-omop/ (HL7 Vulcan FHIR-to-OMOP project)
