@@ -12,7 +12,6 @@ status: active
 founded: 2004
 parent_org: EMBL-EBI
 verified: true
-dg-publish: true
 ---
 
 # ChEBI — Chemical Entities of Biological Interest
@@ -23,13 +22,8 @@ ChEBI (Chemical Entities of Biological Interest) is a freely available dictionar
 ## Key Concept Areas
 ChEBI covers drugs and pharmacological agents including CNS drugs, contrast agents, and PET tracers. It covers neurotransmitters and neuromodulators such as dopamine, serotonin, GABA, and glutamate. It also covers metabolites, natural products, and environmental chemicals relevant to neurological disease research.
 
-## Role in Clinical and Research Data Standards
-In [[OMOP CDM]], ChEBI identifiers are used in drug and ingredient concept mapping alongside [[RxNorm]], with ChEBI covering the chemical layer and RxNorm covering the clinical drug formulation layer. In [[HL7 FHIR]], ChEBI codes are used in medication resources for precise chemical identification. In [[Phenopackets]], ChEBI is used to describe disease-relevant chemical exposures and drug treatments. In metabolomics, ChEBI is a reference vocabulary for compound identification.
-
 ## Connections
-- Produced by: [[EMBL]]-EBI
 - Part of: [[OBO Foundry]]
-- Used in: [[OMOP CDM]] (drug concept mapping), [[HL7 FHIR]] (medication resources), [[Phenopackets]] (chemical exposures)
 
 ## Resources
 - https://www.ebi.ac.uk/chebi/

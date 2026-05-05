@@ -24,19 +24,13 @@ The Global Federation of Reproducibility Networks (GFRN) is an international con
 GFRN currently includes national networks from more than 20 countries as of 2025. The UK Reproducibility Network (UKRN) is the founding and largest member. Other members include the German Reproducibility Network (GRN), the Swiss Reproducibility Network (SwissRN), the Australian Reproducibility Network (ARNS), the Slovak Reproducibility Network, and the Réseau Français de la Recherche Reproductible (RFRR) as the French member.
 
 ## Réseau Français de la Recherche Reproductible (RFRR)
-The French network (https://www.recherche-reproductible.fr) focuses on:
-- Promoting open and reproducible research practices in French academia
-- Training researchers in reproducibility tools (R, Python, Git, containers)
-- Advocating for pre-registration, registered reports, and open data
-- Connecting French open science advocates across institutions
-- Interface with [[Ouvrir la Science]] policy framework
+The French network (https://www.recherche-reproductible.fr) promotes open and reproducible research practices in French academia, trains researchers in reproducibility tools (R, Python, Git, containers), advocates for pre-registration and registered reports, and interfaces with the [[Ouvrir la Science]] policy framework.
 
 ## Core Activities Across GFRN
 ReproducibiliTea journal clubs are grassroots open science discussion groups at universities worldwide. Open research communities provide local networks at individual institutions. Trainer training programmes train the trainers in reproducibility methods. Policy advocacy involves engagement with funders and publishers on open science.
 
 ## Connections
-- International umbrella: GFRN
-- Policy alignment: [[Ouvrir la Science]], [[FAIR Principles]]
+- French member: [[Ouvrir la Science]] (policy alignment)
 
 ## Resources
 - https://www.reproducibilitynetwork.com (GFRN)

@@ -11,7 +11,6 @@ status: active
 founded: 2018
 parent_org: Australian Government NCRIS
 verified: true
-dg-publish: true
 ---
 
 # ARDC — Australian Research Data Commons
@@ -37,8 +36,7 @@ ARDC supports discipline-specific data commons. The Biological Psychiatry Data C
 ARDC actively engages with international open science initiatives. It is an [[RDA]] member and participant in RDA plenaries.
 
 ## Connections
-- International framework: [[RDA]], [[FAIR Principles]]
-- Metadata standards: [[DCAT]], [[Dublin Core]]
+- International framework: [[RDA]]
 
 ## Resources
 - https://ardc.edu.au

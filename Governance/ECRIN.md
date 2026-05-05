@@ -11,7 +11,6 @@ status: active
 founded: 2004
 parent_org: ESFRI / EU Member States
 verified: true
-dg-publish: true
 ---
 
 # ECRIN — European Clinical Research Infrastructure Network
@@ -33,15 +32,11 @@ Under the EU Clinical Trials Regulation (EU 536/2014), ECRIN is a key actor in t
 ### REDCap Network
 ECRIN operates the **ECRIN REDCap Network** — a secure, GDPR-compliant instance of the REDCap electronic data capture system available to ECRIN-supported studies.
 
-## French Partnership
-The French national partner is F-CRIN (French Clinical Research Infrastructure Network), coordinated by Inserm and the French CIC network. F-CRIN connects ECRIN to Inserm CIC network sites across France.
-
 ## ESFRI Cluster
 ECRIN is part of the ESFRI Health Research Infrastructure cluster with [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], and [[Euro-BioImaging]].
 
 ## Connections
-- ESFRI cluster: [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[Euro-BioImaging]]
-- Standards: [[CDISC]], [[OMOP CDM]], [[HL7 FHIR]]
+- [[ESFRI]] cluster: [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[Euro-BioImaging]]
 - Registry: [[ClinicalTrials.gov]], [[CTIS]]
 
 ## Resources

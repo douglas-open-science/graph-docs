@@ -49,10 +49,8 @@ The ELIXIR Authentication and Authorisation Infrastructure (ELIXIR AAI) provides
 - Hub: [[EMBL]]-EBI
 - French node: [[IFB]]
 - Core databases: [[EGA]], [[EVA]], [[ENA]]
-- ESFRI cluster: [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[Euro-BioImaging]]
+- [[ESFRI]] cluster: [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[Euro-BioImaging]]
 - Part of: [[EOSC]]
-- Standards: [[FAIR Principles]], [[GA4GH]], [[Phenopackets]]
-- Tools: [[RDMkit]]
 
 ## Resources
 - https://elixir-europe.org

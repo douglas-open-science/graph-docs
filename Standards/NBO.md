@@ -12,7 +12,6 @@ status: active
 founded: 2009
 parent_org: OBO Foundry / NBO Consortium
 verified: true
-dg-publish: true
 ---
 
 # Neurobehavior Ontology (NBO)
@@ -32,7 +31,7 @@ These terms are used to annotate behavioural data from preclinical phenotyping p
 
 ## Connections
 - Part of: [[OBO Foundry]]
-- Integrates with: [[HPO]] (human phenotype abnormalities), [[UBERON]] (anatomical localisation)
+- Aligns with: [[HPO]] (human phenotype abnormalities), [[UBERON]] (anatomical localisation)
 
 ## Resources
 - https://obofoundry.org/ontology/nbo.html

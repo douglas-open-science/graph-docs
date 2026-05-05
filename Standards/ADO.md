@@ -7,12 +7,11 @@ type: terminology
 scope: international
 domain:
   - clinical
-  - neuroimaging
+  - genomics
 status: active
 founded: 2016
 parent_org: University of Michigan / BioPortal community
 verified: true
-dg-publish: true
 ---
 
 # Alzheimer's Disease Ontology (ADO)
@@ -22,11 +21,11 @@ The Alzheimer's Disease Ontology (ADO) is a domain ontology covering the concept
 
 ## Key Concept Areas
 ADO covers the following domains (examples given for each):
-- Biomarkers: amyloid-β (CSF and PET), tau (phospho-tau and PET), NfL; aligned with [[LOINC]] codes
-- Clinical staging: NIA-AA criteria (preclinical, MCI, dementia) and the ATN framework
-- Genetic risk factors: APOE ε4, PSEN1/2, APP mutations; linked to [[HPO]] and [[OMIM]]
-- Imaging findings: hippocampal atrophy, amyloid PET positivity
-- Cognitive assessments: MMSE, MoCA, CDR; alignable with [[LOINC]] clinical scales
+- Biomarkers including amyloid-β (CSF and PET), tau (phospho-tau and PET), and NfL, aligned with [[LOINC]] codes.
+- Clinical staging using NIA-AA criteria (preclinical, MCI, dementia) and the ATN framework.
+- Genetic risk factors including APOE ε4, PSEN1/2, and APP mutations, linked to [[HPO]] and [[OMIM]].
+- Imaging findings including hippocampal atrophy and amyloid PET positivity.
+- Cognitive assessments including MMSE, MoCA, and CDR, alignable with [[LOINC]] clinical scales.
 
 ## Connections
 - Cross-references: [[HPO]] (phenotype terms), [[OMIM]] (genetic risk factors), [[LOINC]] (biomarker codes)

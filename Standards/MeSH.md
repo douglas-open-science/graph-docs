@@ -7,13 +7,11 @@ website: https://www.nlm.nih.gov/mesh/
 type: terminology
 scope: international
 domain:
-  - clinical
   - multimodal
 status: active
 founded: 1960
 parent_org: National Library of Medicine (NLM) / NIH
 verified: true
-dg-publish: true
 ---
 
 # MeSH — Medical Subject Headings
@@ -23,9 +21,6 @@ MeSH is the controlled vocabulary thesaurus produced and maintained by the US Na
 
 ## Structure
 MeSH is organised into Descriptor Records (main concepts) and Supplementary Concept Records (chemicals, drugs, rare diseases). Descriptors are arranged in a polyhierarchical tree with 16 top-level categories. The most relevant to neuroscience are: C (Diseases), covering neurological diseases and psychiatric disorders; A (Anatomy), covering brain structures and nervous system anatomy; D (Chemicals and Drugs); G (Phenomena and Processes); and F (Psychiatry and Psychology).
-
-## Role in Clinical Research Infrastructure
-All PubMed articles are MeSH-tagged; MeSH terms are the primary controlled vocabulary for literature search. ClinicalTrials.gov condition and intervention fields use MeSH terms for standardised trial registration and search. OMOP CDM maps MeSH concepts via the Athena vocabulary for conditions and drug classes.
 
 ## Relationship to Other Disease Terminologies
 MeSH, [[ICD-10]], [[SNOMED CT]], and [[MONDO]] serve different purposes but overlap:
@@ -39,7 +34,6 @@ MeSH, [[ICD-10]], [[SNOMED CT]], and [[MONDO]] serve different purposes but over
 | [[HPO]] | Phenotype description | Very high; symptom-level |
 
 ## Connections
-- Produced by: NLM / NIH
 - Maps to: [[SNOMED CT]], [[ICD-10]], [[MONDO]], [[HPO]]
 
 ## Resources

@@ -26,8 +26,6 @@ France Génomique sits at the intersection of sequencing infrastructure and open
 - Bioinformatics partner: [[IFB]]
 - Data deposit (open): [[ENA]], [[NCBI GEO]]
 - Data deposit (controlled access): [[EGA]]
-- Standards: [[FASTQ]], [[SAM-BAM-CRAM]], [[VCF]]
-- Partners: [[GA4GH]]
 
 ## Resources
 - https://www.france-genomique.org

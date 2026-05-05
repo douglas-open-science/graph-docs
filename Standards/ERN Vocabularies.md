@@ -14,7 +14,6 @@ status: active
 founded: 2017
 parent_org: European Commission / DG SANTE
 verified: true
-dg-publish: true
 ---
 
 # ERN Vocabularies — European Reference Network Terminologies
@@ -28,11 +27,7 @@ ERN-RND coordinates the RND-registry, a federated European patient registry for 
 ## ERN-EpiCARE Vocabulary and Registry
 ERN-EpiCARE coordinates the EpiCARE registry covering rare epilepsy syndromes. It uses [[ORDO]] for rare epilepsy syndrome coding, [[HPO]] for seizure type and phenotype description, ILAE (International League Against Epilepsy) seizure and syndrome classifications, and EEG and imaging data models aligned with [[BIDS]] (EEG-BIDS).
 
-## Relevance to Neuroscience
-ERN-RND covers rare movement disorders, neurodegenerative diseases, and hereditary neurological diseases. ERN-EpiCARE covers rare and complex epilepsy syndromes. Both ERNs are anchored at Pitié-Salpêtrière Hospital in Paris, which hosts several neurological reference centres.
-
 ## Connections
-- Governed by: European Commission / DG SANTE
 - Disease coding: [[ORDO]], [[ICD-10]], [[ICD-11]]
 - Phenotype coding: [[HPO]]
 - Data model: [[OMOP CDM]] (ERN-RND registry)

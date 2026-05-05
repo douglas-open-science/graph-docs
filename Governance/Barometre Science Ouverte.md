@@ -12,7 +12,6 @@ status: active
 founded: 2019
 parent_org: Ministère de l'Enseignement Supérieur et de la Recherche (MESR)
 verified: true
-dg-publish: true
 ---
 
 # Baromètre Français de la Science Ouverte
@@ -30,9 +29,7 @@ The BSO uses Unpaywall and OpenAlex for publication open access status, [[HAL]] 
 The BSO methodology has been adapted by individual institutions to create local open science monitors. BSO3 is an institutional version deployed at universities and research organisations including Inserm, CNRS, and Sorbonne Université. Institut Pasteur has its own local adaptation. These local monitors feed into the national BSO aggregation.
 
 ## Connections
-- Produced by: MESR
-- Measures: [[HAL]], [[Recherche Data Gouv]], [[Ouvrir la Science]]
-- Implements: [[FAIR Principles]]
+- Part of: [[Ouvrir la Science]] (empirical evidence base for French open science policy)
 
 ## Resources
 - https://frenchopensciencemonitor.esr.gouv.fr

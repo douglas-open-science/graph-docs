@@ -17,18 +17,12 @@ parent_org: OME Consortium
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # OME File Formats — OME-TIFF and OME-NGFF (OME-Zarr)
 
 ## Overview
 The OME file formats are the open standards for storing and sharing biological microscopy image data, produced by the [[OME]] consortium. There are two complementary formats covering different use cases: OME-TIFF for stable archival and publication, and OME-Zarr (OME-NGFF) for large-scale, cloud-native analysis.
-
-## Created / Governed By
-- [[OME]] Consortium (primary development and governance)
-- Community specification process via GitHub (OME-NGFF)
-- Endorsed by: [[Euro-BioImaging]], [[ELIXIR]]
 
 ## OME-TIFF
 The established standard, combining the widely-supported TIFF image format with embedded OME-XML metadata in the image header.
@@ -46,7 +40,6 @@ The next-generation format, designed for cloud storage, streaming access, and ve
 - It supports multi-resolution pyramids for progressive rendering.
 - It uses a separate community metadata specification (the OME-NGFF spec, versioned openly).
 - It is increasingly adopted by [[Euro-BioImaging]] nodes and the BioImage Archive.
-- The OME 2024 NGFF Challenge deposited 422.89 TB of public bioimage data in OME-Zarr format.
 
 ## Connections
 - Governed by: [[OME]]

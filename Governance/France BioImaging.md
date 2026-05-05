@@ -13,7 +13,6 @@ parent_org: Investissements d'Avenir PIA / ANR
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # France BioImaging (FBI)
@@ -27,8 +26,6 @@ France BioImaging provides open access to advanced microscopy platforms for Fren
 ## Connections
 - European node: [[Euro-BioImaging]]
 - Bioinformatics collaboration: [[IFB]]
-- Standards: [[OME File Formats]]
-- QC standards: [[QUAREP-LiMi]]
 
 ## Resources
 - https://france-bioimaging.org

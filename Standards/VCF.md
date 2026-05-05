@@ -11,11 +11,9 @@ domain:
 status: active
 founded: 2010
 parent_org: GA4GH / hts-specs community
-icon: https://www.ga4gh.org/favicon.ico
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # VCF — Variant Call Format
@@ -27,9 +25,6 @@ VCF is the standard format for storing genomic variant data, including single nu
 - Governed by: [[GA4GH]] (hts-specs)
 - Companion format: [[SAM-BAM-CRAM]] (aligned reads from which variants are called)
 - Complement: [[VRS]] (computationally precise variant identifiers)
-- Used with: [[Phenopackets]] (links variants to phenotype)
-- Deposited in (open): [[EVA]] (Europe), [[dbSNP]] (US)
-- Deposited in (controlled): [[EGA]]
 
 ## Resources
 - https://samtools.github.io/hts-specs/VCFv4.4.pdf (VCF 4.4 specification)

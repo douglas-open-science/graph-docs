@@ -10,12 +10,11 @@ domain:
 status: active
 founded: 2005
 ---
----
 # INCF — International Neuroinformatics Coordinating Facility
 
 ## Overview
 
-**INCF** (International Neuroinformatics Coordinating Facility) is the international organisation for open and FAIR neuroscience, established in 2005 through the OECD Global Science Forum and hosted by Karolinska Institutet in Stockholm. Its mission is to coordinate community efforts toward open, FAIR, and citable neuroscience by convening working groups, endorsing community-developed standards, and providing shared infrastructure for neuroinformatics. INCF does not govern community standards directly, and governance of each endorsed standard remains with its own independent body. Its own products include Neurostars, a community Q&A forum for neuroinformatics, the INCF TrainingSpace open neuroscience training catalogue, and the Standards and Best Practices collection, serving a network spanning 18 countries as of 2024.
+INCF (International Neuroinformatics Coordinating Facility) is the international organisation for open and FAIR neuroscience, established in 2005 through the OECD Global Science Forum and hosted by Karolinska Institutet in Stockholm. Its mission is to coordinate community efforts toward open, FAIR, and citable neuroscience by convening working groups, endorsing community-developed standards, and providing shared infrastructure for neuroinformatics. INCF does not govern community standards directly, and governance of each endorsed standard remains with its own independent body. Its own products include Neurostars, a community Q&A forum for neuroinformatics, the INCF TrainingSpace open neuroscience training catalogue, and the Standards and Best Practices collection, serving a network spanning 18 countries as of 2024.
 
 ## Standards and Working Groups
 
@@ -23,7 +22,7 @@ INCF convenes working groups across neuroinformatics topics including brain atla
 
 ## Connections
 
-- Endorses: [[BIDS]], [[NWB]], [[HED]], [[NeuroML]]
+- Endorses: [[BIDS]], [[NWB]], [[HED]], [[NeuroML]], [[Neo]], [[SWC]], [[NIDM]]
 
 ## Resources
 

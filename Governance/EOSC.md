@@ -10,9 +10,7 @@ domain:
 status: active
 founded: 2018
 parent_org: European Commission
-icon: https://eosc.eu/favicon.ico
 verified: true
-dg-publish: true
 ---
 
 # EOSC — European Open Science Cloud

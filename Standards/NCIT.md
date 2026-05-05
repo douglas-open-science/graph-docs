@@ -14,7 +14,6 @@ status: active
 founded: 2003
 parent_org: National Cancer Institute (NCI) / US National Institutes of Health
 verified: true
-dg-publish: true
 ---
 
 # NCIT — NCI Thesaurus
@@ -25,12 +24,8 @@ The NCI Thesaurus (NCIt) is a reference terminology produced by the US National 
 ## Key Concept Areas
 NCIt covers diseases and conditions, anatomy, drugs and therapeutic agents, clinical trial concepts including study design and adverse event grades (via the Common Terminology Criteria for Adverse Events, CTCAE), genes and molecular targets, and surgical and imaging procedures. Its coverage of oncology is particularly deep, making it the standard terminology for cancer registries and cancer clinical trial submissions.
 
-## Role in Clinical Data Standards
-[[CDISC]] uses NCIt as the primary controlled terminology source for SDTM and CDASH. Clinical trial submissions to the FDA and EMA use NCIt codes for intervention, indication, and adverse event coding. NCIt concepts are included in the [[OMOP CDM]] vocabulary set, accessible via the OHDSI Athena vocabulary browser (https://athena.ohdsi.org). Cancer registries use NCIt for ICD-O mapping in cancer surveillance.
-
 ## Connections
-- Produced by: NCI / NIH Enterprise Vocabulary Services (EVS)
-- Used in: [[CDISC]] (SDTM controlled terminology), [[OMOP CDM]] (vocabulary)
+- Aligns with: [[CDISC]] (SDTM controlled terminology source), [[ICD-O-3]] (oncology cross-map)
 
 ## Resources
 - https://ncithesaurus.nci.nih.gov
