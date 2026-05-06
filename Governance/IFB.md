@@ -11,7 +11,7 @@ domain:
   - multimodal
 status: active
 founded: 2012
-parent_org: Investissements d'Avenir PIA / ANR
+parent_org: CNRS / INRAE / CEA / Inserm
 tags:
   - icm/participates
 verified: true
@@ -20,7 +20,7 @@ verified: true
 # IFB — Institut Français de Bioinformatique (ELIXIR-FR)
 
 ## Overview
-The Institut Français de Bioinformatique is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). Founded in 2012 under the Investissements d'Avenir programme, IFB federates 21 member bioinformatics platforms and 8 contributing platforms across France, providing computing resources, data management tools, training, and FAIR data support to the life sciences research community.
+The Institut Français de Bioinformatique is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). Founded in 2012 under the Investissements d'Avenir programme, IFB federates 20 member bioinformatics platforms and 17 contributing platforms and associated teams across France, providing computing resources, data management tools, training, and FAIR data support to the life sciences research community.
 
 ## Key Services and Tools
 
@@ -30,14 +30,14 @@ The Institut Français de Bioinformatique is the French national bioinformatics 
 - FAIR-Checker (https://fair-checker.france-bioinformatique.fr) is an automated FAIR assessment tool for digital resources, developed by IFB and contributing to [[ELIXIR]] FAIR services.
 
 ### Computing Infrastructure
-- The National Network of Computing Resources (NNCR) is a distributed HPC infrastructure comprising the IFB-core cloud (Lyon) and cluster (Orsay) plus 9 regional HPC platforms, open to French and international life sciences research.
+- The National Network of Computing Resources (NNCR) is a distributed HPC infrastructure spanning 10 sites across France, combining cluster-based HPC and cloud computing access for life sciences research.
 - usegalaxy.fr is the French instance of the Galaxy open analysis platform, providing FAIR and reproducible bioinformatics workflows.
 
 ### Training
 IFB runs an active training programme in bioinformatics, research data management, and FAIR principles. It is the primary organiser of French bioinformatics training events and contributes to the [[ELIXIR]] TeSS training portal.
 
 ## Position in the French Ecosystem
-IFB is the operational life sciences bioinformatics node translating FAIR and open science policy into concrete tools and compute infrastructure. It is a Disciplinary Competence Center within the [[Recherche Data Gouv]] ecosystem for life sciences.
+IFB is the operational life sciences bioinformatics node translating FAIR and open science policy into concrete tools and compute infrastructure. It has been labelled Centre de Référence Thématique (CRT) for biology and health within the [[Recherche Data Gouv]] ecosystem since 2022.
 
 ## Connections
 - European node: [[ELIXIR]]

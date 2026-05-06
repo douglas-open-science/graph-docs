@@ -43,7 +43,7 @@ Borderline cases: when an entity both conducts research and governs infrastructu
 ### `type` — controlled vocabulary
 `standard` · `terminology` · `framework` · `platform` · `repository` ·
 `infrastructure` · `facility` · `institute` · `consortium` · `initiative` ·
-`working-group` · `policy` · `biobank`
+`working-group` · `policy` · `biobank` · `landscape`
 
 ### `domain` — controlled vocabulary
 `neuroimaging` · `electrophysiology` · `clinical` · `genomics` · `multimodal` ·
