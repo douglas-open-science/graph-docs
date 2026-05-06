@@ -13,7 +13,6 @@ parent_org: CERN / OpenAIRE / EU
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # Zenodo
@@ -30,8 +29,6 @@ Zenodo sits at the intersection of French and European open science mandates. It
 ## Connections
 - Operated by: CERN / [[OpenAIRE]]
 - Part of: [[EOSC]] (recommended repository)
-- Metadata standards: [[Dublin Core]], [[DataCite]]
-- Recommended by: [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]], [[cOAlition S]]
 
 ## Resources
 - https://zenodo.org

@@ -7,15 +7,13 @@ website: https://www.sorbonne-universite.fr
 type: institute
 scope: french
 domain:
-  - neuroimaging
-  - clinical
   - multimodal
 status: active
 founded: 2018
 parent_org: French Ministry of Higher Education and Research
 tags:
   - icm/participates
-dg-publish: true
+verified: true
 ---
 
 # Sorbonne Université
@@ -26,11 +24,7 @@ Sorbonne Université is one of France's leading research-intensive universities,
 With 55,000+ students and 6,000+ researchers as of 2024, Sorbonne Université is one of France's largest research-intensive universities. It holds a strong open science policy commitment formalised in its strategic plan.
 
 ## Open Science Policy
-Sorbonne Université has formally committed to open science across four pillars:
-- **Open access to publications**: mandatory deposit in HAL-Sorbonne for all publications; target 100% open access
-- **Research data management**: institutional DMP support via [[OPIDoR]]; recommended deposit in [[Recherche Data Gouv]]
-- **Open source software**: encouragement of Software Heritage deposits
-- **Research integrity**: alignment with ALLEA European Code of Conduct
+Sorbonne Université has formally committed to open science across four pillars. Open access to publications mandates deposit in HAL-Sorbonne for all publications, targeting 100% open access. Research data management provides institutional DMP support via [[OPIDoR]] with recommended deposit in [[Recherche Data Gouv]]. Open source software encourages Software Heritage deposits. Research integrity aligns with the ALLEA European Code of Conduct.
 
 Full policy: https://www.sorbonne-universite.fr/recherche-et-innovation/lengagement-pour-la-science-ouverte
 
@@ -42,16 +36,13 @@ Sorbonne Université is one of [[Paris Brain Institute|ICM]]'s five founding and
 - Masters and doctoral programmes in neuroscience and clinical research train [[Paris Brain Institute|ICM]]'s next generation of researchers
 
 ## Key Research Structures
-- **Institut du Cerveau (ICM)** — [[Paris Brain Institute]] (brain and spine)
-- **Institut de Myologie** — [[Institut de Myologie]] (neuromuscular diseases)
-- **APHP.Sorbonne Université** — clinical research partnership with [[AP-HP]]
-- **Multiple UMR units** — joint CNRS/Inserm research units (UMR) hosted at Sorbonne Université campuses
+- [[Paris Brain Institute]] covers brain and spine neuroscience.
+- [[Institut de Myologie]] covers neuromuscular diseases.
+- APHP.Sorbonne Université is the clinical research partnership with [[AP-HP]].
+- Multiple joint CNRS/Inserm UMR units are hosted at Sorbonne Université campuses.
 
 ## Connections
 - Governing body: [[Paris Brain Institute]]
-- Partners: [[CNRS Open Science]], [[Inserm Open Science]], [[AP-HP]]
-- Data management: [[OPIDoR]], [[Recherche Data Gouv]]
-- Publications: [[HAL]]
 
 ## Resources
 - https://www.sorbonne-universite.fr

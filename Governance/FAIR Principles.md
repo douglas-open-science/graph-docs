@@ -44,12 +44,7 @@ The FAIR Principles are 15 guiding principles for scientific data management and
 - **R1.3**: Data and metadata meet domain-relevant community standards
 
 ## Connections
-- Maturity model produced by: [[RDA]] (FAIR Data Maturity Model, 2020)
-- Mandated by: [[EOSC]] (all EU Horizon Europe-funded research data)
-- Mandated by: [[ANR Open Science Policy]] (all ANR-funded projects)
-- Endorsed by: [[INCF]] (FAIR neuroscience as explicit mission)
-- Endorsed by: [[ELIXIR]] (FAIR data services as core mandate)
-- DMP tooling: [[OPIDoR]] (implements FAIR R1.3 requirements)
+- Maturity model: [[RDA]] (FAIR Data Maturity Model, 2020)
 
 ## Resources
 - https://www.go-fair.org/fair-principles/

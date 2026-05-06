@@ -13,7 +13,6 @@ parent_org: CNRS
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # CNRS Open Science
@@ -26,7 +25,6 @@ CNRS is a major French research organisation. Its open science policy mandates D
 - Part of: [[CoSO]]
 - Operates national node: [[RDA]]
 - Hosts node: [[INCF]]
-- Infrastructure: [[Recherche Data Gouv]]
 
 ## Resources
 - https://www.cnrs.fr/fr/cnrsinfo/la-science-ouverte-au-cnrs

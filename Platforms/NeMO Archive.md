@@ -28,17 +28,14 @@ NeMO operates a tiered access model. Processed data (cell type annotations, meta
 NeMO is the primary repository for [[BICAN]] data. The Human Brain Cell Atlas provides a comprehensive human brain single-cell taxonomy covering millions of cells across all major brain regions. Non-human primate atlases cover macaque and marmoset brain cell types. The mouse brain atlas continues and expands BICCN mouse data. Spatial transcriptomics datasets include MERFISH brain maps with cell type spatial distributions.
 
 ## Data Standards
-- Primary format: [[AnnData]] / h5ad (processed data)
-- Raw reads: [[FASTQ]] files deposited in NCBI SRA (cross-linked from NeMO records)
-- Cell type annotations: [[Cell Ontology]] (CL) terms
-- Anatomy: [[UBERON]] brain region terms
-- Access: REST API and AWS S3 for large-scale data transfer
+- Primary data format is [[AnnData]] / h5ad for processed data.
+- Raw reads in [[FASTQ]] format are deposited in NCBI SRA, cross-linked from NeMO records.
+- Cell type annotations use [[Cell Ontology]] (CL) terms.
+- Anatomy annotations use [[UBERON]] brain region terms.
+- Data transfer is supported via REST API and AWS S3.
 
 ## Connections
-- Funded by: [[NIH BRAIN Initiative]]
-- Primary archive for: [[BICAN]]
-- Formats: [[AnnData]], [[FASTQ]]
-- Annotations use: [[Cell Ontology]], [[UBERON]]
+- Part of: [[NIH BRAIN Initiative]] / [[BICAN]]
 
 ## Resources
 - https://nemoarchive.org

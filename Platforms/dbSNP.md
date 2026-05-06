@@ -23,10 +23,8 @@ dbSNP is the NCBI open-access reference database for small-scale human genomic v
 The NCBI variant database ecosystem divides submissions by data type and sensitivity. Variants with clinical significance assertions should be submitted to [[ClinVar]], which accessions them and forwards the records to dbSNP for genome mapping and rs number assignment. Sensitive human genomic data that cannot be publicly released routes through [[dbGaP]] (controlled access). Large structural variants over 50 bp in length belong in dbVar, NCBI's structural variation archive. dbSNP therefore holds the open-access, publicly released layer of human small variant data.
 
 ## Connections
-- Operated by: NCBI / NIH
 - Open-access counterpart: [[EVA]] (EMBL-EBI, Europe)
 - Receives clinical variant accessions from: [[ClinVar]]
-- Variant format: [[VCF]]
 - Controlled-access complement: [[dbGaP]]
 
 ## Resources

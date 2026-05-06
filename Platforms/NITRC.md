@@ -13,7 +13,6 @@ status: active
 founded: 2007
 parent_org: NIH Blueprint for Neuroscience Research / ITS
 verified: true
-dg-publish: true
 ---
 
 # NITRC — Neuroimaging Informatics Tools and Resources Clearinghouse
@@ -25,8 +24,6 @@ NITRC operates three complementary services. NITRC-R (Resource Registry) is the 
 
 ## Connections
 - Image repository built on: [[XNAT]]
-- Funded by: NIH Blueprint for Neuroscience Research
-- Registry includes tools using: [[BIDS]], [[NIfTI]], [[DICOM]]
 
 ## Resources
 - https://www.nitrc.org

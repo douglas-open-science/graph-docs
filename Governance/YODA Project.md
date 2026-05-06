@@ -12,7 +12,6 @@ status: active
 founded: 2013
 parent_org: Yale University
 verified: true
-dg-publish: true
 ---
 
 # YODA Project — Yale Open Data Access
@@ -24,25 +23,18 @@ The Yale University Open Data Access (YODA) Project is an independent, academic 
 YODA's data-sharing model gives YODA independent jurisdiction: data partners contractually transfer full decision-making authority to YODA, so the Project rather than the data owner grants or denies access. As of 2024, 499 trials are available, predominantly pharmaceutical and medical device trials from partners including Johnson & Johnson and SI-BONE, with approximately 385 requests processed at a roughly 95% approval rate. All requests and decisions are publicly posted for transparency. Approved researchers access data alongside protocols, analysis plans, and clinical study reports in a secure enclave.
 
 ## Data Access Process
-1. Researcher submits proposal with analysis plan via YODA website
-2. Review by YODA Steering Committee + blinded review by data partner
-3. Conflict of interest disclosure required
-4. Data Use Agreement (DUA) signed prior to access
-5. All requests, decisions, and outcomes publicly posted
+- Researcher submits a proposal with an analysis plan via the YODA website.
+- YODA Steering Committee reviews the proposal alongside a blinded review by the data partner.
+- Conflict of interest disclosure is required.
+- A Data Use Agreement (DUA) is signed prior to access.
+- All requests, decisions, and outcomes are publicly posted for transparency.
 
 ## Policy Influence
-YODA has had direct influence on US and international data sharing policy:
-- Informed the **NIH Data Sharing Policy** strengthening (enacted 2023), which now requires all NIH-funded investigators to share data
-- Provided proof-of-concept that large-scale clinical trial data sharing is feasible without "the sky falling" — changing minds in the pharmaceutical industry
-- Co-founders Ross and Krumholz subsequently co-founded **medRxiv** (see [[Preprint Servers]]), extending their open science mission to preprints
+YODA has had direct influence on US and international data sharing policy. It informed the NIH Data Sharing Policy strengthening (enacted 2023), which now requires all NIH-funded investigators to share data. It provided proof-of-concept that large-scale clinical trial data sharing is feasible without disrupting pharmaceutical operations, changing industry attitudes toward data sharing. Co-founders Ross and Krumholz subsequently co-founded medRxiv (see [[Preprint Servers]]), extending their open science mission to preprints.
 
 ## Connections
-- Related platforms: [[VIVLI]] (overlapping clinical trial data sharing scope; VIVLI focuses on individual participant data from academic sponsors; YODA focuses on industry trials)
-- Standards: [[CDISC]] (trial data structure of shared datasets), [[OMOP CDM]] (downstream mapping for secondary analyses)
-- Policy context: [[EC Open Science Policy]], [[ANR Open Science Policy]] (YODA as international reference model)
-- Co-founders also created: [[Preprint Servers]] (medRxiv — clinical preprint server)
-- Partner: [[TransCelerate]] (industry data sharing coordination)
-- Hosted at: Yale University (institutional home only; operates independently)
+- Coordination with: [[VIVLI]] (complementary clinical trial data sharing platform)
+- Partner: [[TransCelerate]]
 
 ## Resources
 - https://yoda.yale.edu

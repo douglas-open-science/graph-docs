@@ -7,22 +7,20 @@ type: platform
 scope: international
 domain:
   - neuroimaging
-  - electrophysiology
 status: active
 founded: 2017
 parent_org: Indiana University / NIH
-icon: https://brainlife.io/favicon.ico
 verified: true
 ---
 
 # BrainLife.io
 
 ## Overview
-BrainLife is an open cloud computing platform for FAIR and reproducible neuroimaging analysis. Users run containerised Apps on [[BIDS]]-organised data with automatic provenance tracking. It directly imports from [[OpenNeuro]] and [[DANDI Archive]].
+BrainLife is an open cloud computing platform for FAIR and reproducible neuroimaging analysis. Built on [[BIDS]]-organised data with containerised Apps and automatic provenance tracking, it enables reproducible analysis pipelines that can be directly applied to data imported from [[OpenNeuro]] and [[DANDI Archive]].
 
 ## Connections
-- Standards: [[BIDS]], [[NWB]]
-- Integrates with: [[OpenNeuro]], [[DANDI Archive]]
+- Requires: [[BIDS]]
+- Imports from: [[OpenNeuro]], [[DANDI Archive]]
 
 ## Resources
 - https://brainlife.io

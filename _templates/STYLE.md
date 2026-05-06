@@ -177,11 +177,12 @@ Before calling `edit_file` on any node, scan the proposed text against each item
 - [ ] If found: rewrite as a complete prose sentence
 
 **Bullet lists**
-- [ ] Descriptive sections (Overview, services, outputs, features, missions, structure) contain no bullet lists
-- [ ] If bullets exist in a descriptive section: rewrite as prose
-- [ ] Exception: Connections section uses label:value bullets — permitted
-- [ ] Exception: Resources section uses URL bullets — permitted
-- [ ] Exception: short enumerations where a list is genuinely clearest and every item is a complete sentence — permitted
+- [ ] Overview contains no bullet lists — always prose
+- [ ] Bullet lists are appropriate when listing genuinely discrete items (services, tools, frameworks, outputs, named sub-units) where a list aids readability more than prose would. Ask: would converting this to prose produce a run-on sentence that is harder to scan? If yes, keep the list.
+- [ ] Every bullet item is a complete sentence — no fragments, no `**Term** — explanation` pairs, no `**Term**: explanation` pairs, no `Term: explanation` pairs. The term must be grammatically integrated into the sentence: write `**Fabrica** is the DOI registration service` not `**Fabrica**: the DOI registration service`.
+- [ ] Do not convert a readable list of diverse items to prose just to avoid bullets — readability takes precedence
+- [ ] Exception: Connections section uses label:value bullets — always permitted
+- [ ] Exception: Resources section uses URL bullets — always permitted
 
 **Overview**
 - [ ] Overview is a single prose paragraph (no blank line splitting it into two)

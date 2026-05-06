@@ -14,7 +14,6 @@ parent_org: National Center for Biotechnology Information (NCBI) / NIH
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # NCBI GEO — Gene Expression Omnibus
@@ -34,9 +33,7 @@ GEO organises data into three levels. A Platform (GPL) record describes the arra
 GEO is part of the International Nucleotide Sequence Database Collaboration (INSDC) along with [[DDBJ]] (DNA Data Bank of Japan) and [[ENA]] (European Nucleotide Archive, EMBL-EBI). These three databases mirror each other's sequence data, ensuring global redundancy and access.
 
 ## Connections
-- Operated by: NCBI / NIH
 - Part of: INSDC (with [[DDBJ]] and [[ENA]])
-- Standards: [[VCF]], [[GO]]
 
 ## Resources
 - https://www.ncbi.nlm.nih.gov/geo/

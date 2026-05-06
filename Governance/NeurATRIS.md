@@ -7,8 +7,6 @@ website: https://www.neuratris.com
 type: infrastructure
 scope: french
 domain:
-  - neuroimaging
-  - clinical
   - multimodal
 status: active
 founded: 2012

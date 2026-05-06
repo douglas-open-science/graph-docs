@@ -7,10 +7,9 @@ type: working-group
 scope: international
 domain:
   - electrophysiology
-  - multimodal
 status: active
 founded: 2015
-dg-publish: true
+verified: true
 ---
 
 # NWB Working Group
@@ -20,7 +19,6 @@ The NWB Working Group is the independent community governance body for the [[NWB
 
 ## Connections
 - Governs: [[NWB]]
-- Endorsed by: [[INCF]]
 
 ## Resources
 - https://www.nwb.org/governance/

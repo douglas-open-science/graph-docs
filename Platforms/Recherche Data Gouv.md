@@ -12,9 +12,8 @@ status: active
 founded: 2021
 parent_org: Ministere de l'Enseignement Superieur et de la Recherche (MESR)
 tags:
-icon: https://www.recherche.data.gouv.fr/favicon.ico
+  - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # Recherche Data Gouv
@@ -31,21 +30,16 @@ Every deposited dataset receives a persistent DOI. Metadata is structured and FA
 Recherche Data Gouv operates through disciplinary data nodes (entrepôts disciplinaires) providing domain-specific metadata schemas and workflows. Progedo covers social sciences and humanities data. Nakala ([[Huma-Num]]) hosts humanities and cultural heritage collections. SEANOE covers ocean sciences data (Ifremer). Didomena covers education sciences. The life sciences node, coordinated by [[IFB]] (ELIXIR-FR), provides bioinformatics-specific guidance and FAIR-Checker integration. The disciplinary nodes are aggregated into the Recherche Data Gouv catalogue for unified discoverability and EOSC harvesting.
 
 ### OPIDoR Integration
-Recherche Data Gouv is tightly integrated with [[OPIDoR]]: **DMP OPIDoR** links directly to Recherche Data Gouv as the recommended deposit destination for French research data; **Cat OPIDoR** catalogues Recherche Data Gouv among French RDM services; **JurisDoR** provides legal guidance for deposits under GDPR and French law.
+Recherche Data Gouv is tightly integrated with [[OPIDoR]]: DMP OPIDoR links directly to Recherche Data Gouv as the recommended deposit destination for French research data; Cat OPIDoR catalogues Recherche Data Gouv among French RDM services; JurisDoR provides legal guidance for deposits under GDPR and French law.
 
 ### European Discoverability
-- Metadata is harvested by [[EOSC]] via DCAT-AP, making French research datasets discoverable across European research infrastructure
-- [[OpenAIRE]] harvests Recherche Data Gouv metadata for EU open science monitoring
-- Deposits with DOIs are indexed in DataCite, enabling citation tracking
+Metadata is harvested by [[EOSC]] via DCAT-AP, making French research datasets discoverable across European research infrastructure. [[OpenAIRE]] harvests Recherche Data Gouv metadata for EU open science monitoring. Deposits with DOIs are indexed in DataCite, enabling citation tracking.
 
 ## Connections
-- Part of: [[data.gouv.fr]] ecosystem, [[Ouvrir la Science]]
-- Mandated by: [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]]
+- Part of: [[data.gouv.fr]] ecosystem
 - Life sciences node: [[IFB]] (ELIXIR-FR Disciplinary Competence Centre)
 - DMP integration: [[OPIDoR]]
 - Humanities node: [[Huma-Num]] (Nakala)
-- Metadata standards: [[DCAT]], [[Dublin Core]]
-- European discoverability: [[EOSC]], [[OpenAIRE]]
 
 ## Resources
 - https://recherche.data.gouv.fr

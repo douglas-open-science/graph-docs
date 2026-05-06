@@ -12,7 +12,6 @@ status: active
 founded: 2009
 parent_org: EU / OpenAIRE consortium (50+ organisations)
 verified: true
-dg-publish: true
 ---
 
 # OpenAIRE
@@ -45,9 +44,6 @@ All Horizon Europe projects are required to make publications immediately open a
 ## Connections
 - Operates: [[Zenodo]]
 - Part of: [[EOSC]]
-- Harvests: [[HAL]], [[Recherche Data Gouv]], [[EGA]], [[OpenNeuro]]
-- Partners: [[RDA]], [[ELIXIR]]
-- Metadata standards: [[DCAT]], [[Dublin Core]], [[FAIR Principles]]
 
 ## Resources
 - https://www.openaire.eu

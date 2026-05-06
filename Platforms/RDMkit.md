@@ -25,7 +25,6 @@ RDMkit can be navigated by role (principal investigator, data steward, researche
 ## Connections
 - Produced by: [[ELIXIR]]
 - French content maintained by: [[IFB]]
-- Implements: [[FAIR Principles]] (practical guidance)
 
 ## Resources
 - https://rdmkit.elixir-europe.org

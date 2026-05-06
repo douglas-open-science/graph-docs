@@ -10,7 +10,7 @@ domain:
 status: active
 founded: 2015
 parent_org: NIH
-dg-publish: true
+verified: true
 ---
 
 # ReproNim — Reproducible Neuroimaging
@@ -27,7 +27,6 @@ ReproNim is a NIH-funded centre dedicated to improving reproducibility in neuroi
 ## Connections
 - Develops: [[NIDM]]
 - Builds on: [[BIDS]]
-- Partners: [[INCF]]
 
 ## Resources
 - https://www.repronim.org

@@ -6,7 +6,6 @@ website: https://datacite.org
 type: infrastructure
 scope: international
 domain:
-  - health
   - multimodal
 status: active
 founded: 2009
@@ -24,33 +23,30 @@ DataCite is an international non-profit organisation providing persistent identi
 
 ## Services
 
-- **Fabrica** (doi.datacite.org): the DOI registration service used by repositories and data centres to mint and manage DOIs for datasets, software, and other non-publication scholarly outputs.
-- **Metadata Schema** (schema.datacite.org): the specification defining required and recommended metadata fields for DataCite DOIs. It is aligned with [[Dublin Core]] and [[DCAT]], supports [[ORCID]] for creator identification and [[ROR]] for institutions, and includes typed relationship fields (IsSupplementTo, IsDerivedFrom, IsVersionOf, etc.) that enable machine-readable links between datasets and associated publications or software.
-- **Commons** (commons.datacite.org): the public search interface for discovering all DataCite-registered research outputs.
+- **Fabrica** (doi.datacite.org) is the DOI registration service used by repositories and data centres to mint and manage DOIs for datasets, software, and other non-publication scholarly outputs.
+- **Metadata Schema** (schema.datacite.org) is the specification defining required and recommended metadata fields for DataCite DOIs. It is aligned with [[Dublin Core]] and [[DCAT]], supports [[ORCID]] for creator identification and [[ROR]] for institutions, and includes typed relationship fields (IsSupplementTo, IsDerivedFrom, IsVersionOf, etc.) that enable machine-readable links between datasets and associated publications or software.
+- **Commons** (commons.datacite.org) is the public search interface for discovering all DataCite-registered research outputs.
 
 ## Role in the Repository Ecosystem
-
 Virtually every open repository in this graph uses DataCite DOIs as persistent identifiers for deposited objects:
+- [[Zenodo]] is itself a DataCite member and all deposits receive a DataCite DOI.
+- [[DANDI Archive]] assigns DataCite DOIs to NWB datasets.
+- [[OpenNeuro]] assigns DataCite DOIs to BIDS datasets.
+- [[Recherche Data Gouv]] uses DataCite DOIs for all deposited datasets, via INIST-CNRS as the French DataCite node.
+- [[HAL]] uses DataCite DOIs for data linked from HAL records.
+- [[OSF]] assigns DataCite DOIs for registered projects and datasets.
 
-- [[Zenodo]]: all deposits receive a DataCite DOI; Zenodo is itself a DataCite member
-- [[DANDI Archive]]: NWB datasets receive DataCite DOIs
-- [[OpenNeuro]]: BIDS datasets receive DataCite DOIs
-- [[Recherche Data Gouv]]: DataCite DOIs for all deposited datasets; French node via INIST-CNRS
-- [[HAL]]: DataCite DOIs for data linked from HAL records
-- [[OSF]]: DataCite DOIs for registered projects and datasets
-
-DataCite also operates Make Data Count, a project that tracks dataset views and downloads as equivalent metrics to article citations.
+DataCite also operates Make Data Count, a project tracking dataset views and downloads as equivalent metrics to article citations.
 
 ## Relationship to EOSC and RDA
 
 DataCite is a key infrastructure component of [[EOSC]], providing the persistent identifier layer that makes datasets findable and citable across the European open science cloud. DataCite participates actively in [[RDA]] working groups, particularly those dealing with data citation, persistent identifiers and the FAIR data maturity model. DataCite's metadata is harvested by [[OpenAIRE]] and exposed through the EOSC catalogue.
 
 ## Connections
-- Issues DOIs for: [[Zenodo]], [[DANDI Archive]], [[OpenNeuro]], [[Recherche Data Gouv]], [[OSF]]
 - Metadata schema aligns with: [[Dublin Core]], [[DCAT]]
-- Supports: [[ORCID]] (creator identifiers)
-- Integrated into: [[EOSC]], [[OpenAIRE]]
-- Participates in: [[RDA]]
+- Integrates with: [[EOSC]], [[OpenAIRE]], [[RDA]]
+- Creator identifiers: [[ORCID]]
+- Institution identifiers: [[ROR]]
 
 ## Resources
 

@@ -12,32 +12,23 @@ domain:
 status: active
 founded: 1909
 parent_org: Fondation privée reconnue d'utilité publique
-dg-publish: true
+verified: true
 ---
 
 # Institut Curie
 
 ## Overview
-Institut Curie is one of Europe's leading cancer research and treatment centres, combining a hospital and a research centre in Paris. It is directly relevant to the open neuroscience and bioimaging ecosystem through its **PICT-IBiSA** imaging platform — one of the most prominent advanced microscopy centres in France and a founding node of [[France BioImaging]]. Institut Curie researchers also participate in [[QUAREP-LiMi]] (via PICT-IBiSA), and its bioinformatics and image data management initiatives connect it to [[OME]] tools and the broader French open microscopy data infrastructure.
+Institut Curie is one of Europe's leading cancer research and treatment centres, combining a hospital and a research centre in Paris. It is directly relevant to the open neuroscience and bioimaging ecosystem through its PICT-IBiSA imaging platform, a founding node of [[France BioImaging]].
 
 ## PICT-IBiSA — Cell and Tissue Imaging Platform
-PICT-IBiSA (Plateforme d'Imagerie Cellulaire et Tissulaire — Infrastructure en Biologie, Santé et Agronomie) is one of the largest and most technically advanced imaging platforms in France:
-- 40+ microscopy systems in open access across 4 buildings
-- Full spectrum: confocal, spinning-disk, super-resolution (STED, PALM/STORM), multiphoton, light-sheet, HCS (Biophenics), electron microscopy, CryoEM
-- IBiSA-labelled since 2008; [[France BioImaging]] member since 2011
-- Member of [[Euro-BioImaging]] ERIC
-- Hosts the **Nikon Imaging Centre @ Institut Curie-CNRS**, one of three in Europe
-- Participates in [[QUAREP-LiMi]] working groups on microscopy QC and metadata
+PICT-IBiSA (Plateforme d'Imagerie Cellulaire et Tissulaire) provides 40+ microscopy systems in open access across 4 buildings, covering the full spectrum from confocal, spinning-disk, super-resolution (STED, PALM/STORM), multiphoton, light-sheet, and HCS (Biophenics) to electron microscopy and CryoEM. It has held the IBiSA label since 2008 and has been a [[France BioImaging]] member since 2011. It is a member of [[Euro-BioImaging]] ERIC, hosts the Nikon Imaging Centre at Institut Curie-CNRS, and participates in [[QUAREP-LiMi]] working groups on microscopy QC and metadata.
 
 ## Image Data Management
-- **Curie Image Database (CID) / iManage**: developed with Strand Life Sciences; open to all [[France BioImaging]] PICT users; interoperates with [[OME]] (OMERO)
-- **BioImageIT**: open-source framework for integration of image data management with analysis, developed in collaboration with France BioImaging and Inria
-- Collaboration with Inria-Serpico (now Inria MathNeuro) on image analysis algorithms for super-resolution microscopy, CLEM, and 4D imaging
+- The Curie Image Database (CID/iManage) was developed with Strand Life Sciences, is open to all [[France BioImaging]] PICT users, and interoperates with [[OMERO]].
+- BioImageIT is an open-source framework for integration of image data management with analysis, developed in collaboration with France BioImaging and Inria.
 
 ## Connections
 - French node: [[France BioImaging]], [[Euro-BioImaging]]
-- Standards: [[OME File Formats]], [[QUAREP-LiMi]]
-- Tools: [[OME]]
 - Working groups: [[QUAREP-LiMi]], [[GT-GeDeM]]
 
 ## Resources

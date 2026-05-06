@@ -23,12 +23,11 @@ Brain-CODE is one of the three primary data platforms integrated into the [[CONP
 
 ## Platform Architecture
 Brain-CODE is built around five core components:
-
-1. Data capture: standardised web forms using Common Data Elements (CDEs) across OBI's IDP studies; supports clinical, neuroimaging, genetic, and behavioural data
-2. Data storage: secure, encrypted storage on Canadian-hosted infrastructure; Privacy-by-Design; participant data de-identified
-3. Data integration: cross-disorder harmonisation through shared CDEs; supports queries across data modalities and brain disorders
-4. Analytics: web-based high-performance computing environment; advanced software and tools for data management, curation, and analytics
-5. Federation: bidirectional links to external databases including [[LORIS]] at McGill University (federated neuroimaging data exchange), [[XNAT]] (imaging data integration), and the [[CONP]] portal (all data releases registered and discoverable)
+- Data capture uses standardised web forms with Common Data Elements (CDEs) across OBI's IDP studies, supporting clinical, neuroimaging, genetic, and behavioural data.
+- Data storage provides secure, encrypted storage on Canadian-hosted infrastructure with Privacy-by-Design and participant data de-identified.
+- Data integration enables cross-disorder harmonisation through shared CDEs, supporting queries across data modalities and brain disorders.
+- Analytics provides a web-based high-performance computing environment with advanced software for data management, curation, and analysis.
+- Federation provides bidirectional links to external databases including [[LORIS]] at McGill University, [[XNAT]], and the [[CONP]] portal.
 
 ## FAIR Implementation
 Brain-CODE was one of the earliest platforms to operationalise [[FAIR Principles]] in clinical neuroscience (since 2012), documented in a 2023 paper in *Frontiers in Neuroinformatics*:
@@ -58,7 +57,6 @@ Datasets are described using a customised DATS (Data Tags Suite) metadata model 
 - Operated by: [[Ontario Brain Institute]]
 - Federation: [[CONP]] (all data releases registered)
 - Platform interoperability: [[LORIS]], [[XNAT]]
-- Standards: [[FAIR Principles]], [[BIDS]]
 
 ## Resources
 - https://www.braincode.ca (Brain-CODE portal)

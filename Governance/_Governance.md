@@ -78,6 +78,7 @@ International bodies that govern technical data standards, interoperability fram
 Multi-institute alliances, transnational funding programmes, and clinical research consortia.
 
 - [[CURE-ND]] is the alliance for neurodegenerative disease research linking [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]].
+- [[Human Brain Project]] was the EU Horizon Flagship initiative (2013–2023) that created [[EBRAINS]], the Julich Brain Atlas, and [[openMINDS]].
 - [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration.
 - [[TransCelerate]] is a pharmaceutical industry consortium promoting [[CDISC]] standards and clinical trial data sharing.
 - [[YODA Project]] (Yale Open Data Access) is an independent third-party platform for clinical trial data sharing.

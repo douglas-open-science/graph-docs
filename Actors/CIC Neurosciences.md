@@ -17,7 +17,6 @@ parent_org: Inserm / AP-HP
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # CIC Neurosciences — Centre d'Investigation Clinique (INSERM CIC-1422)
@@ -31,21 +30,15 @@ CICs (Centres d'Investigation Clinique) are a national network created in 1992 b
 The CIC-1422 supports approximately 80 clinical studies per year, approximately half of which are therapeutic trials (Phase I/II/III). It provides regulatory and ethics support including preparation of CTA (Clinical Trial Authorisation) files for ANSM, CPP ethics submissions, and CTIS coordination. It acts as the interface between academic [[Paris Brain Institute|ICM]] researchers (as investigators) and pharmaceutical or biotech sponsors. The CIC provides access to the Pitié-Salpêtrière neurology ward and [[Paris Brain Institute|ICM]] cohort populations for patient recruitment. It works with [[NeurATRIS]] on Phase I/II trial endpoints for neurological biotherapies. Clinical trial data is captured via [[REDCap]] and [[CleanWEB]] and structured to [[CDISC]] standards for regulatory submissions.
 
 ## Governance and Network
-- **Dual supervision**: Inserm (scientific governance) and AP-HP (operational and financial)
-- **Director**: Prof. Jean-Christophe Corvol (as of last confirmed update)
-- **National network**: F-CRIN (French Clinical Research Infrastructure Network) — the French national partner of [[ECRIN]]; the CIC-1422 is one of F-CRIN's neuroscience nodes
-- **European network**: [[ECRIN]] — supports multinational neurological disease trial coordination via F-CRIN
+The CIC-1422 is under dual supervision by Inserm (scientific governance) and AP-HP (operational and financial). It is directed by Prof. Jean-Christophe Corvol (as of last confirmed update). It is part of the F-CRIN (French Clinical Research Infrastructure Network), the French national partner of [[ECRIN]], with CIC-1422 as one of F-CRIN's neuroscience nodes.
 
 ## Connections
 - Hosted at: [[Paris Brain Institute]] (ICM building, 1st floor)
 - Co-governed by: Inserm / [[AP-HP]]
-- Clinical partner: [[AP-HP]] Pôle des Maladies du Système Nerveux (Pitié-Salpêtrière neurology)
-- Translational infrastructure: [[NeurATRIS]] (Phase I/II trial imaging and biotherapy endpoints)
-- Translational programme: [[iCRIN]] ([[Paris Brain Institute|ICM]] disease-area clinical research projects backed by CIC-1422)
-- European network: [[ECRIN]] (via F-CRIN — French national ECRIN partner)
+- Translational infrastructure: [[NeurATRIS]]
+- Translational programme: [[iCRIN]]
+- European network: [[ECRIN]] (via F-CRIN)
 - Data capture: [[REDCap]], [[CleanWEB]]
-- Standards: [[CDISC]] (SDTM/ADaM for regulatory submissions), [[ICD-10]] (diagnostic coding)
-- Trial registry: [[ClinicalTrials.gov]], CTIS (EU Clinical Trials Information System)
 
 ## Resources
 - https://www.cic-neurosciences.com

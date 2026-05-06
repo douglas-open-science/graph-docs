@@ -12,7 +12,6 @@ status: active
 founded: 2019
 parent_org: UCSD Swartz Center for Computational Neuroscience / Stanford University
 verified: true
-dg-publish: true
 ---
 
 # NEMAR — NeuroElectroMagnetic Data Archive and Tools Resource
@@ -25,8 +24,6 @@ NEMAR adds value over plain [[OpenNeuro]] access through automated data quality 
 ## Connections
 - Gateway to: [[OpenNeuro]]
 - Versioning: [[DataLad]]
-- Standards: [[BIDS]], [[HED]]
-- Funded by: [[NIH BRAIN Initiative]]
 
 ## Resources
 - https://nemar.org

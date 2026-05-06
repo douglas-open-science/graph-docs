@@ -12,7 +12,6 @@ status: active
 founded: 2013
 parent_org: CNRS / Aix-Marseille Université / Campus Condorcet
 verified: true
-dg-publish: true
 ---
 
 # Huma-Num — Infrastructure Nationale de Recherche en Sciences Humaines et Sociales
@@ -27,9 +26,6 @@ Nakala is a persistent storage and publication service for research data and col
 
 ## DARIAH and CLARIN Membership
 Huma-Num is the French node of two European ERICs. France is a founding member of DARIAH-EU, which supports digital methods and infrastructure for arts and humanities research across Europe. France joined CLARIN-EU as an observer member in 2017; CLARIN provides language resources and technology infrastructure for linguistics and language-based research.
-
-## Relevance to Neuroscience
-The overlap with neuroscience is primarily through cognitive neuroscience studies of language, memory, and behaviour that bridge neuroscience and humanities methodology; through open science alignment, since Huma-Num implements [[FAIR Principles]] and [[Ouvrir la Science]] for SHS and serves as a model for cross-domain open science practice; and through digital humanities tools applicable to qualitative research and patient narrative data in clinical neuroscience contexts.
 
 ## Connections
 - Operated by: CNRS / Aix-Marseille Université

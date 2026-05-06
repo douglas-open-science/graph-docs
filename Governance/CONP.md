@@ -14,17 +14,10 @@ founded: 2018
 # CONP — Canadian Open Neuroscience Platform
 
 ## Overview
-CONP is the Canadian infrastructure for open neuroscience data sharing, providing a federated portal aggregating datasets from Canadian and international sources including [[OpenNeuro]], all in [[BIDS]] format and managed via [[DataLad]] for version control and reproducibility.
-
-## Key Features
-- CONP Portal for dataset discovery and access
-- [[DataLad]] distributed data management backend
-- Integration with [[LORIS]] for data management
+CONP is the Canadian infrastructure for open neuroscience data sharing, providing a federated portal aggregating datasets from Canadian and international sources. Datasets are organised in [[BIDS]] format and managed via [[DataLad]] for version control and reproducibility.
 
 ## Connections
-- Standards: [[BIDS]]
-- Platforms: [[OpenNeuro]], [[LORIS]]
-- Partners: [[INCF]]
+- Uses: [[BIDS]], [[DataLad]], [[LORIS]], [[OpenNeuro]]
 
 ## Resources
 - https://conp.ca

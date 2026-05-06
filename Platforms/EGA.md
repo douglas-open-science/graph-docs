@@ -20,11 +20,11 @@ verified: true
 The European Genome-phenome Archive (EGA) is the primary European controlled-access repository for human genomic and phenotypic data from biomedical research studies. Operated jointly by [[EMBL]]-EBI and the Centre for Genomic Regulation (CRG, Barcelona), EGA stores data that cannot be publicly released due to patient privacy and consent restrictions, requiring researchers to apply for access through a Data Access Committee (DAC) established by the data submitter.
 
 ## What EGA Stores
-- Whole genome sequencing (WGS) includes germline and somatic variant data.
+- Whole genome sequencing (WGS) covers germline and somatic variant data.
 - Whole exome sequencing (WES) covers targeted coding variant data.
 - SNP genotyping arrays store GWAS data.
 - RNA-seq archives bulk and single-cell transcriptomics with phenotypic linkage.
-- Epigenomics covers methylation, ChIP-seq, and ATAC-seq data.
+- Epigenomics data covers methylation, ChIP-seq, and ATAC-seq.
 - Phenotypic data includes clinical annotations, diagnoses, and biomarkers linked to genomic data.
 - Multi-omics covers integrated datasets combining several data types.
 
@@ -35,11 +35,8 @@ EGA uses a two-tier access model. For data submission, researchers deposit data 
 The Federated EGA initiative extends the EGA model to national nodes, allowing countries to host sensitive genomic data locally while maintaining discoverability in the central EGA catalogue.
 
 ## Connections
-- Operated by: [[EMBL]]-EBI + CRG (Barcelona)
 - Part of: [[ELIXIR]] data services
 - Access governance: [[GA4GH]] (DUO for machine-readable consent terms)
-- Phenotype linkage: [[Phenopackets]]
-- Variant format: [[VCF]]
 
 ## Resources
 - https://ega-archive.org

@@ -8,9 +8,6 @@ website: https://www.institut-myologie.org/en/
 type: institute
 scope: french
 domain:
-  - clinical
-  - genomics
-  - electrophysiology
   - multimodal
 status: active
 founded: 1996
@@ -21,7 +18,7 @@ parent_org:
   - CNRS
   - Sorbonne Universite
   - CEA
-dg-publish: true
+verified: true
 ---
 
 # Institut de Myologie — Institute of Myology
@@ -35,28 +32,26 @@ The Institut de Myologie is an international reference centre for neuromuscular 
 Nine scientific teams covering fundamental research, neuromuscular disease mechanisms, and therapeutic applications. Main focus areas: extracellular matrix pathologies, centronuclear myopathy, muscle regeneration, myotonic dystrophy (REDs team).
 
 ### Neuromuscular Investigation Center (NIC)
-Applied and clinical research infrastructure comprising:
-- **NeuPEL**: Neuromuscular Physiology and Evaluation Laboratory; develops outcome measures and measurement tools for clinical trials (MyoWrist dynamometer, ultrasound diaphragm assessment via the RespiMyo project)
-- **NMR and Spectroscopy Laboratory**: in vivo muscle anatomy, physiology, and biochemistry using MRI and spectroscopy
-- **Morphological Unit**: identification and characterisation of neuromuscular diseases of genetic origin (neuropathology, muscle biopsy)
-- **Myobank-AFM**: IBiSA-labelled biobank of human muscle, nerve, and fluid samples from neuromuscular and rare disease patients; aligned with [[BBMRI-ERIC]] standards; uses [[HPO]] and [[ORDO]] for phenotyping
+The NIC is the applied and clinical research infrastructure comprising:
+- NeuPEL (Neuromuscular Physiology and Evaluation Laboratory) develops outcome measures and measurement tools for clinical trials including the MyoWrist dynamometer and ultrasound diaphragm assessment via the RespiMyo project.
+- The NMR and Spectroscopy Laboratory studies in vivo muscle anatomy, physiology, and biochemistry using MRI and spectroscopy.
+- The Morphological Unit identifies and characterises neuromuscular diseases of genetic origin through neuropathology and muscle biopsy.
+- Myobank-AFM is an IBiSA-labelled biobank of human muscle, nerve, and fluid samples from neuromuscular and rare disease patients, aligned with [[BBMRI-ERIC]] standards and using [[HPO]] and [[ORDO]] for phenotyping.
 
 ### Clinical Centres
-- **I-Motion Pediatric**: paediatric clinical trial centre for neuromuscular diseases
-- **I-Motion Adults**: adult clinical trial centre
-- Service de Neuro-Myologie: clinical department at Pitié-Salpêtrière
+- I-Motion Pediatric is the paediatric clinical trial centre for neuromuscular diseases.
+- I-Motion Adults is the adult clinical trial centre.
+- Service de Neuro-Myologie is the clinical department at Pitié-Salpêtrière.
 
 ## Key Open Science Resources
-- **Muscle Atlas**: open-access histological atlas of muscle pathology
-- **Myotools**: open-source tools for neuromuscular outcome measures
-- **Registers and Databases**: French and European neuromuscular disease registries aligned with [[ERN Vocabularies]] (ERN-NMD)
+- Muscle Atlas is an open-access histological atlas of muscle pathology.
+- Myotools provides open-source tools for neuromuscular outcome measures.
+- French and European neuromuscular disease registries are aligned with [[ERN Vocabularies]] (ERN-NMD).
 
 ## Connections
 - Translational infrastructure: [[NeurATRIS]]
 - Clinical partner: [[AP-HP]]
 - Biobank: Myobank-AFM → [[BBMRI-ERIC]]
-- Phenotyping: [[HPO]], [[ORDO]], [[MONDO]]
-- Clinical data: [[CDISC]], [[OMOP CDM]]
 
 ## Resources
 - https://www.institut-myologie.org/en/

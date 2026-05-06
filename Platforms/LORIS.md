@@ -12,7 +12,6 @@ status: active
 founded: 2002
 parent_org: McGill University / MCIN
 verified: true
-dg-publish: true
 ---
 
 # LORIS — Longitudinal Online Research and Imaging System
@@ -35,8 +34,6 @@ McGill University / MNI / MCIN is the origin and development hub. CONP (Canadian
 ADNI (Alzheimer's Disease Neuroimaging Initiative) is one of LORIS's earliest large-scale multisite deployments.
 
 ## Connections
-- Developed by: McGill MCIN
-- Standards: [[BIDS]], [[DICOM]]
 - Interoperates with: [[XNAT]], [[Neurobagel]]
 - Data portal: [[CONP]]
 

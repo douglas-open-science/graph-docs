@@ -6,7 +6,6 @@ website: https://neuinfo.org
 type: platform
 scope: international
 domain:
-  - neuroimaging
   - multimodal
 status: active
 founded: 2008
@@ -14,38 +13,23 @@ parent_org: UCSD / NIH Blueprint for Neuroscience Research
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # NIF — Neuroscience Information Framework
 
 ## Overview
-The Neuroscience Information Framework (NIF) is a US NIH-funded resource for discovering and accessing neuroscience data, tools, and materials. Developed at UCSD (University of California San Diego) under the NIH Blueprint for Neuroscience Research, NIF provides a comprehensive registry of neuroscience resources, including databases, software tools, data repositories, model organisms, and antibodies, with unique identifiers (RRIDs) that enable unambiguous citation of research resources in scientific publications.
+The Neuroscience Information Framework (NIF) is a US NIH-funded registry of neuroscience resources developed at UCSD under the NIH Blueprint for Neuroscience Research. Its primary product is the [[RRID]] (Research Resource Identifier) system, which provides unique persistent identifiers for research resources including antibodies, cell lines, model organisms, software tools, databases, and service platforms, enabling unambiguous citation in Methods sections. RRIDs are mandated by hundreds of journals including Nature, Science, Cell, and eLife, and resolve to records in the SciCrunch Registry (https://scicrunch.org). NIF also maintains a curated list of recommended neuroscience data repositories (https://neuinfo.org/rin/suggested-data-repositories) organised by data type.
 
-NIF's most widely used product is the RRID (Research Resource Identifier) system, which is now mandated by hundreds of journals for citing antibodies, cell lines, model organisms, software tools, and databases in Methods sections.
-
-## Key Products
-
-### RRID — Research Resource Identifiers
-RRIDs provide unique, persistent identifiers for research resources:
-- Antibodies: RRID:AB_xxxxxxx (from Antibody Registry)
-- Cell lines: RRID:CVCL_xxxx (from Cellosaurus)
-- Model organisms: RRID:IMSR_JAX:xxxxxx (mouse strains from JAX, etc.)
-- Software tools: RRID:SCR_xxxxxx (from SciCrunch Registry)
-- Databases: RRID:SCR_xxxxxx
-
-RRIDs are increasingly required in Methods sections by journals including Nature, Science, Cell, eLife, and most neuroscience journals. They resolve to resource records in the SciCrunch Registry (https://scicrunch.org).
-
-### NIF Data Federation / SPARC Portal Integration
-NIF originally operated as a federated neuroscience data search engine, and its registry infrastructure now underpins the SPARC Portal (https://sparc.science) used by [[SPARC SDS]] datasets and the NIH BRAIN Initiative resource catalogue.
-
-### Suggested Data Repositories
-NIF maintains a curated list of recommended data repositories for neuroscience (https://neuinfo.org/rin/suggested-data-repositories), organised by data type, a useful reference for researchers choosing deposit venues for neuroimaging, electrophysiology, genomics, and clinical neuroscience data.
+## RRID Coverage
+RRIDs are assigned across six resource categories:
+- Antibodies carry identifiers in the format RRID:AB_xxxxxxx (from Antibody Registry).
+- Cell lines carry identifiers in the format RRID:CVCL_xxxx (from Cellosaurus).
+- Model organisms carry identifiers in the format RRID:IMSR_JAX:xxxxxx (mouse strains from JAX and other repositories).
+- Software tools and databases carry identifiers in the format RRID:SCR_xxxxxx (from SciCrunch Registry).
+- Service platforms and core facilities (e.g. imaging facilities, sequencing centres, biobanks) carry identifiers in the format RRID:SCR_xxxxxx, enabling citation of the specific facility or service used in a study.
 
 ## Connections
-- Funded by: NIH Blueprint for Neuroscience Research
 - Produces: [[RRID]] system
-- Integrates with: [[SPARC SDS]] (SPARC Portal uses NIF resource registry)
 
 ## Resources
 - https://neuinfo.org

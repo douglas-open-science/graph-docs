@@ -16,7 +16,6 @@ parent_org: Paris Brain Institute
 tags:
   - icm/participates
 verified: true
-dg-publish: true
 ---
 
 # CENIR — Centre de NeuroImagerie de Recherche
@@ -25,14 +24,10 @@ dg-publish: true
 CENIR (Centre de NeuroImagerie de Recherche) is [[Paris Brain Institute]]'s human neuroimaging research centre, one of [[Paris Brain Institute|ICM]]'s 10 core technological platforms. Located at Pitié-Salpêtrière Hospital, it provides state-of-the-art multimodal human neuroimaging for research and translational studies, serving [[Paris Brain Institute|ICM]] research teams, [[NeurATRIS]] external users, and academic and industrial collaborators.
 
 ## Equipment
-CENIR operates two 3T MRI scanners (structural, functional fMRI, diffusion, spectroscopy), a Siemens Biograph mMR simultaneous PET-MRI (18F-FDG, amyloid, tau, and dopaminergic tracers), an Elekta Neuromag 306-channel MEG system, high-density EEG systems, transcranial magnetic stimulation (TMS, combined with EEG/MRI), and eye-tracking compatible with MRI and MEG environments.
+CENIR operates a 7T MRI, and two 3T MRI scanners (structural, functional fMRI, diffusion, spectroscopy), a Siemens Biograph mMR simultaneous PET-MRI (18F-FDG, amyloid, tau, and dopaminergic tracers), an Elekta Neuromag 306-channel MEG system, high-density EEG systems, transcranial magnetic stimulation (TMS, combined with EEG/MRI), and eye-tracking compatible with MRI and MEG environments.
 
 ## Research Role
-CENIR is the primary neuroimaging node for:
-- Multisite cohort studies managed by [[CATI]] (MEMENTO, INSIGHT-preAD, iShare)
-- [[NeurATRIS]] clinical neuroimaging services (Phase I/II trial imaging endpoints)
-- Molecular neuroimaging (PET tracers for Alzheimer's, Parkinson's biomarkers)
-- Cognitive neuroscience (fMRI, MEG, EEG combined protocols)
+CENIR is the primary neuroimaging node for multisite cohort studies managed by [[CATI]] (MEMENTO, INSIGHT-preAD), molecular neuroimaging using PET tracers for Alzheimer's and Parkinson's biomarkers, and cognitive neuroscience with combined fMRI, MEG, and EEG protocols. It also provides clinical neuroimaging services for Phase I/II trial imaging endpoints, in coordination with [[NeurATRIS]].
 
 ## Data Management
 For multisite cohort studies, CENIR data is processed through [[CATI]] pipelines:
@@ -44,13 +39,10 @@ For individual research projects outside the CATI framework, data management is 
 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]
-- Data management: [[CATI]] (multisite cohort data; DICOM → NIfTI → BIDS); individual research projects managed independently
-- Part of: [[France Life Imaging]] (FLI primary neuroimaging node at [[Paris Brain Institute]])
-- Labelled by: [[IBiSA]] (national platform quality label)
-- External access: [[NeurATRIS]] (clinical neuroimaging for Phase I/II trial endpoints)
-- Standards: [[BIDS]], [[NIfTI]], [[DICOM]], [[EDF]] (clinical EEG and SEEG recordings), [[BrainVision]] (research EEG)
-- Cohorts: MEMENTO, INSIGHT-preAD, iShare (multisite longitudinal via CATI)
-- Molecular imaging: PET tracers for amyloid, tau, dopamine (Alzheimer's, Parkinson's)
+- Data management: [[CATI]] (multisite cohort data)
+- Part of: [[France Life Imaging]]
+- Labelled by: [[IBiSA]]
+- External access: [[NeurATRIS]]
 
 ## Resources
 - https://cenir.institutducerveau.org

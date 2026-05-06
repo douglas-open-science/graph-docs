@@ -15,9 +15,7 @@ parent_org: Government of Ontario
 # Ontario Brain Institute (OBI)
 
 ## Overview
-The Ontario Brain Institute (OBI) is a provincially funded, not-for-profit research organisation established in 2010 to maximise the impact of neuroscience research in Ontario. It funds and coordinates five **Integrated Discovery Programs (IDPs)** spanning cerebral palsy, depression, concussion, neurodevelopmental disorders, and youth mental health.
-
-OBI's central contribution to open neuroscience is [[Brain-CODE]], a large-scale neuroinformatics platform for the collection, curation, federation, and sharing of multimodal brain research data. OBI is also a founding sponsor of the [[CONP]] (Canadian Open Neuroscience Platform).
+The Ontario Brain Institute (OBI) is a provincially funded, not-for-profit research organisation established in 2010 to maximise the impact of neuroscience research in Ontario. It funds and coordinates five Integrated Discovery Programs (IDPs) spanning cerebral palsy, depression, concussion, neurodevelopmental disorders, and youth mental health. OBI's central contribution to open neuroscience is [[Brain-CODE]], a large-scale neuroinformatics platform for the collection, curation, federation, and sharing of multimodal brain research data. OBI is also a founding sponsor of [[CONP]].
 
 ## Integrated Discovery Programs
 OBI's five IDPs collect standardised multimodal data (clinical, neuroimaging, genetic, molecular, behavioural) using Common Data Elements (CDEs) across brain disorders, enabling cross-disorder comparisons:
@@ -34,23 +32,21 @@ All IDP data is stored and managed on [[Brain-CODE]], with standardised consent 
 
 ## Open Science Leadership
 
-### FAIR Data Pioneer
-OBI has implemented [[FAIR Principles]]-aligned data sharing since Brain-CODE's inception in 2012 — one of the earliest institutional FAIR implementations in clinical neuroscience. A 2023 paper in *Frontiers in Neuroinformatics* documents how Brain-CODE operationalises FAIR across all four dimensions.
+### FAIR Data Implementation
+OBI has implemented FAIR-aligned data sharing since Brain-CODE's inception in 2012, documented in a 2023 paper in Frontiers in Neuroinformatics.
 
-### CONP Founding Sponsor
-OBI / Rotman Research Institute is a founding sponsor of the **[[CONP]]** (Canadian Open Neuroscience Platform). All Brain-CODE data releases are registered on the searchable CONP data portal, described with a customised DATS (Data Tags Suite) metadata model.
+### CONP Founding Sponsorship
+OBI is a founding sponsor of [[CONP]]. All Brain-CODE data releases are registered on the searchable CONP data portal, described with a customised DATS (Data Tags Suite) metadata model.
 
-### Centre for Analytics (CfA)
-Established in 2023, the **Centre for Analytics** is powered by Brain-CODE and provides a platform for neuroanalytics technologies, skills development, and industry innovation — translating open data assets into clinical and commercial impact.
+### Centre for Analytics
+Established in 2023, the Centre for Analytics is powered by Brain-CODE and provides a platform for neuroanalytics technologies, skills development, and industry innovation.
 
 ### Privacy by Design
-Brain-CODE was designed with Privacy-by-Design principles, including advanced Privacy-Preserving Record Linkage (PPRL) for linking Brain-CODE records with external health administrative data (e.g. ICES — Institute for Clinical Evaluative Sciences), enabling population-level linkage while preserving participant privacy.
+Brain-CODE was designed with Privacy-by-Design principles, including Privacy-Preserving Record Linkage (PPRL) for linking Brain-CODE records with external health administrative data.
 
 ## Connections
 - Own platform: [[Brain-CODE]]
 - Canadian federation: [[CONP]]
-- Platform integration: [[LORIS]], [[XNAT]]
-- Standards: [[FAIR Principles]], [[BIDS]]
 
 ## Resources
 - https://braininstitute.ca

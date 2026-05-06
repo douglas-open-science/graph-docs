@@ -11,7 +11,6 @@ status: active
 founded: 2008
 parent_org: EMBL-EBI
 verified: true
-dg-publish: true
 ---
 
 # ENA — European Nucleotide Archive
@@ -35,12 +34,10 @@ ENA and [[EGA]] are complementary archives operated by [[EMBL]]-EBI serving dist
 In practice, a human genomics study will deposit raw FASTQ/CRAM files in [[EGA]] (controlled access), while the non-sensitive processed outputs (normalised expression matrices, variant summaries) may go to [[NCBI GEO]] or [[EVA]].
 
 ## Connections
-- Operated by: [[EMBL]]-EBI
 - INSDC partners: [[SRA]] (NCBI, US), [[DDBJ]] (Japan) (see https://www.insdc.org)
 - Controlled-access counterpart: [[EGA]] (human sensitive data)
 - Open variant archive: [[EVA]] (short variants derived from ENA data)
 - Part of: [[ELIXIR]] (core data resource)
-- Standards: [[FASTQ]], [[SAM-BAM-CRAM]], [[GA4GH]] (Crypt4GH for sensitive submissions routed via EGA)
 
 ## Resources
 - https://www.ebi.ac.uk/ena

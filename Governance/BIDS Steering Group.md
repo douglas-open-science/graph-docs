@@ -6,11 +6,10 @@ website: https://bids.neuroimaging.io/governance
 type: working-group
 scope: international
 domain:
-  - neuroimaging
   - multimodal
 status: active
 founded: 2019
-dg-publish: true
+verified: true
 ---
 
 # BIDS Steering Group
@@ -20,7 +19,6 @@ The BIDS Steering Group is the independent community governance body for the [[B
 
 ## Connections
 - Governs: [[BIDS]]
-- Endorsed by: [[INCF]]
 
 ## Resources
 - https://bids.neuroimaging.io/governance

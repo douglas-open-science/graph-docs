@@ -23,8 +23,7 @@ EBRAINS is the open neuroscience research infrastructure created by the [[Human 
 ## Key Services
 
 ### EBRAINS Data and Knowledge
-- Dataset sharing uses the [[openMINDS]] metadata framework; datasets receive DOIs and are discoverable via the EBRAINS Knowledge Graph.
-- [[openMINDS]] is the required metadata framework for EBRAINS data, describing experimental metadata, data provenance, file formats, and linked entities.
+- Dataset sharing uses the [[openMINDS]] metadata framework, with datasets receiving DOIs and being discoverable via the EBRAINS Knowledge Graph.
 - [[BIDS]] (neuroimaging) and [[NWB]] (neurophysiology) datasets are supported alongside custom modalities.
 - The EBRAINS Knowledge Graph is a semantic graph database linking datasets, models, software, publications, and researchers, queryable via API.
 
@@ -41,9 +40,7 @@ Live Papers are interactive, reproducible scientific publications that embed dat
 - Created by: [[Human Brain Project]]
 - Part of: [[EOSC]] (key service provider)
 - Required metadata: [[openMINDS]]
-- Supported formats: [[BIDS]], [[NWB]]
 - Atlas annotation: [[UBERON]]
-- Endorsed by: [[INCF]], [[ELIXIR]]
 
 ## Resources
 - https://ebrains.eu

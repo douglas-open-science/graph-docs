@@ -7,9 +7,7 @@ website: https://www.france-bioinformatique.fr/en/mudis4ls/
 type: infrastructure
 scope: french
 domain:
-  - genomics
   - multimodal
-  - health
 status: active
 founded: 2021
 parent_org: IFB / ANR Equipex+ PIA3
@@ -44,7 +42,6 @@ Five case studies demonstrate the framework across different communities: IS1 co
 - Part of: [[INBS]] ecosystem
 - Data-producing partners: [[France BioImaging]], [[France Life Imaging]]
 - DMP tooling: [[OPIDoR]]
-- Standards: [[FAIR Principles]], [[BIDS]], [[VCF]], [[OME File Formats]]
 
 ## Resources
 - https://www.france-bioinformatique.fr/en/mudis4ls/

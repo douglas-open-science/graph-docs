@@ -16,7 +16,6 @@ parent_org: CCSD (Centre pour la Communication Scientifique Directe) / CNRS
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # HAL — Hyper Articles en Ligne
@@ -34,8 +33,6 @@ HAL operates institutional portals for major French research organisations, each
 HAL is the publication layer of the French open science stack, sitting alongside Recherche Data Gouv (data), Software Heritage (code), and OPIDoR (DMPs).
 
 ## Connections
-- Operated by: CCSD / CNRS
-- Implements: [[Ouvrir la Science]], [[ANR Open Science Policy]]
 - European integration: [[OpenAIRE]] (HAL metadata harvested for EU open access compliance)
 
 ## Resources

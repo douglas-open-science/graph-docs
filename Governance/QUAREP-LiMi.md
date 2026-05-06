@@ -7,10 +7,9 @@ type: working-group
 scope: international
 domain:
   - bioimaging
-  - multimodal
 status: active
 founded: 2020
-dg-publish: true
+verified: true
 ---
 
 # QUAREP-LiMi
@@ -29,7 +28,6 @@ Key areas include instrument QC, metadata standards, image quality metrics, fluo
 
 ## Connections
 - Collaborates with: [[OME]], [[Euro-BioImaging]]
-- Standards: [[OME File Formats]], [[FAIR Principles]]
 - French counterpart: [[GT-GeDeM]]
 
 ## Resources

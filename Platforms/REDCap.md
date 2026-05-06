@@ -14,7 +14,6 @@ parent_org: Vanderbilt University
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # REDCap — Research Electronic Data Capture
@@ -28,7 +27,7 @@ REDCap (Research Electronic Data Capture) is a secure, web-based platform for bu
 - eCRF design uses a drag-and-drop form builder with 18+ field types including text, numbers, dates, dropdowns, calculated fields, and file uploads.
 - Branching logic enables conditional field display based on responses.
 - Validation provides built-in range checks, date formats, and regex patterns.
-- Surveys offer a public-facing mode for participant self-report.
+- A public-facing survey mode supports participant self-report.
 - Repeating instruments support longitudinal data collection across multiple visits.
 
 ### Data Management
@@ -45,7 +44,7 @@ REDCap (Research Electronic Data Capture) is a secure, web-based platform for bu
 - A FHIR endpoint (REDCap on FHIR) enables [[HL7 FHIR]] interoperability.
 
 ### Clinical Research Tools
-- A Randomisation module is built in for clinical trials.
+- A built-in Randomisation module supports clinical trials.
 - Scheduling supports appointment tracking and visit management.
 - Clinical Data Interoperability Services (CDIS) pulls data from EHR systems via HL7 FHIR.
 - Over 500 community-developed external modules extend the platform's functionality.
@@ -57,7 +56,7 @@ REDCap is free to non-profit institutions that join the REDCap consortium (https
 REDCap exports to [[CDISC]] ODM (Operational Data Model) XML, complementing SDTM/ADaM pipelines. REDCap on FHIR enables bidirectional [[HL7 FHIR]] EHR data exchange. REDCap data can be mapped to [[OMOP CDM]] via ETL pipelines.
 
 ## Connections
-- Standards: [[CDISC]] (ODM XML export), [[HL7 FHIR]] (CDIS module), [[OMOP CDM]] (downstream ETL)
+- Interoperates with: [[CDISC]] (ODM XML export), [[HL7 FHIR]] (CDIS module), [[OMOP CDM]] (downstream ETL)
 
 ## Resources
 - https://www.project-redcap.org (REDCap consortium, software and documentation)

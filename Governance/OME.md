@@ -13,32 +13,22 @@ founded: 2001
 parent_org: University of Dundee (core development team)
 tags:
   - icm/uses
-dg-publish: true
+verified: true
 ---
 
 # OME — Open Microscopy Environment
 
 ## Overview
-The Open Microscopy Environment is a consortium of universities, research laboratories, industry partners, and developers producing open-source software and data format standards for biological microscopy. Founded in 2001, it is the central community body for microscopy data formatting and sharing. Core development is led by the University of Dundee and German BioImaging.
+The Open Microscopy Environment is a consortium of universities, research laboratories, industry partners, and developers producing open-source software and data format standards for biological microscopy. Founded in 2001, core development is led by the University of Dundee and German BioImaging. OME produces the standard file format family for microscopy data and the reference platform for institutional image data management.
 
-## Standards Produced
-- [[OME File Formats]]: the OME file format family, including OME-TIFF (metadata-rich TIFF) and OME-Zarr (cloud-native next-generation format)
-- OME-XML: the underlying metadata model embedded in OME-TIFF
-- Bio-Formats: a Java library reading 150+ proprietary microscopy formats and converting them to OME-TIFF
-- OMERO: client-server platform for managing, visualising, and sharing microscopy images and metadata, deployed at Euro-BioImaging nodes worldwide
-
-## Key Products
-- Bio-Formats: reads Zeiss .czi, Leica .lif, Nikon .nd2, and 150+ other proprietary formats; converts to OME-TIFF for interoperability
-- OMERO: institutional image data management server, used at core facilities, national nodes (France BioImaging), and Euro-BioImaging nodes
-- OME-TIFF: metadata-embedded TIFF standard for archiving and publication
-- OME-Zarr (OME-NGFF): cloud-optimised chunked format for large multidimensional datasets
-- IDR (Image Data Resource): public reference image repository hosted at EMBL-EBI using OMERO, complementing the BioImage Archive
+## Standards and Software Produced
+- [[OME File Formats]] covers the OME format family: OME-TIFF is a metadata-rich TIFF for archival and publication, and OME-Zarr (OME-NGFF) is a cloud-native chunked format for large multidimensional datasets. OME-XML is the underlying metadata model embedded in OME-TIFF.
+- Bio-Formats is a Java library reading 150+ proprietary microscopy formats (Zeiss .czi, Leica .lif, Nikon .nd2, and others) and converting them to OME-TIFF for interoperability.
+- [[OMERO]] is a client-server platform for managing, visualising, and sharing microscopy images and metadata, deployed at [[Euro-BioImaging]] nodes and [[France BioImaging]] platforms.
+- [[IDR]] (Image Data Resource) is a public reference image repository hosted at EMBL-EBI using OMERO, complementing the BioImage Archive.
 
 ## Connections
-- Standards produced: [[OME File Formats]]
-- Platform produced: [[OMERO]]
-- Endorsed by: [[ELIXIR]], [[EOSC]]
-- Integrates with: [[QUAREP-LiMi]], [[REMBI]]
+- Produces: [[OME File Formats]], [[OMERO]], [[IDR]]
 
 ## Resources
 - https://www.openmicroscopy.org

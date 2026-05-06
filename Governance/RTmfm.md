@@ -37,7 +37,6 @@ RTmfm and [[France BioImaging]] are complementary: France BioImaging is an ESFRI
 - Working groups: [[GT-GeDeM]]
 - Closely aligned with: [[France BioImaging]], [[Euro-BioImaging]]
 - International counterpart: [[QUAREP-LiMi]]
-- Relevant standards: [[OME File Formats]], [[REMBI]]
 
 ## Resources
 

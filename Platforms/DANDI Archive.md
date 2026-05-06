@@ -10,7 +10,6 @@ domain:
 status: active
 founded: 2020
 parent_org: NIH BRAIN Initiative / Simons Foundation
-icon: https://dandiarchive.org/favicon.ico
 verified: true
 ---
 
@@ -21,7 +20,6 @@ DANDI is the primary public archive for neurophysiology and systems neuroscience
 
 ## Connections
 - Primary format: [[NWB]]
-- Funded by: [[NIH BRAIN Initiative]]
 
 ## Resources
 - https://dandiarchive.org

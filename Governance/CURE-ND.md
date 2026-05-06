@@ -24,22 +24,19 @@ CURE-ND is a European alliance of four leading non-profit neurodegenerative dise
 ## Mission and Activities
 
 ### Research Collaboration
-CURE-ND facilitates knowledge exchange across the four partner institutes through joint scientific symposia (e.g. 2023 Paris clinical workshop on clinical trials, digital biomarkers, and preventative trials for genetic diseases), specialised topic workshops (single-cell / organoid approaches at BNA 2022; AI/ML for neurodegeneration at a 2026 workshop with directors of all four institutes plus [[HDR UK]]), and a shared ECR training programme.
+CURE-ND facilitates knowledge exchange across the four partner institutes through joint scientific symposia on topics including clinical trials, digital biomarkers, single-cell approaches, and AI/ML for neurodegeneration, and a shared ECR training programme.
 
 ### ECR Programme
-Annual workshops for Early Career Researchers from all four institutes: 2022 — London ([[UK DRI]]); 2023 — Leuven ([[Mission Lucidity]] / KU Leuven); 2024 — Bonn ([[DZNE]]). Each event brings up to 80 delegates (20 per institute) for talks, posters, and career development sessions.
+CURE-ND runs an annual workshop for Early Career Researchers from all four institutes, rotating between member locations, bringing together up to 80 delegates per event for talks, posters, and career development sessions.
 
 ### Advocacy
 CURE-ND advocates jointly to European institutions and funders for long-term, coordinated investment in neurodegenerative disease research, calling for increased Horizon Europe budgets and a coherent European brain health strategy.
 
-## Open Science Relevance
-CURE-ND also facilitates open science across its member institutes by promoting joint data access and sharing and aligning data standards and methodologies across member institutes.
-
 ## Connections
 - Founding members: [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], [[UK DRI]]
-- Related framework: [[JPND]]
 
 ## Resources
 - https://www.ukdri.ac.uk/partners/cure-nd
+- https://parisbraininstitute.org/international (Paris Brain Institute CURE-ND page)
+- https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00137-7/abstract (Lancet Neurology Insight, April 2025)
 - https://www.missionlucidity.com/cure-nd-ecrs (ECR programme)
-- https://www.dzne.de/en/news/press-releases/press/new-european-alliance-formed-to-tackle-urgent-challenge-of-neurodegenerative-diseases/

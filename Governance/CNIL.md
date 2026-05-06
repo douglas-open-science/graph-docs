@@ -44,7 +44,6 @@ CNIL works in close coordination with [[ANS]] on health IT standardisation and d
 
 ## Connections
 - Oversees: [[Health Data Hub]], [[SNDS]]
-- Relevant to: [[EGA]] data transfers, [[dbGaP]] data transfers
 - Coordinates with: [[ANS]], [[Health Data Hub]]
 - Legislative basis: [[Code de la Sante Publique]]
 

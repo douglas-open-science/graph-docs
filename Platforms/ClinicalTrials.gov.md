@@ -23,25 +23,19 @@ ClinicalTrials.gov is the primary international registry and results database fo
 ## What ClinicalTrials.gov Provides
 
 ### Registry
-- Study design, eligibility criteria, interventions, primary and secondary endpoints
-- Sponsor and investigator contact information
-- Recruitment status and study locations (including French sites)
-- Protocol documents (optional upload)
-- NCT number — the universal trial identifier used in publications
+Each trial record includes study design, eligibility criteria, interventions, primary and secondary endpoints, sponsor and investigator contact information, recruitment status and study locations, optional protocol document uploads, and the NCT number — the universal trial identifier used in publications.
 
 ### Results Database
-Since 2017, FDAAA requires results submission within 12 months of primary completion for applicable clinical trials: participant flow and baseline characteristics, outcome measure results with statistical analyses, adverse events, and point-of-care result summaries.
+Since 2017, FDAAA requires results submission within 12 months of primary completion for applicable clinical trials, covering participant flow and baseline characteristics, outcome measure results with statistical analyses, adverse events, and point-of-care result summaries.
 
-## European Context
-ClinicalTrials.gov is complementary to the **EU Clinical Trials Register** (EU CTR, https://www.clinicaltrialsregister.eu) which covers Eudra-CT registered trials. Under EU Clinical Trials Regulation (EU 536/2014), the **CTIS** (Clinical Trials Information System) is replacing EudraCT for EU trials from 2023. Both registries are accepted by ICMJE. French trials are typically registered in both ClinicalTrials.gov and EudraCT/CTIS.
+In the European context, ClinicalTrials.gov is complementary to the EU Clinical Trials Register (EU CTR, https://www.clinicaltrialsregister.eu) which covers EudraCT registered trials. Under EU Clinical Trials Regulation (EU 536/2014), [[CTIS]] is replacing EudraCT for EU trials from 2023. Both registries are accepted by ICMJE.
 
 ## Data Standards
 ClinicalTrials.gov data is accessible via a structured API and uses controlled vocabularies for conditions ([[MeSH]] terms, [[ICD-10]]), interventions (drug names mapped to [[RxNorm]] and [[ChEBI]]), and outcomes (outcome measure terms aligned with [[LOINC]] and [[CDISC]]).
 
 ## Connections
-- Operated by: NLM / NIH
 - Complements: [[CTIS]] (European registry)
-- Standards: [[CDISC]], [[MedDRA]], [[ICD-10]], [[RxNorm]], [[ChEBI]], [[MeSH]]
+- Controlled vocabularies: [[MeSH]], [[ICD-10]], [[RxNorm]], [[ChEBI]], [[LOINC]], [[CDISC]], [[MedDRA]]
 
 ## Resources
 - https://clinicaltrials.gov

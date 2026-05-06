@@ -14,8 +14,7 @@ founded: 2019
 parent_org: French Ministry of Health and Social Affairs (supervising ministry of the GIP)
 tags:
   - icm/uses
-icon: https://www.health-data-hub.fr/favicon.ico
-dg-publish: true
+verified: true
 ---
 
 # Health Data Hub

@@ -16,36 +16,21 @@ parent_org: AMED (Japan Agency for Medical Research and Development)
 # Brain/MINDS
 
 ## Overview
-Brain/MINDS (Brain Mapping by Integrated Neurotechnologies for Disease Studies) is Japan's flagship national brain mapping programme, funded by the Japan Agency for Medical Research and Development (AMED) and launched in 2014. Its primary goal is to produce a comprehensive multi-resolution atlas of the common marmoset (*Callithrix jacchus*) brain — a non-human primate model chosen for its genetic tractability and relevance to human neurological and psychiatric disease. Brain/MINDS generates open multi-modal datasets (MRI, diffusion tractography, two-photon calcium imaging, viral tracing, transcriptomics) and deposits them in a dedicated open-access data portal.
-
-The programme explicitly adopts **open data principles**: all datasets are publicly available via the Brain/MINDS Data Portal and are aligned with international neuroinformatics standards through Japan's [[INCF]] node participation.
+Brain/MINDS (Brain Mapping by Integrated Neurotechnologies for Disease Studies) is Japan's flagship national brain mapping programme, funded by AMED and launched in 2014. Its primary goal is to produce a comprehensive multi-resolution atlas of the common marmoset brain — a non-human primate model chosen for its genetic tractability and relevance to human neurological and psychiatric disease. Brain/MINDS generates open multi-modal datasets including MRI, diffusion tractography, two-photon calcium imaging, viral tracing, and transcriptomics, deposited in a dedicated open-access data portal.
 
 ## Scope and Datasets
 
-### Brain/MINDS (Phase 1, 2014–2023)
-- Focus: marmoset brain atlas; molecular, cellular, circuit, and whole-brain levels
-- Data types: MRI (structural, diffusion), two-photon microscopy, viral vector tracing, single-cell transcriptomics, behavioural data
-- Data portal: https://brainminds.riken.jp — open access, no registration required
-- Lead institution: RIKEN Center for Brain Science (RIKEN CBS), Wako
+### Brain/MINDS Phase 1 (2014–2023)
+Phase 1 focused on the marmoset brain atlas at molecular, cellular, circuit, and whole-brain levels. Data types include structural and diffusion MRI, two-photon microscopy, viral vector tracing, single-cell transcriptomics, and behavioural data. The data portal at https://brainminds.riken.jp provides open access without registration, with lead institution RIKEN Center for Brain Science.
 
 ### Brain/MINDS Beyond (Phase 2, 2018–ongoing)
-- Extends toward **human brain imaging** at population scale
-- Multi-site neuroimaging studies across Japanese research institutes
-- Includes psychiatric disorder datasets (schizophrenia, depression, ASD, OCD) as part of the SRPBS Multi-Disorder Neuroimaging Dataset
-- SRPBS dataset deposited on **[[OpenNeuro]]** — one of the largest Japanese contributions to international open neuroimaging infrastructure
-
-## Open Science Infrastructure
-- **Brain/MINDS Data Portal** — primary open repository for marmoset atlas data; provides standardised access to multi-modal datasets
-- **INCF Japan Node** — Japan's national node in the [[INCF]] network; supports adoption of [[BIDS]] and other community neuroinformatics standards
-- **BIDS adoption** — Brain/MINDS Beyond datasets follow BIDS-compatible structures; SRPBS dataset on OpenNeuro is BIDS-formatted
-- **AMED policy** — AMED open science mandate requires open data deposit for publicly funded research outputs
+Phase 2 extends toward human brain imaging at population scale, with multi-site neuroimaging studies across Japanese research institutes. It includes psychiatric disorder datasets covering schizophrenia, depression, ASD, and OCD as part of the SRPBS Multi-Disorder Neuroimaging Dataset, deposited on [[OpenNeuro]].
 
 ## Connections
-- Standards: [[BIDS]], [[INCF]]
-- Data sharing: [[OpenNeuro]]
+- Data sharing: [[OpenNeuro]] (SRPBS dataset)
 
 ## Resources
 - https://brainminds.jp/en/ (programme overview)
 - https://brainminds.riken.jp (marmoset data portal)
 - https://openneuro.org/datasets/ds002311 (SRPBS Multi-Disorder dataset on OpenNeuro)
-- AMED: https://www.amed.go.jp/en/program/list/11/01/001.html
+- https://www.amed.go.jp/en/program/list/11/01/001.html (AMED programme page)

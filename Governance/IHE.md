@@ -22,19 +22,17 @@ IHE is an international initiative that produces implementation specifications c
 ## Integration Profiles
 
 IHE profiles are grouped into domain-specific technical frameworks. Key frameworks relevant to this graph include:
-
-- **IHE ITI (IT Infrastructure)**: foundational profiles for patient identity management (PIX/PDQ), cross-enterprise document sharing (XDS, XDR, XDM), audit logging (ATNA), and the FHIR-based Mobile access to Health Documents (MHD) profile used in [[EHDS]] implementation contexts
-- **IHE RAD (Radiology)**: profiles governing [[DICOM]] workflow, scheduled imaging, results distribution and structured reporting; foundational to PACS and RIS integration at [[CENIR]] and [[AP-HP]]
-- **IHE LAB (Laboratory)**: profiles for laboratory order and result exchange; relevant to [[LOINC]]-coded result reporting
-- **IHE PCC (Patient Care Coordination)**: clinical document profiles including the International Patient Summary (IPS), which is mandated under [[EHDS]]
-- **IHE QRPH (Quality, Research and Public Health)**: profiles supporting clinical research, registries and public health reporting; relevant to [[CDISC]] and [[OMOP CDM]] integration contexts
+- IHE ITI (IT Infrastructure) covers foundational profiles for patient identity management (PIX/PDQ), cross-enterprise document sharing (XDS, XDR, XDM), audit logging (ATNA), and the FHIR-based Mobile access to Health Documents (MHD) profile used in [[EHDS]] implementation contexts.
+- IHE RAD (Radiology) covers [[DICOM]] workflow, scheduled imaging, results distribution, and structured reporting.
+- IHE LAB (Laboratory) covers laboratory order and result exchange relevant to [[LOINC]]-coded result reporting.
+- IHE PCC (Patient Care Coordination) covers clinical document profiles including the International Patient Summary (IPS), which is mandated under [[EHDS]].
+- IHE QRPH (Quality, Research and Public Health) covers profiles supporting clinical research, registries, and public health reporting relevant to [[CDISC]] and [[OMOP CDM]] integration contexts.
 
 ## Relationship to HL7 FHIR and DICOM
 
 IHE does not compete with [[HL7 FHIR]] or [[DICOM]] but sits on top of them, specifying how implementations must use these standards to achieve confirmed interoperability.
 
 ## IHE Europe and IHE France
-
 IHE Europe coordinates national deployment activities across the continent. IHE France operates under [[ANS]] oversight and is the primary vehicle through which [[HL7 FHIR]] French profiles and [[SNOMED CT]] national release adaptations are aligned with IHE integration profiles in the French health IT ecosystem.
 
 ## Relevance to EHDS

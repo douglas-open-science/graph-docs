@@ -13,7 +13,6 @@ status: active
 founded: 2011
 parent_org: Etalab / Direction interministérielle du numérique (DINUM)
 verified: true
-dg-publish: true
 ---
 
 # data.gouv.fr
@@ -41,7 +40,6 @@ DINUM / Etalab
 
 ## Connections
 - Manages: [[Recherche Data Gouv]], [[Health Data Hub]] (within its ecosystem)
-- DMP tools: [[OPIDoR]]
 
 ## Resources
 - https://www.data.gouv.fr

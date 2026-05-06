@@ -20,7 +20,7 @@ verified: true
 ## Overview
 CZ CELLxGENE Discover is a free open-access data portal for curated, interoperable single-cell transcriptomics data, operated by the Chan Zuckerberg Initiative (CZI). Launched in 2021, it hosts community-contributed datasets standardised to a common data schema: all data must be deposited in [[AnnData]] (h5ad) format, with cell type annotations mapped to [[Cell Ontology]], tissue annotations mapped to [[UBERON]], and organism-level metadata standardised for interoperability. As of October 2024, the portal hosts over 1,550 datasets comprising 169.3 million cells (93.6 million unique after deduplication).
 
-The platform has been adopted as a primary data sharing destination by major consortia including the NIH [[BICAN]] (Brain Initiative Cell Atlas Network), the Human Cell Atlas (HCA), and the Human Tumor Atlas Network (HTAN). For neuroscience, it is the primary open portal for single-cell and single-nucleus RNA-seq data from brain tissue, providing interactive exploration and programmatic access to multi-study brain cell atlases.
+The platform has been adopted as a primary data sharing destination by major consortia including the NIH [[BICAN]] (Brain Initiative Cell Atlas Network), the Human Cell Atlas (HCA), and the Human Tumor Atlas Network (HTAN).
 
 ## Key Features
 
@@ -30,11 +30,9 @@ The Explorer provides interactive single-dataset visualisation (UMAP, gene expre
 All submissions must conform to the CELLxGENE schema, which mandates [[Cell Ontology]] for cell type annotations, [[UBERON]] for tissue/organ terms, NCBI Taxonomy for organism, and [[AnnData]] as the container format. Raw counts must be included alongside normalised matrices. Spatial transcriptomics datasets are accepted with coordinate metadata. These requirements make CELLxGENE one of the strictest curation environments in single-cell data sharing and the largest source of Cell Ontology-annotated data.
 
 ## Connections
-- Operated by: Chan Zuckerberg Initiative
 - Data format: [[AnnData]]
 - Cell type vocabulary: [[Cell Ontology]]
 - Anatomy vocabulary: [[UBERON]]
-- Deposits data from: [[BICAN]]
 
 ## Resources
 - https://cellxgene.cziscience.com (portal)

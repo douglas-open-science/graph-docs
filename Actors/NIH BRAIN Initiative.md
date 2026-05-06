@@ -19,22 +19,20 @@ parent_org: National Institutes of Health (NIH)
 The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) Initiative is a large-scale US research programme launched by President Obama in 2013 and funded by the National Institutes of Health (NIH), DARPA, NSF, FDA, and private partners. It is the primary US funder of the open neuroscience data infrastructure that underlies much of this vault: [[DANDI Archive]] (primary BRAIN Initiative neurophysiology archive), [[NWB]] (its mandated data format), and several large-scale electrophysiology and connectomics datasets. The BRAIN Initiative mandates data sharing for all funded projects, making it a key driver of open neuroscience practice in the US.
 
 ## Key Data Infrastructure Funded
-- [[DANDI Archive]]: primary public archive for BRAIN Initiative neurophysiology data
-- [[NWB]]: mandated data format for BRAIN Initiative electrophysiology data
-- BRAIN Initiative Cell Census Network (BICCN): multi-omics cell atlas
-- NeMO Archive: genomic/transcriptomic data
-- Brain Image Library (BIL): large-scale volumetric microscopy
-- DABI: clinical neuroscience data (epilepsy, traumatic brain injury)
+- [[DANDI Archive]] is the primary public archive for BRAIN Initiative neurophysiology data.
+- [[NWB]] is the mandated data format for BRAIN Initiative electrophysiology data.
+- The BRAIN Initiative Cell Census Network (BICCN) produced a multi-omics cell atlas.
+- NeMO Archive stores genomic and transcriptomic data.
+- The Brain Image Library (BIL) hosts large-scale volumetric microscopy.
+- DABI covers clinical neuroscience data including epilepsy and traumatic brain injury.
 
 ## Data Sharing Policy
-- All BRAIN Initiative grants require data management and sharing plans
-- NIH Data Management and Sharing Policy (NOT-OD-21-013) in effect from 2023
-- [[NWB]] is the mandated format for neurophysiology data submissions
+- All BRAIN Initiative grants require data management and sharing plans.
+- The NIH Data Management and Sharing Policy (NOT-OD-21-013) has been in effect since 2023.
+- [[NWB]] is the mandated format for neurophysiology data submissions.
 
 ## Connections
 - Funds: [[DANDI Archive]], [[NWB]], [[Allen Institute for Brain Science]]
-- Data format mandate: [[NWB]]
-- Policy alignment: [[FAIR Principles]]
 
 ## Resources
 - https://braininitiative.nih.gov

@@ -17,7 +17,6 @@ parent_org: AP-HP / Direction des Services Numériques
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # EDS AP-HP — Entrepôt de Données de Santé
@@ -52,10 +51,10 @@ The EDS also exposes data through an [[i2b2]] interface, enabling federated quer
 The Datalab is a secure private workspace for data analysis, providing up to 5 CPU, 16 GB RAM, and 100 GB storage per project. It includes Jupyter notebooks, GitLab, Slurm, and HDFS/Hive, and is accessible remotely from anywhere via double authentication. Additional AI tools are available including EDS-NLP and EDS-Scikit for medical text and tabular data analysis. Described at https://eds.aphp.fr/nos-produits/.
 
 ## Governance and Access
-- The Comité de pilotage stratégique defines the EDS strategy and roadmap. It meets bimonthly and includes medical, paramedical, scientific, executive, and patient representatives.
+- The Comité de pilotage stratégique defines the EDS strategy and roadmap, meets bimonthly, and includes medical, paramedical, scientific, executive, and patient representatives.
 - The CSE (Comité Scientifique et Éthique) reviews and approves all research projects. External partner access decisions are made within 2 months of a complete dossier submission.
 - CNIL authorisation for research reuse has been in place since January 2017.
-- Patient opposition — patients can opt out of research reuse at any time via https://eds.aphp.fr/formulaire-dopposition/.
+- Patients can opt out of research reuse at any time via https://eds.aphp.fr/formulaire-dopposition/.
 - External access requires an AP-HP medical sponsor, URC feasibility review, CSE approval, and contractualisation before data access is granted.
 
 ## Connections
@@ -63,7 +62,6 @@ The Datalab is a secure private workspace for data analysis, providing up to 5 C
 - Regulatory authorisation: [[CNIL]] (since January 2017)
 - Data model: [[OMOP CDM]] (primary), [[HL7 FHIR]] (API layer)
 - Query tools: Cohort360 (open source), [[i2b2]]
-- Terminologies: [[ICD-10]], [[LOINC]], [[ATC]], [[SNOMED CT]], [[CCAM]]
 
 ## Resources
 - https://eds.aphp.fr

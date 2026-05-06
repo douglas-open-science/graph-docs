@@ -6,9 +6,6 @@ website: https://www.insb.cnrs.fr/fr/infrastructures-nationales
 type: infrastructure
 scope: french
 domain:
-  - genomics
-  - neuroimaging
-  - clinical
   - multimodal
 status: active
 founded: 2011
@@ -33,7 +30,6 @@ across all member infrastructures.
 
 ## Connections
 - Member infrastructures: [[France BioImaging]], [[France Life Imaging]], [[IFB]], [[France Génomique]], [[NeurATRIS]], [[IBiSA]]
-- European integration: [[ELIXIR]], [[Euro-BioImaging]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[EOSC]]
 
 ## Resources
 - https://www.insb.cnrs.fr/fr/infrastructures-nationales

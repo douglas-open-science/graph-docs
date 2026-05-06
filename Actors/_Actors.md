@@ -57,7 +57,6 @@ Funding bodies, large-scale research projects, and cohort initiatives that produ
 - [[Allen Institute for Brain Science]] co-founded [[NWB]] and produces open-access brain atlases and large-scale electrophysiology datasets archived on [[DANDI Archive]].
 - [[BICAN]] (BRAIN Initiative Cell Atlas Network) is an NIH-funded programme building a comprehensive multi-resolution mammalian brain cell atlas, with data deposited in [[NeMO Archive]] and [[CELLxGENE]].
 - [[Brain-MINDS]] is the Japan AMED-funded brain mapping programme producing an open marmoset atlas, with its SRPBS human fMRI dataset available on [[OpenNeuro]].
-- [[Human Brain Project]] was the EU Horizon Flagship project (2013–2023) that created [[EBRAINS]], the Julich Brain Atlas, and [[openMINDS]].
 - [[Human Connectome Project]] produced a landmark open MRI dataset and developed the [[CIFTI]] surface-volume format.
 - [[IBL]] (International Brain Laboratory) operates a fully open data and code model, with its Brain Wide Map dataset archived on [[DANDI Archive]] in [[NWB]] format.
 - [[Mount Sinai Neuroscience]] (Friedman Brain Institute) is the lead site for the CommonMind Consortium and PsychENCODE and a major contributor to [[Synapse AMP-AD]].

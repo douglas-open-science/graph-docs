@@ -31,14 +31,14 @@ The DAC is organised into four divisions serving both internal [[Paris Brain Ins
 
 ### Omics Analysis
 Processing and visualisation of high-throughput sequencing (NGS) data from [[iGENSEQ]]:
-- **Genomics** covers gene panels, whole-exome sequencing (WES), and whole-genome sequencing (WGS).
-- **Transcriptomics** covers bulk RNA-seq, non-coding RNA, small RNA, and splice variants.
-- **Single-cell RNA-seq** and spatial transcriptomics are supported as primary workflows.
-- **Epigenomics** covers DNA methylation, ATAC-seq (chromatin accessibility), and ChIP-seq.
-- **Long-read sequencing** using Oxford Nanopore (ONT) is available for selected applications.
+- Genomics covers gene panels, whole-exome sequencing (WES), and whole-genome sequencing (WGS).
+- Transcriptomics covers bulk RNA-seq, non-coding RNA, small RNA, and splice variants.
+- Single-cell RNA-seq and spatial transcriptomics are supported as primary workflows.
+- Epigenomics covers DNA methylation, ATAC-seq, and ChIP-seq.
+- Long-read sequencing using Oxford Nanopore (ONT) is available for selected applications.
 - Pipelines are built with Snakemake and Conda for reproducibility and portability.
-- **DEJAVU** is an [[Paris Brain Institute|ICM]]-internal tool aggregating exome and genome short variants from approximately 3,000 [[Paris Brain Institute|ICM]] project samples.
-- **QUBY** is a [web interface](https://quby.icm-institute.org/) allowing researchers to self-explore RNA-seq, scRNA-seq, and WES data analysed by DAC.
+- DEJAVU is an [[Paris Brain Institute|ICM]]-internal tool aggregating exome and genome short variants from approximately 3,000 ICM project samples.
+- QUBY is a web interface (https://quby.icm-institute.org/) allowing researchers to self-explore RNA-seq, scRNA-seq, and WES data analysed by DAC.
 
 ### Biostatistics
 The Biostatistics division provides expert statistical support from study design through to data interpretation, including a responsive helpdesk for researchers at any stage of their project. It covers advanced statistical methods for high-dimensional and multimodal data across omics, electrophysiology, cell imaging, neuroimaging, and clinical domains.
@@ -59,9 +59,7 @@ The DAC is [[Paris Brain Institute|ICM]]'s primary interface with the French and
 - Hosted at: [[Paris Brain Institute]]
 - Member of: [[IFB]]
 - Participates in: [[MUDIS4LS]]
-- DMP tools: [[OPIDoR]]
 - Upstream platforms: [[iGENSEQ]], [[CENIR]]
-- Standards: [[VCF]], [[FAIR Principles]], [[BIDS]], [[FASTQ]]
 
 ## Resources
 - https://dac.institutducerveau.org

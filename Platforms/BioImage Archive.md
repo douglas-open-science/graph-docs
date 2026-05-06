@@ -28,7 +28,6 @@ BIA and [[IDR]] are complementary EMBL-EBI services operating at different level
 - Operated by: [[EMBL]] (EMBL-EBI)
 - Curated counterpart: [[IDR]] (reference datasets from published studies)
 - Metadata standard: [[REMBI]]
-- Funder mandate alignment: [[cOAlition S]]
 
 ## Resources
 - https://www.ebi.ac.uk/bioimage-archive/

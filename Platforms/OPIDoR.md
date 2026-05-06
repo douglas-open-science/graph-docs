@@ -16,7 +16,6 @@ parent_org: INIST-CNRS / Ministère de l'Enseignement Supérieur et de la Recher
 tags:
   - icm/uses
 verified: true
-dg-publish: true
 ---
 
 # OPIDoR
@@ -44,11 +43,7 @@ The national training portal for research data management best practices, run by
 A legal resources centre for research data management operated within the [[Recherche Data Gouv]] ecosystem. Covers GDPR compliance for research data, intellectual property, consent frameworks, and data sharing agreements.
 
 ## Connections
-- Operated exclusively by: INIST-CNRS
-- Parallel life sciences DMP tool: [[IFB]] (DSW@IFB — separate Data Stewardship Wizard instance)
-- Integrates with: [[Recherche Data Gouv]] (recommended deposit destination from DMP OPIDoR)
-- Implements: [[Ouvrir la Science]], [[ANR Open Science Policy]]
-- FAIR tooling: [[FAIR Principles]] (R1.3 domain standards, F1 persistent identifiers)
+- Parallel life sciences DMP tool: [[IFB]] (DSW@IFB, separate Data Stewardship Wizard instance)
 
 ## Resources
 - https://opidor.fr

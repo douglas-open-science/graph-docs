@@ -44,9 +44,6 @@ CoSO includes representatives from MESR (Ministry, secretariat), CNRS, Inserm, I
 
 ## Connections
 - Implements: [[Ouvrir la Science]]
-- Infrastructure: [[HAL]], [[Recherche Data Gouv]], [[OPIDoR]]
-- European: [[EOSC]], [[OpenAIRE]]
-- Monitoring: [[Barometre Science Ouverte]]
 
 ## Resources
 - https://www.ouvrirlascience.fr/le-comite-pour-la-science-ouverte/

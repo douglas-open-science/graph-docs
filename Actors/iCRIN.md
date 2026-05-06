@@ -24,36 +24,34 @@ iCRIN is distinct from the [[CIC Neurosciences]] (CIC-1422), which provides the 
 
 ## Structure and Thematic Projects
 iCRIN is organised around 13 disease-area themes, each a collaboration between an AP-HP clinical service and one or more [[Paris Brain Institute|ICM]] research teams:
-
-- **Alzheimer's disease**: in collaboration with IM2A (Institut de la Mémoire et de la Maladie d'Alzheimer); cohort building, cognitive markers, biomarker-enriched early-phase trials
-- **Parkinson's disease**: familial forms cohort, prodromal biomarkers (CSF, imaging, biofluids), genetic risk
-- **Epilepsy**: electro-clinico-biological characterisation; autoimmune epilepsy; digital tools (rEPI, EpiDay)
-- **Stroke**: acute stroke biomarkers, neuroimaging endpoints, neuromodulation rehabilitation
-- **ALS / MND**: biomarker development; therapeutic trial design
-- **Multiple sclerosis**: biomarkers, imaging, neuromodulation
-- **Neurogenetics**: rare neurological diseases; genotype-phenotype correlation
-- **Neuro-oncology**: brain tumour biomarkers and therapeutic strategies
-- **Psychiatry**: digital phenotyping, neuromodulation (rTMS/tDCS), mood disorders, PTSD, ASD
-- **Neuromodulation / rehabilitation**: therapeutic video games, Living Lab collaboration, digital rehabilitation tools
-- Additional themes covering movement disorders, pain, and neuroinflammation
+- Alzheimer's disease (in collaboration with IM2A) covers cohort building, cognitive markers, and biomarker-enriched early-phase trials.
+- Parkinson's disease covers familial forms cohort, prodromal biomarkers (CSF, imaging, biofluids), and genetic risk.
+- Epilepsy covers electro-clinico-biological characterisation, autoimmune epilepsy, and digital tools (rEPI, EpiDay).
+- Stroke covers acute stroke biomarkers, neuroimaging endpoints, and neuromodulation rehabilitation.
+- ALS/MND covers biomarker development and therapeutic trial design.
+- Multiple sclerosis covers biomarkers, imaging, and neuromodulation.
+- Neurogenetics covers rare neurological diseases and genotype-phenotype correlation.
+- Neuro-oncology covers brain tumour biomarkers and therapeutic strategies.
+- Psychiatry covers digital phenotyping, neuromodulation (rTMS/tDCS), mood disorders, PTSD, and ASD.
+- Neuromodulation and rehabilitation covers therapeutic video games, Living Lab collaboration, and digital rehabilitation tools.
+- Additional themes cover movement disorders, pain, and neuroinflammation.
 
 ## Role in the Clinical Research Ecosystem
 iCRIN integrates several [[Paris Brain Institute|ICM]] infrastructures:
-- **[[CIC Neurosciences]]** (CIC-1422): operational backbone for trial conduct, regulatory submissions, patient recruitment
-- **[[CENIR]]**: neuroimaging endpoints (MRI, PET-MRI, MEG) for iCRIN studies
-- **[[Banque ADN et Cellules]]**: biobanking of cohort samples (DNA, CSF, plasma, cells)
-- **[[DAC]]**: bioinformatics and statistical analysis of iCRIN cohort data
-- **[[REDCap]]**: clinical data capture for iCRIN observational studies and trial databases
+- [[CIC Neurosciences]] (CIC-1422) is the operational backbone for trial conduct, regulatory submissions, and patient recruitment.
+- [[CENIR]] provides neuroimaging endpoints (MRI, PET-MRI, MEG) for iCRIN studies.
+- [[Banque ADN et Cellules]] handles biobanking of cohort samples (DNA, CSF, plasma, cells).
+- [[DAC]] provides bioinformatics and statistical analysis of iCRIN cohort data.
+- [[REDCap]] is used for clinical data capture for iCRIN observational studies and trial databases.
 
 ## Connections
 - Hosted at: [[Paris Brain Institute]]
-- Clinical partner: [[AP-HP]] (DMU Neurosciences, Pitié-Salpêtrière)
-- Operational backbone: [[CIC Neurosciences]] (CIC-1422)
+- Clinical partner: [[AP-HP]]
+- Operational backbone: [[CIC Neurosciences]]
 - Imaging: [[CENIR]]
 - Biobanking: [[Banque ADN et Cellules]]
 - Data management: [[DAC]], [[REDCap]]
-- Translational infrastructure: [[NeurATRIS]] (Phase I/II trial endpoints overlap)
-- Standards: [[CDISC]] (trial data), [[BIDS]] (neuroimaging cohort data via CATI), [[REDCap]]
+- Translational infrastructure: [[NeurATRIS]]
 
 ## Resources
 - https://parisbraininstitute.org/clinical-research-infrastructures-icrin
