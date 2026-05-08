@@ -14,10 +14,3 @@ See `_templates/STYLE.md` for the full editing workflow, pre-edit gate, link dis
 4. Search primary sources
 5. Draft edits and run through the pre-edit gate before submitting
 6. Add `verified: true` to frontmatter only if all information is verified from direct sources; ensure primary sources are in `## Resources`
-
-
-## Tasks
-
-
-- consider adding a node for SWC https://www.incf.org/swc ✅
-- Add Neurospin ✅ (decided: covered within [[CEA]] node; standalone node not warranted)
