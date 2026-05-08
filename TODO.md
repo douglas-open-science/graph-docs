@@ -20,4 +20,4 @@ See `_templates/STYLE.md` for the full editing workflow, pre-edit gate, link dis
 
 
 - consider adding a node for SWC https://www.incf.org/swc ✅
-- Add Neurospin
+- Add Neurospin ✅ (decided: covered within [[CEA]] node; standalone node not warranted)

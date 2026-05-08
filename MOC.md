@@ -13,12 +13,13 @@ Welcome to the Open Neuroscience Graph, a map of the open science ecosystem for 
 
 ## Browse by directory
 
-The graph is organised across four directories, each with a dedicated sub-MOC with a full alphabetical index of its nodes.
+The graph is organised across five directories, each with a dedicated sub-MOC with a full alphabetical index of its nodes.
 
 - [[_Actors]] covers research institutes, consortia, initiatives, biobanks and core facilities.
 - [[_Standards]] covers data format standards, terminologies, ontologies and metadata frameworks.
 - [[_Platforms]] covers repositories, data platforms and clinical data capture systems.
 - [[_Governance]] covers national and European infrastructures, policies, working groups and frameworks.
+- [[_Landscapes]] covers regional open neuroscience ecosystems by country and continent.
 
 ## Structural axes
 

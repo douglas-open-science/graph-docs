@@ -2,7 +2,6 @@
 type: MOC
 tags:
   - MOC
-dg-publish: true
 ---
 # Actors
 
@@ -45,7 +44,7 @@ Research institutes and inter-institutional alliances outside France whose open 
 - [[DZNE]] (German Centre for Neurodegenerative Diseases) is a Helmholtz Association institute, an active contributor to [[EBRAINS]], and a participant in [[JPND]].
 - [[ENIGMA Consortium]] conducts federated neuroimaging meta-analysis across more than 45 working groups covering neurological and psychiatric diseases.
 - [[Mission Lucidity]] is a Belgian neurotechnology research consortium (imec, KU Leuven, VIB, UZ Leuven) focused on decoding neurodegenerative diseases.
-- [[The Florey]] (Melbourne) is the largest brain research institute in the southern hemisphere, participating in ENIGMA-Epilepsy and operating within the [[ARDC]] ecosystem.
+- [[The Florey]] (Melbourne) participates in ENIGMA-Epilepsy and operates within the [[ARDC]] ecosystem.
 - [[TOSI]] (Tanenbaum Open Science Institute, Montreal) was the first research institute to adopt open science as a founding institutional value and operates the C-BIG Repository on [[LORIS]].
 - [[UK DRI]] (UK Dementia Research Institute) is a multi-site UK research institute funded by MRC, Alzheimer's Society, and Alzheimer's Research UK, with a strong FAIR data policy.
 
@@ -62,6 +61,7 @@ Funding bodies, large-scale research projects, and cohort initiatives that produ
 - [[Mount Sinai Neuroscience]] (Friedman Brain Institute) is the lead site for the CommonMind Consortium and PsychENCODE and a major contributor to [[Synapse AMP-AD]].
 - [[NIH BRAIN Initiative]] is the primary US funder of open neuroscience data infrastructure, including [[DANDI Archive]] and the [[NWB]] data sharing mandate.
 - [[Ontario Brain Institute]] operates the FAIR neuroinformatics platform [[Brain-CODE]] and is a founding sponsor of [[CONP]].
+- [[RIKEN CBS]] (RIKEN Center for Brain Science) is a dedicated Japanese neuroscience institute, lead institution for [[Brain-MINDS|Brain/MINDS]], and operator of the Brain/MINDS data portal.
 - [[UK Biobank]] provides data from 500,000 participants including brain MRI for 50,000+, genomics, and linked NHS records, accessible via the Research Analysis Platform.
 
 ## Filtering

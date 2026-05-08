@@ -7,4 +7,8 @@ It started as a working reference at the [[Paris Brain Institute]] and continues
 
 The vault is intentionally open and decentralised. Any institute, lab, or individual is welcome to use it, adapt it, or contribute to it. Contributions, corrections, and suggestions are welcome. Just open an issue or pull request in the repository, or [email me](mailto:stephen.whitmarsh@icm-institute.org) directly.
 
+For geographic context and to add nodes from your country, see the [[_Landscapes]] directory. Each regional page describes the relevant ecosystem and invites contributions.
+
 For editing conventions, node templates, and link discipline rules, see `_templates/STYLE.md`.
+
+

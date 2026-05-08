@@ -16,7 +16,7 @@ parent_org: National Institutes of Health (NIH)
 # NIH BRAIN Initiative
 
 ## Overview
-The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) Initiative is a large-scale US research programme launched by President Obama in 2013 and funded by the National Institutes of Health (NIH), DARPA, NSF, FDA, and private partners. It is the primary US funder of the open neuroscience data infrastructure that underlies much of this vault: [[DANDI Archive]] (primary BRAIN Initiative neurophysiology archive), [[NWB]] (its mandated data format), and several large-scale electrophysiology and connectomics datasets. The BRAIN Initiative mandates data sharing for all funded projects, making it a key driver of open neuroscience practice in the US.
+The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) Initiative is a large-scale US research programme launched in 2013 and funded by the National Institutes of Health (NIH), DARPA, NSF, FDA, and private partners. It funds key open neuroscience data infrastructure including [[DANDI Archive]], [[NWB]], and several large-scale electrophysiology and connectomics datasets. The BRAIN Initiative mandates data sharing for all funded projects, making it a key driver of open neuroscience practice in the US.
 
 ## Key Data Infrastructure Funded
 - [[DANDI Archive]] is the primary public archive for BRAIN Initiative neurophysiology data.
@@ -27,12 +27,11 @@ The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) Initia
 - DABI covers clinical neuroscience data including epilepsy and traumatic brain injury.
 
 ## Data Sharing Policy
-- All BRAIN Initiative grants require data management and sharing plans.
-- The NIH Data Management and Sharing Policy (NOT-OD-21-013) has been in effect since 2023.
+- All BRAIN Initiative grants require data management and sharing plans under the [[NIH Open Science Policy]].
 - [[NWB]] is the mandated format for neurophysiology data submissions.
 
 ## Connections
-- Funds: [[DANDI Archive]], [[NWB]], [[Allen Institute for Brain Science]]
+- Implements: [[NIH Open Science Policy]]
 
 ## Resources
 - https://braininitiative.nih.gov

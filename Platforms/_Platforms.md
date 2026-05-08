@@ -41,7 +41,7 @@ Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related 
 - [[Neurosynth]] is a platform for large-scale automated fMRI meta-analysis, mapping activation coordinates from thousands of publications to [[Cognitive Atlas]] terms.
 - [[NeuroVault]] hosts unthresholded statistical maps, parcellations, and atlases and enables meta-analysis workflows.
 - [[NITRC]] is the NIH-funded neuroimaging tools registry and image repository, hosting 800+ tools and a searchable collection of MRI datasets.
-- [[OpenNeuro]] is the leading open repository for [[BIDS]]-formatted datasets (MRI, EEG, MEG, iEEG, PET) released under CC0/PDDL licences.
+- [[OpenNeuro]] is an open repository for [[BIDS]]-formatted datasets (MRI, EEG, MEG, iEEG, PET) released under CC0/PDDL licences.
 
 ## Bioimaging
 
@@ -54,7 +54,7 @@ Archives, management platforms, and format tools for biological microscopy data.
 
 ## Neurophysiology repositories
 
-- [[DANDI Archive]] is the [[NIH BRAIN Initiative]] archive for neurophysiology data. All submissions must be in [[NWB]] format.
+- [[DANDI Archive]] is the open archive for neurophysiology data funded by the [[NIH BRAIN Initiative]]. All submissions must be in [[NWB]] format.
 
 ## Neuroscience data management tools
 
@@ -81,7 +81,7 @@ Sequence archives, controlled-access genomics repositories, expression databases
 - [[EVA]] is the [[EMBL]]-EBI open-access variant archive covering short variants and structural variants.
 - [[NCBI GEO]] is the primary open-access repository for gene expression and functional genomics data.
 - [[NeMO Archive]] is the primary [[NIH BRAIN Initiative]] and [[BICAN]] multi-omics repository, focusing on single-cell brain atlas data.
-- [[SRA]] (Sequence Read Archive) is the largest public repository for high-throughput sequencing data, operated by NCBI/NIH and an INSDC partner with [[ENA]] and [[DDBJ]].
+- [[SRA]] (Sequence Read Archive) is a public repository for high-throughput sequencing data, operated by NCBI/NIH and an INSDC partner with [[ENA]] and [[DDBJ]].
 - [[Synapse AMP-AD]] is the Sage Bionetworks platform hosting the AMP-AD Knowledge Portal, CommonMind, and PsychENCODE open Alzheimer's and psychiatric brain multiomics datasets.
 
 ## Clinical research
@@ -89,7 +89,7 @@ Sequence archives, controlled-access genomics repositories, expression databases
 Platforms for clinical trial registration, data capture, health data warehousing, and trial data sharing.
 
 - [[CleanWEB]] is the Telemedicine Technologies eClinical suite and the [[AP-HP]] institutional eCRF platform for regulatory-grade clinical trials.
-- [[ClinicalTrials.gov]] is the world's largest clinical trial registry and results database, operated by NLM/NIH.
+- [[ClinicalTrials.gov]] is the US national clinical trial registry and results database, operated by NLM/NIH.
 - [[CTIS]] is the EU Clinical Trials Information System, the mandatory registration and results portal for all EU/EEA clinical trials under EU Regulation 536/2014.
 - [[EDS AP-HP]] is the AP-HP clinical data warehouse covering 19 million patients, using [[OMOP CDM]] and [[HL7 FHIR]], with the Cohort360 query tool.
 - [[Health Data Hub]] is the French national health data platform providing access to the SNDS (67 million people) via a secure Datalab, using [[OMOP CDM]].

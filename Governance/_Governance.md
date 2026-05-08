@@ -21,6 +21,7 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[EC Open Science Policy]] sets Horizon Europe open-access mandates and Plan S requirements, and provides the policy foundation for [[EOSC]] and [[EHDS]].
 - [[GFRN]] (Global Federation of Reproducibility Networks) is the international umbrella for national reproducibility networks, including the French RFRR.
 - [[Inserm Open Science]] is the Inserm institutional open science policy.
+- [[NIH Open Science Policy]] is the NIH Data Management and Sharing Policy (effective 2023), requiring data management plans and open data deposit for all NIH-funded research.
 - [[Ouvrir la Science]] is the French national open science plan covering publications, research data, software, and researcher training.
 - [[UNESCO Open Science Recommendation]] is the 2021 global framework providing internationally agreed principles and definitions for open science policy.
 
@@ -29,13 +30,13 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 National and European research infrastructure networks, ERICs, data commons, and shared computing environments.
 
 - [[ARDC]] (Australian Research Data Commons) is Australia's national FAIR and RDM infrastructure and an active [[RDA]] partner.
-- [[BBMRI-ERIC]] is the European biobanking infrastructure, promoting [[OMOP CDM]], [[VCF]], and [[Phenopackets]] across its member biobank network.
+- [[BBMRI-ERIC]] is the European biobanking infrastructure, providing a federated catalogue of biobanks and an access negotiation platform.
 - [[CONP]] (Canadian Open Neuroscience Platform) provides a federated [[BIDS]] data portal using [[DataLad]] for version control and reproducibility.
 - [[EATRIS]] is the European translational medicine infrastructure focused on biomarker development and clinical trial support.
-- [[ECRIN]] supports multinational academic clinical trials using [[CDISC]], [[OMOP CDM]], and [[HL7 FHIR]].
+- [[ECRIN]] supports multinational academic clinical trials through national partner networks.
 - [[ELIXIR]] is the European life science data infrastructure with 23 national nodes. The French node is [[IFB]].
 - [[EMBL]] (European Molecular Biology Laboratory) is an intergovernmental organisation whose EMBL-EBI branch operates [[EGA]], [[EVA]], [[IDR]], [[ENA]], and [[BioImage Archive]], and serves as the hub of [[ELIXIR]].
-- [[EOSC]] mandates [[FAIR Principles]] compliance for all EU-funded research and federates open science services across Europe.
+- [[EOSC]] provides federated open science services and infrastructure for EU-funded research.
 - [[ESFRI]] is the EU advisory body that produced the ESFRI Roadmap and developed the ERIC legal framework underpinning [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], and [[Euro-BioImaging]].
 - [[Euro-BioImaging]] is the European bioimaging infrastructure. The French national node is [[France BioImaging]].
 - [[France BioImaging]] is the French national cellular imaging infrastructure and the French node of [[Euro-BioImaging]].
