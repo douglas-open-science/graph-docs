@@ -20,6 +20,7 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[CoSO]] (Comité pour la Science Ouverte) coordinates the implementation of [[Ouvrir la Science]] across French research organisations.
 - [[EC Open Science Policy]] sets Horizon Europe open-access mandates and Plan S requirements, and provides the policy foundation for [[EOSC]] and [[EHDS]].
 - [[GFRN]] (Global Federation of Reproducibility Networks) is the international umbrella for national reproducibility networks, including the French RFRR.
+- [[Open Science NL]] is the Dutch national open science programme (regieorgaan within NWO), established in 2023 to accelerate the transition to open science in the Netherlands.
 - [[Inserm Open Science]] is the Inserm institutional open science policy.
 - [[NIH Open Science Policy]] is the NIH Data Management and Sharing Policy (effective 2023), requiring data management plans and open data deposit for all NIH-funded research.
 - [[Ouvrir la Science]] is the French national open science plan covering publications, research data, software, and researcher training.
@@ -34,6 +35,7 @@ National and European research infrastructure networks, ERICs, data commons, and
 - [[CONP]] (Canadian Open Neuroscience Platform) provides a federated [[BIDS]] data portal using [[DataLad]] for version control and reproducibility.
 - [[EATRIS]] is the European translational medicine infrastructure focused on biomarker development and clinical trial support.
 - [[ECRIN]] supports multinational academic clinical trials through national partner networks.
+- [[F-CRIN]] (French Clinical Research Infrastructure Network) is the French national partner of [[ECRIN]], federating the CIC network and DRCIs across French university hospital groups.
 - [[ELIXIR]] is the European life science data infrastructure with 23 national nodes. The French node is [[IFB]].
 - [[EMBL]] (European Molecular Biology Laboratory) is an intergovernmental organisation whose EMBL-EBI branch operates [[EGA]], [[EVA]], [[IDR]], [[ENA]], and [[BioImage Archive]], and serves as the hub of [[ELIXIR]].
 - [[EOSC]] provides federated open science services and infrastructure for EU-funded research.
@@ -58,6 +60,7 @@ Legal frameworks, regulatory authorities, health IT standardisation, and health 
 - [[CNIL]] is the French independent data protection authority, issuing authorisations and reference methodologies for health and genomic research data.
 - [[Code de la Sante Publique]] is the French public health law governing health data access, biobanking, and clinical research authorisations.
 - [[EHDS]] (European Health Data Space Regulation) mandates [[HL7 FHIR]] for EHR exchange and has been in force since March 2025.
+- [[GDPR]] (General Data Protection Regulation, EU 2016/679) is the foundational EU legal framework governing personal data processing, with health data and genetic data designated as special categories requiring additional safeguards under Article 9.
 - [[HDR UK]] (Health Data Research UK) is the UK national health data science institute, working with [[FAIR Principles]], [[OMOP CDM]], and [[HL7 FHIR]].
 - [[IHE]] (Integrating the Healthcare Enterprise) produces implementation profiles specifying how [[HL7 FHIR]], [[DICOM]], and [[SNOMED CT]] are used together in healthcare settings.
 
@@ -72,6 +75,7 @@ International bodies that govern technical data standards, interoperability fram
 - [[OHDSI]] maintains [[OMOP CDM]] and provides the ATLAS, ACHILLES, and HADES analytical tools across a global observational health data network.
 - [[OME]] (Open Microscopy Environment) produces [[OME File Formats]], Bio-Formats, and [[OMERO]], underpinning the data infrastructure of [[Euro-BioImaging]] and [[France BioImaging]].
 - [[RDA]] (Research Data Alliance) produces the FAIR Data Maturity Model and coordinates over 120 working groups on open research data.
+- [[ReproducibiliTea]] is a grassroots journal club initiative for open and reproducible research, founded at the University of Oxford in 2018 and now active at over 120 institutions across more than 25 countries.
 - [[ReproNim]] develops shared reproducibility infrastructure including [[NIDM]], ReproIn, and [[DataLad]], funded by NIH.
 
 ## Research alliances and funding frameworks

@@ -9,6 +9,8 @@ domain:
   - multimodal
 status: active
 founded: 2005
+parent_org: Karolinska Institutet
+verified: true
 ---
 # INCF — International Neuroinformatics Coordinating Facility
 
@@ -22,7 +24,7 @@ INCF convenes working groups across neuroinformatics topics including brain atla
 
 ## Connections
 
-- Endorses: [[BIDS]], [[NWB]], [[HED]], [[NeuroML]], [[Neo]], [[SWC]], [[NIDM]]
+- Endorses: [[BIDS]], [[NWB]], [[HED]], [[NeuroML]], [[Neo]], [[SWC]], [[NIDM]], [[Open Brain Consent]]
 
 ## Resources
 

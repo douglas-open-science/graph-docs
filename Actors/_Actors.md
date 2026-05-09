@@ -45,8 +45,10 @@ Research institutes and inter-institutional alliances outside France whose open 
 - [[ENIGMA Consortium]] conducts federated neuroimaging meta-analysis across more than 45 working groups covering neurological and psychiatric diseases.
 - [[Mission Lucidity]] is a Belgian neurotechnology research consortium (imec, KU Leuven, VIB, UZ Leuven) focused on decoding neurodegenerative diseases.
 - [[The Florey]] (Melbourne) participates in ENIGMA-Epilepsy and operates within the [[ARDC]] ecosystem.
-- [[TOSI]] (Tanenbaum Open Science Institute, Montreal) was the first research institute to adopt open science as a founding institutional value and operates the C-BIG Repository on [[LORIS]].
-- [[UK DRI]] (UK Dementia Research Institute) is a multi-site UK research institute funded by MRC, Alzheimer's Society, and Alzheimer's Research UK, with a strong FAIR data policy.
+- [[MNI]] (Montreal Neurological Institute-Hospital, The Neuro) is the founding institution of open neuroscience in Canada, home to [[LORIS]], [[TOSI]], [[C-BIG]], and a founding node of [[CONP]].
+- [[TOSI]] (Tanenbaum Open Science Institute) is the open science institute at [[MNI]], the first in the world to adopt open science as a core institutional value, operating [[C-BIG]] and coordinating the Canadian Open Science Alliance.
+- [[UK DRI]] (UK Dementia Research Institute) is a multi-site UK research institute funded by MRC, Alzheimer's Society, and Alzheimer's Research UK, with a formal FAIR-aligned data sharing policy.
+- [[Vrije Universiteit Amsterdam]] operates a formal university-wide Open Science Programme since 2022, committing to exclusive open access and FAIR-aligned research data management across all faculties.
 
 ## Open Neuroscience Projects and Cohorts
 

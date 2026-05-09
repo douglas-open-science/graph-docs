@@ -9,6 +9,7 @@ type: standard
 scope: international
 domain:
   - neuroimaging
+  - reproducibility
 status: active
 founded: 2013
 parent_org: ReproNim

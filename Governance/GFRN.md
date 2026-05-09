@@ -2,12 +2,12 @@
 name: Global Federation of Reproducibility Networks
 aliases:
   - GFRN
-  - ReproducibiliTea International
   - Réseau Français de la Recherche Reproductible
 website: https://www.reproducibilitynetwork.com
 type: initiative
 scope: international
 domain:
+  - reproducibility
   - multimodal
 status: active
 founded: 2019
@@ -27,7 +27,7 @@ GFRN currently includes national networks from more than 20 countries as of 2025
 The French network (https://www.recherche-reproductible.fr) promotes open and reproducible research practices in French academia, trains researchers in reproducibility tools (R, Python, Git, containers), advocates for pre-registration and registered reports, and interfaces with the [[Ouvrir la Science]] policy framework.
 
 ## Core Activities Across GFRN
-ReproducibiliTea journal clubs are grassroots open science discussion groups at universities worldwide. Open research communities provide local networks at individual institutions. Trainer training programmes train the trainers in reproducibility methods. Policy advocacy involves engagement with funders and publishers on open science.
+ReproducibiliTea journal clubs are grassroots open science discussion groups at universities worldwide, run by local chapters through the [[ReproducibiliTea]] initiative. Open research communities provide local networks at individual institutions. Trainer training programmes train the trainers in reproducibility methods. Policy advocacy involves engagement with funders and publishers on open science.
 
 ## Connections
 - French member: [[Ouvrir la Science]] (policy alignment)

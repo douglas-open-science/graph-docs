@@ -17,7 +17,8 @@ General-purpose open repositories, publication archives, and preprint servers us
 - [[HAL]] is the French national open-access publication archive operated by CCSD/CNRS. Deposit is mandatory under [[ANR Open Science Policy]], [[CNRS Open Science]], and [[Inserm Open Science]] mandates.
 - [[OpenAIRE]] is the EU open science infrastructure that operates [[Zenodo]], harvests 900+ repositories, and monitors Horizon Europe open-access compliance.
 - [[OSF]] (Open Science Framework) is the Center for Open Science platform for pre-registration, data and code sharing, and preprints.
-- [[Preprint Servers]] covers bioRxiv (life sciences) and medRxiv (clinical research), providing immediate open access with DOI assignment and [[ORCID]] integration.
+- [[bioRxiv]] is the Cold Spring Harbor Laboratory open preprint server for all biological sciences, providing immediate open access with DOI assignment and [[ORCID]] integration. It is a [[cOAlition S]] compliant deposit route under the Rights Retention Strategy.
+- [[medRxiv]] is the sister preprint server for clinical medicine, epidemiology, and public health, operated jointly by Cold Spring Harbor Laboratory, Yale University, and BMJ.
 - [[Recherche Data Gouv]] is the French national multidisciplinary research data repository recommended by [[ANR Open Science Policy]], [[CNRS Open Science]], and [[Inserm Open Science]].
 - [[Software Heritage]] is the universal software source code archive providing SWHIDs and integrated with [[HAL]] for code deposit under French open science mandates.
 - [[Zenodo]] is the CERN and [[OpenAIRE]] general-purpose repository assigning DOIs to any research output, recommended for EU-funded projects.
@@ -62,9 +63,12 @@ Tools and platforms for managing, harmonising, and federating neuroscience datas
 
 - [[BrainLife.io]] is a cloud platform for [[BIDS]] and [[NWB]] analysis with automatic provenance tracking.
 - [[DataLad]] is a distributed data management system providing version control and provenance tracking for large research datasets.
-- [[LORIS]] is an open-source platform for multisite neuroimaging data management, developed at McGill/MNI and used by [[ADNI]], [[CONP]], [[TOSI]], and [[Ontario Brain Institute]].
+- [[LORIS]] is an open-source platform for multisite neuroimaging data management, developed at [[MNI]] and used by [[ADNI]], [[CONP]], [[TOSI]], and [[Ontario Brain Institute]].
+- [[LONI IDA]] (Image and Data Archive) is the USC Stevens Neuroimaging and Informatics Institute controlled-access repository hosting [[ADNI]], PPMI, ABIDE, and other landmark neuroimaging cohorts.
 - [[Neurobagel]] enables federated participant-level cohort search across [[BIDS]] datasets without centralising data.
+- [[NIMH Data Archive]] (NDA) is the NIH NIMH controlled-access repository for human subjects neuroscience data, including the ABCD Study.
 - [[NIF]] (Neuroscience Information Framework) provides [[RRID]] identifiers for research resources and maintains a registry of recommended neuroscience repositories.
+- [[Neurostars]] is the [[INCF]]-operated community Q&A forum serving as the primary support channel for open neuroscience tools and standards.
 - [[XNAT]] is a [[DICOM]] management and pipeline platform used at [[EBRAINS]] member sites.
 
 ## Genomics, single-cell, and multiomics

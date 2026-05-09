@@ -8,6 +8,7 @@ website: https://www.w3.org/TR/prov-o/
 type: standard
 scope: international
 domain:
+  - reproducibility
   - multimodal
 status: active
 founded: 2013

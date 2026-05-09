@@ -24,7 +24,7 @@ ADNI is a longitudinal multicenter study tracking MRI, PET, biomarkers, clinical
 - Imaging protocols are harmonised across North America.
 
 ## Connections
-- Deposited in: [[LORIS]]
+- Primary data archive: [[LONI IDA]]
 
 ## Resources
 - https://adni.loni.usc.edu

@@ -56,6 +56,9 @@ Genomic sequencing produces data at three successive levels, each with its own f
 ### Data description and discoverability
 Making data FAIR requires description at two levels: the experiment and the repository. At the experiment level, [[OBI]] provides a formal vocabulary for study design and protocols. [[NIDM]] represents the full neuroimaging research workflow as a machine-readable provenance graph built on [[PROV-O]]. [[UBERON]] provides cross-species anatomical annotation used across repositories and standards for brain region labelling. At the repository and infrastructure level, [[DCAT]] is the W3C catalogue vocabulary underpinning dataset discoverability across [[EOSC]] and [[Recherche Data Gouv]]. [[Dublin Core]] provides a widely adopted base metadata layer across repositories. Persistent identifiers complete the picture: [[ROR]] identifies institutions, [[ORCID]] identifies researchers, [[RRID]] identifies research resources and core facilities, and [[DataCite]] assigns DOIs to datasets and software through its Fabrica registration service (doi.datacite.org), with the DataCite Metadata Schema (schema.datacite.org) defining how those objects are described.
 
+### Reproducibility and provenance
+[[GFRN]] coordinates national reproducibility networks including the [[Ouvrir la Science]]-aligned French network (RFRR), advocating for open and rigorous research practices across disciplines. [[OSF]] provides the pre-registration and registered reports infrastructure through which researchers commit study designs and analysis plans before data collection, reducing publication bias. The technical infrastructure for computational reproducibility centres on [[ReproNim]], which develops [[NIDM]] as its primary provenance standard, built formally on [[PROV-O]], and integrates [[DataLad]] for distributed dataset versioning and re-executable analysis workflows. [[BrainLife.io]] implements this stack in a cloud environment, applying automatic provenance tracking to neuroimaging pipelines run against [[BIDS]]-organised data from [[OpenNeuro]] and [[DANDI Archive]]. Together, [[PROV-O]], [[NIDM]], and [[DataLad]] constitute the provenance layer that makes computational workflows machine-readable and re-executable independent of local infrastructure.
+
 ### Study registration and data management planning
 Open science mandates require that studies are registered and data management planned before data collection begins. [[OSF]] supports pre-registration and registered reports, reducing publication bias by committing hypotheses and analysis plans in advance. For clinical trials, registration in [[ClinicalTrials.gov]] or the EU [[CTIS]] is legally mandatory. [[OPIDoR]] provides the French national infrastructure for data management plans, aligned with [[ANR Open Science Policy]] and [[FAIR Principles]].
 
@@ -84,6 +87,7 @@ The `domain` values map to the structural axes above as follows. `multimodal` co
 | Rare disease and phenotyping | `genomics` `clinical` |
 | Health data and interoperability | `health` `clinical` |
 | Clinical trials | `clinical` |
+| Reproducibility and provenance | `reproducibility` |
 | Cross-domain | `multimodal` |
 
 For naming conventions and writing style guidance, see the [README](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/README.md).

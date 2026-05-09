@@ -7,6 +7,7 @@ type: initiative
 scope: international
 domain:
   - neuroimaging
+  - reproducibility
 status: active
 founded: 2015
 parent_org: NIH

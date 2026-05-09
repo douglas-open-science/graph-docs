@@ -34,10 +34,11 @@ Borderline cases: when an entity both conducts research and governs infrastructu
 | `scope`      | ✅           | `french` / `european` / `international`                                                                                                                 |
 | `domain`     | ✅           | One or more from controlled vocabulary below                                                                                                            |
 | `status`     | recommended | `active` / `legacy` / `proposed`                                                                                                                        |
-| `founded`    | recommended | Year as integer (e.g. `2014`)                                                                                                                           |
-| `parent_org` | optional    | Plain text only, no `[[wikilinks]]` in YAML                                                                                                             |
-| `tags`       | conditional | Add `icm/uses` or `icm/participates` only if confirmed                                                                                                  |
-| `verified`   | optional    | Set to `true` only after an active fact-check pass against primary sources. Remove or set `false` after any substantive factual edit until re-verified. |
+| `founded`    | recommended | Year as integer (e.g. `2014`)                                                                                                                                           |
+| `parent_org` | optional    | Plain text only, no `[[wikilinks]]` in YAML. For entities with multiple governing organisations, use a YAML list (`- Org A` / `- Org B` under the field).              |
+| `tags`       | conditional | Add `icm/uses` or `icm/participates` only if confirmed                                                                                                                  |
+| `verified`      | optional    | Set to `true` only after an active fact-check pass against primary sources. Remove or set `false` after any substantive factual edit until re-verified. |
+| `last_reviewed` | optional    | ISO date (`YYYY-MM-DD`). Set alongside `verified: true`. Enables Dataview queries to surface nodes not reviewed within the past year.                  |
 
 
 ### `type` — controlled vocabulary
@@ -47,11 +48,13 @@ Borderline cases: when an entity both conducts research and governs infrastructu
 
 ### `domain` — controlled vocabulary
 `neuroimaging` · `electrophysiology` · `clinical` · `genomics` · `multimodal` ·
-`bioimaging` · `computational` · `behavior` · `health`
+`bioimaging` · `reproducibility` · `behavior` · `health`
 
 **Rule**: use `health` for administrative/EHR/public health data; use `clinical` for research trials and clinical research infrastructure.
 
 **Rule for `multimodal`**: use `multimodal` when an entity genuinely covers three or more specific data modalities, or when it is entirely domain-agnostic (e.g. a general-purpose repository like Zenodo). Do **not** combine `multimodal` with specific domain tags — `multimodal` already implies breadth. For entities covering exactly one or two specific domains, list those domains explicitly instead.
+
+**Rule for `reproducibility`**: use `reproducibility` for entities whose primary purpose is improving the rigour, transparency, provenance, or re-executability of scientific results — regardless of data modality. This includes provenance standards, pre-registration infrastructure, reproducibility advocacy networks, and toolchains designed to make analyses re-executable. It may be combined with a specific data domain (e.g. `neuroimaging` + `reproducibility`) when the entity operates primarily within that domain.
 
 ### `tags` — semantic ICM tags
 | Tag | Meaning |
@@ -97,6 +100,16 @@ This is the most frequent source of errors in the vault. Use the following terms
 
 ### Staleness conventions for figures
 Quantitative claims (population counts, network sizes, concept counts) go out of date silently. When writing a figure that could change, append an approximate date: `"over 500 data sources as of 2024"`, not `"500+ data sources"`. This makes staleness visible. For figures that are structurally stable (e.g. the number of FAIR principles), no date is needed.
+
+### Naming individuals
+
+The vault's focus is on entities (organisations, standards, platforms, and infrastructure) and not on individuals. Name individuals in node body text only in the following cases.
+
+**Historical founders** may be named when it is a verified, permanent fact that is material to the Overview: who founded an initiative, created a standard, or authored a foundational work. These facts are stable and do not go stale. Limit this to one or two key founders; do not list committee members, contributors, or co-authors.
+
+**Current leadership, directors, and role-holders** must not appear in node body text. These facts go stale as people change roles, retire, or move institutions, and the vault has no mechanism to track or update them reliably. Remove them when encountered.
+
+**Academic credit** for individuals who authored a published work belongs in `## Resources` via a DOI citation, not in node prose. A reference to "Wilkinson et al. 2016" in Resources credits the authors precisely and durably without embedding names in prose that may lose context over time.
 
 ### What not to do
 - Do not copy a claim from one vault node into another without independently verifying it. Errors propagate this way.

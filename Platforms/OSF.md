@@ -7,6 +7,7 @@ website: https://osf.io
 type: platform
 scope: international
 domain:
+  - reproducibility
   - multimodal
 status: active
 founded: 2013

@@ -30,6 +30,7 @@ Data format standards, metadata frameworks, and annotation vocabularies for brai
 - [[DICOM]] is the standard clinical imaging format and the source format converted to [[NIfTI]].
 - [[NIfTI]] (.nii/.nii.gz) is the widely adopted processed neuroimaging format.
 - [[NIDM]] is the Neuroimaging Data Model, a [[PROV-O]]-based standard for representing neuroimaging experiment provenance.
+- [[Open Brain Consent]] provides GDPR-compatible model informed consent forms for open sharing of neuroimaging and electrophysiology participant data, endorsed by [[INCF]].
 - [[openMINDS]] is the metadata framework required for data deposited on [[EBRAINS]].
 - [[UBERON]] is a cross-species anatomy ontology used for brain region annotation in [[EBRAINS]], [[NWB]], and the [[Allen Institute for Brain Science]].
 

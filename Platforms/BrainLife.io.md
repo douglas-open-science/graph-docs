@@ -7,6 +7,7 @@ type: platform
 scope: international
 domain:
   - neuroimaging
+  - reproducibility
 status: active
 founded: 2017
 parent_org: Indiana University / NIH

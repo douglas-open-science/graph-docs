@@ -8,7 +8,7 @@ Welcome to the Open Neuroscience Graph, a map of the open science ecosystem for 
 
 ## Structure
 
-Built as an [Obsidian](https://obsidian.md/) vault and published at [publish.obsidian.md/openscience](https://publish.obsidian.md/openscience). The vault is organised into four directories, each with a dedicated sub-index:
+Built as an [Obsidian](https://obsidian.md/) vault and published at [publish.obsidian.md/openscience](https://publish.obsidian.md/openscience). The vault is organised into five directories, each with a dedicated sub-index:
 
 | Directory | Contents |
 |---|---|

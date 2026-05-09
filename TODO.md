@@ -14,3 +14,67 @@ See `_templates/STYLE.md` for the full editing workflow, pre-edit gate, link dis
 4. Search primary sources
 5. Draft edits and run through the pre-edit gate before submitting
 6. Add `verified: true` to frontmatter only if all information is verified from direct sources; ensure primary sources are in `## Resources`
+
+See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty Connections sections, and other maintenance signals.
+
+---
+
+## Bugs — fix immediately
+
+- [x] **README.md**: says "four directories" — update to five (Actors, Standards, Platforms, Governance, Landscapes)
+- [x] **DataLad.md**: Connections section had `Built on: Git / git-annex` — removed dead line; added Git/git-annex explanation to Overview in plain text.
+
+---
+
+## Schema inconsistencies
+
+- [x] **`computational` domain**: replaced with `reproducibility` in STYLE.md vocabulary (with usage rule added). MOC.md updated: new structural axis "Reproducibility and provenance" written; `reproducibility` added to domain table. Seven nodes updated: ReproNim, GFRN, OSF, DataLad, BrainLife.io, NIDM, PROV-O.
+- [x] **`Preprint Servers.md`**: split into [[bioRxiv]] and [[medRxiv]] as separate nodes. Old file replaced with redirect stub. `_Platforms.md` and `cOAlition S.md` references updated.
+- [x] **INCF.md**: added `verified: true` and `parent_org: Karolinska Institutet`.
+- [x] **Paris Brain Institute.md**: STYLE.md updated — `parent_org` field note now documents YAML list syntax for multi-governed entities.
+- [x] **`last_reviewed` field**: added optional `last_reviewed: YYYY-MM-DD` to node template and to STYLE.md Frontmatter Field Reference. DASHBOARD.md already includes the corresponding Dataview query.
+- [ ] **`multimodal` domain — reconsider as a controlled value**: `multimodal` currently acts as a catch-all for entities covering many domains, but it discards information that specific tags would preserve. Consider replacing it entirely with exhaustive specific tagging: e.g. a node now tagged `multimodal` would instead list `neuroimaging`, `genomics`, `clinical`, etc. The main open question is how to handle genuinely domain-agnostic platforms (Zenodo, HAL, Dublin Core) — options include exhaustive tagging, omitting `domain` entirely, or introducing a dedicated `infrastructure` value. Requires auditing ~40 nodes currently carrying `multimodal` and updating STYLE.md vocabulary and rules.
+
+---
+
+## Missing nodes
+
+### High priority
+- [x] **GDPR / RGPD** (`Governance/GDPR.md`) — node written. Connections added to CNIL.md and EHDS.md. Entry added to `_Governance.md`.
+- [x] **F-CRIN** (`Governance/F-CRIN.md`) — node written. CIC Neurosciences Connections updated to link directly to `[[F-CRIN]]`. Entry added to `_Governance.md`.
+- [x] **Open Brain Consent** (`Standards/Open Brain Consent.md`) — node written. Added to INCF.md Endorses line and `_Standards.md`.
+
+### Medium priority
+- [x] **LONI IDA** (`Platforms/LONI IDA.md`) — node written. ADNI.md Connections updated to link to `[[LONI IDA]]`. Added to `_Platforms.md`.
+- [x] **NIMH Data Archive / NDA** (`Platforms/NIMH Data Archive.md`) — node written. Added to `_Platforms.md`.
+- [x] **MNI / Montreal Neurological Institute** (`Actors/MNI.md`) — node written. TOSI.md, LORIS.md, CONP.md Connections updated to link to `[[MNI]]`. `_Actors.md` updated with MNI and TOSI entries.
+- [x] **Neurostars** (`Platforms/Neurostars.md`) — node written. Added to `_Platforms.md`.
+
+---
+
+## Missing Landscapes
+
+- [x] **Germany** — `Landscapes/Germany.md` written. Added to `_Landscapes.md`.
+- [x] **United Kingdom** — `Landscapes/United Kingdom.md` written. Added to `_Landscapes.md`.
+- [x] **Netherlands** — `Landscapes/Netherlands.md` written. Added to `_Landscapes.md`.
+
+---
+
+## Node quality improvements
+
+- [ ] **OpenNeuro.md**: unusually sparse for a node tagged `icm/uses`. Add sections on submission process, licensing model (CC0/PDDL), DataLad versioning, DOI assignment, and modality scope.
+- [ ] **EOSC.md**: Connections section lists only 3 items despite EOSC being referenced by ~15 nodes. Add links to `Recherche Data Gouv`, `ESFRI`, `EC Open Science Policy`.
+- [ ] **TODO.md** (this file): keep populated as a living document; archive completed items below.
+
+---
+
+## Structural enhancements
+
+- [ ] **MOC.md**: add a "Computational neuroscience and reproducibility" structural axis (pending decision on `computational` domain above).
+- [ ] **DASHBOARD.md**: keep Dataview queries current as the vault grows (see file).
+
+---
+
+## Completed
+
+<!-- Move finished items here with date -->

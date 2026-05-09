@@ -20,6 +20,7 @@ tags:
 sources:
   - <URL of primary source consulted — official docs, legislation, organisation site>
 verified: false
+last_reviewed: <YYYY-MM-DD — set when verified: true is applied>
 dg-publish: true
 ---
 
