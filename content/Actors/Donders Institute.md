@@ -5,13 +5,13 @@ aliases:
   - DCCN
   - Radboud Donders
 website: https://www.ru.nl/en/donders-institute
-type: institute
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 2004
 parent_org: Radboud University / Radboud University Medical Centre, Nijmegen, Netherlands
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # Donders Institute for Brain, Cognition and Behaviour

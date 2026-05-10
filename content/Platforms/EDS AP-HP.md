@@ -6,16 +6,14 @@ aliases:
   - Clinical Data Warehouse of Greater Paris University Hospitals
   - Cohort360
 website: https://eds.aphp.fr
-type: platform
-scope: french
-domain:
-  - clinical
-  - health
 status: active
 founded: 2017
 parent_org: AP-HP / Direction des Services Numériques
 tags:
   - icm/uses
+  - type/platform
+  - domain/clinical
+  - domain/health
 verified: true
 ---
 

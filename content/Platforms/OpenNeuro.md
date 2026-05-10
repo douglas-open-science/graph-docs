@@ -2,15 +2,13 @@
 name: OpenNeuro
 aliases: []
 website: https://openneuro.org
-type: repository
-scope: international
-domain:
-  - neuroimaging
 status: active
 founded: 2016
 parent_org: Stanford Center for Reproducible Neuroscience
 tags:
   - icm/uses
+  - type/repository
+  - domain/neuroimaging
 verified: true
 ---
 

@@ -6,15 +6,13 @@ aliases:
   - PID OPIDoR
   - DORANum
 website: https://opidor.fr
-type: platform
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2016
 parent_org: INIST-CNRS / Ministère de l'Enseignement Supérieur et de la Recherche
 tags:
   - icm/uses
+  - type/platform
+  - domain/multimodal
 verified: true
 ---
 

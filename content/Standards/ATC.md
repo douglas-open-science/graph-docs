@@ -5,16 +5,15 @@ aliases:
   - ATC/DDD
   - Defined Daily Dose
 website: https://www.who.int/tools/atc-ddd-toolkit/atc-classification
-type: terminology
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 1976
 parent_org: WHO Collaborating Centre for Drug Statistics Methodology (Norwegian Institute of Public Health)
 tags:
   - icm/uses
+  - type/terminology
+  - domain/clinical
+  - domain/health
+
 ---
 
 # ATC

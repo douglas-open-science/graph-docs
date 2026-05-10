@@ -3,14 +3,14 @@ name: Recommended Metadata for Biological Images
 aliases:
   - REMBI
 website: https://www.nature.com/articles/s41592-021-01166-8
-type: standard
-scope: international
-domain:
-  - bioimaging
 status: active
 founded: 2021
 parent_org: EMBL-EBI / BioImage Archive community
 verified: true
+tags:
+  - type/standard
+  - domain/bioimaging
+
 ---
 
 # REMBI — Recommended Metadata for Biological Images

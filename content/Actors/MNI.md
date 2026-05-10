@@ -5,16 +5,16 @@ aliases:
   - The Neuro
   - Montreal Neurological Institute
 website: https://www.mcgill.ca/neuro/
-type: institute
-scope: international
-domain:
-  - neuroimaging
-  - clinical
-  - genomics
 status: active
 founded: 1934
 parent_org: McGill University
 verified: true
+tags:
+  - type/institute
+  - domain/neuroimaging
+  - domain/clinical
+  - domain/genomics
+
 ---
 
 # MNI — Montreal Neurological Institute-Hospital

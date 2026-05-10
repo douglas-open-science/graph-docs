@@ -2,14 +2,14 @@
 name: ReproducibiliTea
 aliases: []
 website: https://reproducibilitea.org
-type: initiative
-scope: international
-domain:
-  - reproducibility
 status: active
 founded: 2018
 parent_org: Volunteer-run (founded at University of Oxford)
 verified: true
+tags:
+  - type/initiative
+  - domain/reproducibility
+
 ---
 
 # ReproducibiliTea

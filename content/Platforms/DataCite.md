@@ -3,15 +3,13 @@ name: DataCite
 aliases:
   - DataCite
 website: https://datacite.org
-type: infrastructure
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2009
 parent_org: Independent non-profit membership organisation
 tags:
   - icm/uses
+  - type/infrastructure
+  - domain/multimodal
 verified: true
 ---
 

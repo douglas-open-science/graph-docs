@@ -4,15 +4,15 @@ aliases:
   - Joint Programme Neurodegenerative Disease Research
   - EU Joint Programme for Neurodegenerative Disease Research
 website: https://neurodegenerationresearch.eu
-type: initiative
-scope: european
-domain:
-  - clinical
-  - multimodal
 status: active
 founded: 2009
 parent_org: EU Member States / European Commission
 verified: true
+tags:
+  - type/initiative
+  - domain/clinical
+  - domain/multimodal
+
 ---
 
 # JPND — Joint Programme Neurodegenerative Disease Research

@@ -5,14 +5,14 @@ aliases:
   - AnnData format
   - Annotated Data
 website: https://anndata.readthedocs.io
-type: standard
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2017
 parent_org: Theislab / Helmholtz Munich / Broad Institute
 verified: true
+tags:
+  - type/standard
+  - domain/genomics
+
 ---
 # AnnData — Annotated Data (h5ad format)
 

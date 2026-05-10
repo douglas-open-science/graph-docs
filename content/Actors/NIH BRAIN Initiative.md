@@ -4,13 +4,13 @@ aliases:
   - BRAIN Initiative
   - Brain Research through Advancing Innovative Neurotechnologies
 website: https://braininitiative.nih.gov
-type: initiative
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2013
 parent_org: National Institutes of Health (NIH)
+tags:
+  - type/initiative
+  - domain/multimodal
+
 ---
 
 # NIH BRAIN Initiative

@@ -4,13 +4,13 @@ aliases:
   - FAIR
   - Findable Accessible Interoperable Reusable
 website: https://www.go-fair.org/fair-principles/
-type: framework
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2016
 verified: true
+tags:
+  - type/framework
+  - domain/multimodal
+
 ---
 
 # FAIR Principles

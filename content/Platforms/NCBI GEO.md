@@ -4,15 +4,13 @@ aliases:
   - NCBI GEO
   - GEO
 website: https://www.ncbi.nlm.nih.gov/geo/
-type: repository
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2000
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
 tags:
   - icm/uses
+  - type/repository
+  - domain/genomics
 verified: true
 ---
 

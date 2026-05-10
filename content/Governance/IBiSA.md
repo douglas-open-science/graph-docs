@@ -4,15 +4,13 @@ aliases:
   - IBiSA
   - GIS IBiSA
 website: https://www.ibisa.net
-type: infrastructure
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2007
 parent_org: CNRS / INSERM / INRAE / CEA / INRIA / INCa / France Universités / MESR
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/multimodal
 verified: true
 ---
 

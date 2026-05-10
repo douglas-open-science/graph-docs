@@ -5,15 +5,15 @@ aliases:
   - NIDM-Experiment
   - NIDM-Results
 website: http://nidm.nidash.org
-type: standard
-scope: international
-domain:
-  - neuroimaging
-  - reproducibility
 status: active
 founded: 2013
 parent_org: ReproNim
 verified: true
+tags:
+  - type/standard
+  - domain/neuroimaging
+  - domain/reproducibility
+
 ---
 
 # NIDM — Neuroimaging Data Model

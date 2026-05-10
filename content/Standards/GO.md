@@ -4,14 +4,14 @@ aliases:
   - GO
   - Gene Ontology Consortium
 website: https://geneontology.org
-type: terminology
-scope: international
-domain:
-  - genomics
 status: active
 founded: 1998
 parent_org: Gene Ontology Consortium
 verified: true
+tags:
+  - type/terminology
+  - domain/genomics
+
 ---
 
 # GO — Gene Ontology

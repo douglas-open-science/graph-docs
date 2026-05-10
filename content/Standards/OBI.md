@@ -3,14 +3,14 @@ name: Ontology for Biomedical Investigations
 aliases:
   - OBI
 website: https://obi-ontology.org
-type: terminology
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2007
 parent_org: OBO Foundry
 verified: true
+tags:
+  - type/terminology
+  - domain/multimodal
+
 ---
 
 # Ontology for Biomedical Investigations (OBI)

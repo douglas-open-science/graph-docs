@@ -3,16 +3,15 @@ name: Classification Commune des Actes Médicaux
 aliases:
   - CCAM
 website: https://www.atih.sante.fr/les-nomenclatures-de-facturation/ccam
-type: terminology
-scope: french
-domain:
-  - clinical
-  - health
 status: active
 founded: 2005
 parent_org: ATIH / Assurance Maladie (French Ministry of Health)
 tags:
   - icm/uses
+  - type/terminology
+  - domain/clinical
+  - domain/health
+
 ---
 
 # CCAM — Classification Commune des Actes Médicaux

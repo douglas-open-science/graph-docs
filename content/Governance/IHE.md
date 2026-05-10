@@ -3,15 +3,15 @@ name: Integrating the Healthcare Enterprise
 aliases:
   - IHE
 website: https://www.ihe.net
-type: working-group
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 1998
 parent_org: HIMSS / RSNA (founding sponsors; now independent)
 verified: true
+tags:
+  - type/working-group
+  - domain/clinical
+  - domain/health
+
 ---
 
 # IHE — Integrating the Healthcare Enterprise

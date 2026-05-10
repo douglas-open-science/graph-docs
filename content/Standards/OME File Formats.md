@@ -7,15 +7,13 @@ aliases:
   - OME formats
   - OME File Formats
 website: https://www.openmicroscopy.org/ome-files/
-type: standard
-scope: international
-domain:
-  - bioimaging
 status: active
 founded: 2005
 parent_org: OME Consortium
 tags:
   - icm/uses
+  - type/standard
+  - domain/bioimaging
 verified: true
 ---
 

@@ -3,13 +3,13 @@ name: Ontario Brain Institute
 aliases:
   - OBI
 website: https://braininstitute.ca
-type: institute
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2010
 parent_org: Government of Ontario
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # Ontario Brain Institute (OBI)

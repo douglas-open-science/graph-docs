@@ -2,14 +2,14 @@
 name: Neurostars
 aliases: []
 website: https://neurostars.org
-type: platform
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2012
 parent_org: INCF
 verified: true
+tags:
+  - type/platform
+  - domain/multimodal
+
 ---
 
 # Neurostars

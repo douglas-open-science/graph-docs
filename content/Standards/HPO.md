@@ -3,15 +3,15 @@ name: Human Phenotype Ontology
 aliases:
   - HPO
 website: https://hpo.jax.org
-type: terminology
-scope: international
-domain:
-  - genomics
-  - clinical
 status: active
 founded: 2008
 parent_org: The Jackson Laboratory / Monarch Initiative
 verified: true
+tags:
+  - type/terminology
+  - domain/genomics
+  - domain/clinical
+
 ---
 
 # HPO — Human Phenotype Ontology

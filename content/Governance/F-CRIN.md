@@ -3,16 +3,16 @@ name: French Clinical Research Infrastructure Network
 aliases:
   - F-CRIN
 website: https://www.f-crin.fr
-type: infrastructure
-scope: french
-domain:
-  - clinical
 status: active
 founded: 2012
 parent_org: Inserm / French Ministry of Health (DGOS)
 verified: false
 sources:
   - https://www.f-crin.fr
+tags:
+  - type/infrastructure
+  - domain/clinical
+
 ---
 
 # F-CRIN — French Clinical Research Infrastructure Network

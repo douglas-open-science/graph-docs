@@ -3,14 +3,14 @@ name: Human Connectome Project
 aliases:
   - HCP
 website: https://www.humanconnectome.org
-type: consortium
-scope: international
-domain:
-  - neuroimaging
 status: active
 founded: 2010
 parent_org: NIH / WU-Minn Consortium (Washington University / University of Minnesota)
 verified: true
+tags:
+  - type/consortium
+  - domain/neuroimaging
+
 ---
 
 # Human Connectome Project (HCP)

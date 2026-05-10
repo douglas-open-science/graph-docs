@@ -3,14 +3,14 @@ name: ClinVar
 aliases:
   - NCBI ClinVar
 website: https://www.ncbi.nlm.nih.gov/clinvar/
-type: repository
-scope: international
-domain:
-  - genomics
-  - clinical
 status: active
 founded: 2013
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
+tags:
+  - type/repository
+  - domain/genomics
+  - domain/clinical
+
 ---
 
 # ClinVar — NCBI Clinical Variant Database

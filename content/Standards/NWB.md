@@ -4,15 +4,15 @@ aliases:
   - NWB
   - NWB:N
 website: https://www.nwb.org
-type: standard
-scope: international
-domain:
-  - electrophysiology
-  - behavior
 status: active
 founded: 2015
 parent_org: NWB Working Group / NIH BRAIN Initiative
 verified: true
+tags:
+  - type/standard
+  - domain/electrophysiology
+  - domain/behavior
+
 ---
 
 # NWB — Neurodata Without Borders

@@ -5,10 +5,6 @@ aliases:
   - Institut Myologie
   - IHU-A-ICM
 website: https://www.institut-myologie.org/en/
-type: institute
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 1996
 parent_org:
@@ -19,6 +15,10 @@ parent_org:
   - Sorbonne Universite
   - CEA
 verified: true
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # Institut de Myologie — Institute of Myology

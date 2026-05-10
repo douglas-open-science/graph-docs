@@ -4,15 +4,13 @@ aliases:
   - ANR Open Science
   - ANR
 website: https://anr.fr/fr/lanr-et-la-recherche/engagements-et-valeurs/la-science-ouverte/
-type: policy
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2019
 parent_org: Agence Nationale de la Recherche
 tags:
   - icm/uses
+  - type/policy
+  - domain/multimodal
 verified: true
 ---
 

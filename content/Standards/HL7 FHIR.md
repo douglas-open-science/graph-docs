@@ -6,15 +6,15 @@ aliases:
   - FHIR R4
   - FHIR R5
 website: https://hl7.org/fhir/
-type: standard
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 2014
 parent_org: HL7 International
 verified: true
+tags:
+  - type/standard
+  - domain/clinical
+  - domain/health
+
 ---
 
 # HL7 FHIR — Fast Healthcare Interoperability Resources

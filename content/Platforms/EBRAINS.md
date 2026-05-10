@@ -3,15 +3,13 @@ name: EBRAINS
 aliases:
   - EBRAINS Research Infrastructure
 website: https://ebrains.eu
-type: infrastructure
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 2020
 parent_org: Human Brain Project / EU Horizon
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/multimodal
 verified: true
 ---
 

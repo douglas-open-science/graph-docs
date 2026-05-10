@@ -3,14 +3,14 @@ name: BioImage Archive
 aliases:
   - BIA
 website: https://www.ebi.ac.uk/bioimage-archive/
-type: repository
-scope: international
-domain:
-  - bioimaging
 status: active
 founded: 2021
 parent_org: EMBL-EBI
 verified: true
+tags:
+  - type/repository
+  - domain/bioimaging
+
 ---
 
 # BioImage Archive

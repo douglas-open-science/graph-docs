@@ -4,15 +4,13 @@ aliases:
   - Mutualised Digital Spaces for FAIR Data in Life and Health Sciences
   - MuDiS4LS
 website: https://www.france-bioinformatique.fr/en/mudis4ls/
-type: infrastructure
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2021
 parent_org: IFB / ANR Equipex+ PIA3
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/multimodal
 verified: true
 ---
 

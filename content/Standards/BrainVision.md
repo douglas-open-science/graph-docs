@@ -7,15 +7,14 @@ aliases:
   - .vmrk
   - .eeg
 website: https://www.brainproducts.com/support-resources/brainvision-core-data-format-1-0/
-type: standard
-scope: international
-domain:
-  - electrophysiology
 status: active
 founded: 1996
 parent_org: Brain Products GmbH
 tags:
   - icm/uses
+  - type/standard
+  - domain/electrophysiology
+
 ---
 
 # BrainVision Data Format

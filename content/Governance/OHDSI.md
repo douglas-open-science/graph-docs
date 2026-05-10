@@ -3,15 +3,15 @@ name: Observational Health Data Sciences and Informatics
 aliases:
   - OHDSI
 website: https://ohdsi.org
-type: consortium
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 2014
 parent_org: Columbia University (coordinating)
 verified: true
+tags:
+  - type/consortium
+  - domain/clinical
+  - domain/health
+
 ---
 
 # OHDSI — Observational Health Data Sciences and Informatics

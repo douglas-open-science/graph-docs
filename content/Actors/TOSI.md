@@ -4,13 +4,13 @@ aliases:
   - TOSI
   - The Neuro Open Science
 website: https://www.mcgill.ca/neuro/open-science/tanenbaum-open-science-institute-tosi
-type: institute
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2016
 parent_org: Montreal Neurological Institute-Hospital (The Neuro) / McGill University
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # TOSI — Tanenbaum Open Science Institute

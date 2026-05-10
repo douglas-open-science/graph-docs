@@ -4,16 +4,14 @@ aliases:
   - OMOP CDM
   - OMOP
 website: https://ohdsi.org/omop/
-type: standard
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 2009
 parent_org: OHDSI
 tags:
   - icm/uses
+  - type/standard
+  - domain/clinical
+  - domain/health
 verified: true
 ---
 

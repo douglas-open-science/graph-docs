@@ -5,14 +5,14 @@ aliases:
   - EU CTIS
   - EudraCT successor
 website: https://euclinicaltrials.eu
-type: platform
-scope: european
-domain:
-  - clinical
 status: active
 founded: 2023
 parent_org: European Medicines Agency (EMA) / European Commission
 verified: true
+tags:
+  - type/platform
+  - domain/clinical
+
 ---
 
 # CTIS — EU Clinical Trials Information System

@@ -3,15 +3,15 @@ name: Alzheimer's Disease Ontology
 aliases:
   - ADO
 website: https://bioportal.bioontology.org/ontologies/ADO
-type: terminology
-scope: international
-domain:
-  - clinical
-  - genomics
 status: active
 founded: 2016
 parent_org: University of Michigan / BioPortal community
 verified: true
+tags:
+  - type/terminology
+  - domain/clinical
+  - domain/genomics
+
 ---
 
 # Alzheimer's Disease Ontology (ADO)

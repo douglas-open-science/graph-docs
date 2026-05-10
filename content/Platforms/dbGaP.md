@@ -3,15 +3,15 @@ name: Database of Genotypes and Phenotypes
 aliases:
   - dbGaP
 website: https://dbgap.ncbi.nlm.nih.gov
-type: repository
-scope: international
-domain:
-  - genomics
-  - clinical
 status: active
 founded: 2006
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
 verified: true
+tags:
+  - type/repository
+  - domain/genomics
+  - domain/clinical
+
 ---
 
 # dbGaP — Database of Genotypes and Phenotypes

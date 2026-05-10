@@ -4,14 +4,14 @@ aliases:
   - French Open Science Monitor
   - BSO
 website: https://frenchopensciencemonitor.esr.gouv.fr
-type: platform
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2019
 parent_org: Ministère de l'Enseignement Supérieur et de la Recherche (MESR)
 verified: true
+tags:
+  - type/platform
+  - domain/multimodal
+
 ---
 
 # Baromètre Français de la Science Ouverte

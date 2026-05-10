@@ -4,16 +4,14 @@ aliases:
   - MONDO
   - Monarch Disease Ontology
 website: https://monarchinitiative.org/disease
-type: terminology
-scope: international
-domain:
-  - clinical
-  - genomics
 status: active
 founded: 2018
 parent_org: Monarch Initiative (EMBL-EBI, Jackson Laboratory, Oregon Health and Science University)
 tags:
   - icm/uses
+  - type/terminology
+  - domain/clinical
+  - domain/genomics
 verified: true
 ---
 

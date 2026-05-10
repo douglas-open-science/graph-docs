@@ -3,15 +3,13 @@ name: Clinical Data Interchange Standards Consortium
 aliases:
   - CDISC
 website: https://www.cdisc.org
-type: initiative
-scope: international
-domain:
-  - clinical
 status: active
 founded: 1997
 parent_org: Clinical Data Interchange Standards Consortium
 tags:
   - icm/uses
+  - type/initiative
+  - domain/clinical
 verified: true
 ---
 

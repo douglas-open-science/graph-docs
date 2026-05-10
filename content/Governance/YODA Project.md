@@ -4,14 +4,14 @@ aliases:
   - Yale Open Data Access
   - Yale University Open Data Access Project
 website: https://yoda.yale.edu
-type: initiative
-scope: international
-domain:
-  - clinical
 status: active
 founded: 2013
 parent_org: Yale University
 verified: true
+tags:
+  - type/initiative
+  - domain/clinical
+
 ---
 
 # YODA Project — Yale Open Data Access

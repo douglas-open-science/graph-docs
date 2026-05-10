@@ -3,15 +3,15 @@ name: Chemical Entities of Biological Interest
 aliases:
   - ChEBI
 website: https://www.ebi.ac.uk/chebi/
-type: terminology
-scope: international
-domain:
-  - genomics
-  - clinical
 status: active
 founded: 2004
 parent_org: EMBL-EBI
 verified: true
+tags:
+  - type/terminology
+  - domain/genomics
+  - domain/clinical
+
 ---
 
 # ChEBI — Chemical Entities of Biological Interest

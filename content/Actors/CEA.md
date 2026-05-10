@@ -4,13 +4,13 @@ aliases:
   - CEA
   - French Alternative Energies and Atomic Energy Commission
 website: https://www.cea.fr
-type: institute
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 1945
 parent_org: French Ministry of Higher Education, Research and Innovation
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # CEA — Commissariat à l'énergie atomique et aux énergies alternatives

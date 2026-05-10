@@ -4,13 +4,13 @@ aliases:
   - OBO Foundry
   - OBO
 website: https://obofoundry.org
-type: consortium
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2001
 parent_org: OBO Foundry Operations Committee
+tags:
+  - type/consortium
+  - domain/multimodal
+
 ---
 
 # OBO Foundry

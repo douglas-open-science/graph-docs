@@ -4,15 +4,13 @@ aliases:
   - CATI
   - CATI Neuroimaging
 website: https://cati-neuroimaging.com
-type: facility
-scope: french
-domain:
-  - neuroimaging
 status: active
 founded: 2011
 parent_org: CEA NeuroSpin / Paris Brain Institute
 tags:
   - icm/uses
+  - type/facility
+  - domain/neuroimaging
 verified: true
 ---
 

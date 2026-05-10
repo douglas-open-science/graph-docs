@@ -3,16 +3,15 @@ name: Infrastructure for Clinical Research in Neurosciences
 aliases:
   - iCRIN
 website: https://parisbraininstitute.org/clinical-research-infrastructures-icrin
-type: initiative
-scope: french
-domain:
-  - clinical
-  - multimodal
 status: active
 founded: 2019
 parent_org: Paris Brain Institute / AP-HP
 tags:
   - icm/participates
+  - type/initiative
+  - domain/clinical
+  - domain/multimodal
+
 ---
 
 # iCRIN — Infrastructure for Clinical Research in Neurosciences

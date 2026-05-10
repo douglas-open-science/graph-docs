@@ -3,14 +3,14 @@ name: Hierarchical Event Descriptors
 aliases:
   - HED
 website: https://www.hedtags.org
-type: standard
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2010
 parent_org: HED Working Group
 verified: true
+tags:
+  - type/standard
+  - domain/multimodal
+
 ---
 
 # HED — Hierarchical Event Descriptors

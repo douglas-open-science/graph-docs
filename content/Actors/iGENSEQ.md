@@ -4,15 +4,13 @@ aliases:
   - iGenSeq
   - ICM Genomics and Sequencing Platform
 website: https://igenseq.institutducerveau.org
-type: facility
-scope: french
-domain:
-  - genomics
 status: active
 founded: 2010
 parent_org: Paris Brain Institute
 tags:
   - icm/participates
+  - type/facility
+  - domain/genomics
 verified: true
 ---
 

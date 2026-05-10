@@ -3,15 +3,15 @@ name: European Genome-phenome Archive
 aliases:
   - EGA
 website: https://ega-archive.org
-type: repository
-scope: european
-domain:
-  - genomics
-  - clinical
 status: active
 founded: 2008
 parent_org: EMBL-EBI / Centre for Genomic Regulation (CRG)
 verified: true
+tags:
+  - type/repository
+  - domain/genomics
+  - domain/clinical
+
 ---
 
 # EGA — European Genome-phenome Archive

@@ -3,15 +3,15 @@ name: International Classification of Diseases, 11th Revision
 aliases:
   - ICD-11
 website: https://icd.who.int/en
-type: terminology
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 2022
 parent_org: World Health Organization (WHO)
 verified: true
+tags:
+  - type/terminology
+  - domain/clinical
+  - domain/health
+
 ---
 
 # ICD-11 — International Classification of Diseases, 11th Revision

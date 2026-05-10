@@ -4,15 +4,15 @@ aliases:
   - GFRN
   - Réseau Français de la Recherche Reproductible
 website: https://www.reproducibilitynetwork.com
-type: initiative
-scope: international
-domain:
-  - reproducibility
-  - multimodal
 status: active
 founded: 2019
 parent_org: Independent / University of Bristol (founding secretariat)
 verified: true
+tags:
+  - type/initiative
+  - domain/reproducibility
+  - domain/multimodal
+
 ---
 
 # Global Federation of Reproducibility Networks

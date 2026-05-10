@@ -3,14 +3,14 @@ name: Alzheimer's Disease Neuroimaging Initiative
 aliases:
   - ADNI
 website: https://adni.loni.usc.edu
-type: consortium
-scope: international
-domain:
-  - neuroimaging
-  - clinical
 status: active
 founded: 2004
 verified: true
+tags:
+  - type/consortium
+  - domain/neuroimaging
+  - domain/clinical
+
 ---
 
 # ADNI — Alzheimer's Disease Neuroimaging Initiative

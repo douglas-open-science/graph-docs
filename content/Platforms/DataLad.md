@@ -3,15 +3,15 @@ name: DataLad
 aliases:
   - DataLad
 website: https://www.datalad.org
-type: platform
-scope: international
-domain:
-  - reproducibility
-  - multimodal
 status: active
 founded: 2013
 parent_org: Forschungszentrum Jülich / Dartmouth College
 verified: true
+tags:
+  - type/platform
+  - domain/reproducibility
+  - domain/multimodal
+
 ---
 
 # DataLad

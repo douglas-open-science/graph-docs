@@ -3,15 +3,13 @@ name: Research Resource Identifiers
 aliases:
   - RRID
 website: https://www.rrids.org
-type: standard
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2014
 parent_org: NIF / SciCrunch (UCSD)
 tags:
   - icm/uses
+  - type/standard
+  - domain/multimodal
 verified: true
 ---
 

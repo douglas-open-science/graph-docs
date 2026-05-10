@@ -3,14 +3,14 @@ name: UNESCO Recommendation on Open Science
 aliases:
   - UNESCO Open Science Recommendation
 website: https://www.unesco.org/en/open-science
-type: policy
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2021
 parent_org: UNESCO
 verified: true
+tags:
+  - type/policy
+  - domain/multimodal
+
 ---
 
 # UNESCO Recommendation on Open Science (2021)

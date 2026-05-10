@@ -6,14 +6,14 @@ aliases:
   - AD Knowledge Portal
   - Sage Bionetworks
 website: https://www.synapse.org
-type: platform
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2012
 parent_org: Sage Bionetworks
 verified: true
+tags:
+  - type/platform
+  - domain/multimodal
+
 ---
 
 # Synapse / AMP-AD Knowledge Portal

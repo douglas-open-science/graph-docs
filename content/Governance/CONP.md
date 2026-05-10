@@ -3,12 +3,12 @@ name: Canadian Open Neuroscience Platform
 aliases:
   - CONP
 website: https://conp.ca
-type: consortium
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2018
+tags:
+  - type/consortium
+  - domain/multimodal
+
 ---
 
 # CONP — Canadian Open Neuroscience Platform

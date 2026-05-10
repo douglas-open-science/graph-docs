@@ -4,15 +4,15 @@ aliases:
   - Curie
   - PICT-IBiSA
 website: https://www.institut-curie.org
-type: institute
-scope: french
-domain:
-  - bioimaging
-  - clinical
 status: active
 founded: 1909
 parent_org: Fondation privée reconnue d'utilité publique
 verified: true
+tags:
+  - type/institute
+  - domain/bioimaging
+  - domain/clinical
+
 ---
 
 # Institut Curie

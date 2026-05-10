@@ -5,16 +5,15 @@ aliases:
   - CIM-10
   - International Classification of Diseases
 website: https://www.who.int/classifications/icd
-type: terminology
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 1994
 parent_org: World Health Organization (WHO)
 tags:
   - icm/uses
+  - type/terminology
+  - domain/clinical
+  - domain/health
+
 ---
 
 # ICD-10 / CIM-10 — International Classification of Diseases, 10th Revision

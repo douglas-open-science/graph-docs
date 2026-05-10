@@ -3,13 +3,13 @@ name: International Brain Laboratory
 aliases:
   - IBL
 website: https://www.internationalbrainlab.com
-type: consortium
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2017
 parent_org: Flatiron Institute / Simons Foundation (coordinating)
+tags:
+  - type/consortium
+  - domain/multimodal
+
 ---
 
 # IBL — International Brain Laboratory

@@ -4,15 +4,15 @@ aliases:
   - openEHR Foundation
   - openEHR specification
 website: https://openehr.org
-type: standard
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 1999
 parent_org: openEHR Foundation
 verified: true
+tags:
+  - type/standard
+  - domain/clinical
+  - domain/health
+
 ---
 
 # openEHR

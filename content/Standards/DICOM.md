@@ -3,16 +3,14 @@ name: Digital Imaging and Communications in Medicine
 aliases:
   - DICOM
 website: https://www.dicomstandard.org
-type: standard
-scope: international
-domain:
-  - neuroimaging
-  - clinical
 status: active
 founded: 1983
 parent_org: NEMA / DICOM Standards Committee
 tags:
   - icm/uses
+  - type/standard
+  - domain/neuroimaging
+  - domain/clinical
 icon:
 verified: true
 ---

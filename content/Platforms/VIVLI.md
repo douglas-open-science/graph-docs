@@ -3,13 +3,13 @@ name: VIVLI
 aliases:
   - Center for Global Clinical Research Data
 website: https://vivli.org
-type: platform
-scope: international
-domain:
-  - clinical
 status: active
 founded: 2016
 verified: true
+tags:
+  - type/platform
+  - domain/clinical
+
 ---
 
 # VIVLI — Center for Global Clinical Research Data

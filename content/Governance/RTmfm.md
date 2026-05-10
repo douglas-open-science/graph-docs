@@ -3,15 +3,13 @@ name: Réseau Thématique de Microscopie Fonctionnelle Multi-échelles
 aliases:
   - RTmfm
 website: https://rtmfm.cnrs.fr
-type: working-group
-scope: french
-domain:
-  - bioimaging
 status: active
 founded: 2013
 parent_org: CNRS (Mission pour les Initiatives Transverses et Interdisciplinaires)
 tags:
   - icm/participates
+  - type/working-group
+  - domain/bioimaging
 verified: true
 ---
 

@@ -5,15 +5,15 @@ aliases:
   - NCIt
   - NCI Thesaurus
 website: https://ncithesaurus.nci.nih.gov
-type: terminology
-scope: international
-domain:
-  - clinical
-  - genomics
 status: active
 founded: 2003
 parent_org: National Cancer Institute (NCI) / US National Institutes of Health
 verified: true
+tags:
+  - type/terminology
+  - domain/clinical
+  - domain/genomics
+
 ---
 
 # NCIT — NCI Thesaurus

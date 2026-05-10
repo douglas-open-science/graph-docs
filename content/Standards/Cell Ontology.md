@@ -4,14 +4,14 @@ aliases:
   - CL
   - Cell Ontology CL
 website: https://cell-ontology.github.io
-type: terminology
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2004
 parent_org: OBO Foundry
 verified: true
+tags:
+  - type/terminology
+  - domain/genomics
+
 ---
 
 # Cell Ontology (CL)

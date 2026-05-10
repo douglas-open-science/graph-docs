@@ -3,14 +3,14 @@ name: European Clinical Research Infrastructure Network
 aliases:
   - ECRIN
 website: https://ecrin.org
-type: infrastructure
-scope: european
-domain:
-  - clinical
 status: active
 founded: 2004
 parent_org: ESFRI / EU Member States
 verified: true
+tags:
+  - type/infrastructure
+  - domain/clinical
+
 ---
 
 # ECRIN — European Clinical Research Infrastructure Network

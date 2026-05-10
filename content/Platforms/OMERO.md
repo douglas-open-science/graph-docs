@@ -3,15 +3,13 @@ name: OMERO
 aliases:
   - OME Remote Objects
 website: https://www.openmicroscopy.org/omero/
-type: platform
-scope: international
-domain:
-  - bioimaging
 status: active
 founded: 2006
 parent_org: OME Consortium (University of Dundee)
 tags:
   - icm/uses
+  - type/platform
+  - domain/bioimaging
 verified: true
 ---
 

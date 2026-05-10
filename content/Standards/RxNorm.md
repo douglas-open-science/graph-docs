@@ -4,15 +4,15 @@ aliases:
   - RxNorm
   - NLM Drug Terminology
 website: https://www.nlm.nih.gov/research/umls/rxnorm/
-type: terminology
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 2001
 parent_org: US National Library of Medicine (NLM)
 verified: true
+tags:
+  - type/terminology
+  - domain/clinical
+  - domain/health
+
 ---
 
 # RxNorm — NLM Drug Terminology

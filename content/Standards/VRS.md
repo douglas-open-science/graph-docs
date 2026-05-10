@@ -4,13 +4,13 @@ aliases:
   - VRS
   - GA4GH VRS
 website: https://vrs.ga4gh.org
-type: standard
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2019
 parent_org: GA4GH (Genomic Knowledge Standards Work Stream)
+tags:
+  - type/standard
+  - domain/genomics
+
 ---
 
 # VRS — GA4GH Variation Representation Specification

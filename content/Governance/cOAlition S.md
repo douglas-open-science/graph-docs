@@ -4,15 +4,13 @@ aliases:
   - Plan S
   - cOAlition S
 website: https://www.coalition-s.org
-type: initiative
-scope: international
-domain:
-  - health
-  - multimodal
 status: active
 founded: 2018
 parent_org: Science Europe (secretariat)
 tags:
+  - type/initiative
+  - domain/health
+  - domain/multimodal
 verified: true
 ---
 

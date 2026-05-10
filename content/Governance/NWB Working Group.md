@@ -3,13 +3,13 @@ name: NWB Working Group
 aliases:
   - NWB Governance
 website: https://www.nwb.org/governance/
-type: working-group
-scope: international
-domain:
-  - electrophysiology
 status: active
 founded: 2015
 verified: true
+tags:
+  - type/working-group
+  - domain/electrophysiology
+
 ---
 
 # NWB Working Group

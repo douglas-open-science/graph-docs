@@ -3,13 +3,13 @@ name: UK DRI
 aliases:
   - UK Dementia Research Institute
 website: https://www.ukdri.ac.uk
-type: institute
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2017
 parent_org: Medical Research Council / Alzheimer's Society / Alzheimer's Research UK
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # UK DRI — UK Dementia Research Institute

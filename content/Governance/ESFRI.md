@@ -3,14 +3,14 @@ name: European Strategy Forum on Research Infrastructures
 aliases:
   - ESFRI
 website: https://www.esfri.eu
-type: framework
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 2002
 parent_org: European Commission / EU Member States
 verified: true
+tags:
+  - type/framework
+  - domain/multimodal
+
 ---
 
 # ESFRI — European Strategy Forum on Research Infrastructures

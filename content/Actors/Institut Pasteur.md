@@ -4,14 +4,14 @@ aliases:
   - Pasteur
   - IP
 website: https://www.pasteur.fr
-type: institute
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 1887
 parent_org: Fondation privée reconnue d'utilité publique
 verified: true
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # Institut Pasteur

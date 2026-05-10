@@ -5,16 +5,16 @@ aliases:
   - PROV
   - W3C Provenance Ontology
 website: https://www.w3.org/TR/prov-o/
-type: standard
-scope: international
-domain:
-  - reproducibility
-  - multimodal
 status: active
 founded: 2013
 parent_org: W3C (World Wide Web Consortium)
 icon:
 verified: true
+tags:
+  - type/standard
+  - domain/reproducibility
+  - domain/multimodal
+
 ---
 
 # PROV-O — W3C Provenance Ontology

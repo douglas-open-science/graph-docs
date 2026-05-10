@@ -3,14 +3,14 @@ name: International Neuroinformatics Coordinating Facility
 aliases:
   - INCF
 website: https://incf.org
-type: consortium
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2005
 parent_org: Karolinska Institutet
 verified: true
+tags:
+  - type/consortium
+  - domain/multimodal
+
 ---
 # INCF — International Neuroinformatics Coordinating Facility
 

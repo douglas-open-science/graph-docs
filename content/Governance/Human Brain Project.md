@@ -3,15 +3,14 @@ name: Human Brain Project
 aliases:
   - HBP
 website: https://www.humanbrainproject.eu
-type: initiative
-scope: european
-domain:
-  - multimodal
 status: completed
 founded: 2013
 parent_org: EU FET Flagship / Horizon 2020
 tags:
   - icm/participates
+  - type/initiative
+  - domain/multimodal
+
 ---
 
 # Human Brain Project (HBP)

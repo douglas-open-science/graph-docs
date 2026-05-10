@@ -5,15 +5,13 @@ aliases:
   - .fastq
   - .fq
 website: https://samtools.github.io/hts-specs/SAMv1.pdf
-type: standard
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2004
 parent_org: Wellcome Sanger Institute (Cock et al. 2010; informal community standard)
 tags:
   - icm/uses
+  - type/standard
+  - domain/genomics
 verified: true
 ---
 

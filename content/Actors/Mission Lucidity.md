@@ -3,15 +3,15 @@ name: Mission Lucidity
 aliases:
   - ML
 website: https://www.missionlucidity.com
-type: consortium
-scope: european
-domain:
-  - clinical
-  - multimodal
 status: active
 founded: 2018
 parent_org: VIB / KU Leuven / UZ Leuven / imec
 verified: true
+tags:
+  - type/consortium
+  - domain/clinical
+  - domain/multimodal
+
 ---
 
 # Mission Lucidity

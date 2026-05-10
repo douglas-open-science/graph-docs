@@ -5,14 +5,14 @@ aliases:
   - NITRC-R
   - NITRC-IR
 website: https://www.nitrc.org
-type: platform
-scope: international
-domain:
-  - neuroimaging
 status: active
 founded: 2007
 parent_org: NIH Blueprint for Neuroscience Research / ITS
 verified: true
+tags:
+  - type/platform
+  - domain/neuroimaging
+
 ---
 
 # NITRC — Neuroimaging Informatics Tools and Resources Clearinghouse

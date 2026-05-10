@@ -3,14 +3,14 @@ name: Research Data Alliance
 aliases:
   - RDA
 website: https://rd-alliance.org
-type: initiative
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2013
 parent_org: EU, NSF, NIH, Australian Government
 verified: true
+tags:
+  - type/initiative
+  - domain/multimodal
+
 ---
 
 # RDA — Research Data Alliance

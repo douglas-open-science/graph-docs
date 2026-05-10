@@ -5,16 +5,14 @@ aliases:
   - ICM Biobank
   - Banque ADN ICM
 website: https://banqueadn.institutducerveau.org
-type: facility
-scope: french
-domain:
-  - genomics
-  - clinical
 status: active
 founded: 2010
 parent_org: Paris Brain Institute
 tags:
   - icm/participates
+  - type/facility
+  - domain/genomics
+  - domain/clinical
 verified: true
 ---
 

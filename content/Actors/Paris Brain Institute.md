@@ -5,10 +5,6 @@ aliases:
   - Institut du Cerveau
   - PBI
 website: https://institutducerveau-icm.org
-type: institute
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2010
 parent_org:
@@ -17,6 +13,10 @@ parent_org:
   - Inserm
   - AP-HP
 verified: true
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # Paris Brain Institute
@@ -40,6 +40,11 @@ ICM operates 12 core [technological platforms](https://parisbraininstitute.org/p
 - [[DAC]] provides bioinformatics, data management, and statistical analysis.
 - The RnD Unit handles custom scientific instrumentation design and fabrication (F.P.Journe Charity Fund).
 - A proteomics platform
+
+### Clinical Research Infrastructure
+
+- [[CIC Neurosciences]] (Inserm CIC-1422) is the Inserm and [[AP-HP]] clinical trial platform at Pitié-Salpêtrière, running approximately 80 studies per year and operating as an [[ECRIN]] node via [[F-CRIN]].
+- [[iCRIN]] is the translational clinical research programme, organised around 13 disease-area themes and backed operationally by [[CIC Neurosciences]].
 
 ## Connections
 - Governed by: [[Sorbonne Universite]], [[CNRS Open Science]], [[Inserm Open Science]], [[AP-HP]]

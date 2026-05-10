@@ -3,14 +3,14 @@ name: European Nucleotide Archive
 aliases:
   - ENA
 website: https://www.ebi.ac.uk/ena
-type: repository
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2008
 parent_org: EMBL-EBI
 verified: true
+tags:
+  - type/repository
+  - domain/genomics
+
 ---
 
 # ENA — European Nucleotide Archive

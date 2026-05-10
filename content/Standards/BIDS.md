@@ -3,15 +3,13 @@ name: Brain Imaging Data Structure
 aliases:
   - BIDS
 website: https://bids.neuroimaging.io
-type: standard
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2016
 parent_org: BIDS Steering Group
 tags:
   - icm/uses
+  - type/standard
+  - domain/multimodal
 verified: true
 icon: https://bids.neuroimaging.io/assets/img/bids-logo.png
 ---

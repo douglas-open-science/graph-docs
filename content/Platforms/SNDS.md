@@ -5,15 +5,13 @@ aliases:
   - National Health Data System
   - SNIIRAM
 website: https://www.health-data-hub.fr/page/acces-aux-donnees-du-snds
-type: platform
-scope: french
-domain:
-  - health
 status: active
 founded: 2016
 parent_org: CNAM (Caisse Nationale de l'Assurance Maladie)
 tags:
   - icm/uses
+  - type/platform
+  - domain/health
 verified: true
 ---
 

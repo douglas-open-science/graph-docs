@@ -3,13 +3,13 @@ name: Quality Assessment and Reproducibility for Instruments and Images in Light
 aliases:
   - QUAREP-LiMi
 website: https://quarep.org
-type: working-group
-scope: international
-domain:
-  - bioimaging
 status: active
 founded: 2020
 verified: true
+tags:
+  - type/working-group
+  - domain/bioimaging
+
 ---
 
 # QUAREP-LiMi

@@ -3,14 +3,14 @@ name: Image Data Resource
 aliases:
   - IDR
 website: https://idr.openmicroscopy.org
-type: repository
-scope: international
-domain:
-  - bioimaging
 status: active
 founded: 2016
 parent_org: EMBL-EBI / University of Dundee / OME Consortium
 verified: true
+tags:
+  - type/repository
+  - domain/bioimaging
+
 ---
 
 # IDR — Image Data Resource

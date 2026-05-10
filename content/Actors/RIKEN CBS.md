@@ -5,14 +5,14 @@ aliases:
   - RIKEN BSI
   - RIKEN Brain Science Institute
 website: https://cbs.riken.jp/en/
-type: institute
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2018
 parent_org: RIKEN
 verified: true
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # RIKEN CBS — RIKEN Center for Brain Science

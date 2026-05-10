@@ -4,14 +4,14 @@ aliases:
   - Neurosynth.org
   - Neurosynth Compose
 website: https://neurosynth.org
-type: platform
-scope: international
-domain:
-  - neuroimaging
 status: active
 founded: 2011
 parent_org: Poldrack Lab / Stanford University / UT Austin
 verified: true
+tags:
+  - type/platform
+  - domain/neuroimaging
+
 ---
 
 # Neurosynth

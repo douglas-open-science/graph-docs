@@ -4,14 +4,14 @@ aliases:
   - EC Open Science
   - European Open Science Policy
 website: https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/open-science_en
-type: policy
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 2016
 parent_org: European Commission — DG Research and Innovation (DG RTD)
 verified: true
+tags:
+  - type/policy
+  - domain/multimodal
+
 ---
 
 # European Commission Open Science Policy

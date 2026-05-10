@@ -3,14 +3,14 @@ name: DNA Data Bank of Japan
 aliases:
   - DDBJ
 website: https://www.ddbj.nig.ac.jp
-type: repository
-scope: international
-domain:
-  - genomics
 status: active
 founded: 1986
 parent_org: National Institute of Genetics (NIG) / Research Organization of Information and Systems (ROIS), Japan
 verified: true
+tags:
+  - type/repository
+  - domain/genomics
+
 ---
 
 # DDBJ — DNA Data Bank of Japan

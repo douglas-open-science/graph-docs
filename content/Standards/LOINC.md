@@ -3,16 +3,14 @@ name: Logical Observation Identifiers Names and Codes
 aliases:
   - LOINC
 website: https://loinc.org
-type: terminology
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 1994
 parent_org: Regenstrief Institute
 tags:
   - icm/uses
+  - type/terminology
+  - domain/clinical
+  - domain/health
 verified: true
 ---
 

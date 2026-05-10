@@ -4,17 +4,15 @@ aliases:
   - DAC
   - ICM Data Analysis Core
 website: https://dac.institutducerveau.org
-type: facility
-scope: french
-domain:
-  - multimodal
-  - genomics
-  - neuroimaging
 status: active
 founded: 2010
 parent_org: Paris Brain Institute
 tags:
   - icm/participates
+  - type/facility
+  - domain/multimodal
+  - domain/genomics
+  - domain/neuroimaging
 verified: true
 ---
 ![[DAC.png|400]]

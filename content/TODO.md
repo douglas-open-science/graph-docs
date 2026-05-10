@@ -68,6 +68,12 @@ See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty C
 
 ---
 
+## Quartz / build
+
+- [ ] **Graph: hide MOC nodes**: implement a `hideInGraph: true` frontmatter flag, propagate it through `contentIndex.tsx` (`ContentDetails`), and filter those nodes out in `graph.inline.ts`. Then set the flag on `MOC.md` and each `_FolderName.md`.
+
+---
+
 ## Structural enhancements
 
 - [ ] **MOC.md**: add a "Computational neuroscience and reproducibility" structural axis (pending decision on `computational` domain above).

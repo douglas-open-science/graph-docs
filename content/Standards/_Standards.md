@@ -2,14 +2,16 @@
 type: MOC
 tags:
   - MOC
+  - type/MOC
+
 ---
 # Standards, Terminologies and Ontologies
 
-*[[MOC]]*
-
-This index covers all data format standards, metadata frameworks, terminologies, and ontologies in the graph. Sections open with cross-domain research data management standards before moving to domain-specific formats, following the same order as [[_Platforms]].
+This index covers all data format standards, metadata frameworks, terminologies, and ontologies in the graph.
 
 ## Research data management
+
+*[[tags/domain/multimodal|domain/multimodal]]*
 
 Metadata vocabularies, provenance standards, and persistent identifier schemes that enable FAIR data management across all research domains.
 
@@ -21,6 +23,8 @@ Metadata vocabularies, provenance standards, and persistent identifier schemes t
 - [[ROR]] (Research Organization Registry) provides persistent identifiers for research institutions.
 
 ## Neuroimaging
+
+*[[tags/domain/neuroimaging|domain/neuroimaging]]*
 
 Data format standards, metadata frameworks, and annotation vocabularies for brain imaging data.
 
@@ -36,6 +40,8 @@ Data format standards, metadata frameworks, and annotation vocabularies for brai
 
 ## Bioimaging
 
+*[[tags/domain/bioimaging|domain/bioimaging]]*
+
 File formats and metadata standards for biological microscopy and bioimaging data.
 
 - [[OME File Formats]] covers the two [[OME]] file formats: OME-TIFF for archival use and OME-Zarr for cloud-native large datasets.
@@ -43,6 +49,8 @@ File formats and metadata standards for biological microscopy and bioimaging dat
 - [[SWC]] is a widely adopted format for three-dimensional neuronal and glial morphology reconstructions, endorsed by [[INCF]] in 2024.
 
 ## Neurophysiology
+
+*[[tags/domain/electrophysiology|domain/electrophysiology]]*
 
 File formats and annotation standards for electrophysiology, EEG, and computational neuroscience data.
 
@@ -55,6 +63,8 @@ File formats and annotation standards for electrophysiology, EEG, and computatio
 - [[SPARC SDS]] is the SPARC Data Structure, the NIH SPARC programme standard for peripheral nervous system data.
 
 ## Genomics and single-cell
+
+*[[tags/domain/genomics|domain/genomics]]*
 
 Sequencing file formats, variant standards, and single-cell data formats covering the pipeline from raw reads through to annotated expression matrices.
 
@@ -70,6 +80,8 @@ Sequencing file formats, variant standards, and single-cell data formats coverin
 
 ## Clinical data models and interoperability
 
+*[[tags/domain/clinical|domain/clinical]] · [[tags/domain/health|domain/health]]*
+
 Data models and exchange standards for structuring, querying, and sharing clinical and health data across systems and institutions.
 
 - [[CDISC]] provides clinical trial data standards (SDTM, ADaM, CDASH) for regulatory submissions.
@@ -78,6 +90,8 @@ Data models and exchange standards for structuring, querying, and sharing clinic
 - [[openEHR]] is a semantic EHR specification built around reusable archetypes and templates.
 
 ## Clinical classification and coding
+
+*[[tags/domain/clinical|domain/clinical]] · [[tags/domain/health|domain/health]]*
 
 Terminologies and classification systems for diagnoses, procedures, observations, and research data coding in clinical and health settings.
 
@@ -92,6 +106,8 @@ Terminologies and classification systems for diagnoses, procedures, observations
 
 ## Drug and chemical terminologies
 
+*[[tags/domain/clinical|domain/clinical]]*
+
 Controlled vocabularies for drugs, chemicals, and adverse events used in pharmacological research and clinical trials.
 
 - [[ATC]] is the WHO Anatomical Therapeutic Chemical classification, the international standard for drug utilisation and an [[OMOP CDM]] vocabulary.
@@ -101,6 +117,8 @@ Controlled vocabularies for drugs, chemicals, and adverse events used in pharmac
 - [[RxNorm]] is the NLM standard for clinical drug names and identifiers and the primary drug vocabulary in [[OMOP CDM]].
 
 ## Disease, phenotype, and variant curation
+
+*[[tags/domain/genomics|domain/genomics]] · [[tags/domain/clinical|domain/clinical]]*
 
 Ontologies and reference resources for classifying diseases, annotating phenotypes, and curating the clinical significance of genomic variants.
 
@@ -112,9 +130,3 @@ Ontologies and reference resources for classifying diseases, annotating phenotyp
 - [[NBO]] (Neurobehavior Ontology) describes behavioural phenotypes in both humans and model organisms.
 - [[OMIM]] (Online Mendelian Inheritance in Man) is a curated compendium of gene-disease relationships, identified by MIM numbers.
 - [[ORDO]] (Orphanet Rare Disease Ontology) is the European standard classification for rare neurological diseases.
-
-## Filtering
-
-`type:` — `standard` | `terminology` | `framework`
-
-`domain:` — `neuroimaging` | `electrophysiology` | `clinical` | `genomics` | `bioimaging` | `health`

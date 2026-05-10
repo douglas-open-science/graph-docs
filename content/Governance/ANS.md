@@ -4,14 +4,14 @@ aliases:
   - ANS
   - Agence du Numérique en Santé
 website: https://esante.gouv.fr
-type: infrastructure
-scope: french
-domain:
-  - clinical
-  - health
 status: active
 founded: 2019
 parent_org: French Ministry of Health (Direction Générale de l'Offre de Soins)
+tags:
+  - type/infrastructure
+  - domain/clinical
+  - domain/health
+
 ---
 
 # ANS — Agence du Numérique en Santé

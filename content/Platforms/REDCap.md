@@ -4,15 +4,13 @@ aliases:
   - Research Electronic Data Capture
   - REDCap+
 website: https://www.project-redcap.org
-type: platform
-scope: international
-domain:
-  - clinical
 status: active
 founded: 2004
 parent_org: Vanderbilt University
 tags:
   - icm/uses
+  - type/platform
+  - domain/clinical
 verified: true
 ---
 

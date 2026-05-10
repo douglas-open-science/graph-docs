@@ -3,14 +3,14 @@ name: UK Biobank
 aliases:
   - UKB
 website: https://www.ukbiobank.ac.uk
-type: biobank
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2006
 parent_org: UK Research and Innovation / Wellcome Trust / British Heart Foundation
 verified: true
+tags:
+  - type/biobank
+  - domain/multimodal
+
 ---
 
 # UK Biobank

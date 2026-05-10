@@ -5,14 +5,14 @@ aliases:
   - NCBI SRA
   - Sequence Read Archive
 website: https://www.ncbi.nlm.nih.gov/sra
-type: repository
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2009
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
 verified: true
+tags:
+  - type/repository
+  - domain/genomics
+
 ---
 
 # SRA — NCBI Sequence Read Archive

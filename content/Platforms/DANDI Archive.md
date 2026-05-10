@@ -3,14 +3,14 @@ name: DANDI Archive
 aliases:
   - DANDI
 website: https://dandiarchive.org
-type: repository
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2020
 parent_org: NIH BRAIN Initiative / Simons Foundation
 verified: true
+tags:
+  - type/repository
+  - domain/multimodal
+
 ---
 
 # DANDI Archive

@@ -6,13 +6,13 @@ aliases:
   - European Bioinformatics Institute
   - EBI
 website: https://www.embl.org
-type: institute
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 1974
 parent_org: EMBL Member States (27 countries)
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # EMBL — European Molecular Biology Laboratory

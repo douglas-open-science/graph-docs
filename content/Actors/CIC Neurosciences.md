@@ -6,16 +6,14 @@ aliases:
   - INSERM CIC-1422
   - CIC Pitié Neurosciences
 website: https://www.cic-neurosciences.com
-type: facility
-scope: french
-domain:
-  - clinical
-  - multimodal
 status: active
 founded: 1995
 parent_org: Inserm / AP-HP
 tags:
   - icm/participates
+  - type/facility
+  - domain/clinical
+  - domain/multimodal
 verified: true
 ---
 

@@ -4,14 +4,14 @@ aliases:
   - Regieorgaan Open Science
   - NPOS
 website: https://www.openscience.nl
-type: initiative
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 2023
 parent_org: NWO (Netherlands Research Council)
 verified: true
+tags:
+  - type/initiative
+  - domain/multimodal
+
 ---
 
 # Open Science NL

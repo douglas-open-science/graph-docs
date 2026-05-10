@@ -4,14 +4,14 @@ aliases:
   - OpenAIRE AMKE
   - OpenAIRE Nexus
 website: https://www.openaire.eu
-type: infrastructure
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 2009
 parent_org: EU / OpenAIRE consortium (50+ organisations)
 verified: true
+tags:
+  - type/infrastructure
+  - domain/multimodal
+
 ---
 
 # OpenAIRE

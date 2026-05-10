@@ -4,13 +4,13 @@ aliases:
   - Florey Institute of Neuroscience and Mental Health
   - Florey Institute
 website: https://florey.edu.au
-type: institute
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2012
 parent_org: University of Melbourne
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # The Florey — Florey Institute of Neuroscience and Mental Health

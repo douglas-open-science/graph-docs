@@ -3,14 +3,14 @@ name: Neurobagel
 aliases:
   - Nipoppy
 website: https://neurobagel.org
-type: platform
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2021
 parent_org: McGill University / CONP / ReproNim
 verified: true
+tags:
+  - type/platform
+  - domain/multimodal
+
 ---
 
 # Neurobagel

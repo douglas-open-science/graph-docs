@@ -3,16 +3,14 @@ name: European Advanced Translational Research Infrastructure
 aliases:
   - EATRIS
 website: https://eatris.eu
-type: infrastructure
-scope: european
-domain:
-  - clinical
-  - multimodal
 status: active
 founded: 2013
 parent_org: ESFRI
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/clinical
+  - domain/multimodal
 verified: true
 ---
 

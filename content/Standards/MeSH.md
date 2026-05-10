@@ -4,14 +4,14 @@ aliases:
   - MeSH
   - MeSH terms
 website: https://www.nlm.nih.gov/mesh/
-type: terminology
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 1960
 parent_org: National Library of Medicine (NLM) / NIH
 verified: true
+tags:
+  - type/terminology
+  - domain/multimodal
+
 ---
 
 # MeSH — Medical Subject Headings

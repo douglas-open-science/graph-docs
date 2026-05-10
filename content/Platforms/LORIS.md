@@ -3,15 +3,15 @@ name: Longitudinal Online Research and Imaging System
 aliases:
   - LORIS
 website: https://loris.ca
-type: platform
-scope: international
-domain:
-  - neuroimaging
-  - clinical
 status: active
 founded: 2002
 parent_org: McGill University / MCIN
 verified: true
+tags:
+  - type/platform
+  - domain/neuroimaging
+  - domain/clinical
+
 ---
 
 # LORIS — Longitudinal Online Research and Imaging System

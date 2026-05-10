@@ -5,16 +5,16 @@ aliases:
   - RGPD
   - Regulation (EU) 2016/679
 website: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679
-type: policy
-scope: european
-domain:
-  - health
-  - clinical
-  - genomics
 status: active
 founded: 2016
 parent_org: European Parliament and Council of the European Union
 verified: true
+tags:
+  - type/policy
+  - domain/health
+  - domain/clinical
+  - domain/genomics
+
 ---
 
 # GDPR — General Data Protection Regulation

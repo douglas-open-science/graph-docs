@@ -3,15 +3,15 @@ name: Online Mendelian Inheritance in Man
 aliases:
   - OMIM
 website: https://omim.org
-type: terminology
-scope: international
-domain:
-  - genomics
-  - clinical
 status: active
 founded: 1966
 parent_org: Johns Hopkins University / McKusick-Nathans Institute of Genetic Medicine
 verified: true
+tags:
+  - type/terminology
+  - domain/genomics
+  - domain/clinical
+
 ---
 
 # OMIM — Online Mendelian Inheritance in Man

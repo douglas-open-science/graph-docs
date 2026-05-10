@@ -3,13 +3,13 @@ name: TransCelerate BioPharma
 aliases:
   - TransCelerate
 website: https://www.transceleratebiopharmainc.com
-type: initiative
-scope: international
-domain:
-  - clinical
 status: active
 founded: 2012
 verified: true
+tags:
+  - type/initiative
+  - domain/clinical
+
 ---
 
 # TransCelerate BioPharma

@@ -3,15 +3,15 @@ name: BrainLife.io
 aliases:
   - BrainLife
 website: https://brainlife.io
-type: platform
-scope: international
-domain:
-  - neuroimaging
-  - reproducibility
 status: active
 founded: 2017
 parent_org: Indiana University / NIH
 verified: true
+tags:
+  - type/platform
+  - domain/neuroimaging
+  - domain/reproducibility
+
 ---
 
 # BrainLife.io

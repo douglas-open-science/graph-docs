@@ -4,15 +4,15 @@ aliases:
   - DCAT
   - W3C DCAT
 website: https://www.w3.org/TR/vocab-dcat/
-type: standard
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2014
 parent_org: W3C (World Wide Web Consortium)
 icon:
 verified: true
+tags:
+  - type/standard
+  - domain/multimodal
+
 ---
 
 # DCAT — Data Catalog Vocabulary

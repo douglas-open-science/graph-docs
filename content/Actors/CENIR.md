@@ -4,17 +4,15 @@ aliases:
   - Centre de NeuroImagerie de Recherche
   - ICM Neuroimaging Centre
 website: https://cenir.institutducerveau.org
-type: facility
-scope: french
-domain:
-  - neuroimaging
-  - electrophysiology
-  - clinical
 status: active
 founded: 2010
 parent_org: Paris Brain Institute
 tags:
   - icm/participates
+  - type/facility
+  - domain/neuroimaging
+  - domain/electrophysiology
+  - domain/clinical
 verified: true
 ---
 

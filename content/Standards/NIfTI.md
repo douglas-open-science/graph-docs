@@ -7,15 +7,13 @@ aliases:
   - .nii
   - .nii.gz
 website: https://nifti.nimh.nih.gov
-type: standard
-scope: international
-domain:
-  - neuroimaging
 status: active
 founded: 2004
 parent_org: NIfTI Data Format Working Group (NIH / NIMH)
 tags:
   - icm/uses
+  - type/standard
+  - domain/neuroimaging
 icon:
 verified: true
 ---

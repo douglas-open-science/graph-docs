@@ -5,15 +5,13 @@ aliases:
   - ELIXIR-FR
   - French Bioinformatics Institute
 website: https://www.france-bioinformatique.fr
-type: infrastructure
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2012
 parent_org: CNRS / INRAE / CEA / Inserm
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/multimodal
 verified: true
 ---
 

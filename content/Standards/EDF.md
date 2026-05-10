@@ -5,16 +5,14 @@ aliases:
   - EDF+
   - European Data Format Plus
 website: https://www.edfplus.info
-type: standard
-scope: international
-domain:
-  - electrophysiology
-  - clinical
 status: active
 founded: 1992
 parent_org: EDF+ community (Bob Kemp / Josip Värri; no formal governance body)
 tags:
   - icm/uses
+  - type/standard
+  - domain/electrophysiology
+  - domain/clinical
 verified: true
 ---
 

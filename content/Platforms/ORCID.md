@@ -3,15 +3,13 @@ name: Open Researcher and Contributor ID
 aliases:
   - ORCID
 website: https://orcid.org
-type: infrastructure
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2012
 parent_org: Independent non-profit membership organisation
 tags:
   - icm/uses
+  - type/infrastructure
+  - domain/multimodal
 verified: true
 ---
 

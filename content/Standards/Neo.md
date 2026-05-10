@@ -3,13 +3,13 @@ name: Neo
 aliases:
   - python-neo
 website: https://neo.readthedocs.io
-type: framework
-scope: international
-domain:
-  - electrophysiology
 status: active
 founded: 2010
 parent_org: NeuralEnsemble (community umbrella)
+tags:
+  - type/framework
+  - domain/electrophysiology
+
 ---
 
 # Neo

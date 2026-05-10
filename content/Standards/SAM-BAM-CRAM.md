@@ -7,15 +7,13 @@ aliases:
   - SAM/BAM/CRAM
   - htslib formats
 website: https://samtools.github.io/hts-specs/
-type: standard
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2009
 parent_org: GA4GH / hts-specs community
 tags:
   - icm/uses
+  - type/standard
+  - domain/genomics
 verified: true
 ---
 # SAM / BAM / CRAM — Sequence Alignment Formats

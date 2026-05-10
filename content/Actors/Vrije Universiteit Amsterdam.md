@@ -5,14 +5,14 @@ aliases:
   - VU
   - Vrije Universiteit
 website: https://vu.nl
-type: institute
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 1880
 parent_org: Independent (publicly funded)
 verified: true
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # Vrije Universiteit Amsterdam

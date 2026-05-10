@@ -3,14 +3,14 @@ name: bioRxiv
 aliases:
   - biorxiv
 website: https://www.biorxiv.org
-type: platform
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2013
 parent_org: Cold Spring Harbor Laboratory
 verified: true
+tags:
+  - type/platform
+  - domain/multimodal
+
 ---
 
 # bioRxiv

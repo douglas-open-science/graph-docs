@@ -4,16 +4,16 @@ aliases:
   - NDA
   - NIMH NDA
 website: https://nda.nih.gov
-type: repository
-scope: international
-domain:
-  - neuroimaging
-  - clinical
-  - genomics
 status: active
 founded: 2012
 parent_org: National Institute of Mental Health (NIH)
 verified: false
+tags:
+  - type/repository
+  - domain/neuroimaging
+  - domain/clinical
+  - domain/genomics
+
 ---
 
 # NIMH Data Archive (NDA)

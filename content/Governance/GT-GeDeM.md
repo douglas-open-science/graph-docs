@@ -4,16 +4,14 @@ aliases:
   - GT GeDeM
   - Groupe de Travail Gestion des Données en Microscopie
 website: https://rtmfm.cnrs.fr/gt/gt-gedem/
-type: working-group
-scope: french
-domain:
-  - bioimaging
-  - multimodal
 status: active
 founded: 2017
 parent_org: RTmfm (Réseau Technologique Microscopie Fluorescence Multidimensionnelle) / CNRS MITI
 tags:
   - icm/participates
+  - type/working-group
+  - domain/bioimaging
+  - domain/multimodal
 verified: true
 ---
 

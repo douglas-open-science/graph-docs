@@ -3,14 +3,14 @@ name: Global Alliance for Genomics and Health
 aliases:
   - GA4GH
 website: https://www.ga4gh.org
-type: consortium
-scope: international
-domain:
-  - genomics
-  - clinical
 status: active
 founded: 2013
 verified: true
+tags:
+  - type/consortium
+  - domain/genomics
+  - domain/clinical
+
 ---
 
 # GA4GH — Global Alliance for Genomics and Health

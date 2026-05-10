@@ -7,15 +7,13 @@ aliases:
   - Fonds National pour la Science Ouverte
   - FNSO
 website: https://www.ouvrirlascience.fr
-type: policy
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2018
 parent_org: Ministere de l'Enseignement Superieur et de la Recherche
 tags:
   - icm/uses
+  - type/policy
+  - domain/multimodal
 verified: true
 ---
 

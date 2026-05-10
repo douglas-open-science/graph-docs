@@ -1,0 +1,80 @@
+import { PageLayout, SharedLayout } from "./quartz/cfg"
+import * as Component from "./quartz/components"
+import LogoTitle from "./quartz/components/LogoTitle"
+
+// Tags that are structural/internal and should not appear in the public tag list
+const HIDDEN_TAGS = new Set(["MOC", "type/MOC"])
+
+// Explorer config: filter out admin/structural nodes that don't belong in the public sidebar
+const explorerConfig = {
+  filterFn: (node: any) => ![
+    "tags",        // Quartz tag index
+    "CONTRIBUTE",  // linked from footer instead
+  ].includes(node.slugSegment),
+}
+
+// components shared across all pages
+export const sharedPageComponents: SharedLayout = {
+  head: Component.Head(),
+  header: [],
+  afterBody: [],
+  footer: Component.Footer({
+    links: {
+      GitLab: "https://gitlab.com/icm-institute/dac/opensciencegraph",
+      Contribute: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTE.md",
+      License: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md",
+    },
+  }),
+}
+
+
+// components for pages that display a single page (e.g. a single note)
+
+export const defaultContentPageLayout: PageLayout = {
+  beforeBody: [
+    Component.Breadcrumbs(),
+    // Component.ArticleTitle(),
+    // Component.ContentMeta(),
+    // Component.TagList(),
+  ],
+  left: [
+    LogoTitle(),
+    Component.MobileOnly(Component.Spacer()),
+    Component.Search(),
+    Component.Darkmode(),
+    Component.DesktopOnly(Component.Explorer(explorerConfig)),
+  ],
+  right: [
+    Component.Graph({
+      // Hide ICM-specific and structural tag nodes from the graph; tags are kept in frontmatter
+      localGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
+      globalGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
+    }),
+    Component.TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) }),
+    Component.DesktopOnly(Component.TableOfContents()),
+    Component.Backlinks(),
+  ],
+  header: [],
+}
+
+// components for pages that display lists of pages  (e.g. tags or folders)
+export const defaultListPageLayout: PageLayout = {
+  beforeBody: [Component.Breadcrumbs()],
+  left: [
+    LogoTitle(),
+    Component.MobileOnly(Component.Spacer()),
+    Component.Search(),
+    Component.Darkmode(),
+    Component.DesktopOnly(Component.Explorer(explorerConfig)),
+  ],
+  right: [
+    Component.Graph({
+      // Hide ICM-specific and structural tag nodes from the graph; tags are kept in frontmatter
+      localGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
+      globalGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
+    }),
+    Component.TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) }),
+    Component.DesktopOnly(Component.TableOfContents()),
+    Component.Backlinks(),
+  ],
+}

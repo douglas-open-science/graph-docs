@@ -4,14 +4,14 @@ aliases:
   - NIH DMS Policy
   - NOT-OD-21-013
 website: https://sharing.nih.gov/data-management-and-sharing-policy
-type: policy
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2023
 parent_org: National Institutes of Health
 verified: true
+tags:
+  - type/policy
+  - domain/multimodal
+
 ---
 
 # NIH Data Management and Sharing Policy

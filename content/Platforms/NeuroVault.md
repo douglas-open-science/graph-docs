@@ -3,14 +3,14 @@ name: NeuroVault
 aliases:
   - NeuroVault.org
 website: https://neurovault.org
-type: repository
-scope: international
-domain:
-  - neuroimaging
 status: active
 founded: 2013
 parent_org: Stanford University / Poldrack Lab
 verified: true
+tags:
+  - type/repository
+  - domain/neuroimaging
+
 ---
 
 # NeuroVault

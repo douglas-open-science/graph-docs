@@ -3,14 +3,14 @@ name: HDR UK
 aliases:
   - Health Data Research UK
 website: https://www.hdruk.ac.uk
-type: infrastructure
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2018
 parent_org: UKRI / DHSC / Wellcome Trust / BHF / Cancer Research UK / ESRC / EPSRC (9 funders total)
 verified: true
+tags:
+  - type/infrastructure
+  - domain/multimodal
+
 ---
 
 # HDR UK — Health Data Research UK

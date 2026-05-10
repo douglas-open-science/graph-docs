@@ -4,15 +4,15 @@ aliases:
   - OSF
   - Center for Open Science
 website: https://osf.io
-type: platform
-scope: international
-domain:
-  - reproducibility
-  - multimodal
 status: active
 founded: 2013
 parent_org: Center for Open Science
 verified: true
+tags:
+  - type/platform
+  - domain/reproducibility
+  - domain/multimodal
+
 ---
 
 # OSF — Open Science Framework / Center for Open Science

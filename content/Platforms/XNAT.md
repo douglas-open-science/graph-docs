@@ -3,15 +3,13 @@ name: Extensible Neuroimaging Archive Toolkit
 aliases:
   - XNAT
 website: https://www.xnat.org
-type: platform
-scope: international
-domain:
-  - neuroimaging
 status: active
 founded: 2004
 parent_org: Washington University School of Medicine
 tags:
   - icm/uses
+  - type/platform
+  - domain/neuroimaging
 verified: true
 ---
 

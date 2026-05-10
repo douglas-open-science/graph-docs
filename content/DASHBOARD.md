@@ -6,6 +6,8 @@ publish: false
 
 Maintenance queries for the Open Neuroscience Graph. All queries use Dataview.
 
+Classification (type, domain, scope) is expressed entirely through prefixed tags (`type/`, `domain/`, `scope/`). The standalone `type` field is retained only on MOC files to allow simple exclusion in queries.
+
 ---
 
 ## Unverified nodes
@@ -13,10 +15,10 @@ Maintenance queries for the Open Neuroscience Graph. All queries use Dataview.
 Nodes where `verified` is absent or explicitly `false`. Review against primary sources before setting `verified: true`.
 
 ```dataview
-TABLE type, scope, domain
+TABLE tags
 FROM ""
-WHERE (!verified OR verified = false) AND type != "MOC" AND type != "landscape"
-SORT type ASC
+WHERE (!verified OR verified = false) AND type != "MOC" AND !contains(tags, "type/perspective")
+SORT file.name ASC
 ```
 
 ---
@@ -26,9 +28,9 @@ SORT type ASC
 Nodes with no `sources` field — claims in these nodes have no recorded primary source.
 
 ```dataview
-TABLE type, scope
+TABLE tags
 FROM ""
-WHERE !sources AND type != "MOC" AND type != "landscape"
+WHERE !sources AND type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.name ASC
 ```
 
@@ -37,9 +39,9 @@ SORT file.name ASC
 ## Nodes missing website
 
 ```dataview
-TABLE type, scope
+TABLE tags
 FROM ""
-WHERE !website AND type != "MOC" AND type != "landscape"
+WHERE !website AND type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.name ASC
 ```
 
@@ -52,9 +54,9 @@ Coverage distribution across data domains.
 ```dataview
 TABLE length(rows) AS count
 FROM ""
-WHERE domain
-FLATTEN domain
-GROUP BY domain
+WHERE any(tags, (t) => startswith(t, "domain/"))
+FLATTEN filter(tags, (t) => startswith(t, "domain/")) AS tag
+GROUP BY tag
 SORT length(rows) DESC
 ```
 
@@ -65,21 +67,9 @@ SORT length(rows) DESC
 ```dataview
 TABLE length(rows) AS count
 FROM ""
-WHERE type AND type != "MOC" AND type != "landscape"
-FLATTEN type
-GROUP BY type
-SORT length(rows) DESC
-```
-
----
-
-## Nodes by scope
-
-```dataview
-TABLE length(rows) AS count
-FROM ""
-WHERE scope AND type != "MOC" AND type != "landscape"
-GROUP BY scope
+WHERE any(tags, (t) => startswith(t, "type/")) AND !contains(tags, "type/MOC") AND !contains(tags, "type/perspective")
+FLATTEN filter(tags, (t) => startswith(t, "type/") AND t != "type/MOC" AND t != "type/perspective") AS tag
+GROUP BY tag
 SORT length(rows) DESC
 ```
 
@@ -90,9 +80,9 @@ SORT length(rows) DESC
 Nodes tagged `icm/uses` or `icm/participates`.
 
 ```dataview
-TABLE type, scope, domain
+TABLE tags
 FROM #icm/uses OR #icm/participates
-SORT type ASC
+SORT file.name ASC
 ```
 
 ---
@@ -100,9 +90,9 @@ SORT type ASC
 ## Recently modified
 
 ```dataview
-TABLE file.mtime AS modified, type
+TABLE file.mtime AS modified, tags
 FROM ""
-WHERE type != "MOC" AND type != "landscape"
+WHERE type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.mtime DESC
 LIMIT 20
 ```
@@ -114,9 +104,8 @@ LIMIT 20
 Once `last_reviewed` is added to the template, use this query to surface nodes not reviewed in the past 12 months.
 
 ```dataview
-TABLE last_reviewed, type
+TABLE last_reviewed, tags
 FROM ""
 WHERE last_reviewed AND date(last_reviewed) < date(today) - dur(365 days)
 SORT last_reviewed ASC
 ```
-

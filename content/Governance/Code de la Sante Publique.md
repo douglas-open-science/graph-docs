@@ -4,15 +4,15 @@ aliases:
   - CSP
   - French Public Health Code
 website: https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665/
-type: policy
-scope: french
-domain:
-  - clinical
-  - health
 status: active
 founded: 1953
 parent_org: French Government / Ministère de la Santé
 verified: true
+tags:
+  - type/policy
+  - domain/clinical
+  - domain/health
+
 ---
 
 # Code de la Santé Publique — French Public Health Code

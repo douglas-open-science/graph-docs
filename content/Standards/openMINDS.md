@@ -3,14 +3,14 @@ name: Open Metadata Initiative for Neuroscience Data Structures
 aliases:
   - openMINDS
 website: https://openminds.ebrains.eu
-type: framework
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 2020
 parent_org: EBRAINS / Human Brain Project
 verified: true
+tags:
+  - type/framework
+  - domain/multimodal
+
 ---
 
 # openMINDS — Open Metadata Initiative for Neuroscience Data Structures

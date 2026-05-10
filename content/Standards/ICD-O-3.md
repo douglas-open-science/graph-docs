@@ -5,13 +5,13 @@ aliases:
   - ICD-O
   - ICD-O-3.2
 website: https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology
-type: terminology
-scope: international
-domain:
-  - clinical
 status: active
 founded: 2000
 parent_org: WHO / IARC (International Agency for Research on Cancer)
+tags:
+  - type/terminology
+  - domain/clinical
+
 ---
 
 # ICD-O-3 — International Classification of Diseases for Oncology, 3rd Edition

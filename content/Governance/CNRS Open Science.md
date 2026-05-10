@@ -3,15 +3,13 @@ name: CNRS Direction Science Ouverte
 aliases:
   - CNRS Open Science
 website: https://www.cnrs.fr/fr/cnrsinfo/la-science-ouverte-au-cnrs
-type: policy
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2019
 parent_org: CNRS
 tags:
   - icm/uses
+  - type/policy
+  - domain/multimodal
 verified: true
 ---
 

@@ -3,15 +3,13 @@ name: France BioImaging
 aliases:
   - FBI
 website: https://france-bioimaging.org
-type: infrastructure
-scope: french
-domain:
-  - bioimaging
 status: active
 founded: 2012
 parent_org: Investissements d'Avenir PIA / ANR
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/bioimaging
 verified: true
 ---
 

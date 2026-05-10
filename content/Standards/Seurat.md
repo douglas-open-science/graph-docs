@@ -3,14 +3,14 @@ name: Seurat
 aliases:
   - Seurat object
 website: https://satijalab.org/seurat/
-type: standard
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2015
 parent_org: Satija Lab / New York Genome Center
 verified: true
+tags:
+  - type/standard
+  - domain/genomics
+
 ---
 
 # Seurat

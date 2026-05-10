@@ -4,12 +4,12 @@ aliases:
   - Allen Institute
   - AIBS
 website: https://alleninstitute.org/division/brain-science/
-type: institute
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2003
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # Allen Institute for Brain Science

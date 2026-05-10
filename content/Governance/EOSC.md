@@ -3,14 +3,14 @@ name: European Open Science Cloud
 aliases:
   - EOSC
 website: https://eosc.eu
-type: infrastructure
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 2018
 parent_org: European Commission
 verified: true
+tags:
+  - type/infrastructure
+  - domain/multimodal
+
 ---
 
 # EOSC — European Open Science Cloud

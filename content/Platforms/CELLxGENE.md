@@ -5,14 +5,14 @@ aliases:
   - CellxGene
   - CZ CELLxGENE
 website: https://cellxgene.cziscience.com
-type: platform
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2021
 parent_org: Chan Zuckerberg Initiative (CZI)
 verified: true
+tags:
+  - type/platform
+  - domain/genomics
+
 ---
 
 # CZ CELLxGENE Discover

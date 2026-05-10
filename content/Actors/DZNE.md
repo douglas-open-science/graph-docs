@@ -4,13 +4,13 @@ aliases:
   - German Centre for Neurodegenerative Diseases
   - Deutsches Zentrum für Neurodegenerative Erkrankungen
 website: https://www.dzne.de
-type: institute
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2009
 parent_org: Helmholtz Association
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # DZNE — German Centre for Neurodegenerative Diseases

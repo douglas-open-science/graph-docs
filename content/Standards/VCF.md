@@ -4,15 +4,13 @@ aliases:
   - VCF
   - BCF
 website: https://samtools.github.io/hts-specs/VCFv4.4.pdf
-type: standard
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2010
 parent_org: GA4GH / hts-specs community
 tags:
   - icm/uses
+  - type/standard
+  - domain/genomics
 verified: true
 ---
 

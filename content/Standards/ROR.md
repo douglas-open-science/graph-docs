@@ -3,15 +3,13 @@ name: Research Organization Registry
 aliases:
   - ROR
 website: https://ror.org
-type: standard
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2019
 parent_org:
 tags:
   - icm/uses
+  - type/standard
+  - domain/multimodal
 verified: true
 ---
 

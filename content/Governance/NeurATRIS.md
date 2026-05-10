@@ -4,15 +4,13 @@ aliases:
   - Infrastructure de Recherche Translationnelle pour les Biothérapies en Neurosciences
   - Translational Research Infrastructure for Biotherapies in Neurosciences
 website: https://www.neuratris.com
-type: infrastructure
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2012
 parent_org: CEA / Investissements d'Avenir PIA
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/multimodal
 verified: true
 ---
 

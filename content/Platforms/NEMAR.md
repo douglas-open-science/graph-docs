@@ -3,15 +3,15 @@ name: NEMAR
 aliases:
   - NeuroElectroMagnetic data Archive and tools Resource
 website: https://nemar.org
-type: platform
-scope: international
-domain:
-  - neuroimaging
-  - electrophysiology
 status: active
 founded: 2019
 parent_org: UCSD Swartz Center for Computational Neuroscience / Stanford University
 verified: true
+tags:
+  - type/platform
+  - domain/neuroimaging
+  - domain/electrophysiology
+
 ---
 
 # NEMAR — NeuroElectroMagnetic Data Archive and Tools Resource

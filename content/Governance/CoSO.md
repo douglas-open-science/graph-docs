@@ -4,15 +4,13 @@ aliases:
   - CoSO
   - Comité pour la Science Ouverte
 website: https://www.ouvrirlascience.fr/le-comite-pour-la-science-ouverte/
-type: working-group
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2018
 parent_org: Ministere de l'Enseignement Superieur et de la Recherche
 tags:
   - icm/participates
+  - type/working-group
+  - domain/multimodal
 verified: true
 ---
 

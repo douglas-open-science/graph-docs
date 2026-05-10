@@ -3,15 +3,13 @@ name: Infrastructures Nationales en Biologie Santé
 aliases:
   - INBS
 website: https://www.insb.cnrs.fr/fr/infrastructures-nationales
-type: infrastructure
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2011
 parent_org: CNRS / Investissements d'Avenir PIA
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/multimodal
 verified: true
 ---
 

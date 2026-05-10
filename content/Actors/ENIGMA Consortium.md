@@ -3,16 +3,15 @@ name: ENIGMA Consortium
 aliases:
   - ENIGMA
 website: https://enigma.ini.usc.edu
-type: consortium
-scope: international
-domain:
-  - neuroimaging
-  - genomics
 status: active
 founded: 2009
 parent_org: University of Southern California / Keck School of Medicine
 tags:
   - icm/participates
+  - type/consortium
+  - domain/neuroimaging
+  - domain/genomics
+
 ---
 
 # ENIGMA Consortium

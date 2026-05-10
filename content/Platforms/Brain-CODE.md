@@ -4,14 +4,14 @@ aliases:
   - BrainCODE
   - Ontario Brain Institute Brain-CODE
 website: https://www.braincode.ca
-type: platform
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2012
 parent_org: Ontario Brain Institute
 verified: true
+tags:
+  - type/platform
+  - domain/multimodal
+
 ---
 
 # Brain-CODE

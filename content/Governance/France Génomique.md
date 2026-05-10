@@ -3,14 +3,14 @@ name: France Génomique
 aliases:
   - France Genomique
 website: https://www.france-genomique.org
-type: infrastructure
-scope: french
-domain:
-  - genomics
 status: active
 founded: 2012
 parent_org: ANR / Investissements d'Avenir PIA
 verified: true
+tags:
+  - type/infrastructure
+  - domain/genomics
+
 ---
 
 # France Génomique

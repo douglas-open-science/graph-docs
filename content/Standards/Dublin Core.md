@@ -5,14 +5,14 @@ aliases:
   - DCMI
   - DC
 website: https://dublincore.org
-type: standard
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 1995
 parent_org: Dublin Core Metadata Initiative
 verified: true
+tags:
+  - type/standard
+  - domain/multimodal
+
 ---
 
 # Dublin Core — Dublin Core Metadata Initiative

@@ -3,16 +3,14 @@ name: Assistance Publique Hopitaux de Paris
 aliases:
   - AP-HP
 website: https://www.aphp.fr
-type: infrastructure
-scope: french
-domain:
-  - clinical
-  - health
 status: active
 founded: 1849
 parent_org: French Ministry of Health
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/clinical
+  - domain/health
 verified: true
 ---
 

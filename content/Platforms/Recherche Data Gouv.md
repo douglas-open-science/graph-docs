@@ -4,15 +4,13 @@ aliases:
   - Entrepot national de donnees de recherche
   - RDG
 website: https://recherche.data.gouv.fr
-type: repository
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2021
 parent_org: Ministere de l'Enseignement Superieur et de la Recherche (MESR)
 tags:
   - icm/uses
+  - type/repository
+  - domain/multimodal
 verified: true
 ---
 

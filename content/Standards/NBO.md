@@ -3,15 +3,15 @@ name: Neurobehavior Ontology
 aliases:
   - NBO
 website: https://obofoundry.org/ontology/nbo.html
-type: terminology
-scope: international
-domain:
-  - behavior
-  - clinical
 status: active
 founded: 2009
 parent_org: OBO Foundry / NBO Consortium
 verified: true
+tags:
+  - type/terminology
+  - domain/behavior
+  - domain/clinical
+
 ---
 
 # Neurobehavior Ontology (NBO)

@@ -3,13 +3,13 @@ name: BRAIN Initiative Cell Atlas Network
 aliases:
   - BICAN
 website: https://braininitiative.nih.gov/brain-programs/cell-atlas
-type: consortium
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2021
 parent_org: NIH BRAIN Initiative
+tags:
+  - type/consortium
+  - domain/multimodal
+
 ---
 
 # BICAN — BRAIN Initiative Cell Atlas Network

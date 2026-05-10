@@ -5,13 +5,13 @@ aliases:
   - Nash Family Department of Neuroscience
   - Friedman Brain Institute
 website: https://icahn.mssm.edu/research/friedman
-type: institute
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2010
 parent_org: Icahn School of Medicine at Mount Sinai
+tags:
+  - type/institute
+  - domain/multimodal
+
 ---
 
 # Mount Sinai Neuroscience — Friedman Brain Institute / Nash Family Department

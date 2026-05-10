@@ -3,13 +3,13 @@ name: BIDS Steering Group
 aliases:
   - BIDS Governance
 website: https://bids.neuroimaging.io/governance
-type: working-group
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2019
 verified: true
+tags:
+  - type/working-group
+  - domain/multimodal
+
 ---
 
 # BIDS Steering Group

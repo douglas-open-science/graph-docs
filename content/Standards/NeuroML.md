@@ -4,14 +4,14 @@ aliases:
   - NeuroML
   - NeuroML2
 website: https://neuroml.org
-type: standard
-scope: international
-domain:
-  - computational
 status: active
 founded: 2001
 parent_org: NeuroML Editorial Board / Scientific Committee
 verified: true
+tags:
+  - type/standard
+  - domain/computational
+
 ---
 
 # NeuroML — Neural Open Markup Language

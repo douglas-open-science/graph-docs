@@ -30,39 +30,37 @@ Borderline cases: when an entity both conducts research and governs infrastructu
 | `name`       | ✅           | Full official name                                                                                                                                      |
 | `aliases`    | recommended | Acronym, alternate names, used by Obsidian for link resolution                                                                                          |
 | `website`    | ✅           | Primary URL                                                                                                                                             |
-| `type`       | ✅           | See controlled vocabulary below                                                                                                                         |
-| `scope`      | ✅           | `french` / `european` / `international`                                                                                                                 |
-| `domain`     | ✅           | One or more from controlled vocabulary below                                                                                                            |
 | `status`     | recommended | `active` / `legacy` / `proposed`                                                                                                                        |
-| `founded`    | recommended | Year as integer (e.g. `2014`)                                                                                                                                           |
+| `founded`    | recommended | Year as integer (e.g. `2014`)                                                                                                                           |
 | `parent_org` | optional    | Plain text only, no `[[wikilinks]]` in YAML. For entities with multiple governing organisations, use a YAML list (`- Org A` / `- Org B` under the field).              |
-| `tags`       | conditional | Add `icm/uses` or `icm/participates` only if confirmed                                                                                                                  |
+| `tags`       | ✅           | Classification via prefixed tags — see controlled vocabulary below. Add `icm/uses` or `icm/participates` only if confirmed.                             |
 | `verified`      | optional    | Set to `true` only after an active fact-check pass against primary sources. Remove or set `false` after any substantive factual edit until re-verified. |
 | `last_reviewed` | optional    | ISO date (`YYYY-MM-DD`). Set alongside `verified: true`. Enables Dataview queries to surface nodes not reviewed within the past year.                  |
 
 
-### `type` — controlled vocabulary
-`standard` · `terminology` · `framework` · `platform` · `repository` ·
-`infrastructure` · `facility` · `institute` · `consortium` · `initiative` ·
-`working-group` · `policy` · `biobank` · `landscape`
+### Tags — classification vocabulary
 
-### `domain` — controlled vocabulary
-`neuroimaging` · `electrophysiology` · `clinical` · `genomics` · `multimodal` ·
-`bioimaging` · `reproducibility` · `behavior` · `health`
+Classification is expressed entirely through prefixed tags. Every content node should carry at least one tag from each prefix.
 
-**Rule**: use `health` for administrative/EHR/public health data; use `clinical` for research trials and clinical research infrastructure.
+| Tag prefix | Controlled values |
+| --- | --- |
+| `type/` | `standard` · `terminology` · `framework` · `platform` · `repository` · `infrastructure` · `facility` · `institute` · `consortium` · `initiative` · `working-group` · `policy` · `biobank` · `perspective` |
+| `domain/` | `neuroimaging` · `electrophysiology` · `clinical` · `genomics` · `multimodal` · `bioimaging` · `behavior` · `health` · `reproducibility` |
 
-**Rule for `multimodal`**: use `multimodal` when an entity genuinely covers three or more specific data modalities, or when it is entirely domain-agnostic (e.g. a general-purpose repository like Zenodo). Do **not** combine `multimodal` with specific domain tags — `multimodal` already implies breadth. For entities covering exactly one or two specific domains, list those domains explicitly instead.
+**Rule for `domain/health` vs `domain/clinical`**: use `health` for administrative/EHR/public health data; use `clinical` for research trials and clinical research infrastructure.
 
-**Rule for `reproducibility`**: use `reproducibility` for entities whose primary purpose is improving the rigour, transparency, provenance, or re-executability of scientific results — regardless of data modality. This includes provenance standards, pre-registration infrastructure, reproducibility advocacy networks, and toolchains designed to make analyses re-executable. It may be combined with a specific data domain (e.g. `neuroimaging` + `reproducibility`) when the entity operates primarily within that domain.
+**Rule for `domain/multimodal`**: use `multimodal` when an entity genuinely covers three or more specific data modalities, or when it is entirely domain-agnostic (e.g. a general-purpose repository like Zenodo). Do not combine `multimodal` with specific domain tags — `multimodal` already implies breadth. For entities covering exactly one or two specific domains, list those domains explicitly instead.
 
-### `tags` — semantic ICM tags
+**Rule for `domain/reproducibility`**: use `reproducibility` for entities whose primary purpose is improving the rigour, transparency, provenance, or re-executability of scientific results — regardless of data modality.
+
+Two additional tags encode ICM's relationship to a node:
+
 | Tag | Meaning |
-|---|---|
+| --- | --- |
 | `icm/uses` | ICM operationally uses this standard, platform, or tool |
 | `icm/participates` | ICM is an active member or participant in this body |
 
-Only add these tags when the connection is confirmed and substantive.
+Only add ICM tags when the connection is confirmed and substantive.
 
 ---
 

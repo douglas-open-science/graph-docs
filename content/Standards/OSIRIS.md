@@ -3,16 +3,14 @@ name: OSIRIS
 aliases:
   - Interoperability and data sharing of clinical and biological data in Oncology
 website: https://ig-osiris.cancer.fr/ig/osiris/
-type: standard
-scope: french
-domain:
-  - clinical
-  - genomics
 status: active
 founded: 2015
 parent_org: INCa (Institut National du Cancer)
 tags:
   - icm/uses
+  - type/standard
+  - domain/clinical
+  - domain/genomics
 verified: true
 ---
 

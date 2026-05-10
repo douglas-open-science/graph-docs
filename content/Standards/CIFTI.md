@@ -7,14 +7,12 @@ aliases:
   - .dtseries.nii
   - .dlabel.nii
 website: https://www.nitrc.org/projects/cifti/
-type: standard
-scope: international
-domain:
-  - neuroimaging
 status: active
 founded: 2013
 parent_org: Human Connectome Project / WU-Minn HCP Consortium
 tags:
+  - type/standard
+  - domain/neuroimaging
 verified: true
 ---
 

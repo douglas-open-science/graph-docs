@@ -4,16 +4,14 @@ aliases:
   - Inserm Science Ouverte
   - Inserm DSO
 website: https://www.inserm.fr/nos-recherches/science-ouverte/
-type: policy
-scope: french
-domain:
-  - clinical
-  - multimodal
 status: active
 founded: 2023
 parent_org: Inserm
 tags:
   - icm/uses
+  - type/policy
+  - domain/clinical
+  - domain/multimodal
 verified: true
 ---
 

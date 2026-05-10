@@ -4,13 +4,13 @@ aliases:
   - Brain Mapping by Integrated Neurotechnologies for Disease Studies
   - Brain/MINDS Beyond
 website: https://brainminds.jp/en/
-type: initiative
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2014
 parent_org: AMED
+tags:
+  - type/initiative
+  - domain/multimodal
+
 ---
 
 # Brain/MINDS

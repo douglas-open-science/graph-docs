@@ -3,15 +3,13 @@ name: Neuroscience Information Framework
 aliases:
   - NIF
 website: https://neuinfo.org
-type: platform
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2008
 parent_org: UCSD / NIH Blueprint for Neuroscience Research
 tags:
   - icm/uses
+  - type/platform
+  - domain/multimodal
 verified: true
 ---
 

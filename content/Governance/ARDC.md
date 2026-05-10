@@ -3,14 +3,14 @@ name: ARDC
 aliases:
   - Australian Research Data Commons
 website: https://ardc.edu.au
-type: infrastructure
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2018
 parent_org: Australian Government NCRIS
 verified: true
+tags:
+  - type/infrastructure
+  - domain/multimodal
+
 ---
 
 # ARDC — Australian Research Data Commons

@@ -5,15 +5,15 @@ aliases:
   - ERN-RND
   - ERN-EpiCARE
 website: https://ern-rnd.eu
-type: terminology
-scope: european
-domain:
-  - clinical
-  - health
 status: active
 founded: 2017
 parent_org: European Commission / DG SANTE
 verified: true
+tags:
+  - type/terminology
+  - domain/clinical
+  - domain/health
+
 ---
 
 # ERN Vocabularies — European Reference Network Terminologies

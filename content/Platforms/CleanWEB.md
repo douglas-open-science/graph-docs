@@ -4,14 +4,14 @@ aliases:
   - CleanWeb
   - Telemedicine Technologies CleanWEB
 website: https://tentelemed.com/clinical-research/
-type: platform
-scope: french
-domain:
-  - clinical
 status: active
 founded: 1999
 parent_org: Telemedicine Technologies (Boulogne-Billancourt, France)
 verified: true
+tags:
+  - type/platform
+  - domain/clinical
+
 ---
 
 # CleanWEB

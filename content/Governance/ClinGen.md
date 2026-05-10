@@ -3,15 +3,15 @@ name: Clinical Genome Resource
 aliases:
   - ClinGen
 website: https://clinicalgenome.org
-type: initiative
-scope: international
-domain:
-  - genomics
-  - clinical
 status: active
 founded: 2013
 parent_org: NIH / NHGRI (National Human Genome Research Institute)
 verified: true
+tags:
+  - type/initiative
+  - domain/genomics
+  - domain/clinical
+
 ---
 
 # ClinGen — Clinical Genome Resource

@@ -5,16 +5,14 @@ aliases:
   - Orphanet
   - ORPHA
 website: https://www.orpha.net
-type: terminology
-scope: international
-domain:
-  - clinical
-  - genomics
 status: active
 founded: 2012
 parent_org: Orphanet (INSERM / European Commission)
 tags:
   - icm/uses
+  - type/terminology
+  - domain/clinical
+  - domain/genomics
 verified: true
 ---
 

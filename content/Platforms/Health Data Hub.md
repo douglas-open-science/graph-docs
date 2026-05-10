@@ -4,16 +4,14 @@ aliases:
   - HDH
   - Plateforme des donnees de sante
 website: https://www.health-data-hub.fr
-type: platform
-scope: french
-domain:
-  - clinical
-  - health
 status: active
 founded: 2019
 parent_org: French Ministry of Health and Social Affairs (supervising ministry of the GIP)
 tags:
   - icm/uses
+  - type/platform
+  - domain/clinical
+  - domain/health
 verified: true
 ---
 

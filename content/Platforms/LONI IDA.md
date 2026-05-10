@@ -4,15 +4,15 @@ aliases:
   - LONI IDA
   - IDA
 website: https://ida.loni.usc.edu
-type: repository
-scope: international
-domain:
-  - neuroimaging
-  - clinical
 status: active
 founded: 2004
 parent_org: USC Stevens Neuroimaging and Informatics Institute
 verified: false
+tags:
+  - type/repository
+  - domain/neuroimaging
+  - domain/clinical
+
 ---
 
 # LONI IDA — Image and Data Archive

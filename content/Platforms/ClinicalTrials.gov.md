@@ -3,15 +3,13 @@ name: ClinicalTrials.gov
 aliases:
   - CTG
 website: https://clinicaltrials.gov
-type: repository
-scope: international
-domain:
-  - clinical
 status: active
 founded: 2000
 parent_org: National Library of Medicine (NLM) / NIH
 tags:
   - icm/uses
+  - type/repository
+  - domain/clinical
 verified: true
 ---
 

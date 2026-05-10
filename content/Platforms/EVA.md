@@ -3,14 +3,14 @@ name: European Variation Archive
 aliases:
   - EVA
 website: https://www.ebi.ac.uk/eva/
-type: repository
-scope: european
-domain:
-  - genomics
 status: active
 founded: 2013
 parent_org: EMBL-EBI
 verified: true
+tags:
+  - type/repository
+  - domain/genomics
+
 ---
 
 # EVA — European Variation Archive

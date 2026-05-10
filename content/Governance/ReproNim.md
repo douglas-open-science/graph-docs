@@ -3,15 +3,15 @@ name: ReproNim
 aliases:
   - Reproducible Neuroimaging
 website: https://www.repronim.org
-type: initiative
-scope: international
-domain:
-  - neuroimaging
-  - reproducibility
 status: active
 founded: 2015
 parent_org: NIH
 verified: true
+tags:
+  - type/initiative
+  - domain/neuroimaging
+  - domain/reproducibility
+
 ---
 
 # ReproNim — Reproducible Neuroimaging

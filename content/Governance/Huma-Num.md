@@ -2,16 +2,16 @@
 name: Huma-Num
 aliases:
   - TGIR Huma-Num
-  - IR* Huma-Num
+  - IR-star Huma-Num
 website: https://www.huma-num.fr
-type: infrastructure
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2013
 parent_org: CNRS / Aix-Marseille Université / Campus Condorcet
 verified: true
+tags:
+  - type/infrastructure
+  - domain/multimodal
+
 ---
 
 # Huma-Num — Infrastructure Nationale de Recherche en Sciences Humaines et Sociales

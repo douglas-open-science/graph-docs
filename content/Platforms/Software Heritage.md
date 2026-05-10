@@ -3,14 +3,14 @@ name: Software Heritage
 aliases:
   - Software Heritage Archive
 website: https://www.softwareheritage.org
-type: repository
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2016
 parent_org: Inria / UNESCO
 verified: true
+tags:
+  - type/repository
+  - domain/multimodal
+
 ---
 
 # Software Heritage

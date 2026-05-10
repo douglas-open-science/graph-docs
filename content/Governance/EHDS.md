@@ -5,15 +5,15 @@ aliases:
   - Regulation (EU) 2025/327
   - HealthData@EU
 website: https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en
-type: policy
-scope: european
-domain:
-  - clinical
-  - genomics
-  - health
 status: active
 founded: 2025
 parent_org: European Commission / European Parliament / Council of the EU
+tags:
+  - type/policy
+  - domain/clinical
+  - domain/genomics
+  - domain/health
+
 ---
 
 # EHDS — European Health Data Space Regulation

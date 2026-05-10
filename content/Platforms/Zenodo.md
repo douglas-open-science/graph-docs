@@ -3,15 +3,13 @@ name: Zenodo
 aliases:
   - Zenodo CERN
 website: https://zenodo.org
-type: repository
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 2013
 parent_org: CERN / OpenAIRE / EU
 tags:
   - icm/uses
+  - type/repository
+  - domain/multimodal
 verified: true
 ---
 

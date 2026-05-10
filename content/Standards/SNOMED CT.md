@@ -4,16 +4,14 @@ aliases:
   - SNOMED CT
   - SNOMED
 website: https://www.snomed.org
-type: terminology
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 1999
 parent_org: SNOMED International
 tags:
   - icm/uses
+  - type/terminology
+  - domain/clinical
+  - domain/health
 verified: true
 ---
 

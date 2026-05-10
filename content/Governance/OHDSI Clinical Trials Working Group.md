@@ -4,15 +4,15 @@ aliases:
   - OHDSI CTWG
   - OHDSI Clinical Trials WG
 website: https://www.ohdsi.org/web/wiki/doku.php?id=projects:workgroups:clinicalstudy
-type: working-group
-scope: international
-domain:
-  - clinical
-  - health
 status: active
 founded: 2020
 parent_org: OHDSI
 verified: true
+tags:
+  - type/working-group
+  - domain/clinical
+  - domain/health
+
 ---
 
 # OHDSI Clinical Trials Working Group

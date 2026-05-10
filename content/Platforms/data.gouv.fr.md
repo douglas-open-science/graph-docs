@@ -5,14 +5,14 @@ aliases:
   - French Open Government Data Portal
   - DINUM open data
 website: https://www.data.gouv.fr
-type: platform
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2011
 parent_org: Etalab / Direction interministérielle du numérique (DINUM)
 verified: true
+tags:
+  - type/platform
+  - domain/multimodal
+
 ---
 
 # data.gouv.fr

@@ -4,14 +4,14 @@ aliases:
   - ELIXIR RDMkit
   - Research Data Management toolkit
 website: https://rdmkit.elixir-europe.org
-type: platform
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 2021
 parent_org: ELIXIR Europe
 verified: true
+tags:
+  - type/platform
+  - domain/multimodal
+
 ---
 
 # RDMkit — ELIXIR Research Data Management Toolkit

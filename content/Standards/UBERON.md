@@ -3,15 +3,13 @@ name: Uber Anatomy Ontology
 aliases:
   - UBERON
 website: https://uberon.org
-type: terminology
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2010
 parent_org: OBO Foundry / Monarch Initiative
 tags:
   - icm/uses
+  - type/terminology
+  - domain/multimodal
 verified: true
 ---
 

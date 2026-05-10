@@ -3,15 +3,15 @@ name: Open Brain Consent
 aliases:
   - OBC
 website: https://open-brain-consent.readthedocs.io
-type: standard
-scope: international
-domain:
-  - neuroimaging
-  - electrophysiology
 status: active
 founded: 2012
 parent_org: Community initiative
 verified: false
+tags:
+  - type/standard
+  - domain/neuroimaging
+  - domain/electrophysiology
+
 ---
 
 # Open Brain Consent

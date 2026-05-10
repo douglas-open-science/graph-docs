@@ -4,14 +4,14 @@ aliases:
   - dbSNP
   - RefSNP
 website: https://www.ncbi.nlm.nih.gov/snp/
-type: repository
-scope: international
-domain:
-  - genomics
 status: active
 founded: 1998
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
 verified: true
+tags:
+  - type/repository
+  - domain/genomics
+
 ---
 
 # dbSNP — NCBI Database of Single Nucleotide Polymorphisms

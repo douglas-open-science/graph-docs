@@ -4,13 +4,13 @@ aliases:
   - C-BIGR
   - C-BIG-R
 website: https://cbigr-open.loris.ca
-type: repository
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2019
 parent_org: Montreal Neurological Institute-Hospital (The Neuro), McGill University
+tags:
+  - type/repository
+  - domain/multimodal
+
 ---
 
 # C-BIG — Clinical Biospecimen Imaging and Genetic Repository

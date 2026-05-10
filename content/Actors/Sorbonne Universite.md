@@ -4,15 +4,13 @@ aliases:
   - Sorbonne University
   - SU
 website: https://www.sorbonne-universite.fr
-type: institute
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2018
 parent_org: French Ministry of Higher Education and Research
 tags:
   - icm/participates
+  - type/institute
+  - domain/multimodal
 verified: true
 ---
 

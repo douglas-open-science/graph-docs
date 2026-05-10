@@ -3,14 +3,14 @@ name: NeMO Archive
 aliases:
   - Neuroscience Multi-Omic Archive
 website: https://nemoarchive.org
-type: repository
-scope: international
-domain:
-  - genomics
 status: active
 founded: 2017
 parent_org: University of Maryland / NIH BRAIN Initiative
 verified: true
+tags:
+  - type/repository
+  - domain/genomics
+
 ---
 
 # NeMO Archive — Neuroscience Multi-Omic Archive

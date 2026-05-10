@@ -6,15 +6,13 @@ aliases:
   - HAL-CNRS
   - HAL-Inserm
 website: https://hal.science
-type: repository
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2001
 parent_org: CCSD (Centre pour la Communication Scientifique Directe) / CNRS
 tags:
   - icm/uses
+  - type/repository
+  - domain/multimodal
 verified: true
 ---
 

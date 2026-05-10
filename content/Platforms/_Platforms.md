@@ -2,14 +2,16 @@
 type: MOC
 tags:
   - MOC
+  - type/MOC
+
 ---
 # Platforms and Repositories
 
-*[[MOC]]*
-
-This index covers all data platforms, repositories, and data capture systems in the graph. Sections open with general-purpose infrastructure before moving to domain-specific repositories, following the same progression as the structural axes in the [[MOC]].
+This index covers all data platforms, repositories, and data capture systems in the graph.
 
 ## Research data repositories and publications
+
+*[[tags/type/repository|type/repository]] · [[tags/type/platform|type/platform]]*
 
 General-purpose open repositories, publication archives, and preprint servers used across research domains.
 
@@ -25,6 +27,8 @@ General-purpose open repositories, publication archives, and preprint servers us
 
 ## Research infrastructure, tools, and identifiers
 
+*[[tags/type/infrastructure|type/infrastructure]] · [[tags/type/platform|type/platform]]*
+
 Cross-domain tools for data management planning, persistent identification, and FAIR guidance.
 
 - [[DataCite]] is the international DOI registration agency for research data and software, underpinning [[Zenodo]], [[OpenNeuro]], [[DANDI Archive]], and [[Recherche Data Gouv]].
@@ -33,6 +37,8 @@ Cross-domain tools for data management planning, persistent identification, and 
 - [[RDMkit]] is the [[ELIXIR]] research data management toolkit providing life sciences FAIR guidance, with French resources maintained by [[IFB]].
 
 ## Neuroimaging repositories
+
+*[[tags/domain/neuroimaging|domain/neuroimaging]]*
 
 Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related modalities.
 
@@ -46,6 +52,8 @@ Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related 
 
 ## Bioimaging
 
+*[[tags/domain/bioimaging|domain/bioimaging]]*
+
 Archives, management platforms, and format tools for biological microscopy data.
 
 - [[Bio-Formats]] is the [[OME]] Java library for reading over 160 proprietary microscopy file formats and converting them to the OME data model. It is embedded in [[OMERO]], Fiji, and most open-source bioimaging software.
@@ -55,9 +63,13 @@ Archives, management platforms, and format tools for biological microscopy data.
 
 ## Neurophysiology repositories
 
+*[[tags/domain/electrophysiology|domain/electrophysiology]]*
+
 - [[DANDI Archive]] is the open archive for neurophysiology data funded by the [[NIH BRAIN Initiative]]. All submissions must be in [[NWB]] format.
 
 ## Neuroscience data management tools
+
+*[[tags/domain/neuroimaging|domain/neuroimaging]]*
 
 Tools and platforms for managing, harmonising, and federating neuroscience datasets across sites.
 
@@ -72,6 +84,8 @@ Tools and platforms for managing, harmonising, and federating neuroscience datas
 - [[XNAT]] is a [[DICOM]] management and pipeline platform used at [[EBRAINS]] member sites.
 
 ## Genomics, single-cell, and multiomics
+
+*[[tags/domain/genomics|domain/genomics]]*
 
 Sequence archives, controlled-access genomics repositories, expression databases, and single-cell portals.
 
@@ -90,6 +104,8 @@ Sequence archives, controlled-access genomics repositories, expression databases
 
 ## Clinical research
 
+*[[tags/domain/clinical|domain/clinical]] · [[tags/domain/health|domain/health]]*
+
 Platforms for clinical trial registration, data capture, health data warehousing, and trial data sharing.
 
 - [[CleanWEB]] is the Telemedicine Technologies eClinical suite and the [[AP-HP]] institutional eCRF platform for regulatory-grade clinical trials.
@@ -101,11 +117,3 @@ Platforms for clinical trial registration, data capture, health data warehousing
 - [[REDCap]] is a secure web-based eCRF and clinical data capture platform with 7,000+ institutional partners in 159 countries.
 - [[SNDS]] (Système National des Données de Santé) is the French national health data system and the core resource for epidemiological and health economics research.
 - [[VIVLI]] is a global platform for clinical trial individual patient data sharing via a controlled-access enclave.
-
-## Filtering
-
-`type:` — `repository` | `platform`
-
-`domain:` — `neuroimaging` | `genomics` | `bioimaging` | `clinical` | `multimodal` | `health`
-
-`scope:` — `french` | `european` | `international`

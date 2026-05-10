@@ -4,14 +4,14 @@ aliases:
   - Phenopackets
   - GA4GH Phenopackets
 website: https://www.ga4gh.org/product/phenopackets/
-type: standard
-scope: international
-domain:
-  - genomics
-  - clinical
 status: active
 founded: 2019
 parent_org: GA4GH
+tags:
+  - type/standard
+  - domain/genomics
+  - domain/clinical
+
 ---
 
 # Phenopackets — GA4GH Phenopacket Schema

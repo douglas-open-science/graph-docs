@@ -3,14 +3,14 @@ name: SWC
 aliases:
   - .swc
 website: https://swc-specification.readthedocs.io/en/latest/swc.html
-type: standard
-scope: international
-domain:
-  - bioimaging
-  - computational
 status: active
 founded: 1998
 parent_org: INCF (specification)
+tags:
+  - type/standard
+  - domain/bioimaging
+  - domain/computational
+
 ---
 
 # SWC

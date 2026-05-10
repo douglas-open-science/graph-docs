@@ -3,14 +3,14 @@ name: Bio-Formats
 aliases:
   - Bio-Formats
 website: https://www.openmicroscopy.org/bio-formats/
-type: platform
-scope: international
-domain:
-  - bioimaging
 status: active
 founded: 2005
 parent_org: Open Microscopy Environment / University of Dundee
 verified: true
+tags:
+  - type/platform
+  - domain/bioimaging
+
 ---
 
 # Bio-Formats

@@ -5,14 +5,14 @@ aliases:
   - SDS
   - MIS
 website: https://docs.sparc.science/docs/sparc-data-structure
-type: standard
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2019
 parent_org: NIH SPARC Program / SPARC Consortium
 verified: true
+tags:
+  - type/standard
+  - domain/multimodal
+
 ---
 
 # SPARC Data Structure (SDS)

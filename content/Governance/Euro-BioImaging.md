@@ -4,15 +4,14 @@ aliases:
   - Euro-BioImaging
   - EuBI
 website: https://www.eurobioimaging.eu
-type: infrastructure
-scope: european
-domain:
-  - bioimaging
 status: active
 founded: 2019
 parent_org: ESFRI / European Commission
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/bioimaging
+
 ---
 
 # Euro-BioImaging ERIC

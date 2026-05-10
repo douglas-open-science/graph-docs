@@ -3,16 +3,14 @@ name: CURE-ND
 aliases:
   - Catalysing a United Response in Europe to Neurodegenerative Diseases
 website: https://www.ukdri.ac.uk/partners/cure-nd
-type: initiative
-scope: european
-domain:
-  - clinical
-  - multimodal
 status: active
 founded: 2020
 parent_org: DZNE / Paris Brain Institute / Mission Lucidity / UK DRI
 tags:
   - icm/participates
+  - type/initiative
+  - domain/clinical
+  - domain/multimodal
 verified: true
 ---
 

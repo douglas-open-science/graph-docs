@@ -3,15 +3,13 @@ name: ELIXIR Europe
 aliases:
   - ELIXIR
 website: https://elixir-europe.org
-type: infrastructure
-scope: european
-domain:
-  - multimodal
 status: active
 founded: 2013
 parent_org: ESFRI / EU Member States
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/multimodal
 verified: true
 ---
 

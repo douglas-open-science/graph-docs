@@ -3,15 +3,13 @@ name: France Life Imaging
 aliases:
   - FLI
 website: https://www.francelifeimaging.fr
-type: infrastructure
-scope: french
-domain:
-  - multimodal
 status: active
 founded: 2012
 parent_org: Investissements d'Avenir PIA / ANR (coordinated by CEA)
 tags:
   - icm/participates
+  - type/infrastructure
+  - domain/multimodal
 verified: true
 ---
 

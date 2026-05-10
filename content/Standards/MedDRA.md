@@ -3,15 +3,13 @@ name: Medical Dictionary for Regulatory Activities
 aliases:
   - MedDRA
 website: https://www.meddra.org
-type: terminology
-scope: international
-domain:
-  - clinical
 status: active
 founded: 1994
 parent_org: International Council for Harmonisation of Technical Requirements (ICH)
 tags:
   - icm/uses
+  - type/terminology
+  - domain/clinical
 verified: true
 ---
 

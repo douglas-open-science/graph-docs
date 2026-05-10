@@ -3,15 +3,15 @@ name: Cognitive Atlas
 aliases:
   - Cognitive Atlas ontology
 website: https://www.cognitiveatlas.org
-type: terminology
-scope: international
-domain:
-  - neuroimaging
-  - behavior
 status: active
 founded: 2011
 parent_org: Poldrack Lab / Stanford University
 verified: true
+tags:
+  - type/terminology
+  - domain/neuroimaging
+  - domain/behavior
+
 ---
 
 # Cognitive Atlas

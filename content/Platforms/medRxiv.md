@@ -3,14 +3,14 @@ name: medRxiv
 aliases:
   - medrxiv
 website: https://www.medrxiv.org
-type: platform
-scope: international
-domain:
-  - multimodal
 status: active
 founded: 2019
 parent_org: Cold Spring Harbor Laboratory / Yale University / BMJ
 verified: true
+tags:
+  - type/platform
+  - domain/multimodal
+
 ---
 
 # medRxiv
