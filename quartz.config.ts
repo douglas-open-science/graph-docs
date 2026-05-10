@@ -17,7 +17,7 @@ const config: QuartzConfig = {
       provider: "plausible",
     },
     locale: "en-US",
-    baseUrl: "opensciencegraph.com",
+    baseUrl: "openneuroscience.org",
     ignorePatterns: ["private", "_templates", ".obsidian", "README.md", "LICENSE.md", "CONTRIBUTE.md", "TODO.md", "DASHBOARD.md"],
     defaultDateType: "modified",
     theme: {
