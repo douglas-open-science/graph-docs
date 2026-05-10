@@ -1,12 +1,12 @@
-image: node:22-alpine
+image: node:22-slim
 
 pages:
   stage: deploy
   script:
-    - npm ci           # installs Quartz dependencies
-    - npx quartz build # outputs to the 'public' folder by default
+    - npm ci
+    - npx quartz build
   artifacts:
     paths:
-      - public         # GitLab Pages serves whatever is in 'public'
+      - public
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
