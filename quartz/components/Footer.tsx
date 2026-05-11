@@ -18,19 +18,11 @@ export default ((opts?: Options) => {
         <p>
           {i18n(cfg.locale).components.footer.createdWith}{" "}
           <a href="https://quartz.jzhao.xyz/">Quartz v{version}</a> © {year}
-        </p>
-        {opts?.copyright && (
-          <p>
-            © {year} {opts.copyright}{opts?.licenseUrl ? <span> · <a href={opts.licenseUrl}>CC BY 4.0</a></span> : ""}
-          </p>
-        )}
-        <ul>
+          {opts?.copyright && <span> · © {year} {opts.copyright}{opts?.licenseUrl ? <span> · <a href={opts.licenseUrl}>CC BY 4.0</a></span> : ""}</span>}
           {Object.entries(links).map(([text, link]) => (
-            <li>
-              <a href={link}>{text}</a>
-            </li>
+            <span> · <a href={link}>{text}</a></span>
           ))}
-        </ul>
+        </p>
       </footer>
     )
   }
