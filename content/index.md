@@ -13,7 +13,7 @@ tags:
 
 # Open Neuroscience Graph
 
-Welcome to the Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today, with [[FAIR Principles]] as the shared technical framework running through all of them. Whether you are a researcher, data steward or developer, the aim is to make this landscape navigable by representing each component as a node with clear connections and a consistent description. The graph covers the full international open neuroscience ecosystem, with particular depth in the French and European context.
+Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today, with [[FAIR Principles]] as the shared technical framework running through all of them. Whether you are a researcher, data steward or developer, the aim is to make this landscape navigable by representing each component as a node with clear connections and a consistent description. The graph covers the full international open neuroscience ecosystem, with particular depth in the French and European context.
 
 ## Browse by directory
 
@@ -42,5 +42,3 @@ Every node uses a combination of YAML fields and prefixed tags:
 | field | `verified` | `true` after a fact-check pass against primary sources |
 | field | `last_reviewed` | ISO date (`YYYY-MM-DD`) |
 | tag | `icm/` | [[tags/icm/uses\|uses]] · [[tags/icm/participates\|participates]] |
-
-Tag values link to browsable index pages listing all nodes with that tag. Combining tag pages in separate browser tabs gives the closest equivalent to faceted search.
