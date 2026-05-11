@@ -6,11 +6,11 @@ tags:
 
 # Perspectives
 
-*[[tags/type/perspective|type/perspective]]*
-
 Curated overviews of the open neuroscience ecosystem, from two complementary angles: geographical perspectives describe the ecosystem as it exists in a country or region; domain perspectives trace the connections across standards, platforms, and governance bodies along a thematic axis.
 
 ## Geographical
+
+#type/perspective
 
 - [[France]]
 - [[Europe]]
@@ -22,6 +22,8 @@ Curated overviews of the open neuroscience ecosystem, from two complementary ang
 - [[Japan]]
 
 ## Domain
+
+#type/perspective
 
 - [[Neuroimaging Data]]
 - [[Electrophysiology]]

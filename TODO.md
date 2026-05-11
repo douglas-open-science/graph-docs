@@ -6,9 +6,9 @@ publish: false
 
 ## How to work on a node
 
-See `_templates/STYLE.md` for the full editing workflow, pre-edit gate, link discipline rules, and accuracy standards. In brief:
+See `CONTRIBUTE.md` for the full editing workflow, pre-edit gate, link discipline rules, and accuracy standards. In brief:
 
-1. Read `_templates/STYLE.md` — load the pre-edit gate into working memory
+1. Read `CONTRIBUTE.md` — load the pre-edit gate into working memory
 2. Read the node
 3. Identify claims needing verification (regulatory status, figures, governance relationships)
 4. Search primary sources
@@ -28,12 +28,12 @@ See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty C
 
 ## Schema inconsistencies
 
-- [x] **`computational` domain**: replaced with `reproducibility` in STYLE.md vocabulary (with usage rule added). MOC.md updated: new structural axis "Reproducibility and provenance" written; `reproducibility` added to domain table. Seven nodes updated: ReproNim, GFRN, OSF, DataLad, BrainLife.io, NIDM, PROV-O.
+- [x] **`computational` domain**: replaced with `reproducibility` in CONTRIBUTE.md vocabulary (with usage rule added). MOC.md updated: new structural axis "Reproducibility and provenance" written; `reproducibility` added to domain table. Seven nodes updated: ReproNim, GFRN, OSF, DataLad, BrainLife.io, NIDM, PROV-O.
 - [x] **`Preprint Servers.md`**: split into [[bioRxiv]] and [[medRxiv]] as separate nodes. Old file replaced with redirect stub. `_Platforms.md` and `cOAlition S.md` references updated.
 - [x] **INCF.md**: added `verified: true` and `parent_org: Karolinska Institutet`.
-- [x] **Paris Brain Institute.md**: STYLE.md updated — `parent_org` field note now documents YAML list syntax for multi-governed entities.
-- [x] **`last_reviewed` field**: added optional `last_reviewed: YYYY-MM-DD` to node template and to STYLE.md Frontmatter Field Reference. DASHBOARD.md already includes the corresponding Dataview query.
-- [ ] **`multimodal` domain — reconsider as a controlled value**: `multimodal` currently acts as a catch-all for entities covering many domains, but it discards information that specific tags would preserve. Consider replacing it entirely with exhaustive specific tagging: e.g. a node now tagged `multimodal` would instead list `neuroimaging`, `genomics`, `clinical`, etc. The main open question is how to handle genuinely domain-agnostic platforms (Zenodo, HAL, Dublin Core) — options include exhaustive tagging, omitting `domain` entirely, or introducing a dedicated `infrastructure` value. Requires auditing ~40 nodes currently carrying `multimodal` and updating STYLE.md vocabulary and rules.
+- [x] **Paris Brain Institute.md**: CONTRIBUTE.md updated — `parent_org` field note now documents YAML list syntax for multi-governed entities.
+- [x] **`last_reviewed` field**: added optional `last_reviewed: YYYY-MM-DD` to node template and to CONTRIBUTE.md Frontmatter Field Reference. DASHBOARD.md already includes the corresponding Dataview query.
+- [ ] **`multimodal` domain — reconsider as a controlled value**: `multimodal` currently acts as a catch-all for entities covering many domains, but it discards information that specific tags would preserve. Consider replacing it entirely with exhaustive specific tagging: e.g. a node now tagged `multimodal` would instead list `neuroimaging`, `genomics`, `clinical`, etc. The main open question is how to handle genuinely domain-agnostic platforms (Zenodo, HAL, Dublin Core) — options include exhaustive tagging, omitting `domain` entirely, or introducing a dedicated `infrastructure` value. Requires auditing ~40 nodes currently carrying `multimodal` and updating CONTRIBUTE.md vocabulary and rules.
 
 ---
 

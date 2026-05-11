@@ -19,6 +19,8 @@ export const sharedPageComponents: SharedLayout = {
   header: [],
   afterBody: [],
   footer: Component.Footer({
+    copyright: "Stephen Whitmarsh, Paris Brain Institute",
+    licenseUrl: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md",
     links: {
       GitLab: "https://gitlab.com/icm-institute/dac/opensciencegraph",
       Contribute: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTE.md",

@@ -16,6 +16,7 @@ Built as an [Obsidian](https://obsidian.md/) vault and published at [publish.obs
 | `Standards/` | Data format standards, terminologies, ontologies, and metadata frameworks |
 | `Platforms/` | Repositories, data platforms, and clinical data capture systems |
 | `Governance/` | National and European infrastructures, open science policies, working groups, and overarching frameworks |
+| `Perspectives/` | Curated overviews of the ecosystem by geography (France, Europe, UK, Germany, Netherlands, North America, Australia, Japan) and by domain (neuroimaging, electrophysiology, genomics, health data, reproducibility, and more) |
 
 The central navigation document is `MOC.md`, which maps the structural axes of the graph and links to each directory index. 
 
@@ -25,4 +26,17 @@ This work is licensed under [Creative Commons Attribution 4.0 International (CC 
 
 ## Contributing
 
-See [CONTRIBUTE.md](CONTRIBUTE.md). For naming conventions, writing style, and node creation guidelines, see [`_templates/STYLE.md`](_templates/STYLE.md).
+See [CONTRIBUTE.md](CONTRIBUTE.md) for naming conventions, writing style, node creation guidelines, and the pre-edit gate.
+
+## Contributors
+
+Thanks to the following people for comments, suggestions, and contributions:
+
+- Sylvie Bothorel (CM)
+- Mathias Antunes (DAC)
+- Dominique Chiter (DAC)
+- Lamia Sasaoud (DAC)
+- Zahia Yanes (DAC)
+- Tawba Korichi (DAC)
+- Edouard Henrion (ICM)
+- Jean-Baptiste Poline (TOSI)

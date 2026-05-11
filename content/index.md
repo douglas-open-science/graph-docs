@@ -42,3 +42,5 @@ Every node uses a combination of YAML fields and prefixed tags:
 | field | `verified` | `true` after a fact-check pass against primary sources |
 | field | `last_reviewed` | ISO date (`YYYY-MM-DD`) |
 | tag | `icm/` | [[tags/icm/uses\|uses]] · [[tags/icm/participates\|participates]] |
+
+This work is supported by [[Paris Brain Institute]] and [[IFB]].
