@@ -11,7 +11,7 @@ This index covers entities whose primary activity is governing, standardising, r
 
 ## Open science policy
 
-#type/policy #type/framework
+[[tags/type/policy|#type/policy]] [[tags/type/framework|#type/framework]]
 
 Policy mandates, monitoring, and open science frameworks at all scopes — French national, European, and international.
 
@@ -30,7 +30,7 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 
 ## Research infrastructures
 
-#type/infrastructure
+[[tags/type/infrastructure|#type/infrastructure]]
 
 National and European research infrastructure networks, ERICs, data commons, and shared computing environments.
 
@@ -57,7 +57,7 @@ National and European research infrastructure networks, ERICs, data commons, and
 
 ## Health data and regulation
 
-#type/policy #type/framework
+[[tags/type/policy|#type/policy]] [[tags/type/framework|#type/framework]]
 
 Legal frameworks, regulatory authorities, health IT standardisation, and health data access governance.
 
@@ -72,7 +72,7 @@ Legal frameworks, regulatory authorities, health IT standardisation, and health 
 
 ## Data standards and reproducibility
 
-#type/framework #type/consortium
+[[tags/type/framework|#type/framework]] [[tags/type/consortium|#type/consortium]]
 
 International bodies that govern technical data standards, interoperability frameworks, and reproducibility infrastructure.
 
@@ -88,7 +88,7 @@ International bodies that govern technical data standards, interoperability fram
 
 ## Research alliances and funding frameworks
 
-#type/consortium #type/initiative
+[[tags/type/consortium|#type/consortium]] [[tags/type/initiative|#type/initiative]]
 
 Multi-institute alliances, transnational funding programmes, and clinical research consortia.
 
@@ -100,7 +100,7 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 
 ## Working groups
 
-#type/working-group
+[[tags/type/working-group|#type/working-group]]
 
 Sub-bodies and expert groups operating within larger standards organisations or infrastructures.
 
