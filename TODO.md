@@ -39,6 +39,14 @@ See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty C
 
 ## Missing nodes
 
+### To validate
+https://fairsharing.org
+https://biii.eu/
+orphanet
+https://bio.tools/
+https://irdirc.org/
+French National Database on Rare Diseases (BNDMR)
+
 ### High priority
 - [x] **GDPR / RGPD** (`Governance/GDPR.md`) — node written. Connections added to CNIL.md and EHDS.md. Entry added to `_Governance.md`.
 - [x] **F-CRIN** (`Governance/F-CRIN.md`) — node written. CIC Neurosciences Connections updated to link directly to `[[F-CRIN]]`. Entry added to `_Governance.md`.
