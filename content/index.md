@@ -1,6 +1,7 @@
 ---
 title: Overview
 type: MOC
+hideInGraph: true
 aliases:
   - Open Neuroscience Graph
   - ONG

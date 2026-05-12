@@ -1,7 +1,3 @@
----
-publish: false
----
-
 # opensciencegraph
 
 Welcome to the Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today, with FAIR Principles as the shared technical framework running through all of them. Whether you are a researcher, data steward or developer, the aim is to make this landscape navigable by representing each component as a node with clear connections and a consistent description.
@@ -32,7 +28,7 @@ See [CONTRIBUTE.md](CONTRIBUTE.md) for naming conventions, writing style, node c
 
 Thanks to the following people for comments, suggestions, and contributions:
 
-- Sylvie Bothorel (CM)
+- Sylvie Bothorel (ICM)
 - Mathias Antunes (DAC)
 - Dominique Chiter (DAC)
 - Lamia Sasaoud (DAC)

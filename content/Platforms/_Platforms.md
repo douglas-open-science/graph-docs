@@ -1,6 +1,7 @@
 ---
 hidefolderlist: true
 type: MOC
+hideInGraph: true
 tags:
   - MOC
   - type/MOC
@@ -33,6 +34,7 @@ General-purpose open repositories, publication archives, and preprint servers us
 Cross-domain tools for data management planning, persistent identification, and FAIR guidance.
 
 - [[DataCite]] is the international DOI registration agency for research data and software, underpinning [[Zenodo]], [[OpenNeuro]], [[DANDI Archive]], and [[Recherche Data Gouv]].
+- [[FAIRsharing]] is a curated registry of data standards, repositories, and data policies.
 - [[ORCID]] provides persistent digital identifiers for researchers, embedded across all repositories, funders, and publishers in the graph.
 - [[OPIDoR]] is the French national RDM tools suite operated by INIST-CNRS, comprising DMP OPIDoR, Cat OPIDoR, DORANum, and JurisDoR.
 - [[RDMkit]] is the [[ELIXIR]] research data management toolkit providing life sciences FAIR guidance, with French resources maintained by [[IFB]].
@@ -103,12 +105,19 @@ Sequence archives, controlled-access genomics repositories, expression databases
 - [[SRA]] (Sequence Read Archive) is a public repository for high-throughput sequencing data, operated by NCBI/NIH and an INSDC partner with [[ENA]] and [[DDBJ]].
 - [[Synapse AMP-AD]] is the Sage Bionetworks platform hosting the AMP-AD Knowledge Portal, CommonMind, and PsychENCODE open Alzheimer's and psychiatric brain multiomics datasets.
 
+## Rare disease
+
+[[tags/domain/clinical|domain/clinical]]
+
+- [[Orphanet]] is the European rare disease reference portal managed by INSERM, providing ORPHAcodes, the [[ORDO]] ontology, and structured disease information across 6,000+ rare disease entities.
+
 ## Clinical research
 
 [[tags/domain/clinical|domain/clinical]] · [[tags/domain/health|domain/health]]
 
 Platforms for clinical trial registration, data capture, health data warehousing, and trial data sharing.
 
+- [[BNDMR]] (Base Nationale de Données Maladies Rares) is the French national patient registry for rare diseases, operated by [[AP-HP]] using [[Orphanet]] ORPHAcodes across over 200 reference centres.
 - [[CleanWEB]] is the Telemedicine Technologies eClinical suite and the [[AP-HP]] institutional eCRF platform for regulatory-grade clinical trials.
 - [[ClinicalTrials.gov]] is the US national clinical trial registry and results database, operated by NLM/NIH.
 - [[CTIS]] is the EU Clinical Trials Information System, the mandatory registration and results portal for all EU/EEA clinical trials under EU Regulation 536/2014.

@@ -26,7 +26,7 @@ OPIDoR (Optimiser le PIlotage des Données de la Recherche) is the suite of rese
 ### DMP OPIDoR (https://dmp.opidor.fr)
 The national online DMP tool, based on the DMPRoadmap open-source platform, hosted and operated entirely by INIST-CNRS. Provides structured questionnaires, DMP templates for major funders (ANR, Horizon Europe), and a repository of public DMPs. ANR, CNRS, and Institut Pasteur have all adopted DMP OPIDoR as their official DMP template platform. It is the primary DMP tool for the broad French research community regardless of discipline.
 
-Note: [[IFB]] (ELIXIR-FR) operates a separate DMP tool — DSW@IFB (Data Stewardship Wizard, https://dsw.france-bioinformatique.fr) — specifically for life sciences infrastructure DMP template development. IFB recommends both DMP OPIDoR and DSW@IFB to its users, and interoperability between the two tools is under development. IFB does not host or operate DMP OPIDoR.
+Note: [[IFB]] (ELIXIR-FR) operates a separate DMP tool — [DSW@IFB](https://dsw.france-bioinformatique.fr), an instance of the [Data Stewardship Wizard](https://ds-wizard.org) — specifically for life sciences infrastructure DMP template development. IFB recommends both DMP OPIDoR and DSW@IFB to its users, and interoperability between the two tools is under development. IFB does not host or operate DMP OPIDoR.
 
 ### Cat OPIDoR (https://cat.opidor.fr)
 A national catalogue of research data management services, tools, and repositories available to French researchers. Helps researchers identify appropriate deposit destinations, DMP support services, and PID providers. Complements [[Recherche Data Gouv]] as a discovery layer.

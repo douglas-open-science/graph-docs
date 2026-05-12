@@ -1,7 +1,3 @@
----
-publish: false
----
-
 # Dashboard
 
 Maintenance queries for the Open Neuroscience Graph. All queries use Dataview.

@@ -1,6 +1,7 @@
 ---
 hidefolderlist: true
 type: MOC
+hideInGraph: true
 tags:
   - MOC
   - type/MOC
@@ -21,6 +22,8 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[CNRS Open Science]] is the CNRS institutional open science policy.
 - [[cOAlition S]] is the international funder consortium behind Plan S, requiring immediate open access for all publicly funded research.
 - [[CoSO]] (Comité pour la Science Ouverte) coordinates the implementation of [[Ouvrir la Science]] across French research organisations.
+- [[CoARA]] (Coalition for Advancing Research Assessment) is the European institutional reform agreement signed in 2022 committing signatories to transform research assessment in line with [[DORA]] principles.
+- [[DORA]] (San Francisco Declaration on Research Assessment) calls on funders, institutions, and publishers to end use of the Impact Factor as a surrogate for research quality.
 - [[EC Open Science Policy]] sets Horizon Europe open-access mandates and Plan S requirements, and provides the policy foundation for [[EOSC]] and [[EHDS]].
 - [[GFRN]] (Global Federation of Reproducibility Networks) is the international umbrella for national reproducibility networks, including the French RFRR.
 - [[Open Science NL]] is the Dutch national open science programme (regieorgaan within NWO), established in 2023 to accelerate the transition to open science in the Netherlands.
@@ -68,6 +71,7 @@ Legal frameworks, regulatory authorities, health IT standardisation, and health 
 - [[Code de la Sante Publique]] is the French public health law governing health data access, biobanking, and clinical research authorisations.
 - [[EHDS]] (European Health Data Space Regulation) mandates [[HL7 FHIR]] for EHR exchange and has been in force since March 2025.
 - [[GDPR]] (General Data Protection Regulation, EU 2016/679) is the foundational EU legal framework governing personal data processing, with health data and genetic data designated as special categories requiring additional safeguards under Article 9.
+- [[ORAD]] (Organisme Responsable de l'Accès aux Données de Santé) is the French national health data access body to be designated under [[EHDS]], with the [[Health Data Hub]] as the primary candidate.
 - [[HDR UK]] (Health Data Research UK) is the UK national health data science institute, working with [[FAIR Principles]], [[OMOP CDM]], and [[HL7 FHIR]].
 - [[IHE]] (Integrating the Healthcare Enterprise) produces implementation profiles specifying how [[HL7 FHIR]], [[DICOM]], and [[SNOMED CT]] are used together in healthcare settings.
 
@@ -95,6 +99,7 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 
 - [[CURE-ND]] is the alliance for neurodegenerative disease research linking [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]].
 - [[Human Brain Project]] was the EU Horizon Flagship initiative (2013–2023) that created [[EBRAINS]], the Julich Brain Atlas, and [[openMINDS]].
+- [[IRDIRC]] (International Rare Diseases Research Consortium) is the international consortium of funders and research organisations coordinating global rare disease research and data sharing standards.
 - [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration.
 - [[TransCelerate]] is a pharmaceutical industry consortium promoting [[CDISC]] standards and clinical trial data sharing.
 - [[YODA Project]] (Yale Open Data Access) is an independent third-party platform for clinical trial data sharing.

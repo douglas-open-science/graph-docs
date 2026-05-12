@@ -25,6 +25,7 @@ The EDS AP-HP (Entrepôt de Données de Santé) is the AP-HP health data warehou
 ## Connections
 - Data warehouse: [[EDS AP-HP]]
 - Data model: [[OMOP CDM]], [[HL7 FHIR]]
+- Implements: [[BNDMR]]
 
 ## Resources
 - https://www.aphp.fr

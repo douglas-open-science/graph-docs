@@ -1,9 +1,9 @@
----
-publish: false
----
-
 # TODO
 
+### To validate
+
+- [ ] **Sorbonne open science commitments**: done — node expanded with verified detail on HAL charter, DORA/CoARA signing, DMP support, and research integrity framework.
+- [ ] **MyHealth@EU / HealthData@EU**: evaluated — not directly relevant to neuroscience researchers at this stage. Both described accurately in the [[EHDS]] node. Revisit HealthData@EU when secondary use provisions are closer to implementation (2029).
 ## How to work on a node
 
 See `CONTRIBUTE.md` for the full editing workflow, pre-edit gate, link discipline rules, and accuracy standards. In brief:
@@ -49,6 +49,13 @@ See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty C
 - [x] **NIMH Data Archive / NDA** (`Platforms/NIMH Data Archive.md`) — node written. Added to `_Platforms.md`.
 - [x] **MNI / Montreal Neurological Institute** (`Actors/MNI.md`) — node written. TOSI.md, LORIS.md, CONP.md Connections updated to link to `[[MNI]]`. `_Actors.md` updated with MNI and TOSI entries.
 - [x] **Neurostars** (`Platforms/Neurostars.md`) — node written. Added to `_Platforms.md`.
+- [x] **DORA** (`Governance/DORA.md`) — node written. Added to `_Governance.md`.
+- [x] **CoARA** (`Governance/CoARA.md`) — node written. Added to `_Governance.md`.
+- [x] **ORAD** (`Governance/ORAD.md`) — node written. Added to `_Governance.md` and `EHDS.md` Connections.
+- [x] **IRDIRC** (`Governance/IRDIRC.md`) — node written. Added to `_Governance.md` and `BBMRI-ERIC.md` Connections.
+- [x] **Orphanet** (`Platforms/Orphanet.md`) — node written. Added to `_Platforms.md` (new Rare disease section).
+- [x] **BNDMR** (`Platforms/BNDMR.md`) — node written. Added to `_Platforms.md` and `AP-HP.md` Connections.
+- [x] **FAIRsharing** (`Platforms/FAIRsharing.md`) — node written. Added to `_Platforms.md`.
 
 ---
 
@@ -62,8 +69,8 @@ See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty C
 
 ## Node quality improvements
 
-- [ ] **OpenNeuro.md**: unusually sparse for a node tagged `icm/uses`. Add sections on submission process, licensing model (CC0/PDDL), DataLad versioning, DOI assignment, and modality scope.
-- [ ] **EOSC.md**: Connections section lists only 3 items despite EOSC being referenced by ~15 nodes. Add links to `Recherche Data Gouv`, `ESFRI`, `EC Open Science Policy`.
+- [x] **OpenNeuro.md**: expanded with Submission, Versioning and Identifiers, and Access sections. DataCite added to Connections.
+- [x] **EOSC.md**: Connections expanded with `EC Open Science Policy`, `Recherche Data Gouv`, and `ESFRI`.
 - [ ] **TODO.md** (this file): keep populated as a living document; archive completed items below.
 
 ---
@@ -79,6 +86,7 @@ See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty C
 
 - [ ] **MOC.md**: add a "Computational neuroscience and reproducibility" structural axis (pending decision on `computational` domain above).
 - [ ] **DASHBOARD.md**: keep Dataview queries current as the vault grows (see file).
+- [ ] **Dataview documentation**: add a guide explaining how to use Dataview for node navigation and exploration. Should cover not just the coded query snippets but also how to run them in Obsidian (enabling the Dataview plugin, live preview vs reading mode), how to adapt queries for custom searches, and whether/how queries can be used outside Obsidian (e.g. in the published Quartz site, where Dataview does not render natively).
 
 ---
 

@@ -37,6 +37,7 @@ BBMRI-ERIC is part of the ESFRI Health and Food Research Infrastructure cluster 
 ## Connections
 - [[ESFRI]] cluster: [[ELIXIR]], [[EATRIS]], [[ECRIN]], [[Euro-BioImaging]]
 - Access governance: [[GA4GH]] (DUO for consent term machine-reading)
+- Partners with: [[IRDIRC]], [[BNDMR]]
 
 ## Resources
 - https://www.bbmri-eric.eu

@@ -11,6 +11,7 @@ tags:
   - icm/participates
   - type/institute
   - domain/multimodal
+  - domain/reproducibility
 verified: true
 ---
 
@@ -22,9 +23,16 @@ Sorbonne Université is one of France's leading research-intensive universities,
 With 55,000+ students and 6,000+ researchers as of 2024, Sorbonne Université is one of France's largest research-intensive universities. It holds a strong open science policy commitment formalised in its strategic plan.
 
 ## Open Science Policy
-Sorbonne Université has formally committed to open science across four pillars. Open access to publications mandates deposit in HAL-Sorbonne for all publications, targeting 100% open access. Research data management provides institutional DMP support via [[OPIDoR]] with recommended deposit in [[Recherche Data Gouv]]. Open source software encourages Software Heritage deposits. Research integrity aligns with the ALLEA European Code of Conduct.
 
-Full policy: [open science policy](https://www.sorbonne-universite.fr/recherche-et-innovation/lengagement-pour-la-science-ouverte)
+Sorbonne Université has one of the most formalised open science commitments among French universities, built across four areas.
+
+**Open access to publications.** The commitment was formalised in 2019 with the Sorbonne University Charter for Open Access to Publications, requiring deposit of all publications in the [HAL Sorbonne University](https://hal.sorbonne-universite.fr) portal. By early 2023, the university had passed 100,000 full-text articles deposited in HAL-Sorbonne, supported by dedicated staff in the Publications and Open Access department of the Sorbonne University Library. Sorbonne Université was a co-signatory of the [Appel de Jussieu](https://jussieucall.org) in 2017, calling for diamond open access publishing models.
+
+**Research assessment reform.** In February 2021, Sorbonne Université adopted an internal policy for promoting open science in the evaluation of research, explicitly asking that open access publication, open data, and other open science actions be weighted in internal assessments alongside content quality. Building on this, the university signed [[DORA]] in April 2022 and [[CoARA]] in November 2022.
+
+**Research data management.** Institutional DMP support is provided via [[OPIDoR]], with [[Recherche Data Gouv]] recommended for data deposit. The Sorbonne University Library offers training on DMPs, data sharing practices, and FAIR principles.
+
+**Research integrity.** Sorbonne Université aligns with the ALLEA European Code of Conduct for Research Integrity and maintains designated referents for scientific integrity, ethics, and open science acting in a coordinated manner.
 
 ## Relationship to Paris Brain Institute
 Sorbonne Université is one of [[Paris Brain Institute|ICM]]'s five founding and supervising institutions:
@@ -41,6 +49,7 @@ Sorbonne Université is one of [[Paris Brain Institute|ICM]]'s five founding and
 
 ## Connections
 - Governing body: [[Paris Brain Institute]]
+- Signatory: [[DORA]], [[CoARA]]
 
 ## Resources
 - https://www.sorbonne-universite.fr

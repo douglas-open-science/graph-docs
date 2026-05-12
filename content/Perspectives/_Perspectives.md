@@ -1,6 +1,7 @@
 ---
 hidefolderlist: true
 type: MOC
+hideInGraph: true
 tags:
   - type/MOC
 ---

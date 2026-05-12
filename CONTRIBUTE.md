@@ -1,7 +1,3 @@
----
-publish: false
----
-
 # Contributing to the Open Neuroscience Graph
 
 The graph is built as an Obsidian vault, published on the web, and openly available in its Git repository. It began as a working reference at the [[Paris Brain Institute]] and still reflects that perspective in places, with nodes for ICM platforms and French infrastructure covered in particular depth. The `icm/uses` and `icm/participates` tags make this perspective explicit and filterable without imposing it on the graph as a whole.

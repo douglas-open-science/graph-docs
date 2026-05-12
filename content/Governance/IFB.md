@@ -23,7 +23,7 @@ The Institut Français de Bioinformatique is the French national bioinformatics 
 ## Key Services and Tools
 
 ### Data Management and FAIR
-- [DSW@IFB](https://dsw.france-bioinformatique.fr) is IFB's Data Stewardship Wizard instance, an ELIXIR Recommended Interoperability Resource used for collaborative development of thematic DMP templates for French life sciences infrastructures and to build machine-actionable DMPs.
+- [DSW@IFB](https://dsw.france-bioinformatique.fr) is IFB's instance of the [Data Stewardship Wizard](https://ds-wizard.org), an ELIXIR Recommended Interoperability Resource used for collaborative development of thematic DMP templates for French life sciences infrastructures and to build machine-actionable DMPs.
 - [DMP OPIDoR](https://dmp.opidor.fr), hosted by INIST-CNRS, is recommended as the primary DMP tool for French researchers writing project DMPs for ANR and other funders. IFB's maDMP4LS project has developed programmatic integration between DSW@IFB and DMP OPIDoR so that DMP data can flow between the two systems.
 - [FAIR-Checker](https://fair-checker.france-bioinformatique.fr) is an automated FAIR assessment tool for digital resources, developed by IFB and contributing to [[ELIXIR]] FAIR services.
 
