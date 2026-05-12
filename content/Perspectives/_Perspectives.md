@@ -10,7 +10,7 @@ Curated overviews of the open neuroscience ecosystem, from two complementary ang
 
 ## Geographical
 
-[[tags/type/perspective|#type/perspective]]
+[#type/perspective](/tags/type/perspective)
 
 - [[France]]
 - [[Europe]]
@@ -23,7 +23,7 @@ Curated overviews of the open neuroscience ecosystem, from two complementary ang
 
 ## Domain
 
-[[tags/type/perspective|#type/perspective]]
+[#type/perspective](/tags/type/perspective)
 
 - [[Neuroimaging Data]]
 - [[Electrophysiology]]

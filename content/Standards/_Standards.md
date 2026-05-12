@@ -11,7 +11,7 @@ This index covers all data format standards, metadata frameworks, terminologies,
 
 ## Research data management
 
-[[tags/domain/multimodal|#domain/multimodal]]
+[#domain/multimodal](/tags/domain/multimodal)
 
 Metadata vocabularies, provenance standards, and persistent identifier schemes that enable FAIR data management across all research domains.
 
@@ -24,7 +24,7 @@ Metadata vocabularies, provenance standards, and persistent identifier schemes t
 
 ## Neuroimaging
 
-[[tags/domain/neuroimaging|#domain/neuroimaging]]
+[#domain/neuroimaging](/tags/domain/neuroimaging)
 
 Data format standards, metadata frameworks, and annotation vocabularies for brain imaging data.
 
@@ -40,7 +40,7 @@ Data format standards, metadata frameworks, and annotation vocabularies for brai
 
 ## Bioimaging
 
-[[tags/domain/bioimaging|#domain/bioimaging]]
+[#domain/bioimaging](/tags/domain/bioimaging)
 
 File formats and metadata standards for biological microscopy and bioimaging data.
 
@@ -50,7 +50,7 @@ File formats and metadata standards for biological microscopy and bioimaging dat
 
 ## Neurophysiology
 
-[[tags/domain/electrophysiology|#domain/electrophysiology]]
+[#domain/electrophysiology](/tags/domain/electrophysiology)
 
 File formats and annotation standards for electrophysiology, EEG, and computational neuroscience data.
 
@@ -64,7 +64,7 @@ File formats and annotation standards for electrophysiology, EEG, and computatio
 
 ## Genomics and single-cell
 
-[[tags/domain/genomics|#domain/genomics]]
+[#domain/genomics](/tags/domain/genomics)
 
 Sequencing file formats, variant standards, and single-cell data formats covering the pipeline from raw reads through to annotated expression matrices.
 
@@ -80,7 +80,7 @@ Sequencing file formats, variant standards, and single-cell data formats coverin
 
 ## Clinical data models and interoperability
 
-[[tags/domain/clinical|#domain/clinical]] [[tags/domain/health|#domain/health]]
+[#domain/clinical](/tags/domain/clinical) [#domain/health](/tags/domain/health)
 
 Data models and exchange standards for structuring, querying, and sharing clinical and health data across systems and institutions.
 
@@ -91,7 +91,7 @@ Data models and exchange standards for structuring, querying, and sharing clinic
 
 ## Clinical classification and coding
 
-[[tags/domain/clinical|#domain/clinical]] [[tags/domain/health|#domain/health]]
+[#domain/clinical](/tags/domain/clinical) [#domain/health](/tags/domain/health)
 
 Terminologies and classification systems for diagnoses, procedures, observations, and research data coding in clinical and health settings.
 
@@ -106,7 +106,7 @@ Terminologies and classification systems for diagnoses, procedures, observations
 
 ## Drug and chemical terminologies
 
-[[tags/domain/clinical|#domain/clinical]]
+[#domain/clinical](/tags/domain/clinical)
 
 Controlled vocabularies for drugs, chemicals, and adverse events used in pharmacological research and clinical trials.
 
@@ -118,7 +118,7 @@ Controlled vocabularies for drugs, chemicals, and adverse events used in pharmac
 
 ## Disease, phenotype, and variant curation
 
-[[tags/domain/genomics|#domain/genomics]] [[tags/domain/clinical|#domain/clinical]]
+[#domain/genomics](/tags/domain/genomics) [#domain/clinical](/tags/domain/clinical)
 
 Ontologies and reference resources for classifying diseases, annotating phenotypes, and curating the clinical significance of genomic variants.
 

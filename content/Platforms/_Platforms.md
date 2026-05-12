@@ -11,7 +11,7 @@ This index covers all data platforms, repositories, and data capture systems in 
 
 ## Research data repositories and publications
 
-[[tags/type/repository|#type/repository]] [[tags/type/platform|#type/platform]]
+[#type/repository](/tags/type/repository) [#type/platform](/tags/type/platform)
 
 General-purpose open repositories, publication archives, and preprint servers used across research domains.
 
@@ -27,7 +27,7 @@ General-purpose open repositories, publication archives, and preprint servers us
 
 ## Research infrastructure, tools, and identifiers
 
-[[tags/type/infrastructure|#type/infrastructure]] [[tags/type/platform|#type/platform]]
+[#type/infrastructure](/tags/type/infrastructure) [#type/platform](/tags/type/platform)
 
 Cross-domain tools for data management planning, persistent identification, and FAIR guidance.
 
@@ -38,7 +38,7 @@ Cross-domain tools for data management planning, persistent identification, and 
 
 ## Neuroimaging repositories
 
-[[tags/domain/neuroimaging|#domain/neuroimaging]]
+[#domain/neuroimaging](/tags/domain/neuroimaging)
 
 Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related modalities.
 
@@ -52,7 +52,7 @@ Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related 
 
 ## Bioimaging
 
-[[tags/domain/bioimaging|#domain/bioimaging]]
+[#domain/bioimaging](/tags/domain/bioimaging)
 
 Archives, management platforms, and format tools for biological microscopy data.
 
@@ -63,13 +63,13 @@ Archives, management platforms, and format tools for biological microscopy data.
 
 ## Neurophysiology repositories
 
-[[tags/domain/electrophysiology|#domain/electrophysiology]]
+[#domain/electrophysiology](/tags/domain/electrophysiology)
 
 - [[DANDI Archive]] is the open archive for neurophysiology data funded by the [[NIH BRAIN Initiative]]. All submissions must be in [[NWB]] format.
 
 ## Neuroscience data management tools
 
-[[tags/domain/neuroimaging|#domain/neuroimaging]]
+[#domain/neuroimaging](/tags/domain/neuroimaging)
 
 Tools and platforms for managing, harmonising, and federating neuroscience datasets across sites.
 
@@ -85,7 +85,7 @@ Tools and platforms for managing, harmonising, and federating neuroscience datas
 
 ## Genomics, single-cell, and multiomics
 
-[[tags/domain/genomics|#domain/genomics]]
+[#domain/genomics](/tags/domain/genomics)
 
 Sequence archives, controlled-access genomics repositories, expression databases, and single-cell portals.
 
@@ -104,7 +104,7 @@ Sequence archives, controlled-access genomics repositories, expression databases
 
 ## Clinical research
 
-[[tags/domain/clinical|#domain/clinical]] [[tags/domain/health|#domain/health]]
+[#domain/clinical](/tags/domain/clinical) [#domain/health](/tags/domain/health)
 
 Platforms for clinical trial registration, data capture, health data warehousing, and trial data sharing.
 
