@@ -24,6 +24,8 @@ This work is licensed under [Creative Commons Attribution 4.0 International (CC 
 
 See [CONTRIBUTE.md](CONTRIBUTE.md) for naming conventions, writing style, node creation guidelines, and the pre-edit gate.
 
+See [QUARTZ.md](QUARTZ.md) for documentation of all customisations made to the Quartz build (custom plugins, components, and modified upstream files).
+
 ## Contributors
 
 Thanks to the following people for comments, suggestions, and contributions:

@@ -1,0 +1,159 @@
+# Quartz Developer Reference
+
+This document records every customisation made to the upstream [Quartz 4](https://quartz.jzhao.xyz/) installation. It is the reference for anyone maintaining the build, adding features, or rebasing onto a newer Quartz version. It is not published.
+
+For content editing see `CONTRIBUTE.md`. For outstanding work see `TODO.md`.
+
+---
+
+## Philosophy
+
+The goal is to keep modifications **minimal and surgical**. Upstream Quartz files are edited only when the desired behaviour cannot be achieved by adding a new file (component, plugin, transformer). Every deviation from upstream is recorded here with its rationale.
+
+---
+
+## Configuration files
+
+### `quartz.config.ts`
+
+The main Quartz configuration. Customisations relative to the upstream default:
+
+- **`FolderMocSlug`** is inserted into the transformer chain before `CrawlLinks`. This ordering is required: slug aliases must be set before link resolution runs. See [FolderMocSlug](#foldermocslug-transformer) below.
+- **`ignorePatterns`** excludes `README.md`, `LICENSE.md`, `CONTRIBUTE.md`, `TODO.md`, and `DASHBOARD.md` from the build. These are project management files, not content.
+- **`pageTitleSuffix`** is set to the site tagline.
+- **`analytics`** uses Plausible (privacy-preserving, no cookies).
+- **`baseUrl`** is `openneuroscience.org`.
+- Typography uses Schibsted Grotesk (headers), Source Sans Pro (body), IBM Plex Mono (code).
+
+### `quartz.layout.ts`
+
+Full custom layout. Key decisions:
+
+- **`HIDDEN_TAGS`** (`MOC`, `type/MOC`): tags that exist in frontmatter for Obsidian/Dataview use but should not appear as clickable pills on the published site. Applied via `TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) })`.
+- **Explorer `filterFn`**: hides the `tags` index page and `CONTRIBUTE` from the sidebar. The CONTRIBUTE link is in the footer instead.
+- **Graph `removeTags`**: `icm/uses`, `icm/participates`, and `MOC` are stripped from the graph's tag-node list. `icm/` tags encode internal relationship types useful in Obsidian but not meaningful as graph nodes. `MOC` is a structural tag, not a domain concept.
+- **`LogoTitle`** replaces the standard `PageTitle` component in both left sidebars.
+- `ArticleTitle`, `ContentMeta`, and `TagList` are commented out from `beforeBody` — content pages do not display a redundant title block above the content.
+
+---
+
+## Custom components
+
+All custom components live in `quartz/components/`. They follow standard Quartz component conventions (`QuartzComponent`, `QuartzComponentConstructor`).
+
+### `LogoTitle.tsx`
+
+Renders the site logo (`/logo.png`) as a clickable link to `/` in place of the text page title. The `<span>` with the text title is present but commented out, making the logo the sole identity element in the sidebar. CSS is scoped to `.logo-title`.
+
+### `ConditionalRender.tsx`
+
+A higher-order component that wraps any `QuartzComponent` and renders it only when a caller-supplied `condition(props)` predicate returns `true`. Forwards all lifecycle hooks (`afterDOMLoaded`, `beforeDOMLoaded`, `css`) from the wrapped component.
+
+Usage pattern:
+```ts
+ConditionalRender({
+  component: Component.TagList(),
+  condition: (props) => !props.fileData.frontmatter?.hideTagList,
+})
+```
+
+### `Flex.tsx`
+
+A layout wrapper that arranges multiple `QuartzComponent`s using CSS flexbox. Accepts `direction`, `wrap`, `gap`, and per-child `grow`, `shrink`, `basis`, `order`, `align`, `justify` settings. Concatenates lifecycle hooks and CSS from all children.
+
+### `OverflowList.tsx`
+
+A `<ul>` variant that adds an `overflow` class and an invisible sentinel `<li>` at the end. An `IntersectionObserver` watches the sentinel and toggles a `gradient-active` class on the list when it is scrolled out of view, allowing CSS to show a fade gradient indicating more items below. Each call to the factory produces a unique `id` so multiple instances can coexist on a page.
+
+### `DesktopOnly.tsx` / `MobileOnly.tsx`
+
+Thin wrappers that pass `displayClass="desktop-only"` or `"mobile-only"` to the wrapped component. These CSS classes must be defined in the stylesheet (they are, in upstream Quartz). Used in `quartz.layout.ts` to hide the Explorer and TableOfContents on mobile.
+
+### `ReaderMode.tsx`
+
+Renders a reader-mode toggle button using an inline SVG icon. Delegates all behaviour to `quartz/components/scripts/readermode.inline.ts` and `quartz/components/styles/readermode.scss`, both of which are upstream Quartz files. This component is a custom shell that replaces any upstream equivalent.
+
+---
+
+## Custom plugins and transformers
+
+### `FolderMocSlug` transformer
+
+**File:** `quartz/plugins/transformers/folderMocSlug.ts`  
+**Registered in:** `quartz.config.ts`, before `CrawlLinks`
+
+**Problem solved.** Each content directory has a file named `_FolderName.md` that acts as its index (e.g. `Actors/_Actors.md`). Quartz's default `FolderPage` emitter also serves a page at `Actors/`. Without intervention these compete: the folder page is auto-generated and `_Actors.md` gets its own URL at `Actors/_Actors`. Wikilinks like `[[_Actors]]` resolve to the wrong target, and the graph content index cannot find the file under the expected `SimpleSlug`.
+
+**What it does.**
+
+1. Detects files matching the pattern `FolderName/_FolderName.md`.
+2. Rewrites `file.data.slug` from `Actors/_Actors` to `Actors/index`. The `/index` suffix is required because `simplifySlug()` produces `Actors/` (with trailing slash) from `Actors/index`, which matches what `FolderPage` sets as `data-slug` on the rendered body element.
+3. Strips the leading underscore from `file.data.frontmatter.title` so the page title reads "Actors" not "_Actors".
+4. Registers `Actors/_Actors` in `file.data.aliases` so that `AliasRedirects` emits a redirect from `Actors/_Actors.html` → `Actors/`, keeping `[[_Actors]]` wikilinks functional at runtime.
+
+**Key constraint.** Must run before `CrawlLinks` in the transformer chain, because `CrawlLinks` reads `allSlugs` (which still contains the original file-path slug) and resolves links. The alias registered in step 4 is what makes `[[_Actors]]` resolve correctly during that pass.
+
+**Stale file:** `quartz/plugins/transformers/folderMocSlug - Copy.ts` is a leftover draft from an earlier implementation attempt and can be safely deleted.
+
+### `ContentIndex` emitter — `hideInGraph` field
+
+**File:** `quartz/plugins/emitters/contentIndex.tsx`  
+**Upstream file, modified**
+
+Added one optional field to `ContentDetails`:
+
+```ts
+hideInGraph?: boolean
+```
+
+In the emit loop, this is populated from frontmatter:
+
+```ts
+hideInGraph: file.data.frontmatter?.hideInGraph === true,
+```
+
+The field passes through into `static/contentIndex.json` automatically (it is not stripped by the `simplifiedIndex` pass, which only removes `description` and `date`). The graph renderer reads this field client-side.
+
+### `graph.inline.ts` — `hideInGraph` filter
+
+**File:** `quartz/components/scripts/graph.inline.ts`  
+**Upstream file, modified**
+
+When building the `data` map from `contentIndex.json`, nodes with `hideInGraph: true` are filtered out before the map is constructed:
+
+```ts
+const data: Map<SimpleSlug, ContentDetails> = new Map(
+  Object.entries<ContentDetails>(await fetchData)
+    .filter(([_, v]) => !v.hideInGraph)
+    .map(([k, v]) => [simplifySlug(k as FullSlug), v]),
+)
+```
+
+Filtering here means hidden slugs never enter `validLinks`, so any edges pointing to them are also silently dropped by the existing `validLinks.has(dest)` guard. No additional edge-pruning is required.
+
+The filter applies to both the local graph (per-page sidebar) and the global graph (full-screen overlay), as both call the same `renderGraph()` function.
+
+**Affected pages.** The following pages carry `hideInGraph: true` in their frontmatter:
+
+| File | Role |
+|---|---|
+| `content/index.md` | Root MOC |
+| `content/Actors/_Actors.md` | Actors sub-MOC |
+| `content/Standards/_Standards.md` | Standards sub-MOC |
+| `content/Platforms/_Platforms.md` | Platforms sub-MOC |
+| `content/Governance/_Governance.md` | Governance sub-MOC |
+| `content/Perspectives/_Perspectives.md` | Perspectives sub-MOC |
+
+Any new MOC or structural index page added to the vault should also receive `hideInGraph: true`.
+
+---
+
+## Upgrade notes
+
+When rebasing onto a newer Quartz version:
+
+1. **`contentIndex.tsx`** — check whether `ContentDetails` or the emit loop changed. Re-apply the `hideInGraph` field and the frontmatter read.
+2. **`graph.inline.ts`** — check whether the `data` map construction changed. Re-apply the `.filter()` line.
+3. **`FolderMocSlug`** — verify that `simplifySlug()`, `AliasRedirects`, and the `data-slug` attribute on the body element still behave as expected. The transformer is self-contained so re-applying it is low risk.
+4. Custom components in `quartz/components/` are additive and do not touch upstream files. They should survive upgrades without changes.
+5. Delete `quartz/plugins/transformers/folderMocSlug - Copy.ts` if it is still present.
