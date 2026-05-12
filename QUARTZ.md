@@ -29,11 +29,10 @@ The main Quartz configuration. Customisations relative to the upstream default:
 
 Full custom layout. Key decisions:
 
-- **`HIDDEN_TAGS`** (`MOC`, `type/MOC`): tags that exist in frontmatter for Obsidian/Dataview use but should not appear as clickable pills on the published site. Applied via `TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) })`.
+- **`HIDDEN_TAGS`** (`MOC`): tags that exist in frontmatter for Obsidian/Dataview use but should not appear as clickable pills on the published site. Applied via `TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) })`. Note: `type/MOC` is intentionally *not* in this set — it is shown as a tag pill on MOC pages so visitors can navigate to the `type/MOC` tag index.
 - **Explorer `filterFn`**: hides the `tags` index page and `CONTRIBUTE` from the sidebar. The CONTRIBUTE link is in the footer instead.
-- **Graph `removeTags`**: `icm/uses`, `icm/participates`, and `MOC` are stripped from the graph's tag-node list. `icm/` tags encode internal relationship types useful in Obsidian but not meaningful as graph nodes. `MOC` is a structural tag, not a domain concept.
-- **`LogoTitle`** replaces the standard `PageTitle` component in both left sidebars.
-- `ArticleTitle`, `ContentMeta`, and `TagList` are commented out from `beforeBody` — content pages do not display a redundant title block above the content.
+- **Graph `removeTags`**: `icm/uses`, `icm/participates`, `MOC`, and `type/MOC` are stripped from the graph's tag-node list. `icm/` tags encode internal relationship types useful in Obsidian but not meaningful as graph nodes. `MOC`/`type/MOC` are structural tags, not domain concepts.
+- **`GraphOnContentPages`**: the Graph component is wrapped with `ConditionalRender` and suppressed on pages where `frontmatter.type === "MOC"`. MOC pages have their nodes filtered from `contentIndex.json` (see `hideInGraph` below), so the local graph would always render empty on those pages.
 
 ---
 

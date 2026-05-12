@@ -1,9 +1,11 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
+import ConditionalRender from "./quartz/components/ConditionalRender"
 import LogoTitle from "./quartz/components/LogoTitle"
 
-// Tags that are structural/internal and should not appear in the public tag list
-const HIDDEN_TAGS = new Set(["MOC", "type/MOC"])
+// Tags that are structural/internal and should not appear in the public tag list.
+// type/MOC is intentionally NOT in this set so it renders as a tag pill on MOC pages.
+const HIDDEN_TAGS = new Set(["MOC"])
 
 // Explorer config: filter out admin/structural nodes that don't belong in the public sidebar
 const explorerConfig = {
@@ -30,6 +32,17 @@ export const sharedPageComponents: SharedLayout = {
 }
 
 
+// Graph shown on non-MOC pages only; MOC pages have no graph content (their node is
+// hidden from the index), so the local graph would always be empty there.
+const graphConfig = {
+  localGraph: { removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC"] },
+  globalGraph: { removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC"] },
+}
+const GraphOnContentPages = ConditionalRender({
+  component: Component.Graph(graphConfig),
+  condition: (props) => props.fileData.frontmatter?.type !== "MOC",
+})
+
 // components for pages that display a single page (e.g. a single note)
 
 export const defaultContentPageLayout: PageLayout = {
@@ -47,11 +60,7 @@ export const defaultContentPageLayout: PageLayout = {
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
   ],
   right: [
-    Component.Graph({
-      // Hide ICM-specific and structural tag nodes from the graph; tags are kept in frontmatter
-      localGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
-      globalGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
-    }),
+    GraphOnContentPages,
     Component.TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) }),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
@@ -70,11 +79,7 @@ export const defaultListPageLayout: PageLayout = {
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
   ],
   right: [
-    Component.Graph({
-      // Hide ICM-specific and structural tag nodes from the graph; tags are kept in frontmatter
-      localGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
-      globalGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
-    }),
+    GraphOnContentPages,
     Component.TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) }),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
