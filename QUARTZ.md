@@ -32,7 +32,7 @@ Full custom layout. Key decisions:
 - **`HIDDEN_TAGS`** (`MOC`): tags that exist in frontmatter for Obsidian/Dataview use but should not appear as clickable pills on the published site. Applied via `TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) })`. Note: `type/MOC` is intentionally *not* in this set — it is shown as a tag pill on MOC pages so visitors can navigate to the `type/MOC` tag index.
 - **Explorer `filterFn`**: hides the `tags` index page and `CONTRIBUTE` from the sidebar. The CONTRIBUTE link is in the footer instead.
 - **Graph `removeTags`**: `icm/uses`, `icm/participates`, `MOC`, and `type/MOC` are stripped from the graph's tag-node list. `icm/` tags encode internal relationship types useful in Obsidian but not meaningful as graph nodes. `MOC`/`type/MOC` are structural tags, not domain concepts.
-- **`GraphOnContentPages`**: the Graph component is wrapped with `ConditionalRender` and suppressed on pages where `frontmatter.type === "MOC"`. MOC pages have their nodes filtered from `contentIndex.json` (see `hideInGraph` below), so the local graph would always render empty on those pages.
+- **`GraphOnContentPages`**: the Graph component is wrapped with `ConditionalRender` and suppressed on two kinds of pages: (1) pages where `frontmatter.type === "MOC"` (their nodes are filtered from the graph index, so the local graph is always empty); (2) the `tags/type/MOC` tag index page (all nodes tagged `type/MOC` have `hideInGraph:true`, so the neighbourhood BFS from that slug also finds nothing).
 
 ---
 

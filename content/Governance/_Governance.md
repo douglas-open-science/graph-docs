@@ -2,6 +2,7 @@
 hidefolderlist: true
 type: MOC
 hideInGraph: true
+description: "Open science policies, national and European research infrastructures, and governance frameworks, including EOSC, ELIXIR, FAIR Principles, and GDPR."
 tags:
   - MOC
   - type/MOC
@@ -12,8 +13,6 @@ tags:
 This index covers entities whose primary activity is governing, standardising, regulating, or providing shared infrastructure for research: policy bodies, national and European research infrastructures, legal frameworks, standards consortia, shared infrastructure initiatives, and working groups. Entities whose primary role is conducting or funding research belong in [[_Actors|Actors]].
 
 ## Open science policy
-
-[[tags/type/policy|type/policy]] · [[tags/type/framework|type/framework]]
 
 Policy mandates, monitoring, and open science frameworks at all scopes — French national, European, and international.
 
@@ -33,8 +32,6 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[UNESCO Open Science Recommendation]] is the 2021 global framework providing internationally agreed principles and definitions for open science policy.
 
 ## Research infrastructures
-
-[[tags/type/infrastructure|type/infrastructure]]
 
 National and European research infrastructure networks, ERICs, data commons, and shared computing environments.
 
@@ -61,8 +58,6 @@ National and European research infrastructure networks, ERICs, data commons, and
 
 ## Health data and regulation
 
-[[tags/type/policy|type/policy]] · [[tags/type/framework|type/framework]]
-
 Legal frameworks, regulatory authorities, health IT standardisation, and health data access governance.
 
 - [[ANS]] (Agence du Numérique en Santé) is the French health IT standardisation agency. It manages the French [[SNOMED CT]] national release and publishes French [[HL7 FHIR]] implementation guides.
@@ -76,8 +71,6 @@ Legal frameworks, regulatory authorities, health IT standardisation, and health 
 - [[IHE]] (Integrating the Healthcare Enterprise) produces implementation profiles specifying how [[HL7 FHIR]], [[DICOM]], and [[SNOMED CT]] are used together in healthcare settings.
 
 ## Data standards and reproducibility
-
-[[tags/type/framework|type/framework]] · [[tags/type/consortium|type/consortium]]
 
 International bodies that govern technical data standards, interoperability frameworks, and reproducibility infrastructure.
 
@@ -93,8 +86,6 @@ International bodies that govern technical data standards, interoperability fram
 
 ## Research alliances and funding frameworks
 
-[[tags/type/consortium|type/consortium]] · [[tags/type/initiative|type/initiative]]
-
 Multi-institute alliances, transnational funding programmes, and clinical research consortia.
 
 - [[CURE-ND]] is the alliance for neurodegenerative disease research linking [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]].
@@ -105,8 +96,6 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 - [[YODA Project]] (Yale Open Data Access) is an independent third-party platform for clinical trial data sharing.
 
 ## Working groups
-
-[[tags/type/working-group|type/working-group]]
 
 Sub-bodies and expert groups operating within larger standards organisations or infrastructures.
 

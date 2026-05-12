@@ -2,6 +2,7 @@
 hidefolderlist: true
 type: MOC
 hideInGraph: true
+description: "Repositories, data platforms, and clinical data capture systems in open neuroscience, including OpenNeuro, DANDI Archive, EBRAINS, and Health Data Hub."
 tags:
   - MOC
   - type/MOC
@@ -12,8 +13,6 @@ tags:
 This index covers all data platforms, repositories, and data capture systems in the graph.
 
 ## Research data repositories and publications
-
-[[tags/type/repository|type/repository]] · [[tags/type/platform|type/platform]]
 
 General-purpose open repositories, publication archives, and preprint servers used across research domains.
 
@@ -29,8 +28,6 @@ General-purpose open repositories, publication archives, and preprint servers us
 
 ## Research infrastructure, tools, and identifiers
 
-[[tags/type/infrastructure|type/infrastructure]] · [[tags/type/platform|type/platform]]
-
 Cross-domain tools for data management planning, persistent identification, and FAIR guidance.
 
 - [[DataCite]] is the international DOI registration agency for research data and software, underpinning [[Zenodo]], [[OpenNeuro]], [[DANDI Archive]], and [[Recherche Data Gouv]].
@@ -40,8 +37,6 @@ Cross-domain tools for data management planning, persistent identification, and 
 - [[RDMkit]] is the [[ELIXIR]] research data management toolkit providing life sciences FAIR guidance, with French resources maintained by [[IFB]].
 
 ## Neuroimaging repositories
-
-[[tags/domain/neuroimaging|domain/neuroimaging]]
 
 Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related modalities.
 
@@ -55,8 +50,6 @@ Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related 
 
 ## Bioimaging
 
-[[tags/domain/bioimaging|domain/bioimaging]]
-
 Archives, management platforms, and format tools for biological microscopy data.
 
 - [[Bio-Formats]] is the [[OME]] Java library for reading over 160 proprietary microscopy file formats and converting them to the OME data model. It is embedded in [[OMERO]], Fiji, and most open-source bioimaging software.
@@ -66,13 +59,9 @@ Archives, management platforms, and format tools for biological microscopy data.
 
 ## Neurophysiology repositories
 
-[[tags/domain/electrophysiology|domain/electrophysiology]]
-
 - [[DANDI Archive]] is the open archive for neurophysiology data funded by the [[NIH BRAIN Initiative]]. All submissions must be in [[NWB]] format.
 
 ## Neuroscience data management tools
-
-[[tags/domain/neuroimaging|domain/neuroimaging]]
 
 Tools and platforms for managing, harmonising, and federating neuroscience datasets across sites.
 
@@ -87,8 +76,6 @@ Tools and platforms for managing, harmonising, and federating neuroscience datas
 - [[XNAT]] is a [[DICOM]] management and pipeline platform used at [[EBRAINS]] member sites.
 
 ## Genomics, single-cell, and multiomics
-
-[[tags/domain/genomics|domain/genomics]]
 
 Sequence archives, controlled-access genomics repositories, expression databases, and single-cell portals.
 
@@ -107,13 +94,9 @@ Sequence archives, controlled-access genomics repositories, expression databases
 
 ## Rare disease
 
-[[tags/domain/clinical|domain/clinical]]
-
 - [[Orphanet]] is the European rare disease reference portal managed by INSERM, providing ORPHAcodes, the [[ORDO]] ontology, and structured disease information across 6,000+ rare disease entities.
 
 ## Clinical research
-
-[[tags/domain/clinical|domain/clinical]] · [[tags/domain/health|domain/health]]
 
 Platforms for clinical trial registration, data capture, health data warehousing, and trial data sharing.
 

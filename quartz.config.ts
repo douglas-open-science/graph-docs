@@ -10,7 +10,7 @@ import { FolderMocSlug } from "./quartz/plugins/transformers/folderMocSlug"
 const config: QuartzConfig = {
   configuration: {
     pageTitle: "Open Neuroscience",
-    pageTitleSuffix: "A Knowledge Graph to help navigate the Open Science ecosystem",
+    pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
     analytics: {

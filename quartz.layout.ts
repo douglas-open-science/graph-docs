@@ -40,7 +40,12 @@ const graphConfig = {
 }
 const GraphOnContentPages = ConditionalRender({
   component: Component.Graph(graphConfig),
-  condition: (props) => props.fileData.frontmatter?.type !== "MOC",
+  // Hide on MOC pages (their nodes are filtered from the graph index, so the local
+  // graph is always empty there) and on the type/MOC tag index page (same reason:
+  // all nodes tagged type/MOC have hideInGraph:true, so the neighbourhood is empty).
+  condition: (props) =>
+    props.fileData.frontmatter?.type !== "MOC" &&
+    props.fileData.slug !== "tags/type/MOC",
 })
 
 // components for pages that display a single page (e.g. a single note)

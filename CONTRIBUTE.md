@@ -106,6 +106,7 @@ publish: false
 | --- | --- | --- |
 | `name` | ✅ required | Full official name |
 | `aliases` | recommended | Acronym, alternate names; used by Obsidian for link resolution |
+| `description` | optional | Plain text, ~150 characters. Populates the `<meta name="description">` tag and social sharing previews. If omitted, Quartz auto-generates a description from the first paragraph of content. |
 | `website` | ✅ required | Primary URL |
 | `status` | recommended | `active` / `legacy` / `proposed` |
 | `founded` | recommended | Year as integer (e.g. `2014`) |
