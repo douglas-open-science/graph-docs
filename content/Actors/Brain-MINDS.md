@@ -21,7 +21,7 @@ Brain/MINDS (Brain Mapping by Integrated Neurotechnologies for Disease Studies) 
 ## Scope and Datasets
 
 ### Brain/MINDS Phase 1 (2014–2023)
-Phase 1 focused on the marmoset brain atlas at molecular, cellular, circuit, and whole-brain levels. Data types include structural and diffusion MRI, two-photon microscopy, viral vector tracing, single-cell transcriptomics, and behavioural data. The data portal at https://dataportal.brainminds.jp provides open access without registration, with lead institution [[RIKEN CBS]].
+Phase 1 focused on the marmoset brain atlas at molecular, cellular, circuit, and whole-brain levels. Data types include structural and diffusion MRI, two-photon microscopy, viral vector tracing, single-cell transcriptomics, and behavioural data. The [Brain/MINDS data portal](https://dataportal.brainminds.jp) provides open access without registration, with lead institution [[RIKEN CBS]].
 
 ### Brain/MINDS Beyond (Phase 2, 2018–ongoing)
 Phase 2 extends toward human brain imaging at population scale, with multi-site neuroimaging studies across Japanese research institutes. It includes psychiatric disorder datasets covering schizophrenia, depression, ASD, and OCD as part of the SRPBS Multi-Disorder Neuroimaging Dataset, deposited on [[OpenNeuro]].

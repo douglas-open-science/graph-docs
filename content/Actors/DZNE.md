@@ -39,7 +39,7 @@ DZNE leads and participates in several major longitudinal cohort studies with st
 DZNE researchers are active contributors to [[EBRAINS]] infrastructure, sharing neuroimaging data, computational models, and analytical workflows.
 
 ### Helmholtz Metadata Collaboration (HMC)
-DZNE participates in the Helmholtz Metadata Collaboration (https://helmholtz-metadaten.de), a Helmholtz-wide initiative for FAIR metadata management and cross-discipline data findability. HMC aligns with [[FAIR Principles]] and [[RDA]] working groups.
+DZNE participates in the [Helmholtz Metadata Collaboration](https://helmholtz-metadaten.de), a Helmholtz-wide initiative for FAIR metadata management and cross-discipline data findability. HMC aligns with [[FAIR Principles]] and [[RDA]] working groups.
 
 ### JPND Participation
 DZNE is an active participant in [[JPND]] (Joint Programme — Neurodegenerative Disease Research), the primary European transnational funding framework for neurodegeneration.

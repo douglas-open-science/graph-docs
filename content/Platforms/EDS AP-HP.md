@@ -40,19 +40,19 @@ Data is standardised to international standards: [[OMOP CDM]] as the primary com
 ## Tools and Access
 
 ### Cohort360
-Cohort360 (https://github.com/aphp/Cohort360) is the primary web interface for the EDS, allowing AP-HP clinicians and researchers to build patient cohorts using inclusion/exclusion criteria. It is open source, built on a [[HL7 FHIR]] API over the [[OMOP CDM]] backend, and is in active production use.
+[Cohort360](https://github.com/aphp/Cohort360) is the primary web interface for the EDS, allowing AP-HP clinicians and researchers to build patient cohorts using inclusion/exclusion criteria. It is open source, built on a [[HL7 FHIR]] API over the [[OMOP CDM]] backend, and is in active production use.
 
 ### i2b2
 The EDS also exposes data through an [[i2b2]] interface, enabling federated queries compatible with the broader i2b2/SHRINE network.
 
 ### Datalab
-The Datalab is a secure private workspace for data analysis, providing up to 5 CPU, 16 GB RAM, and 100 GB storage per project. It includes Jupyter notebooks, GitLab, Slurm, and HDFS/Hive, and is accessible remotely from anywhere via double authentication. Additional AI tools are available including EDS-NLP and EDS-Scikit for medical text and tabular data analysis. Described at https://eds.aphp.fr/nos-produits/.
+The Datalab is a secure private workspace for data analysis, providing up to 5 CPU, 16 GB RAM, and 100 GB storage per project. It includes Jupyter notebooks, GitLab, Slurm, and HDFS/Hive, and is accessible remotely from anywhere via double authentication. Additional AI tools are available including EDS-NLP and EDS-Scikit for medical text and tabular data analysis. Described at [the EDS products page](https://eds.aphp.fr/nos-produits/).
 
 ## Governance and Access
 - The Comité de pilotage stratégique defines the EDS strategy and roadmap, meets bimonthly, and includes medical, paramedical, scientific, executive, and patient representatives.
 - The CSE (Comité Scientifique et Éthique) reviews and approves all research projects. External partner access decisions are made within 2 months of a complete dossier submission.
 - CNIL authorisation for research reuse has been in place since January 2017.
-- Patients can opt out of research reuse at any time via https://eds.aphp.fr/formulaire-dopposition/.
+- Patients can opt out of research reuse at any time via [the opt-out form](https://eds.aphp.fr/formulaire-dopposition/).
 - External access requires an AP-HP medical sponsor, URC feasibility review, CSE approval, and contractualisation before data access is granted.
 
 ## Connections

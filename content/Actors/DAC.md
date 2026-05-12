@@ -36,7 +36,7 @@ Processing and visualisation of high-throughput sequencing (NGS) data from [[iGE
 - Long-read sequencing using Oxford Nanopore (ONT) is available for selected applications.
 - Pipelines are built with Snakemake and Conda for reproducibility and portability.
 - DEJAVU is an [[Paris Brain Institute|ICM]]-internal tool aggregating exome and genome short variants from approximately 3,000 ICM project samples.
-- QUBY is a web interface (https://quby.icm-institute.org/) allowing researchers to self-explore RNA-seq, scRNA-seq, and WES data analysed by DAC.
+- QUBY is a web interface ([QUBY](https://quby.icm-institute.org/)) allowing researchers to self-explore RNA-seq, scRNA-seq, and WES data analysed by DAC.
 
 ### Biostatistics
 The Biostatistics division provides expert statistical support from study design through to data interpretation, including a responsive helpdesk for researchers at any stage of their project. It covers advanced statistical methods for high-dimensional and multimodal data across omics, electrophysiology, cell imaging, neuroimaging, and clinical domains.

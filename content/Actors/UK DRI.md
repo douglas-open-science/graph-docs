@@ -31,7 +31,7 @@ UK DRI published a formal FAIR-aligned Data Sharing Policy in 2025, mandating:
 - An annual Computational Reproducibility Prize recognising researchers producing the most reproducible and openly shared computational work.
 
 ### Open Code
-UK DRI maintains an active GitHub organisation (https://github.com/UKDRI) with open-source pipelines including GWAS and QTL summary statistics standardisation and quality control, fine-mapping pipelines, single-cell transcriptomics analysis for Parkinson's disease, and digital health data ingestion tools for IoT, behavioural, and physiological data.
+UK DRI maintains an active [GitHub organisation](https://github.com/UKDRI) with open-source pipelines including GWAS and QTL summary statistics standardisation and quality control, fine-mapping pipelines, single-cell transcriptomics analysis for Parkinson's disease, and digital health data ingestion tools for IoT, behavioural, and physiological data.
 
 ### JPND Participation
 UK DRI actively participates in [[JPND]] (Joint Programme Neurodegenerative Disease Research), the primary European transnational funding framework for neurodegeneration. UK DRI also participates in the **COEN** (Centres of Excellence in Neurodegeneration) network, aligned with the JPND framework.

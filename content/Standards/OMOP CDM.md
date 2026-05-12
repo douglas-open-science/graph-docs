@@ -24,7 +24,7 @@ The OMOP Common Data Model (CDM) is the open standard for structuring observatio
 OMOP CDM and [[HL7 FHIR]] interoperability is being developed through a joint initiative between OHDSI and the HL7 Vulcan Accelerator, with a FHIR-to-OMOP transformation specification under active development as of 2025. OMOP-to-FHIR tooling exists but a fully standardised bidirectional mapping is not yet complete. OMOP CDM also maps to [[CDISC]] SDTM for clinical trial data integration, with conversion guidance maintained by the [[OHDSI Clinical Trials Working Group]].
 
 ## CDM Structure
-The OMOP CDM organises clinical data into domain tables. Each domain maps source codes to a standard vocabulary: conditions to [[SNOMED CT]], drugs to [[RxNorm]], procedures to [[SNOMED CT]] and [[CCAM]], and measurements to [[LOINC]]. Source codes from [[ICD-10]], [[MedDRA]], and local systems are mapped to OMOP standard concepts via Athena (https://athena.ohdsi.org), which also covers [[ICD-11]], [[MeSH]], [[HPO]], [[MONDO]], [[ORDO]], and NDC.
+The OMOP CDM organises clinical data into domain tables. Each domain maps source codes to a standard vocabulary: conditions to [[SNOMED CT]], drugs to [[RxNorm]], procedures to [[SNOMED CT]] and [[CCAM]], and measurements to [[LOINC]]. Source codes from [[ICD-10]], [[MedDRA]], and local systems are mapped to OMOP standard concepts via [Athena](https://athena.ohdsi.org), which also covers [[ICD-11]], [[MeSH]], [[HPO]], [[MONDO]], [[ORDO]], and NDC.
 
 | Domain | Table | Contents |
 |---|---|---|

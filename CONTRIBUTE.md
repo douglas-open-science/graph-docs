@@ -256,6 +256,11 @@ Wikilinks in the Overview and descriptive sections are permitted only when the t
 
 ### Style
 
+**URLs in body text**
+- [ ] No bare URLs in prose body text or Connections sections (search for `https://` outside of the `## Resources` section)
+- [ ] URLs in body text must be formatted as markdown links with descriptive text: `[descriptive text](https://example.com)` — using the URL itself as link text is not sufficient
+- [ ] Exception: `## Resources` section uses bare URLs — always permitted
+
 **Em-dashes**
 - [ ] No `—` anywhere in prose body text (search literally for `—`)
 - [ ] Exception: title lines using the abbreviation-primary format `# ABBREV — Full Name` are permitted

@@ -71,6 +71,7 @@ See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty C
 ## Quartz / build
 
 - [ ] **Graph: hide MOC nodes**: implement a `hideInGraph: true` frontmatter flag, propagate it through `contentIndex.tsx` (`ContentDetails`), and filter those nodes out in `graph.inline.ts`. Then set the flag on `MOC.md` and each `_FolderName.md`.
+- [ ] **SubMOC tag links: show full prefixed label**: the tag links under section headers in `_Actors.md`, `_Standards.md`, `_Platforms.md`, `_Governance.md`, and `_Perspectives.md` currently display only the leaf node (e.g. `institute` instead of `type/institute`). Quartz strips the prefix when rendering inline hashtags. The current workaround uses wikilinks (`[[tags/type/institute|type/institute]]`) which render the full path as a clickable link but without tag-pill styling. To get pill styling with the full prefixed label requires a custom Quartz component.
 
 ---
 

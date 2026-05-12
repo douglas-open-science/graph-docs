@@ -21,7 +21,7 @@ Health Data Research UK (HDR UK) is the UK's national institute for health data 
 ## Key Programmes and Infrastructure
 
 ### HDRUK Gateway
-The HDR UK Innovation Gateway (https://healthdatagateway.org) is a national data catalogue providing a unified discovery layer for UK health datasets, including NHS electronic health records, biobanks, cohort studies, and clinical trial data. Datasets are described with standardised metadata aligned with [[DCAT]] and FAIR principles. The Gateway supports discovery of 650+ datasets held by 60+ data custodians, and is used by over 1,000 researchers with tens of thousands of monthly searches. It serves as the single front door for research access to the NHS Research Secure Data Environment Network.
+The [HDR UK Innovation Gateway](https://healthdatagateway.org) is a national data catalogue providing a unified discovery layer for UK health datasets, including NHS electronic health records, biobanks, cohort studies, and clinical trial data. Datasets are described with standardised metadata aligned with [[DCAT]] and FAIR principles. The Gateway supports discovery of 650+ datasets held by 60+ data custodians, and is used by over 1,000 researchers with tens of thousands of monthly searches. It serves as the single front door for research access to the NHS Research Secure Data Environment Network.
 
 ### BHF Data Science Centre
 A joint initiative of HDR UK and the British Heart Foundation, providing cardiovascular and broader cardiometabolic data science infrastructure across the NHS. Relevant to neurodegeneration research with vascular components.

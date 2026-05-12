@@ -25,7 +25,7 @@ GA4GH governs standards through eight thematic Work Streams and 24+ Driver Proje
 GA4GH works through eight thematic Work Streams (Clinical and Phenotypic Data Capture, Data Security, Genomic Knowledge Standards, Large Scale Genomics, Metadata, Network and Cloud, Regulatory and Ethics, and Variant Interpretation) and is informed by 24+ Driver Projects representing major genomics initiatives worldwide.
 
 ## GA4GH Neuroscience Community
-The GA4GH Neuroscience Community (https://www.ga4gh.org/community/neuroscience-community/) is a cross-cutting community of practice co-led by GA4GH and [[INCF]], focused on applying GA4GH genomic data standards to neuroscience research.
+The [GA4GH Neuroscience Community](https://www.ga4gh.org/community/neuroscience-community/) is a cross-cutting community of practice co-led by GA4GH and [[INCF]], focused on applying GA4GH genomic data standards to neuroscience research.
 
 ## Connections
 - Co-leads with: [[INCF]] (GA4GH Neuroscience Community)

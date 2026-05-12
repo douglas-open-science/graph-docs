@@ -26,11 +26,11 @@ The Donders Institute at Radboud University (Nijmegen, Netherlands) is a neurosc
 - Donders Centre for Medical Neuroscience (DCMN) covers clinical neuroscience.
 
 ## Open Science Practices
-- The Radboud Data Repository (RDR) (https://data.ru.nl) is the institutional open data repository for all Donders datasets, FAIR-compliant with persistent DOIs. The original Donders Repository was merged into the RDR in November 2023.
+- The [Radboud Data Repository](https://data.ru.nl) (RDR) is the institutional open data repository for all Donders datasets, FAIR-compliant with persistent DOIs. The original Donders Repository was merged into the RDR in November 2023.
 - Mandatory data sharing policy applies to all publications from the institute.
 - Dedicated data management and research data stewardship support staff are in place.
 - Active contribution to [[BIDS]] specification and tooling.
-- FieldTrip (https://www.fieldtriptoolbox.org) is an open-source MEG/EEG/iEEG analysis toolbox developed at Donders with native [[BIDS]] support and active contributions to [[BIDS]] extension proposals for electrophysiology.
+- [FieldTrip](https://www.fieldtriptoolbox.org) is an open-source MEG/EEG/iEEG analysis toolbox developed at Donders with native [[BIDS]] support and active contributions to [[BIDS]] extension proposals for electrophysiology.
 
 ## Connections
 - Part of: [[EBRAINS]], [[EOSC]]

@@ -28,7 +28,7 @@ Neurobagel uses a hub-and-spoke federated model. Each institution deploys a Neur
 - The DataLad backend supports imaging data download from participating nodes.
 
 ## Public Nodes
-As documented at https://neurobagel.org/user_guide/public_nodes/, three public nodes are currently available:
+As documented in the [public nodes guide](https://neurobagel.org/user_guide/public_nodes/), three public nodes are currently available:
 - OpenNeuro provides a growing subset of OpenNeuro datasets annotated by the community.
 - INDI provides public datasets from the International Neuroimaging Data-sharing Initiative.
 - Quebec Parkinson Network provides federated access for discovery only, with no participant-level details or data download.
