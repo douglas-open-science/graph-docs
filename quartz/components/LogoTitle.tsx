@@ -6,7 +6,8 @@ const LogoTitle: QuartzComponent = ({ cfg, displayClass }: QuartzComponentProps)
   return (
     <h1 class={classNames(displayClass, "logo-title")}>
       <a href="/">
-        <img src="/logo.png" alt="Logo" />
+        <img src="/logo.png" alt="Logo" class="logo-light" />
+        <img src="/logo-dark.png" alt="Logo" class="logo-dark" />
         {/* <span>{title}</span> */}
       </a>
     </h1>
@@ -24,8 +25,17 @@ LogoTitle.css = `
 }
 .logo-title img {
   height: auto;
-  width: 100%;         /* fills the sidebar width */
+  width: 100%;
   max-width: 100%;
+  display: block;
+}
+.logo-title .logo-dark {
+  display: none;
+}
+:root[saved-theme="dark"] .logo-title .logo-light {
+  display: none;
+}
+:root[saved-theme="dark"] .logo-title .logo-dark {
   display: block;
 }
 .logo-title span {

@@ -43,7 +43,7 @@ All custom components live in `quartz/components/`. They follow standard Quartz 
 
 ### `LogoTitle.tsx`
 
-Renders the site logo (`/logo.png`) as a clickable link to `/` in place of the text page title. The `<span>` with the text title is present but commented out, making the logo the sole identity element in the sidebar. CSS is scoped to `.logo-title`.
+Renders the site logo as a clickable link to `/` in place of the text page title. Two `<img>` elements are rendered: `.logo-light` pointing to `/logo.png` and `.logo-dark` pointing to `/logo-dark.png`. CSS toggles visibility based on the `[saved-theme]` attribute set by the dark mode script — `.logo-dark` is hidden by default and shown only when `saved-theme="dark"`. The `<span>` with the text title is present but commented out, making the logo the sole identity element in the sidebar. CSS is scoped to `.logo-title`.
 
 ### `ConditionalRender.tsx`
 
