@@ -34,6 +34,7 @@ Cross-domain tools for data management planning, persistent identification, and 
 - [[FAIRsharing]] is a curated registry of data standards, repositories, and data policies.
 - [[ORCID]] provides persistent digital identifiers for researchers, embedded across all repositories, funders, and publishers in the graph.
 - [[OPIDoR]] is the French national RDM tools suite operated by INIST-CNRS, comprising DMP OPIDoR, Cat OPIDoR, DORANum, and JurisDoR.
+- [[Protocols.io]] is an open-access platform for creating, versioning, and sharing step-by-step research protocols with DOI assignment and version control, acquired by Springer Nature in 2024.
 - [[RDMkit]] is the [[ELIXIR]] research data management toolkit providing life sciences FAIR guidance, with French resources maintained by [[IFB]].
 
 ## Neuroimaging repositories
