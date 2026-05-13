@@ -7,11 +7,7 @@ last_reviewed: 2026-05-13
 
 # Glossary
 
-This is a flat alphabetical index of every abbreviation, acronym, and significant alias used across the graph, linking to the canonical node where each is defined. It covers all entries in Actors, Standards, Platforms, and Governance.
-
-Use it when you encounter an unfamiliar term in a perspective document or node. The definitions themselves live in the linked nodes, not here.
-
-> **Quartz note**: this file is for use in Obsidian. It does not render on the published site at [www.openneuroscience.org](https://www.openneuroscience.org).
+This is a flat alphabetical index of every abbreviation, acronym, and significant alias used across the graph, linking to the canonical node where each is defined. It covers all entries in Actors, Standards, Platforms, and Governance. Use it when you encounter an unfamiliar term in a perspective document or node. The definitions themselves live in the linked nodes, not here.
 
 ---
 
