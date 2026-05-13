@@ -15,10 +15,11 @@ tags:
 # NWB Working Group
 
 ## Overview
-The NWB Working Group is the independent community governance body for the [[NWB]] standard, overseeing the specification and the NWB Data Extensions (NDX) process. It is a community-driven body; [[INCF]] endorses NWB but does not oversee its governance.
+The NWB Working Group is the independent community governance body for the [[NWB]] standard, overseeing the specification and the NWB Data Extensions (NDX) process. It is a community-driven body.
 
 ## Connections
 - Governs: [[NWB]]
+- Endorsed by: [[INCF]] 
 
 ## Resources
 - https://www.nwb.org/governance/
