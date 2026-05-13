@@ -14,9 +14,9 @@ tags:
 ---
 # Welcome!
 
-Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today, with [[FAIR Principles]] as the shared technical framework running through all of them. Whether you are a researcher, data steward or developer, the aim is to make this landscape navigable by representing each component as a node with clear connections and a consistent description. 
+Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. Are you lost? This is why this site is here! It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today. Whether you are a researcher, data steward or developer, the aim is to make this landscape navigable by representing each component as a node with clear connections and a consistent description. 
 
-The graph aims to cover the full international open neuroscience ecosystem. However, it currently maintains a particular depth in the French and European context. This is due to my own proximity, as well as needs, working in a French institutions. However, this is also part of a more systemic issues in [(br)open science.](https://www.bps.org.uk/psychologist/bropenscience-broken-science) Please feel free to contact me if you have content to make this graph (and the field) more inclusive.
+The graph aims to cover the full (global) open neuroscience ecosystem. However, it currently maintains a particular depth in the French and European context. This is due to my own location and needs working in a French institution. However, there are more systemic issues in [(br)open science.](https://www.bps.org.uk/psychologist/bropenscience-broken-science) as well. Please feel free to contact me if you have content to make this graph (and the field) more inclusive.
 
 ## Browse by directory
 
