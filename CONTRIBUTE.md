@@ -348,7 +348,9 @@ Before publishing a new node:
 - [ ] `## Connections` section includes wikilinks to related vault nodes
 - [ ] All cross-references use `[[wikilinks]]` to existing vault nodes
 - [ ] `icm/uses` or `icm/participates` tag added only if substantiated
-- [ ] Node added to the relevant section of `MOC.md`
+- [ ] Node added to the relevant section of `_<Directory>.md`
+- [ ] Abbreviations, acronyms, and significant aliases added to `Glossary.md` in alphabetical order
+- [ ] Relevant thematic and geographic Perspectives reviewed; node added as inline text where it adds value to a reader navigating that perspective
 - [ ] All quantitative figures include an approximate date (e.g. "as of 2024")
 - [ ] `verified: true` set after fact-check pass; Resources section contains the primary URLs consulted
 - [ ] No software tools appear as bolded terms, wikilinks, or `sources` entries. Tool names in plain prose are acceptable.

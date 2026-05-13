@@ -30,6 +30,10 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Agence du Numérique en Santé | [[ANS]] |
 | Agence Nationale de la Recherche | [[ANR Open Science Policy]] |
 | AIBS | [[Allen Institute for Brain Science]] |
+| ALBA | [[ALBA Network]] |
+| ALBA Declaration | [[ALBA Network\|ALBA Declaration on Equity and Inclusion]] |
+| ALBA Declaration on Equity and Inclusion | [[ALBA Network]] |
+| ALBA Network | [[ALBA Network]] |
 | Alzheimer's Disease Neuroimaging Initiative | [[ADNI]] |
 | Alzheimer's Disease Ontology | [[ADO]] |
 | AMP-AD | [[Synapse AMP-AD]] |
@@ -40,6 +44,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | ANS | [[ANS\|Agence du Numérique en Santé]] |
 | AP-HP | [[AP-HP\|Assistance Publique Hôpitaux de Paris]] |
 | ARDC | [[ARDC\|Australian Research Data Commons]] |
+| arXiv | [[arXiv]] |
+| arXiv.org | [[arXiv]] |
 | Assistance Publique Hôpitaux de Paris | [[AP-HP]] |
 | ATC | [[ATC\|Anatomical Therapeutic Chemical Classification]] |
 | ATC/DDD | [[ATC\|Anatomical Therapeutic Chemical Classification]] |
@@ -77,6 +83,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | BSO | [[Barometre Science Ouverte\|Baromètre Français de la Science Ouverte]] |
 | C-BIG | [[C-BIG\|Clinical Biospecimen Imaging and Genetic Repository]] |
 | C-BIGR | [[C-BIG\|Clinical Biospecimen Imaging and Genetic Repository]] |
+| CA24148 | [[EEG101\|EEG101 COST Action]] |
 | Canadian Open Neuroscience Platform | [[CONP]] |
 | Catalysing a United Response in Europe to Neurodegenerative Diseases | [[CURE-ND]] |
 | CATI | [[CATI\|Centre d'Acquisition et de Traitement des Images]] |
@@ -166,6 +173,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | EDF | [[EDF\|European Data Format]] |
 | EDF+ | [[EDF\|European Data Format]] |
 | EDS AP-HP | [[EDS AP-HP\|Entrepôt de Données de Santé AP-HP]] |
+| EEG101 | [[EEG101\|Fundamentals of Open & Rigorous EEG Science]] |
 | EGA | [[EGA\|European Genome-phenome Archive]] |
 | EHDS | [[EHDS\|European Health Data Space Regulation]] |
 | ELIXIR | [[ELIXIR\|ELIXIR Europe]] |
@@ -214,6 +222,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | FHIR | [[HL7 FHIR\|Fast Healthcare Interoperability Resources]] |
 | FHIR R4 | [[HL7 FHIR]] |
 | FHIR R5 | [[HL7 FHIR]] |
+| figshare | [[Figshare]] |
+| Figshare | [[Figshare]] |
 | Findable Accessible Interoperable Reusable | [[FAIR Principles]] |
 | FLI | [[France Life Imaging]] |
 | FNSO | [[Ouvrir la Science\|Plan National pour la Science Ouverte]] |

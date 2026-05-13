@@ -91,6 +91,7 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 
 - [[CURE-ND]] is the alliance for neurodegenerative disease research linking [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]].
 - [[ABDN]] (African Brain Data Network) is a network of researchers and stakeholders across more than 20 African countries, building FAIR data capacity for African neuroimaging, supported by the Kavli Foundation.
+- [[ALBA Network]] is a global initiative promoting equity, diversity, and inclusion in the brain sciences, operating as a division of FENS with [[IBRO]] and SfN as co-founding partners.
 - [[BRIDGE]] (Brain Research International Data Governance & Exchange) is a Wellcome Trust-funded initiative hosted by [[INCF]], building an International Data Governance Framework to enable responsible cross-border sharing of brain and mental health data.
 - [[Human Brain Project]] was the EU Horizon Flagship initiative (2013–2023) that created [[EBRAINS]], the Julich Brain Atlas, and [[openMINDS]].
 - [[IRDIRC]] (International Rare Diseases Research Consortium) is the international consortium of funders and research organisations coordinating global rare disease research and data sharing standards.
@@ -103,6 +104,7 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 Sub-bodies and expert groups operating within larger standards organisations or infrastructures.
 
 - [[BIDS Steering Group]] is the independent community governance body for the [[BIDS]] specification and the BEP extension process, endorsed by [[INCF]].
+- [[EEG101]] (COST Action CA24148) is a European network launched in 2025 to develop standardised reporting, harmonised datasets, and open-science infrastructure for EEG research, with Working Group 3 led by the [[Paris Brain Institute]].
 - [[ClinGen]] (Clinical Genome Resource) is an NIH NHGRI-funded programme defining the clinical relevance of genes and variants through expert panel curation, submitting curated classifications to [[ClinVar]].
 - [[GT-GeDeM]] is the [[RTmfm]] and CNRS working group on microscopy data management.
 - [[INCF]] working groups are community task forces that facilitate development of standards and best practices.

@@ -51,6 +51,7 @@ ICM operates 12 core [technological platforms](https://parisbraininstitute.org/p
 - Part of: [[NeurATRIS]], [[EBRAINS]]
 - French infrastructure: [[France Life Imaging]], [[France BioImaging]], [[IFB]]
 - Alliance: [[CURE-ND]]
+- Participates in: [[EEG101]]
 - Clinical research: [[CIC Neurosciences]], [[iCRIN]], [[ECRIN]]
 
 ## Resources

@@ -20,11 +20,13 @@ General-purpose open repositories, publication archives, and preprint servers us
 - [[HAL]] is the French national open-access publication archive operated by CCSD/CNRS. Deposit is mandatory under [[ANR Open Science Policy]], [[CNRS Open Science]], and [[Inserm Open Science]] mandates.
 - [[OpenAIRE]] is the EU open science infrastructure that operates [[Zenodo]], harvests 900+ repositories, and monitors Horizon Europe open-access compliance.
 - [[OSF]] (Open Science Framework) is the Center for Open Science platform for pre-registration, data and code sharing, and preprints.
+- [[arXiv]] is the original open-access preprint repository, founded in 1991, covering physics, mathematics, computer science, quantitative biology (including the Neurons and Cognition subcategory relevant to computational neuroscience), statistics, and economics, with nearly 3 million articles as of 2025. It is transitioning to an independent nonprofit in July 2026.
 - [[bioRxiv]] is the Cold Spring Harbor Laboratory open preprint server for all biological sciences, providing immediate open access with DOI assignment and [[ORCID]] integration. It is a [[cOAlition S]] compliant deposit route under the Rights Retention Strategy.
 - [[medRxiv]] is the sister preprint server for clinical medicine, epidemiology, and public health, operated jointly by Cold Spring Harbor Laboratory, Yale University, and BMJ.
 - [[Recherche Data Gouv]] is the French national multidisciplinary research data repository recommended by [[ANR Open Science Policy]], [[CNRS Open Science]], and [[Inserm Open Science]].
 - [[Software Heritage]] is the universal software source code archive providing SWHIDs and integrated with [[HAL]] for code deposit under French open science mandates.
 - [[Zenodo]] is the CERN and [[OpenAIRE]] general-purpose repository assigning DOIs to any research output, recommended for EU-funded projects.
+- [[Figshare]] is a Digital Science general-purpose repository accepting all file types with DOI assignment and [[ORCID]] integration, operated alongside institutional and publisher deployments and widely used for supplementary data sharing.
 
 ## Research infrastructure, tools, and identifiers
 

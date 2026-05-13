@@ -17,10 +17,6 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ## Open
 - [ ] icm/uses and icm/participates overview pages don't show nodes in graph
-- [ ] Consider adding ALBA as a node
-- [ ] Clean up and organize README with proper section headers
-- [ ] Investigate https://scienceplusplus.org/metascience/index.html
-- [ ] https://www.cost.eu/actions/CA24148/#tabs+Name:Working%20Groups%20and%20Membership
 - [ ] In narrow / phone display, the search and dark toggle shouldn't jump to a right panel, but stay under logo.
 - [ ] Consider moving the dday/night toggle somewhere less annoying between widgets.
 - [ ] Make the repo itself FAIR: see `FAIR registration.md`
@@ -57,6 +53,15 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 ## Completed
 
 ### 2026-05-13
+
+- **README.md**: reorganised with proper section headers — `# Welcome!` replaced with `# Open Neuroscience Graph` as title; `## Structure` split into `## Repository` and `## Navigation`; typo fixed (`is build` → `is built`).
+- **New node**: ALBA Network (`Governance/ALBA Network.md`) — `type/initiative`, `domain/multimodal`, `verified: true`. Division of FENS, co-founded with IBRO and SfN in 2019. Added to `_Governance.md`. Mentioned in `Global South.md`. `Partners with: [[IBRO]]` added to Connections; `Partners with: [[ALBA Network]]` added to `IBRO.md`.
+
+- **scienceplusplus.org/metascience**: evaluated and closed as out of scope. The Nielsen & Qiu (2022) essay is a think piece, not a vault entity. COS/OSF already in vault. Led to: arXiv and Figshare nodes added; Registered Reports added as inline text in Reproducibility and Provenance and Study Registration and Data Management perspectives. FENS and SfN confirmed as intentionally absent (associative, not operational open science roles). UKRN already present as inline text in GFRN.md and United Kingdom.md.
+- **arXiv, Figshare**: Glossary entries added. arXiv added to Reproducibility and Provenance perspective; Figshare added to Data Description and Discoverability perspective alongside Zenodo.
+- **CONTRIBUTE.md publishing checklist**: added Glossary and Perspectives steps; corrected `MOC.md` reference to `_<Directory>.md`.
+
+- **EEG101** (`Governance/EEG101.md`) — COST Action CA24148, launched November 2025, running 2025–2029. `type/initiative`, `domain/electrophysiology`, `icm/participates` (WG3 led by Paris Brain Institute). Added to `_Governance.md` (Working groups), Electrophysiology and Europe perspectives. Glossary entries: EEG101, CA24148. `Participates in: [[EEG101]]` added to `Paris Brain Institute.md`.
 
 - **index.md tag tables**: merged the compact summary table and two separate detail tables into a single unified tag reference section with three subsections (`type/`, `domain/`, `icm/`).
 - **New nodes**: The Turing Way, G-Node, NeuroMorpho.Org, Public-nEUro, EMPIAR, BRIDGE, ABDN.

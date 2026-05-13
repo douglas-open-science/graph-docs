@@ -21,6 +21,7 @@ IBRO is the global association of neuroscience societies, founded in 1961 to pro
 
 ## Connections
 - Partners with: [[ABDN]]
+- Partners with: [[ALBA Network]]
 
 ## Resources
 - https://ibro.org

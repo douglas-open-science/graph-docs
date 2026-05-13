@@ -1,12 +1,14 @@
-# Welcome!
+# Open Neuroscience Graph
 
-Welcome to the Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today, with FAIR Principles as the shared technical framework running through all of them. Whether you are a researcher, data steward or developer, the aim is to make this landscape navigable by representing each component as a node with clear connections and a consistent description.
+A map of the open science ecosystem for neuroscience. It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today, with FAIR Principles as the shared technical framework running through all of them. Whether you are a researcher, data steward, or developer, the aim is to make this landscape navigable by representing each component as a node with clear connections and a consistent description.
 
-## Structure
+## Repository
 
-Built as an [Obsidian](https://obsidian.md/) vault, shared on a [GitLab repository](https://gitlab.com/icm-institute/dac/opensciencegraph). An online website [www.openneuroscience.org](https://www.openneuroscience.org) is build with [Quartz](https://quartz.jzhao.xyz/) and hosted on GitLab Pages at the Paris Brain Institute. See [QUARTZ.md](QUARTZ.md) for documentation of all customisations to the build. 
+Built as an [Obsidian](https://obsidian.md/) vault and shared on a [GitLab repository](https://gitlab.com/icm-institute/dac/opensciencegraph). The website [www.openneuroscience.org](https://www.openneuroscience.org) is built with [Quartz](https://quartz.jzhao.xyz/) and hosted on GitLab Pages at the Paris Brain Institute. See [QUARTZ.md](QUARTZ.md) for documentation of all customisations to the build.
 
-`Index.md` describes how to navigate it, and provides the tag reference. Each directory also contains a summary document named `_<Directory>.md` (e.g. `_Actors.md`, `_Platforms.md`) that provides an overview and the directory's content. These documents serve as the entry point for browsing a specific category.
+## Navigation
+
+`Index.md` describes how to navigate the vault and provides the tag reference. Each directory also contains a summary document named `_<Directory>.md` (for example, `_Actors.md` or `_Platforms.md`) that provides an overview and lists the directory's contents. These documents serve as the entry point for browsing a specific category.
 
 ## License
 
