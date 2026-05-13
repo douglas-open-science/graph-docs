@@ -4,17 +4,9 @@ Welcome to the Open Neuroscience Graph, a map of the open science ecosystem for 
 
 ## Structure
 
-Built as an [Obsidian](https://obsidian.md/) vault and published at [www.openneuroscience.org](https://www.openneuroscience.org). The site is built with [Quartz](https://quartz.jzhao.xyz/) and hosted on GitLab Pages at the Paris Brain Institute (ICM). See [QUARTZ.md](QUARTZ.md) for documentation of all customisations to the build. The vault is organised into five directories, each with a dedicated sub-index:
+Built as an [Obsidian](https://obsidian.md/) vault, shared on a [GitLab repository](https://gitlab.com/icm-institute/dac/opensciencegraph). An online website [www.openneuroscience.org](https://www.openneuroscience.org) is build with [Quartz](https://quartz.jzhao.xyz/) and hosted on GitLab Pages at the Paris Brain Institute. See [QUARTZ.md](QUARTZ.md) for documentation of all customisations to the build. 
 
-| Directory | Contents |
-|---|---|
-| `Actors/` | Research institutes, international consortia, funding bodies, and ICM core facilities |
-| `Standards/` | Data format standards, terminologies, ontologies, and metadata frameworks |
-| `Platforms/` | Repositories, data platforms, and clinical data capture systems |
-| `Governance/` | National and European infrastructures, open science policies, working groups, and overarching frameworks |
-| `Perspectives/` | Curated overviews of the ecosystem by geography (France, Europe, UK, Germany, Netherlands, North America, Australia, Japan) and by domain (neuroimaging, electrophysiology, genomics, health data, reproducibility, and more) |
-
-`index.md` is the main landing page: it introduces the graph, describes how to navigate it, and provides the tag reference. Each directory also contains a summary document named `_<Directory>.md` (e.g. `_Actors.md`, `_Platforms.md`) that lists every node in that directory with a one-line description. These documents serve as the entry point for browsing a specific category. 
+`Index.md` describes how to navigate it, and provides the tag reference. Each directory also contains a summary document named `_<Directory>.md` (e.g. `_Actors.md`, `_Platforms.md`) that provides an overview and the directory's content. These documents serve as the entry point for browsing a specific category.
 
 ## License
 

@@ -17,10 +17,13 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ## Open
 - [ ] icm/uses and icm/participates overview pages don't show nodes in graph
+- [ ] Consider adding ALBA as a node
+- [ ] Clean up and organize README with proper section headers
 - [ ] Investigate https://scienceplusplus.org/metascience/index.html
 - [ ] https://www.cost.eu/actions/CA24148/#tabs+Name:Working%20Groups%20and%20Membership
 - [ ] In narrow / phone display, the search and dark toggle shouldn't jump to a right panel, but stay under logo.
 - [ ] Consider moving the dday/night toggle somewhere less annoying between widgets.
+- [ ] Make the repo itself FAIR: see `FAIR registration.md`
 ### Content — new nodes
 
 - [x] **Protocols.io** — evaluated and added 2026-05-13. `type/platform`, `domain/reproducibility`. Acquired by Springer Nature 2024. Founded 2014 (Betty Moore Foundation). DOI assignment, versioning, freemium model. Added to `_Platforms.md`.
