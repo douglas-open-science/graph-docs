@@ -1,3 +1,31 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+
+// Mobile: wrap the left sidebar so search and darkmode appear under the logo
+// rather than being pushed to the right by the flex row.
+@media all and (max-width: 800px) {
+  .sidebar.left {
+    flex-wrap: wrap;
+    align-items: center;
+    row-gap: 0.5rem;
+    padding-bottom: 0.75rem;
+  }
+
+  // Logo takes the full row, forcing everything else to the line below.
+  .sidebar.left .logo-title {
+    flex: 0 0 100%;
+    margin: 0;
+  }
+
+  // Search expands to fill the remaining width next to the darkmode toggle.
+  .sidebar.left .search {
+    flex: 1 1 auto;
+  }
+
+  // Darkmode sits to the right of search on the second row.
+  .sidebar.left .darkmode {
+    flex-shrink: 0;
+    margin-left: 0.25rem;
+  }
+}

@@ -16,14 +16,14 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 ---
 
 ## Open
-- [ ] icm/uses and icm/participates overview pages don't show nodes in graph
-- [ ] In narrow / phone display, the search and dark toggle shouldn't jump to a right panel, but stay under logo.
-- [ ] Consider moving the dday/night toggle somewhere less annoying between widgets.
+- [x] icm/uses and icm/participates overview pages don't show nodes in graph
+- [x] In narrow / phone display, the search and dark toggle shouldn't jump to a right panel, but stay under logo.
+- [x] Consider moving the dday/night toggle somewhere less annoying between widgets.
 - [ ] Make the repo itself FAIR: see `FAIR registration.md`
 ### Content — new nodes
 
 - [x] **Protocols.io** — evaluated and added 2026-05-13. `type/platform`, `domain/reproducibility`. Acquired by Springer Nature 2024. Founded 2014 (Betty Moore Foundation). DOI assignment, versioning, freemium model. Added to `_Platforms.md`.
-- [ ] **IDOR** (Instituto D'Or de Pesquisa e Ensino, Brazil) — mentioned in Global South perspective as a BRIDGE partner and significant open neuroscience actor. Evaluate once Latin America coverage warrants a dedicated section.
+- [ ] **IDOR** (Instituto D'Or de Pesquisa e Ensino, Brazil) — evaluated 2026-05-13. Passes Test 1 (neuroimaging, clinical) and Test 3 (edge: `Partners with: [[BRIDGE]]`, leads Latin America BRIDGE component). Fails Test 2 on current evidence: core facilities (3T MRI, genomics) serve internal research rather than the broader community; no public neuroscience data repository or open dataset documented; "Open D'Or" is an innovation agency, not data infrastructure. Coordination role in BRIDGE is substantive but primarily participatory. Re-evaluate if BRIDGE work produces an open regional data framework, or if neuroimaging infrastructure opens to external researchers.
 - [ ] **Alan Turing Institute** — consider as `type/institute` node. The Turing Way node lists it only as `parent_org` plain text. If added, update The Turing Way Connections section with an `Originally hosted by` link.
 
 ### Content — verification pending

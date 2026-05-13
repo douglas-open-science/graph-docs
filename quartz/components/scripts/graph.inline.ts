@@ -109,8 +109,12 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     }
 
     if (showTags) {
+      // If we are on a tag overview page (e.g. tags/icm/uses), exempt that tag
+      // from removeTags so the page shows its own nodes rather than an empty graph.
+      const currentTagSlug = slug.startsWith("tags/") ? slug.substring(5) : null
+
       const localTags = details.tags
-        .filter((tag) => !removeTags.includes(tag))
+        .filter((tag) => !removeTags.includes(tag) || tag === currentTagSlug)
         .map((tag) => simplifySlug(("tags/" + tag) as FullSlug))
 
       tags.push(...localTags.filter((tag) => !tags.includes(tag)))

@@ -20,35 +20,35 @@ Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neur
 
 The graph aims to cover the full (global) open neuroscience ecosystem. However, it currently maintains a particular depth in the French and European context, due to my physical location. However, there are more systemic issues in [(br)open science.](https://www.bps.org.uk/psychologist/bropenscience-broken-science) as well. Please feel free to contact me if you have content to make this graph (and the field) more inclusive.
 
-## Open neuroscience are connected nodes
+## Open neuroscience as an interconnected network
 
-Each entity is a **node** in the open science ecosystem. The connections between nodes reflect real relationships: a platform implements a standard, an infrastructure endorses a policy, and a repository uses a file format. The graph view makes these connections visible (and you can click them to navigate). 
+Each entity is a **node** in the open science network. The connections between nodes reflect real relationships: a platform implements a standard, an infrastructure endorses a policy, and a repository uses a file format. The graph view makes these connections visible (and you can click them to navigate). 
 
-## Open neuroscience likes abbreviations
+## Open neuroscience abbreviations...
 
-What is it with all these abbreviations? Lost already? Luckily you can always check the [[glossary]].
+What's up with all these abbreviations? Lost already? Luckily you can always check the [[glossary]].
 
 ## Navigating by directory
 
-The nodes are organised across five directories, each with a curated summaries or broad perspectives.
+Nodes are organised across directories, each with a curated summaries or broad perspectives.
 
-| Directory                       | Description                                                                                              |
-| ------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| [[_Actors\|Actors]]             | Research institutes, consortia, initiatives, biobanks and core facilities.                               |
-| [[_Standards\|Standards]]       | Data format standards, terminologies, ontologies, and metadata frameworks                                |
-| [[_Platforms\|Platforms]]       | Repositories, data platforms, and clinical data capture systems                                          |
-| [[_Governance\|Governance]]     | National and European infrastructures, open science policies, working groups, and overarching frameworks |
-| [[_Perspectives\|Perspectives]] | Overviews by geography and research or data domain.                                                      |
+| Directory                       | Description                                                                |
+| ------------------------------- | -------------------------------------------------------------------------- |
+| [[_Actors\|Actors]]             | Research institutes, consortia, initiatives, biobanks and core facilities. |
+| [[_Standards\|Standards]]       | Data format standards, terminologies, ontologies, and metadata frameworks  |
+| [[_Platforms\|Platforms]]       | Repositories, data platforms, and clinical data capture systems            |
+| [[_Governance\|Governance]]     | (Inter-)national infrastructures, policies, working groups, and frameworks |
+| [[_Perspectives\|Perspectives]] | Overviews by geography and research or data domain.                        |
 
 ### Navigating by tags
 
-Each node has a tag describing the type of entity (`#type/`) and the research or data domain (`domain/`). Use these tags to filter and slice across the graph. Clicking any tag opens an index of all tagged nodes. 
+Each node is tagged with the type of entity (`#type/`), and research or data domain (`domain/`). Use these tags to filter and slice across the graph. Clicking any tag opens an index of all tagged nodes. 
 
-#### Per entity type
+#### Entity type
 
 | Value                                             | Description                                                                 |
 | ------------------------------------------------- | --------------------------------------------------------------------------- |
-| [[tags/type/standard\|#type/standard]]            | Data format standard or protocol specification                              |
+| [[tags/type/standard\|type/standard]]             | Data format standard or protocol specification                              |
 | [[tags/type/terminology\|type/terminology]]       | Controlled vocabulary or coding system                                      |
 | [[tags/type/framework\|type/framework]]           | Policy methodology or conceptual framework for open science practice        |
 | [[tags/type/platform\|type/platform]]             | Data platform, analysis environment, or clinical data capture system        |
@@ -63,19 +63,19 @@ Each node has a tag describing the type of entity (`#type/`) and the research or
 | [[tags/type/biobank\|type/biobank]]               | Biospecimen or cohort collection providing data access to researchers       |
 | [[tags/type/perspective\|type/perspective]]       | Curated thematic or geographic overview (Perspectives directory only)       |
 
-#### Per research or data domain
+Research or data domain
 
-| Value                                                       | Description                                                                                                                                                         |
-| ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[tags/domain/neuroimaging\|domain/neuroimaging]]           | MRI, fMRI, PET, and related structural or functional brain imaging                                                                                                  |
-| [[tags/domain/electrophysiology\|domain/electrophysiology]] | EEG, MEG, iEEG, LFP, and multi-electrode or single-unit recordings                                                                                                  |
-| [[tags/domain/clinical\|domain/clinical]]                   | Clinical trials, patient registries, health data, and regulated research settings                                                                                   |
-| [[tags/domain/genomics\|domain/genomics]]                   | DNA/RNA sequencing, variant data, single-cell omics, and multi-omics                                                                                                |
-| [[tags/domain/multimodal\|domain/multimodal]]               | Entities spanning multiple domains; serves as a catch-all (under review — see [TODO.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/TODO.md)) |
-| [[tags/domain/bioimaging\|domain/bioimaging]]               | Light microscopy, electron microscopy, and biological imaging                                                                                                       |
-| [[tags/domain/behavior\|domain/behavior]]                   | Behavioural, cognitive, and psychophysiological measurements                                                                                                        |
-| [[tags/domain/health\|domain/health]]                       | Health data infrastructure, interoperability standards, and health data governance                                                                                  |
-| [[tags/domain/reproducibility\|domain/reproducibility]]     | Open code, workflow management, provenance tracking, and replication infrastructure                                                                                 |
+| Value                                                       | Description                                                                         |
+| ----------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| [[tags/domain/neuroimaging\|domain/neuroimaging]]           | MRI, fMRI, PET, and related structural or functional brain imaging                  |
+| [[tags/domain/electrophysiology\|domain/electrophysiology]] | EEG, MEG, iEEG, LFP, and multi-electrode or single-unit recordings                  |
+| [[tags/domain/clinical\|domain/clinical]]                   | Clinical trials, patient registries, health data, and regulated research settings   |
+| [[tags/domain/genomics\|domain/genomics]]                   | DNA/RNA sequencing, variant data, single-cell omics, and multi-omics                |
+| [[tags/domain/multimodal\|domain/multimodal]]               | Entities spanning multiple domains; serves as a catch-all (under review)            |
+| [[tags/domain/bioimaging\|domain/bioimaging]]               | Light microscopy, electron microscopy, and biological imaging                       |
+| [[tags/domain/behavior\|domain/behavior]]                   | Behavioural, cognitive, and psychophysiological measurements                        |
+| [[tags/domain/health\|domain/health]]                       | Health data infrastructure, interoperability standards, and health data governance  |
+| [[tags/domain/reproducibility\|domain/reproducibility]]     | Open code, workflow management, provenance tracking, and replication infrastructure |
 
 #### Additional tags
 

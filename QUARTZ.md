@@ -32,8 +32,10 @@ Full custom layout. Key decisions:
 - **`HIDDEN_TAGS`** (`MOC`): tags that exist in frontmatter for Obsidian/Dataview use but should not appear as clickable pills on the published site. Applied via `TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) })`. Note: `type/MOC` is intentionally *not* in this set — it is shown as a tag pill on MOC pages so visitors can navigate to the `type/MOC` tag index.
 - **Explorer `filterFn`**: hides the `tags` index page and `CONTRIBUTE` from the sidebar. The CONTRIBUTE link is in the footer instead.
 - **Graph `removeTags`**: `icm/uses`, `icm/participates`, `MOC`, and `type/MOC` are stripped from the graph's tag-node list. `icm/` tags encode internal relationship types useful in Obsidian but not meaningful as graph nodes. `MOC`/`type/MOC` are structural tags, not domain concepts.
-- **`GraphOnContentPages`**: the Graph component is wrapped with `ConditionalRender` and suppressed on two kinds of pages: (1) pages where `frontmatter.type === "MOC"` (their nodes are filtered from the graph index, so the local graph is always empty); (2) the `tags/type/MOC` tag index page (all nodes tagged `type/MOC` have `hideInGraph:true`, so the neighbourhood BFS from that slug also finds nothing).
-- **`TagListOnContentPages`**: the TagList component is wrapped with `ConditionalRender` and suppressed on all pages where `frontmatter.type === "MOC"`. MOC pages are structural index documents whose tag list adds no navigation value and clutters the right panel.
+- **`GraphOnContentPages`**: the Graph component is wrapped with `ConditionalRender` and suppressed on two kinds of pages: (1) pages where `frontmatter.type === "MOC"`; (2) the `tags/type/MOC` tag index page. `icm/*` tag overview pages are intentionally not excluded: `graph.inline.ts` handles them correctly by exempting the current page's own tag from `removeTags`.
+- **`TagListOnContentPages`**: the TagList component is wrapped with `ConditionalRender` and suppressed on all pages where `frontmatter.type === "MOC"`. MOC pages are structural index documents whose tag list adds no navigation value.
+- **Darkmode placement**: `Component.Darkmode()` sits at the bottom of the left column, after the Explorer. On desktop it appears below the file tree. On mobile (with the flex-wrap layout in `custom.scss`) it appears to the right of the Search bar on the second row beneath the logo.
+- **Mobile sidebar layout**: `Component.MobileOnly(Component.Spacer())` has been removed. The mobile layout is now controlled by CSS in `custom.scss`: the left sidebar wraps, the logo takes the full first row, and Search with Darkmode share the row below.
 
 ---
 
@@ -114,24 +116,26 @@ hideInGraph: file.data.frontmatter?.hideInGraph === true,
 
 The field passes through into `static/contentIndex.json` automatically (it is not stripped by the `simplifiedIndex` pass, which only removes `description` and `date`). The graph renderer reads this field client-side.
 
-### `graph.inline.ts` — `hideInGraph` filter
+### `graph.inline.ts` — `hideInGraph` filter and tag-page exemption
 
 **File:** `quartz/components/scripts/graph.inline.ts`  
 **Upstream file, modified**
 
-When building the `data` map from `contentIndex.json`, nodes with `hideInGraph: true` are filtered out before the map is constructed:
+Two modifications have been made to this file.
+
+**1. `hideInGraph` filter** (existing): nodes with `hideInGraph: true` are filtered from the `data` map before graph construction, so they never appear in the graph or generate edges.
+
+**2. Tag-page exemption** (added): when building the tag links for each node, tags listed in `removeTags` are normally excluded. However, if the current page is a tag overview page (e.g. `tags/icm/uses`), that page's own tag is exempted from the filter:
 
 ```ts
-const data: Map<SimpleSlug, ContentDetails> = new Map(
-  Object.entries<ContentDetails>(await fetchData)
-    .filter(([_, v]) => !v.hideInGraph)
-    .map(([k, v]) => [simplifySlug(k as FullSlug), v]),
-)
+const currentTagSlug = slug.startsWith("tags/") ? slug.substring(5) : null
+
+const localTags = details.tags
+  .filter((tag) => !removeTags.includes(tag) || tag === currentTagSlug)
+  .map((tag) => simplifySlug(("tags/" + tag) as FullSlug))
 ```
 
-Filtering here means hidden slugs never enter `validLinks`, so any edges pointing to them are also silently dropped by the existing `validLinks.has(dest)` guard. No additional edge-pruning is required.
-
-The filter applies to both the local graph (per-page sidebar) and the global graph (full-screen overlay), as both call the same `renderGraph()` function.
+Without this, `tags/icm/uses` and `tags/icm/participates` produce empty graphs: `removeTags` strips all edges connecting content nodes to those tag nodes globally, including during the BFS from those tag slugs. The exemption is self-correcting — it only activates when the current page IS the removed tag, so the behaviour on all other pages is unchanged.
 
 **Affected pages.** The following pages carry `hideInGraph: true` in their frontmatter:
 

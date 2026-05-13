@@ -43,6 +43,8 @@ const GraphOnContentPages = ConditionalRender({
   // Hide on MOC pages (their nodes are filtered from the graph index, so the local
   // graph is always empty there) and on the type/MOC tag index page (same reason:
   // all nodes tagged type/MOC have hideInGraph:true, so the neighbourhood is empty).
+  // icm/* tag overview pages are handled correctly by graph.inline.ts, which exempts
+  // the current page's own tag from the removeTags filter.
   condition: (props) =>
     props.fileData.frontmatter?.type !== "MOC" &&
     props.fileData.slug !== "tags/type/MOC",
@@ -64,10 +66,9 @@ export const defaultContentPageLayout: PageLayout = {
   ],
   left: [
     LogoTitle(),
-    Component.MobileOnly(Component.Spacer()),
     Component.Search(),
-    Component.Darkmode(),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
+    Component.Darkmode(),
   ],
   right: [
     GraphOnContentPages,
@@ -83,10 +84,9 @@ export const defaultListPageLayout: PageLayout = {
   beforeBody: [Component.Breadcrumbs()],
   left: [
     LogoTitle(),
-    Component.MobileOnly(Component.Spacer()),
     Component.Search(),
-    Component.Darkmode(),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
+    Component.Darkmode(),
   ],
   right: [
     GraphOnContentPages,

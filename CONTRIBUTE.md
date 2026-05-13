@@ -12,6 +12,7 @@ The sections below define how to create, edit, and verify nodes so the graph sta
 
 ## Contents
 
+- [Inclusion Criteria](#inclusion-criteria)
 - [Directory Assignment](#directory-assignment)
 - [Node Template](#node-template)
 - [Frontmatter Field Reference](#frontmatter-field-reference)
@@ -21,6 +22,77 @@ The sections below define how to create, edit, and verify nodes so the graph sta
 - [Pre-Edit Gate](#pre-edit-gate)
 - [Publishing Checklist](#publishing-checklist)
 - [Worked Example](#worked-example)
+
+---
+
+## Inclusion Criteria
+
+Before creating a node, verify that the entity clears the tests below. The vault maps the open neuroscience ecosystem: the standards, platforms, infrastructure, governance bodies, and policies that shape how neuroscience data is produced, shared, reused, and governed. An entity that does not contribute to that ecosystem does not belong here, regardless of how prominent it is in the field.
+
+### Test 1: domain scope
+
+The entity must plausibly carry at least one `domain/` tag from the controlled vocabulary. Those tags define what "neuroscience" means for this vault:
+
+| Tag | Covers |
+|---|---|
+| `neuroimaging` | MRI, PET, fMRI, and related brain imaging |
+| `electrophysiology` | EEG, MEG, iEEG, LFP, spike recordings |
+| `bioimaging` | Microscopy and cellular imaging |
+| `behavior` | Behavioural and cognitive data |
+| `genomics` | Genomics and single-cell data in brain research |
+| `clinical` | Clinical research trials and infrastructure |
+| `health` | Health data systems relevant to neuroscience |
+| `reproducibility` | Open science, provenance, and rigour infrastructure |
+| `multimodal` | Domain-agnostic or three-or-more-domain entities |
+
+If the entity maps only to `multimodal` — because it is entirely domain-agnostic — a stronger justification is required: see [Domain-agnostic entities](#domain-agnostic-entities) below.
+
+If the entity cannot be tagged with any of these domain tags, it is outside scope.
+
+### Test 2: type-appropriate function
+
+The function bar differs by node type. Use the `type/` tag the entity would carry to find the relevant bar:
+
+| Type | Bar for inclusion |
+|---|---|
+| `standard` · `terminology` · `framework` | Actively used in neuroscience data workflows: deposited to, exchanged with, or annotated by platforms or pipelines already in the vault |
+| `platform` · `repository` · `infrastructure` · `facility` | Holds, processes, or provides access to neuroscience data in at least one vault domain; or provides shared infrastructure that vault-domain nodes directly depend on |
+| `policy` | A mandate or policy framework that directly governs how neuroscience data is produced, shared, or accessed by vault-relevant actors |
+| `consortium` · `initiative` · `working-group` | Primary or substantial activity is governing, standardising, or building open infrastructure in at least one vault domain — not merely participating in or endorsing something that does |
+| `institute` · `biobank` | Operates specific open data infrastructure (repositories, core facilities, open datasets) in a vault domain — not solely conducting research or holding membership in broader networks |
+| `perspective` | Not a discrete entity. Created when there is already enough vault content in a region or thematic area to warrant a navigational entry point. Requires at least two or three existing vault nodes in scope before creating. |
+
+### Test 3: edge generation
+
+A proposed node must generate at least one new, direct, labelable edge to an existing vault node: a relationship expressible in the Connections section using the controlled vocabulary. If the Connections section would be empty, the entity does not yet belong as a standalone node. Record the relationship as plain text in the node it connects to instead.
+
+**Exception:** a newly launched initiative may have a sparse Connections section if direct relationships to existing nodes are clearly forthcoming. Explain the anticipated connections in a comment.
+
+### Test 4: participation is not sufficient
+
+Participation in a vault-relevant activity — leading a working group, endorsing a standard, being a consortium member — does not by itself justify a node. The entity must independently pass tests 1, 2, and 3 above. If the only reason to add an entity is "it participates in X", record that participation as plain text in the X node instead.
+
+| Sufficient | Not sufficient |
+|---|---|
+| **ABDN**: directly builds FAIR neuroimaging capacity in Africa; multiple vault connections | **University of Belgrade**: leads EEG101 WG1; no independent vault connections |
+| **IBRO**: directly co-funds ABDN; operational capacity-building in neuroscience open science | **FENS**: co-founded ALBA; no direct open science infrastructure beyond that |
+| **EEG101**: produces BIDS-compliant datasets; ICM leads WG3; COST-funded network with concrete deliverables | **University of Sheffield**: co-leads EEG101 WG2; no independent vault connections |
+
+### Test 5: the precedent test
+
+Before adding an entity, ask: does this commit the vault to adding a large class of similar entities? If adding X logically requires adding Y and Z of the same kind, either X does not belong here, or Y and Z do too and the policy should say so explicitly.
+
+Example: adding a university because it leads a COST Action working group commits the vault to adding every university that leads any COST Action working group. If that class is not within scope, decline the precedent.
+
+### Test 6: the removal test
+
+If the entity were removed from the vault, would any existing node have a dangling wikilink? If yes, the node is generating value. If no, the entity can be represented as plain text elsewhere, and a standalone node may not be warranted.
+
+### Domain-agnostic entities
+
+An entity tagged only with `domain/multimodal` requires additional justification: it must be infrastructure or a standard that vault-domain nodes demonstrably depend on. Zenodo qualifies because vault-domain platforms recommend it for deposit. Dublin Core qualifies because vault repositories use it as a base metadata layer. A general university with an open access policy does not qualify, because that policy does not make any vault-domain node depend on it.
+
+The distinction is between **compliance** (adopting the field-wide norm) and **infrastructure** (building or governing something vault-domain nodes depend on).
 
 ---
 
