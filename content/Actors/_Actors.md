@@ -11,6 +11,10 @@ tags:
 # Actors
 
 This index covers entities whose primary activity is conducting or funding research: research institutes, cohort projects, biobanks, funding bodies, and core facilities. Entities whose primary role is governing, standardising, or providing shared infrastructure belong in [[_Governance|Governance]]. 
+## Global and Training Organisations
+
+- [[IBRO]] (International Brain Research Organization) is the global association of neuroscience societies, founded in 1961, supporting research and training worldwide through grants, fellowships, and capacity-building programmes, with an explicit equity and Global South mandate.
+
 ## Neuroscience Institutes
 
 - [[Allen Institute for Brain Science]] co-founded [[NWB]] and produces open-access brain atlases and large-scale electrophysiology datasets archived on [[DANDI Archive]].

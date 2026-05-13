@@ -16,7 +16,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 ---
 
 ## Open
-
+- [ ] icm/uses and icm/participates overview pages don't show nodes in graph
 ### Content — new nodes
 
 - [x] **Protocols.io** — evaluated and added 2026-05-13. `type/platform`, `domain/reproducibility`. Acquired by Springer Nature 2024. Founded 2014 (Betty Moore Foundation). DOI assignment, versioning, freemium model. Added to `_Platforms.md`.
@@ -25,8 +25,8 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ### Content — verification pending
 
-- [ ] **BRIDGE** (`Governance/BRIDGE.md`) — verify founding year (estimated 2023 from activity timeline), confirm Wellcome grant status and end date.
-- [ ] **ABDN** (`Governance/ABDN.md`) — verify founding year, confirm current network scale figures (300+ researchers, 20+ countries), check for updated Kavli or ABDS Academy resources.
+- [x] **BRIDGE** (`Governance/BRIDGE.md`) — verified 2026-05-13. Founded November 2023 (ZHAW project record). Three-year project 2023–2026 confirmed (The Transmitter). INCF relationship corrected to "Member of: INCF Neuroscience Community". Ambassador programme and Lagos 2023 workshop added. `verified: true`.
+- [x] **ABDN** (`Governance/ABDN.md`) — verified 2026-05-13. Founded 2021 confirmed (About Us page). Scale (300+, 20+ countries) confirmed. Eke institution corrected to De Montfort University. IBRO added as co-funder. BrainLife.io data deposit confirmed and added to Connections. BRIDGE/Wogu formal link confirmed. `verified: true`.
 - [ ] **G-Node** (`Platforms/G-Node.md`) — 10-year preservation and GDPR claims are from the Recherche Data Gouv spreadsheet, not from G-Node's own documentation. Verify from primary source before setting `verified: true`.
 - [ ] **Public-nEUro** (`Platforms/Public-nEUro.md`) — founding year and post-2027 funding horizon unconfirmed. Verify from primary source.
 - [ ] **NeuroMorpho.Org** (`Platforms/NeuroMorpho.md`) — NIH grant renewal status unconfirmable from public sources. Check periodically; update `status` field if funding lapses.

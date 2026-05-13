@@ -1,0 +1,540 @@
+---
+title: Glossary
+type: MOC
+hideInGraph: true
+last_reviewed: 2026-05-13
+---
+
+# Glossary
+
+This is a flat alphabetical index of every abbreviation, acronym, and significant alias used across the graph, linking to the canonical node where each is defined. It covers all entries in Actors, Standards, Platforms, and Governance.
+
+Use it when you encounter an unfamiliar term in a perspective document or node. The definitions themselves live in the linked nodes, not here.
+
+> **Quartz note**: this file is for use in Obsidian. It does not render on the published site at [www.openneuroscience.org](https://www.openneuroscience.org).
+
+---
+
+| Term | Expansion |
+|---|---|
+| .dscalar.nii | [[CIFTI\|Connectivity Informatics Technology Initiative File Format]] |
+| .dlabel.nii | [[CIFTI\|Connectivity Informatics Technology Initiative File Format]] |
+| .dtseries.nii | [[CIFTI\|Connectivity Informatics Technology Initiative File Format]] |
+| .eeg | [[BrainVision\|BrainVision Data Format]] |
+| .fastq / .fq | [[FASTQ]] |
+| .nii / .nii.gz | [[NIfTI\|Neuroimaging Informatics Technology Initiative File Format]] |
+| .swc | [[SWC]] |
+| .vmrk | [[BrainVision\|BrainVision Data Format]] |
+| .vhdr | [[BrainVision\|BrainVision Data Format]] |
+| ABDN | [[ABDN\|African Brain Data Network]] |
+| AD Knowledge Portal | [[Synapse AMP-AD]] |
+| ADNI | [[ADNI\|Alzheimer's Disease Neuroimaging Initiative]] |
+| ADO | [[ADO\|Alzheimer's Disease Ontology]] |
+| African Brain Data Network | [[ABDN]] |
+| Agence du Numérique en Santé | [[ANS]] |
+| Agence Nationale de la Recherche | [[ANR Open Science Policy]] |
+| AIBS | [[Allen Institute for Brain Science]] |
+| Alzheimer's Disease Neuroimaging Initiative | [[ADNI]] |
+| Alzheimer's Disease Ontology | [[ADO]] |
+| AMP-AD | [[Synapse AMP-AD]] |
+| Anatomical Therapeutic Chemical Classification | [[ATC]] |
+| AnnData | [[AnnData\|Annotated Data (h5ad format)]] |
+| ANR | [[ANR Open Science Policy\|Agence Nationale de la Recherche Science Ouverte]] |
+| ANR Open Science | [[ANR Open Science Policy]] |
+| ANS | [[ANS\|Agence du Numérique en Santé]] |
+| AP-HP | [[AP-HP\|Assistance Publique Hôpitaux de Paris]] |
+| ARDC | [[ARDC\|Australian Research Data Commons]] |
+| Assistance Publique Hôpitaux de Paris | [[AP-HP]] |
+| ATC | [[ATC\|Anatomical Therapeutic Chemical Classification]] |
+| ATC/DDD | [[ATC\|Anatomical Therapeutic Chemical Classification]] |
+| Australian Research Data Commons | [[ARDC]] |
+| BAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
+| Banque ADN et Cellules | [[Banque ADN et Cellules\|Banque ADN et Cellules ICM]] |
+| Banque ADN ICM | [[Banque ADN et Cellules]] |
+| Baromètre Français de la Science Ouverte | [[Barometre Science Ouverte]] |
+| Base Nationale de Données Maladies Rares | [[BNDMR]] |
+| BBMRI | [[BBMRI-ERIC\|Biobanking and Biomolecular Resources Research Infrastructure]] |
+| BBMRI-ERIC | [[BBMRI-ERIC\|Biobanking and Biomolecular Resources Research Infrastructure]] |
+| BCF | [[VCF\|Variant Call Format]] |
+| BIA | [[BioImage Archive]] |
+| BICAN | [[BICAN\|BRAIN Initiative Cell Atlas Network]] |
+| BIDS | [[BIDS\|Brain Imaging Data Structure]] |
+| BIDS Governance | [[BIDS Steering Group]] |
+| BIDS Steering Group | [[BIDS Steering Group]] |
+| Bio-Formats | [[Bio-Formats]] |
+| BioImage Archive | [[BioImage Archive]] |
+| Biobanking and Biomolecular Resources Research Infrastructure | [[BBMRI-ERIC]] |
+| bioRxiv | [[bioRxiv]] |
+| BNDMR | [[BNDMR\|Base Nationale de Données Maladies Rares]] |
+| BRAIN Initiative | [[NIH BRAIN Initiative]] |
+| BRAIN Initiative Cell Atlas Network | [[BICAN]] |
+| Brain Imaging Data Structure | [[BIDS]] |
+| Brain Research International Data Governance & Exchange | [[BRIDGE]] |
+| Brain-CODE | [[Brain-CODE]] |
+| BrainCODE | [[Brain-CODE]] |
+| BrainLife | [[BrainLife.io]] |
+| BrainLife.io | [[BrainLife.io]] |
+| BrainVision | [[BrainVision\|BrainVision Data Format]] |
+| BrainVision Core Data Format | [[BrainVision]] |
+| BrainVision Data Format | [[BrainVision]] |
+| BRIDGE | [[BRIDGE\|Brain Research International Data Governance & Exchange]] |
+| BSO | [[Barometre Science Ouverte\|Baromètre Français de la Science Ouverte]] |
+| C-BIG | [[C-BIG\|Clinical Biospecimen Imaging and Genetic Repository]] |
+| C-BIGR | [[C-BIG\|Clinical Biospecimen Imaging and Genetic Repository]] |
+| Canadian Open Neuroscience Platform | [[CONP]] |
+| Catalysing a United Response in Europe to Neurodegenerative Diseases | [[CURE-ND]] |
+| CATI | [[CATI\|Centre d'Acquisition et de Traitement des Images]] |
+| CATI Neuroimaging | [[CATI]] |
+| CCAM | [[CCAM\|Classification Commune des Actes Médicaux]] |
+| CDISC | [[CDISC\|Clinical Data Interchange Standards Consortium]] |
+| CEA | [[CEA\|Commissariat à l'énergie atomique et aux énergies alternatives]] |
+| CELLxGENE | [[CELLxGENE\|CZ CELLxGENE Discover]] |
+| CellxGene | [[CELLxGENE]] |
+| CENIR | [[CENIR\|Centre de NeuroImagerie de Recherche]] |
+| Center for Global Clinical Research Data | [[VIVLI]] |
+| Center for Open Science | [[OSF\|Open Science Framework]] |
+| Centre d'Acquisition et de Traitement des Images | [[CATI]] |
+| Centre d'Investigation Clinique Neurosciences | [[CIC Neurosciences]] |
+| Centre de NeuroImagerie de Recherche | [[CENIR]] |
+| ChEBI | [[ChEBI\|Chemical Entities of Biological Interest]] |
+| Chemical Entities of Biological Interest | [[ChEBI]] |
+| CIC-1422 | [[CIC Neurosciences]] |
+| CIC Neurosciences | [[CIC Neurosciences\|Centre d'Investigation Clinique Neurosciences]] |
+| CIC Pitié Neurosciences | [[CIC Neurosciences]] |
+| CIFTI | [[CIFTI\|Connectivity Informatics Technology Initiative File Format]] |
+| CIFTI-2 | [[CIFTI]] |
+| CIM-10 | [[ICD-10\|International Classification of Diseases, 10th Revision]] |
+| CL | [[Cell Ontology]] |
+| Classification Commune des Actes Médicaux | [[CCAM]] |
+| CleanWEB | [[CleanWEB]] |
+| Clinical Biospecimen Imaging and Genetic Repository | [[C-BIG]] |
+| Clinical Data Interchange Standards Consortium | [[CDISC]] |
+| Clinical Genome Resource | [[ClinGen]] |
+| Clinical Trials Information System | [[CTIS]] |
+| ClinGen | [[ClinGen\|Clinical Genome Resource]] |
+| ClinVar | [[ClinVar]] |
+| CNIL | [[CNIL\|Commission Nationale de l'Informatique et des Libertés]] |
+| CNRS Open Science | [[CNRS Open Science]] |
+| CoARA | [[CoARA\|Coalition for Advancing Research Assessment]] |
+| Coalition for Advancing Research Assessment | [[CoARA]] |
+| Code de la Santé Publique | [[Code de la Sante Publique]] |
+| cOAlition S | [[cOAlition S\|Plan S]] |
+| Cognitive Atlas | [[Cognitive Atlas]] |
+| Cohort360 | [[EDS AP-HP\|Entrepôt de Données de Santé AP-HP]] |
+| Comité pour la Science Ouverte | [[CoSO]] |
+| Commission Nationale de l'Informatique et des Libertés | [[CNIL]] |
+| Commissariat à l'énergie atomique et aux énergies alternatives | [[CEA]] |
+| CONP | [[CONP\|Canadian Open Neuroscience Platform]] |
+| Connectivity Informatics Technology Initiative File Format | [[CIFTI]] |
+| CoSO | [[CoSO\|Comité pour la Science Ouverte]] |
+| CRAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
+| CSP | [[Code de la Sante Publique\|Code de la Santé Publique]] |
+| CTIS | [[CTIS\|Clinical Trials Information System]] |
+| CTG | [[ClinicalTrials.gov]] |
+| CURE-ND | [[CURE-ND\|Catalysing a United Response in Europe to Neurodegenerative Diseases]] |
+| CZ CELLxGENE | [[CELLxGENE]] |
+| DAC | [[DAC\|Data Analysis Core]] |
+| DANDI | [[DANDI Archive]] |
+| DANDI Archive | [[DANDI Archive]] |
+| Data Analysis Core | [[DAC]] |
+| Data Catalog Vocabulary | [[DCAT]] |
+| DataCite | [[DataCite]] |
+| DataLad | [[DataLad]] |
+| data.gouv.fr | [[data.gouv.fr]] |
+| Database of Genotypes and Phenotypes | [[dbGaP]] |
+| DCAT | [[DCAT\|Data Catalog Vocabulary]] |
+| DCCN | [[Donders Institute]] |
+| dbGaP | [[dbGaP\|Database of Genotypes and Phenotypes]] |
+| dbSNP | [[dbSNP\|NCBI Database of Single Nucleotide Polymorphisms]] |
+| DDBJ | [[DDBJ\|DNA Data Bank of Japan]] |
+| Defined Daily Dose | [[ATC\|Anatomical Therapeutic Chemical Classification]] |
+| Deutsches Zentrum für Neurodegenerative Erkrankungen | [[DZNE]] |
+| DICOM | [[DICOM\|Digital Imaging and Communications in Medicine]] |
+| Digital Imaging and Communications in Medicine | [[DICOM]] |
+| DINUM open data | [[data.gouv.fr]] |
+| DNA Data Bank of Japan | [[DDBJ]] |
+| Donders Institute | [[Donders Institute\|Donders Institute for Brain, Cognition and Behaviour]] |
+| Donders Institute for Brain, Cognition and Behaviour | [[Donders Institute]] |
+| DORA | [[DORA\|San Francisco Declaration on Research Assessment]] |
+| DORANum | [[OPIDoR]] |
+| DMP OPIDoR | [[OPIDoR]] |
+| Dublin Core | [[Dublin Core\|Dublin Core Metadata Initiative]] |
+| Dublin Core Metadata Initiative | [[Dublin Core]] |
+| DZNE | [[DZNE\|German Centre for Neurodegenerative Diseases]] |
+| EATRIS | [[EATRIS\|European Advanced Translational Research Infrastructure]] |
+| EBI | [[EMBL\|European Molecular Biology Laboratory]] |
+| EBRAINS | [[EBRAINS]] |
+| EC Open Science | [[EC Open Science Policy\|European Commission Open Science Policy]] |
+| EC Open Science Policy | [[EC Open Science Policy\|European Commission Open Science Policy]] |
+| ECRIN | [[ECRIN\|European Clinical Research Infrastructure Network]] |
+| EDF | [[EDF\|European Data Format]] |
+| EDF+ | [[EDF\|European Data Format]] |
+| EDS AP-HP | [[EDS AP-HP\|Entrepôt de Données de Santé AP-HP]] |
+| EGA | [[EGA\|European Genome-phenome Archive]] |
+| EHDS | [[EHDS\|European Health Data Space Regulation]] |
+| ELIXIR | [[ELIXIR\|ELIXIR Europe]] |
+| ELIXIR RDMkit | [[RDMkit]] |
+| ELIXIR-FR | [[IFB\|Institut Français de Bioinformatique]] |
+| EMBL | [[EMBL\|European Molecular Biology Laboratory]] |
+| EMBL-EBI | [[EMBL]] |
+| EMPIAR | [[EMPIAR\|Electron Microscopy Public Image Archive]] |
+| ENA | [[ENA\|European Nucleotide Archive]] |
+| Electron Microscopy Public Image Archive | [[EMPIAR]] |
+| ENIGMA | [[ENIGMA Consortium]] |
+| ENIGMA Consortium | [[ENIGMA Consortium]] |
+| Entrepôt de Données de Santé AP-HP | [[EDS AP-HP]] |
+| Entrepôt national de données de recherche | [[Recherche Data Gouv]] |
+| EOSC | [[EOSC\|European Open Science Cloud]] |
+| ERN-EpiCARE | [[ERN Vocabularies]] |
+| ERN vocabularies | [[ERN Vocabularies]] |
+| ERN-RND | [[ERN Vocabularies]] |
+| ERN Vocabularies | [[ERN Vocabularies\|European Reference Network Vocabularies]] |
+| ESFRI | [[ESFRI\|European Strategy Forum on Research Infrastructures]] |
+| Etalab | [[data.gouv.fr]] |
+| EuBI | [[Euro-BioImaging]] |
+| Euro-BioImaging | [[Euro-BioImaging\|Euro-BioImaging ERIC]] |
+| EudraCT successor | [[CTIS]] |
+| European Advanced Translational Research Infrastructure | [[EATRIS]] |
+| European Bioinformatics Institute | [[EMBL]] |
+| European Clinical Research Infrastructure Network | [[ECRIN]] |
+| European Data Format | [[EDF]] |
+| European Genome-phenome Archive | [[EGA]] |
+| European Health Data Space Regulation | [[EHDS]] |
+| European Molecular Biology Laboratory | [[EMBL]] |
+| European Nucleotide Archive | [[ENA]] |
+| European Open Science Cloud | [[EOSC]] |
+| European Open Science Policy | [[EC Open Science Policy]] |
+| European Reference Network Vocabularies | [[ERN Vocabularies]] |
+| European Strategy Forum on Research Infrastructures | [[ESFRI]] |
+| European Variation Archive | [[EVA]] |
+| EVA | [[EVA\|European Variation Archive]] |
+| F-CRIN | [[F-CRIN\|French Clinical Research Infrastructure Network]] |
+| FAIR | [[FAIR Principles]] |
+| FAIR Principles | [[FAIR Principles]] |
+| FAIRsharing | [[FAIRsharing]] |
+| Fast Healthcare Interoperability Resources | [[HL7 FHIR]] |
+| FASTQ | [[FASTQ]] |
+| FBI | [[France BioImaging]] |
+| FHIR | [[HL7 FHIR\|Fast Healthcare Interoperability Resources]] |
+| FHIR R4 | [[HL7 FHIR]] |
+| FHIR R5 | [[HL7 FHIR]] |
+| Findable Accessible Interoperable Reusable | [[FAIR Principles]] |
+| FLI | [[France Life Imaging]] |
+| FNSO | [[Ouvrir la Science\|Plan National pour la Science Ouverte]] |
+| France BioImaging | [[France BioImaging]] |
+| France Génomique | [[France Génomique]] |
+| France Life Imaging | [[France Life Imaging]] |
+| French Bioinformatics Institute | [[IFB]] |
+| French Clinical Research Infrastructure Network | [[F-CRIN]] |
+| French Open Science Monitor | [[Barometre Science Ouverte]] |
+| French Public Health Code | [[Code de la Sante Publique]] |
+| Friedman Brain Institute | [[Mount Sinai Neuroscience]] |
+| G-Node | [[G-Node\|German Neuroinformatics Node]] |
+| GA4GH | [[GA4GH\|Global Alliance for Genomics and Health]] |
+| GA4GH Phenopackets | [[Phenopackets]] |
+| GA4GH VRS | [[VRS\|Variation Representation Specification]] |
+| GDPR | [[GDPR\|General Data Protection Regulation]] |
+| Gene Ontology | [[GO\|Gene Ontology]] |
+| General Data Protection Regulation | [[GDPR]] |
+| GEO | [[NCBI GEO\|NCBI Gene Expression Omnibus]] |
+| German Centre for Neurodegenerative Diseases | [[DZNE]] |
+| German Neuroinformatics Node | [[G-Node]] |
+| GFRN | [[GFRN\|Global Federation of Reproducibility Networks]] |
+| GIS IBiSA | [[IBiSA]] |
+| Global Alliance for Genomics and Health | [[GA4GH]] |
+| Global Federation of Reproducibility Networks | [[GFRN]] |
+| GO | [[GO\|Gene Ontology]] |
+| Groupe de Travail Gestion des Données en Microscopie | [[GT-GeDeM]] |
+| GT-GeDeM | [[GT-GeDeM\|Groupe de Travail Gestion des Données en Microscopie]] |
+| h5ad | [[AnnData\|Annotated Data (h5ad format)]] |
+| HAL | [[HAL\|Hyper Articles en Ligne]] |
+| HAL-CNRS | [[HAL]] |
+| HAL-Inserm | [[HAL]] |
+| HBP | [[Human Brain Project]] |
+| HCP | [[Human Connectome Project]] |
+| HDH | [[Health Data Hub]] |
+| HDR UK | [[HDR UK\|Health Data Research UK]] |
+| Health Data Hub | [[Health Data Hub]] |
+| Health Data Research UK | [[HDR UK]] |
+| HealthData@EU | [[EHDS\|European Health Data Space Regulation]] |
+| HED | [[HED\|Hierarchical Event Descriptors]] |
+| Hierarchical Event Descriptors | [[HED]] |
+| Huma-Num | [[Huma-Num]] |
+| Human Brain Project | [[Human Brain Project]] |
+| Human Connectome Project | [[Human Connectome Project]] |
+| Human Phenotype Ontology | [[HPO]] |
+| Hyper Articles en Ligne | [[HAL]] |
+| HL7 FHIR | [[HL7 FHIR\|Fast Healthcare Interoperability Resources]] |
+| HPO | [[HPO\|Human Phenotype Ontology]] |
+| htslib formats | [[SAM-BAM-CRAM]] |
+| i2b2 | [[i2b2\|Informatics for Integrating Biology and the Bedside]] |
+| IBiSA | [[IBiSA\|Infrastructures en Biologie Santé et Agronomie]] |
+| IBL | [[IBL\|International Brain Laboratory]] |
+| IBRO | [[IBRO\|International Brain Research Organization]] |
+| ICM | [[Paris Brain Institute]] |
+| ICM Biobank | [[Banque ADN et Cellules]] |
+| ICM Data Analysis Core | [[DAC]] |
+| ICM Genomics and Sequencing Platform | [[iGENSEQ]] |
+| ICM Neuroimaging Centre | [[CENIR]] |
+| iCRIN | [[iCRIN\|Infrastructure for Clinical Research in Neurosciences]] |
+| IDA | [[LONI IDA\|LONI Image and Data Archive]] |
+| IDR | [[IDR\|Image Data Resource]] |
+| IFB | [[IFB\|Institut Français de Bioinformatique]] |
+| iGenSeq | [[iGENSEQ]] |
+| iGENSEQ | [[iGENSEQ\|ICM Genomics and Sequencing Platform]] |
+| IHE | [[IHE\|Integrating the Healthcare Enterprise]] |
+| IHU-A-ICM | [[Institut de Myologie]] |
+| Image Data Resource | [[IDR]] |
+| Informatics for Integrating Biology and the Bedside | [[i2b2]] |
+| Infrastructure de Recherche Translationnelle pour les Biothérapies en Neurosciences | [[NeurATRIS]] |
+| Infrastructure for Clinical Research in Neurosciences | [[iCRIN]] |
+| Infrastructures en Biologie Santé et Agronomie | [[IBiSA]] |
+| Infrastructures Nationales en Biologie Santé | [[INBS]] |
+| INBS | [[INBS\|Infrastructures Nationales en Biologie Santé]] |
+| INCF | [[INCF\|International Neuroinformatics Coordinating Facility]] |
+| INSERM CIC-1422 | [[CIC Neurosciences]] |
+| Inserm DSO | [[Inserm Open Science]] |
+| Inserm Open Science | [[Inserm Open Science]] |
+| Institut Curie | [[Institut Curie]] |
+| Institut de Myologie | [[Institut de Myologie]] |
+| Institut du Cerveau | [[Paris Brain Institute]] |
+| Institut Français de Bioinformatique | [[IFB]] |
+| Institut Pasteur | [[Institut Pasteur]] |
+| Institute of Myology | [[Institut de Myologie]] |
+| Integrating the Healthcare Enterprise | [[IHE]] |
+| International Brain Laboratory | [[IBL]] |
+| International Brain Research Organization | [[IBRO]] |
+| International Classification of Diseases, 10th Revision | [[ICD-10]] |
+| International Classification of Diseases, 11th Revision | [[ICD-11]] |
+| International Classification of Diseases for Oncology, 3rd Edition | [[ICD-O-3]] |
+| International Neuroinformatics Coordinating Facility | [[INCF]] |
+| International Rare Diseases Research Consortium | [[IRDIRC]] |
+| IRDiRC | [[IRDIRC]] |
+| IRDIRC | [[IRDIRC\|International Rare Diseases Research Consortium]] |
+| ICD-10 | [[ICD-10\|International Classification of Diseases, 10th Revision]] |
+| ICD-11 | [[ICD-11\|International Classification of Diseases, 11th Revision]] |
+| ICD-O | [[ICD-O-3\|International Classification of Diseases for Oncology, 3rd Edition]] |
+| ICD-O-3 | [[ICD-O-3\|International Classification of Diseases for Oncology, 3rd Edition]] |
+| ICD-O-3.2 | [[ICD-O-3]] |
+| Joint Programme Neurodegenerative Disease Research | [[JPND]] |
+| JPND | [[JPND\|Joint Programme Neurodegenerative Disease Research]] |
+| LONI IDA | [[LONI IDA\|LONI Image and Data Archive]] |
+| LONI Image and Data Archive | [[LONI IDA]] |
+| Logical Observation Identifiers Names and Codes | [[LOINC]] |
+| LOINC | [[LOINC\|Logical Observation Identifiers Names and Codes]] |
+| Longitudinal Online Research and Imaging System | [[LORIS]] |
+| LORIS | [[LORIS\|Longitudinal Online Research and Imaging System]] |
+| MedDRA | [[MedDRA\|Medical Dictionary for Regulatory Activities]] |
+| Medical Dictionary for Regulatory Activities | [[MedDRA]] |
+| Medical Subject Headings | [[MeSH]] |
+| medRxiv | [[medRxiv]] |
+| MeSH | [[MeSH\|Medical Subject Headings]] |
+| MIS | [[SPARC SDS\|SPARC Data Structure]] |
+| Mission Lucidity | [[Mission Lucidity]] |
+| MNI | [[MNI\|Montreal Neurological Institute-Hospital]] |
+| MONDO | [[MONDO\|Monarch Disease Ontology]] |
+| Monarch Disease Ontology | [[MONDO]] |
+| Montreal Neurological Institute | [[MNI]] |
+| Montreal Neurological Institute-Hospital | [[MNI]] |
+| Mount Sinai Neuroscience | [[Mount Sinai Neuroscience]] |
+| MUDIS4LS | [[MUDIS4LS\|Mutualised Digital Spaces for FAIR Data in Life and Health Sciences]] |
+| MuDiS4LS | [[MUDIS4LS]] |
+| Mutualised Digital Spaces for FAIR Data in Life and Health Sciences | [[MUDIS4LS]] |
+| Nash Family Department of Neuroscience | [[Mount Sinai Neuroscience]] |
+| National Health Data System | [[SNDS]] |
+| NBO | [[NBO\|Neurobehavior Ontology]] |
+| NCBI ClinVar | [[ClinVar]] |
+| NCBI Database of Single Nucleotide Polymorphisms | [[dbSNP]] |
+| NCBI GEO | [[NCBI GEO\|NCBI Gene Expression Omnibus]] |
+| NCBI Gene Expression Omnibus | [[NCBI GEO]] |
+| NCIT | [[NCIT\|NCI Thesaurus]] |
+| NCI Thesaurus | [[NCIT]] |
+| NDA | [[NIMH Data Archive]] |
+| NeMO Archive | [[NeMO Archive\|Neuroscience Multi-Omic Archive]] |
+| NEMAR | [[NEMAR\|NeuroElectroMagnetic data Archive and tools Resource]] |
+| Neo | [[Neo]] |
+| NeurATRIS | [[NeurATRIS]] |
+| Neurobagel | [[Neurobagel]] |
+| Neurobehavior Ontology | [[NBO]] |
+| NeuroElectroMagnetic data Archive and tools Resource | [[NEMAR]] |
+| NeuroML | [[NeuroML\|Neural Open Markup Language]] |
+| NeuroML2 | [[NeuroML]] |
+| NeuroMorpho | [[NeuroMorpho\|NeuroMorpho.Org]] |
+| NeuroMorpho.Org | [[NeuroMorpho]] |
+| Neurosynth | [[Neurosynth]] |
+| Neurostars | [[Neurostars]] |
+| NeuroVault | [[NeuroVault]] |
+| Neural Open Markup Language | [[NeuroML]] |
+| Neuroimaging Data Model | [[NIDM]] |
+| Neuroimaging Informatics Technology Initiative File Format | [[NIfTI]] |
+| Neuroimaging Informatics Tools and Resources Clearinghouse | [[NITRC]] |
+| Neuroscience Information Framework | [[NIF]] |
+| Neuroscience Multi-Omic Archive | [[NeMO Archive]] |
+| NIF | [[NIF\|Neuroscience Information Framework]] |
+| NIDM | [[NIDM\|Neuroimaging Data Model]] |
+| NIDM-Experiment | [[NIDM]] |
+| NIDM-Results | [[NIDM]] |
+| NIfTI | [[NIfTI\|Neuroimaging Informatics Technology Initiative File Format]] |
+| NIfTI-1 | [[NIfTI]] |
+| NIfTI-2 | [[NIfTI]] |
+| NIH BRAIN Initiative | [[NIH BRAIN Initiative]] |
+| NIH DMS Policy | [[NIH Open Science Policy\|NIH Data Management and Sharing Policy]] |
+| NIMH Data Archive | [[NIMH Data Archive]] |
+| Nipoppy | [[Neurobagel]] |
+| NLM Drug Terminology | [[RxNorm]] |
+| NITRC | [[NITRC\|Neuroimaging Informatics Tools and Resources Clearinghouse]] |
+| NITRC-IR | [[NITRC]] |
+| NITRC-R | [[NITRC]] |
+| NOT-OD-21-013 | [[NIH Open Science Policy]] |
+| NPOS | [[Open Science NL]] |
+| NWB | [[NWB\|Neurodata Without Borders]] |
+| NWB Governance | [[NWB Working Group]] |
+| NWB Working Group | [[NWB Working Group]] |
+| NWB:N | [[NWB]] |
+| Neurodata Without Borders | [[NWB]] |
+| OBC | [[Open Brain Consent]] |
+| OBO | [[OBO Foundry\|Open Biological and Biomedical Ontology Foundry]] |
+| OBO Foundry | [[OBO Foundry\|Open Biological and Biomedical Ontology Foundry]] |
+| Observational Health Data Sciences and Informatics | [[OHDSI]] |
+| Observational Medical Outcomes Partnership Common Data Model | [[OMOP CDM]] |
+| OHDSI | [[OHDSI\|Observational Health Data Sciences and Informatics]] |
+| OME | [[OME\|Open Microscopy Environment]] |
+| OME Consortium | [[OME]] |
+| OME File Formats | [[OME File Formats\|OME-TIFF and OME-NGFF]] |
+| OME Remote Objects | [[OMERO]] |
+| OME-NGFF | [[OME File Formats]] |
+| OME-TIFF | [[OME File Formats]] |
+| OME-Zarr | [[OME File Formats]] |
+| OMERO | [[OMERO]] |
+| OMIM | [[OMIM\|Online Mendelian Inheritance in Man]] |
+| OMOP | [[OMOP CDM\|Observational Medical Outcomes Partnership Common Data Model]] |
+| OMOP CDM | [[OMOP CDM\|Observational Medical Outcomes Partnership Common Data Model]] |
+| Ontario Brain Institute | [[Ontario Brain Institute]] |
+| Online Mendelian Inheritance in Man | [[OMIM]] |
+| Open Biological and Biomedical Ontology Foundry | [[OBO Foundry]] |
+| Open Brain Consent | [[Open Brain Consent]] |
+| Open Microscopy Environment | [[OME]] |
+| Open Researcher and Contributor ID | [[ORCID]] |
+| Open Science Framework | [[OSF]] |
+| openEHR | [[openEHR]] |
+| openMINDS | [[openMINDS\|Open Metadata Initiative for Neuroscience Data Structures]] |
+| OpenAIRE | [[OpenAIRE]] |
+| OpenNeuro | [[OpenNeuro]] |
+| OPIDoR | [[OPIDoR]] |
+| ORCID | [[ORCID\|Open Researcher and Contributor ID]] |
+| ORAD | [[ORAD\|Organisme Responsable de l'Accès aux Données de Santé]] |
+| Organisme Responsable de l'Accès aux Données de Santé | [[ORAD]] |
+| Orphanet | [[Orphanet]] |
+| ORDO | [[ORDO\|Orphanet Rare Disease Ontology]] |
+| Orphanet Rare Disease Ontology | [[ORDO]] |
+| ORPHA | [[ORDO]] |
+| OSF | [[OSF\|Open Science Framework]] |
+| OSIRIS | [[OSIRIS]] |
+| Ouvrir la Science | [[Ouvrir la Science\|Plan National pour la Science Ouverte]] |
+| Paris Brain Institute | [[Paris Brain Institute]] |
+| Pasteur | [[Institut Pasteur]] |
+| PBI | [[Paris Brain Institute]] |
+| Phenopackets | [[Phenopackets\|GA4GH Phenopacket Schema]] |
+| PICT-IBiSA | [[Institut Curie]] |
+| PID OPIDoR | [[OPIDoR]] |
+| Plan National pour la Science Ouverte | [[Ouvrir la Science]] |
+| Plan S | [[cOAlition S]] |
+| PNSO | [[Ouvrir la Science]] |
+| PROV | [[PROV-O\|W3C PROV Ontology]] |
+| PROV-O | [[PROV-O\|W3C PROV Ontology]] |
+| Protocols.io | [[Protocols.io\|protocols.io]] |
+| Public-nEUro | [[Public-nEUro]] |
+| python-neo | [[Neo]] |
+| QUAREP-LiMi | [[QUAREP-LiMi\|Quality Assessment and Reproducibility for Instruments and Images in Light Microscopy]] |
+| Quality Assessment and Reproducibility for Instruments and Images in Light Microscopy | [[QUAREP-LiMi]] |
+| Radboud Donders | [[Donders Institute]] |
+| RDA | [[RDA\|Research Data Alliance]] |
+| RDG | [[Recherche Data Gouv]] |
+| RDMkit | [[RDMkit\|ELIXIR Research Data Management Toolkit]] |
+| Recherche Data Gouv | [[Recherche Data Gouv]] |
+| Recommended Metadata for Biological Images | [[REMBI]] |
+| REDCap | [[REDCap\|Research Electronic Data Capture]] |
+| REDCap+ | [[REDCap]] |
+| RefSNP | [[dbSNP\|NCBI Database of Single Nucleotide Polymorphisms]] |
+| Regieorgaan Open Science | [[Open Science NL]] |
+| Regulation (EU) 2016/679 | [[GDPR]] |
+| Regulation (EU) 2025/327 | [[EHDS]] |
+| REMBI | [[REMBI\|Recommended Metadata for Biological Images]] |
+| ReproducibiliTea | [[ReproducibiliTea]] |
+| ReproNim | [[ReproNim\|Reproducible Neuroimaging]] |
+| Reproducible Neuroimaging | [[ReproNim]] |
+| Research Data Alliance | [[RDA]] |
+| Research Electronic Data Capture | [[REDCap]] |
+| Research Organization Registry | [[ROR]] |
+| Research Resource Identifiers | [[RRID]] |
+| Réseau Thématique de Microscopie Fonctionnelle Multi-échelles | [[RTmfm]] |
+| RGPD | [[GDPR]] |
+| RIKEN Brain Science Institute | [[RIKEN CBS]] |
+| RIKEN BSI | [[RIKEN CBS]] |
+| RIKEN CBS | [[RIKEN CBS\|RIKEN Center for Brain Science]] |
+| RIKEN Center for Brain Science | [[RIKEN CBS]] |
+| ROR | [[ROR\|Research Organization Registry]] |
+| RRID | [[RRID\|Research Resource Identifiers]] |
+| RTmfm | [[RTmfm\|Réseau Thématique de Microscopie Fonctionnelle Multi-échelles]] |
+| RxNorm | [[RxNorm]] |
+| Sage Bionetworks | [[Synapse AMP-AD]] |
+| SAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
+| SAM-BAM-CRAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
+| San Francisco Declaration on Research Assessment | [[DORA]] |
+| SDS | [[SPARC SDS\|SPARC Data Structure]] |
+| Second PNSO | [[Ouvrir la Science]] |
+| Sequence Alignment Map / Binary Alignment Map / CRAM | [[SAM-BAM-CRAM]] |
+| Sequence Read Archive | [[SRA]] |
+| Seurat | [[Seurat]] |
+| SNDS | [[SNDS\|Système National des Données de Santé]] |
+| SNIIRAM | [[SNDS]] |
+| SNOMED | [[SNOMED CT]] |
+| SNOMED CT | [[SNOMED CT\|Systematized Nomenclature of Medicine Clinical Terms]] |
+| Software Heritage | [[Software Heritage]] |
+| Sorbonne University | [[Sorbonne Universite\|Sorbonne Université]] |
+| Sorbonne Université | [[Sorbonne Universite]] |
+| SPARC | [[SPARC SDS\|SPARC Data Structure]] |
+| SPARC SDS | [[SPARC SDS\|SPARC Data Structure]] |
+| SRA | [[SRA\|NCBI Sequence Read Archive]] |
+| SU | [[Sorbonne Universite\|Sorbonne Université]] |
+| SWC | [[SWC]] |
+| Synapse | [[Synapse AMP-AD]] |
+| Synapse AMP-AD | [[Synapse AMP-AD]] |
+| Système National des Données de Santé | [[SNDS]] |
+| Systematized Nomenclature of Medicine Clinical Terms | [[SNOMED CT]] |
+| Tanenbaum Open Science Institute | [[TOSI]] |
+| TGIR Huma-Num | [[Huma-Num]] |
+| The Florey | [[The Florey]] |
+| The Neuro | [[MNI\|Montreal Neurological Institute-Hospital]] |
+| The Neuro Open Science | [[TOSI]] |
+| The Turing Way | [[The Turing Way]] |
+| TOSI | [[TOSI\|Tanenbaum Open Science Institute]] |
+| TransCelerate | [[TransCelerate\|TransCelerate BioPharma]] |
+| TransCelerate BioPharma | [[TransCelerate]] |
+| Translational Research Infrastructure for Biotherapies in Neurosciences | [[NeurATRIS]] |
+| TTW | [[The Turing Way]] |
+| Turing Way | [[The Turing Way]] |
+| UBERON | [[UBERON\|Uber Anatomy Ontology]] |
+| Uber Anatomy Ontology | [[UBERON]] |
+| UK Biobank | [[UK Biobank]] |
+| UK Dementia Research Institute | [[UK DRI]] |
+| UK DRI | [[UK DRI\|UK Dementia Research Institute]] |
+| UKB | [[UK Biobank]] |
+| UNESCO Open Science Recommendation | [[UNESCO Open Science Recommendation]] |
+| VCF | [[VCF\|Variant Call Format]] |
+| Variant Call Format | [[VCF]] |
+| Variation Representation Specification | [[VRS]] |
+| VIVLI | [[VIVLI\|Center for Global Clinical Research Data]] |
+| Vrije Universiteit | [[Vrije Universiteit Amsterdam]] |
+| Vrije Universiteit Amsterdam | [[Vrije Universiteit Amsterdam]] |
+| VRS | [[VRS\|Variation Representation Specification]] |
+| VU | [[Vrije Universiteit Amsterdam]] |
+| VU Amsterdam | [[Vrije Universiteit Amsterdam]] |
+| W3C DCAT | [[DCAT\|Data Catalog Vocabulary]] |
+| W3C PROV Ontology | [[PROV-O]] |
+| W3C Provenance Ontology | [[PROV-O]] |
+| XNAT | [[XNAT\|Extensible Neuroimaging Archive Toolkit]] |
+| Extensible Neuroimaging Archive Toolkit | [[XNAT]] |
+| Yale Open Data Access | [[YODA Project]] |
+| YODA Project | [[YODA Project\|Yale Open Data Access]] |
+| Zenodo | [[Zenodo]] |

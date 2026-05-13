@@ -196,7 +196,7 @@ Quantitative claims (population counts, network sizes, concept counts) go out of
 
 The vault's focus is on entities (organisations, standards, platforms, and infrastructure) and not on individuals.
 
-**Historical founders** may be named when it is a verified, permanent fact that is material to the Overview: who founded an initiative, created a standard, or authored a foundational work. These facts are stable and do not go stale. Limit this to one or two key founders. Do not list committee members, contributors, or co-authors.
+**Individuals must not appear in node body text**, including historical founders. Attribute founding, creation, or authorship to the institution or initiative rather than to the individual. Credit individuals for their academic work via DOI citation in `## Resources` only.
 
 **Current leadership, directors, and role-holders** must not appear in node body text. These facts go stale as people change roles, retire, or move institutions, and the vault has no mechanism to track or update them reliably. Remove them when encountered.
 
@@ -311,8 +311,7 @@ Wikilinks in the Overview and descriptive sections are permitted only when the t
 - [ ] Exception: structurally stable figures (e.g. the number of FAIR principles) do not need a date
 
 **Individuals**
-- [ ] No current leadership, directors, or role-holders named in body text
-- [ ] Historical founders named only if the fact is verified, permanent, and material to the Overview
+- [ ] No individuals named in body text, including founders and funders
 - [ ] Academic credit expressed via DOI citation in Resources, not in node prose
 
 ### Links
@@ -382,7 +381,7 @@ publish: true
 # BIDS — Brain Imaging Data Structure
 
 ## Overview
-BIDS is a community-driven specification for organising and describing neuroimaging and electrophysiology data. It was introduced in 2016 by Gorgolewski et al. to address the lack of a common file and metadata convention across neuroimaging labs. The standard defines folder structures, file naming rules, and JSON sidecar metadata for MRI, EEG, MEG, and related modalities. INCF formally endorses BIDS and hosts the governance process, though the standard itself is maintained by its community of contributors. BIDS has become a de facto requirement for data sharing via major repositories such as OpenNeuro.
+BIDS is a community-driven specification for organising and describing neuroimaging and electrophysiology data. Introduced in 2016 to address the lack of a common file and metadata convention across neuroimaging labs, it defines folder structures, file naming rules, and JSON sidecar metadata for MRI, EEG, MEG, and related modalities. INCF formally endorses BIDS and hosts the governance process, though the standard itself is maintained by its community of contributors. BIDS has become a de facto requirement for data sharing via major repositories such as OpenNeuro.
 
 ## Scope
 BIDS covers MRI, fMRI, EEG, MEG, iEEG, PET, and microscopy modalities as of 2024, with extension proposals managed through a public BEP (BIDS Extension Proposal) process. Conversion tools such as dcm2niix and MNE-BIDS exist to transform raw data into BIDS-compliant form, though these are not themselves vault entities.

@@ -10,7 +10,7 @@ Open neuroscience infrastructure is heavily concentrated in Western Europe, Nort
 
 ## The representation gap
 
-A 2020 analysis found that people of African descent account for fewer than 5 percent of participants in brain disorder research on average, despite Africa comprising over 12 percent of the global population. Major open repositories — the Human Connectome Project, UK Biobank, and others — draw almost entirely from European-ancestry cohorts. Similar gaps exist for Latin American, South Asian, and Southeast Asian populations. The consequence is that decades of open neuroscience data are of limited utility for research addressing conditions as they manifest outside the Global North.
+A 2020 analysis found that people of African descent account for fewer than 5 percent of participants in brain disorder research on average, despite Africa comprising over 12 percent of the global population. Major open repositories, including the Human Connectome Project, UK Biobank, and others, draw almost entirely from European-ancestry cohorts. Similar gaps exist for Latin American, South Asian, and Southeast Asian populations. The consequence is that decades of open neuroscience data are of limited utility for research addressing conditions as they manifest outside the Global North.
 
 Data localisation policies in several African countries, variable research ethics infrastructure, limited access to neuroimaging equipment, and the absence of computing resources compound the challenge of generating and sharing FAIR data from these regions.
 
@@ -20,7 +20,7 @@ Data localisation policies in several African countries, variable research ethic
 
 [[ABDN]] (African Brain Data Network) is a network of over 300 researchers and stakeholders across more than 20 African countries, working to make African brain imaging data FAIR and to build the technical capacity needed to generate, share, and reuse it. Supported by the Kavli Foundation, ABDN runs the African Brain Data Science Academy, a two-week training programme in neuroimaging data collection and FAIR data practices. ABDN works in collaboration with BRIDGE and the Neuroscience Society of Nigeria.
 
-**Neuromatch** is an online platform for computational neuroscience and data science training, explicitly designed to reach researchers in underserved regions with limited access to traditional summer schools and infrastructure. It is connected to [[INCF]] and has provided training to thousands of participants across Africa, Latin America, and South and Southeast Asia.
+**Neuromatch** is an online platform for computational neuroscience and data science training, explicitly designed to reach researchers in underserved regions with limited access to traditional summer schools and infrastructure. It is connected to [[INCF]] and has provided training to thousands of participants across Africa, Latin America, and South and Southeast Asia. [[IBRO]] (International Brain Research Organization), founded in 1961, coordinates over 100 neuroscience societies globally and runs training grants, fellowships, and capacity-building programmes with an explicit focus on researchers in lower-income countries. IBRO co-funds the African Brain Data Science Academy with the Kavli Foundation.
 
 ## International frameworks with Global South relevance
 

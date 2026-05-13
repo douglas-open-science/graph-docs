@@ -31,4 +31,4 @@ protocols.io is domain-agnostic but is widely used in neuroscience. Institutiona
 - https://www.protocols.io/about
 - https://doi.org/10.1371/journal.pbio.1002538 (Teytelman et al. 2016, PLOS Biology, original platform description)
 - https://www.springernature.com/gp/librarians/products/databases-solutions/protocols-io (Springer Nature acquisition context)
-- https://www.protocols.io/view/atac-seq-methods-for-consensus-peak-generation-to-36wgq326olk5/v1 (Coutelier et al. 2025, ICM — ATAC-seq consensus peak generation, example of ICM use)
+- https://www.protocols.io/view/atac-seq-methods-for-consensus-peak-generation-to-36wgq326olk5/v1 (Coutelier et al. 2025, ICM, ATAC-seq consensus peak generation, example of ICM use)
