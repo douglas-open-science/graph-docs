@@ -12,10 +12,11 @@ tags:
   - type/MOC
 
 ---
-
 # Welcome!
 
-Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today, with [[FAIR Principles]] as the shared technical framework running through all of them. Whether you are a researcher, data steward or developer, the aim is to make this landscape navigable by representing each component as a node with clear connections and a consistent description. The graph covers the full international open neuroscience ecosystem, with particular depth in the French and European context.
+Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today, with [[FAIR Principles]] as the shared technical framework running through all of them. Whether you are a researcher, data steward or developer, the aim is to make this landscape navigable by representing each component as a node with clear connections and a consistent description. 
+
+The graph aims to cover the full international open neuroscience ecosystem. However, it currently maintains a particular depth in the French and European context. This is due to my own proximity, as well as needs, working in a French institutions. However, this is also part of a more systemic issues in [(br)open science.](https://www.bps.org.uk/psychologist/bropenscience-broken-science) Please feel free to contact me if you have content to make this graph (and the field) more inclusive.
 
 ## Browse by directory
 
@@ -33,38 +34,28 @@ Except for the summaries (this one included), each page represents a single enti
 
 ### Navigating by tag
 
-Tags are the primary way to filter and slice across the graph. `type/` tags identify what kind of entity a node is; `domain/` tags identify its subject area. Clicking any tag opens an index of all nodes sharing it.
+Tags are the primary way to filter and slice across the graph. `type/` tags identify what kind of entity a node is, `domain/` tags identify its subject area. Clicking any tag opens an index of all nodes sharing it. The `icm/` tag is used internally, to map our engagement.
 
-| Tag | Values |
-| --- | --- |
-| `type/` | [[tags/type/standard\|standard]] · [[tags/type/terminology\|terminology]] · [[tags/type/framework\|framework]] · [[tags/type/platform\|platform]] · [[tags/type/repository\|repository]] · [[tags/type/infrastructure\|infrastructure]] · [[tags/type/facility\|facility]] · [[tags/type/institute\|institute]] · [[tags/type/consortium\|consortium]] · [[tags/type/initiative\|initiative]] · [[tags/type/working-group\|working-group]] · [[tags/type/policy\|policy]] · [[tags/type/biobank\|biobank]] · [[tags/type/perspective\|perspective]] |
-| `domain/` | [[tags/domain/neuroimaging\|neuroimaging]] · [[tags/domain/electrophysiology\|electrophysiology]] · [[tags/domain/clinical\|clinical]] · [[tags/domain/genomics\|genomics]] · [[tags/domain/multimodal\|multimodal]] · [[tags/domain/bioimaging\|bioimaging]] · [[tags/domain/behavior\|behavior]] · [[tags/domain/health\|health]] · [[tags/domain/reproducibility\|reproducibility]] |
-| `icm/` | [[tags/icm/uses\|uses]] · [[tags/icm/participates\|participates]] |
+#### tag: type/
 
-The `icm/` prefix marks relationships specific to the Paris Brain Institute context.
+| Value                                             | Description                                                                 |
+| ------------------------------------------------- | --------------------------------------------------------------------------- |
+| [[tags/type/standard\|type/standard]]             | Data format standard or protocol specification                              |
+| [[tags/type/terminology\|type/terminology]]       | Controlled vocabulary or coding system                                      |
+| [[tags/type/framework\|type/framework]]           | Policy methodology or conceptual framework for open science practice        |
+| [[tags/type/platform\|type/platform]]             | Data platform, analysis environment, or clinical data capture system        |
+| [[tags/type/repository\|type/repository]]         | Dedicated data archive or submission portal                                 |
+| [[tags/type/infrastructure\|type/infrastructure]] | Shared research infrastructure (minimally on national scale)                |
+| [[tags/type/facility\|type/facility]]             | Institutional core technology platform or resource centre                   |
+| [[tags/type/institute\|type/institute]]           | Research institute, hospital group, or research organisation                |
+| [[tags/type/consortium\|type/consortium]]         | Multi-institution research programme or federated collaboration             |
+| [[tags/type/initiative\|type/initiative]]         | Time-limited funded programme or project                                    |
+| [[tags/type/working-group\|type/working-group]]   | Expert sub-body operating within a standards organisation or infrastructure |
+| [[tags/type/policy\|type/policy]]                 | Open science mandate, legal framework, or regulatory instrument             |
+| [[tags/type/biobank\|type/biobank]]               | Biospecimen or cohort collection providing data access to researchers       |
+| [[tags/type/perspective\|type/perspective]]       | Curated thematic or geographic overview (Perspectives directory only)       |
 
-## Tag reference
-
-### `type/` — entity category
-
-| Value | Description |
-| --- | --- |
-| [[tags/type/standard\|type/standard]] | Data format standard or protocol specification |
-| [[tags/type/terminology\|type/terminology]] | Controlled vocabulary or coding system (ICD, SNOMED, LOINC, MeSH, and OBO Foundry ontologies) |
-| [[tags/type/framework\|type/framework]] | Policy methodology or conceptual framework for open science practice |
-| [[tags/type/platform\|type/platform]] | Data platform, analysis environment, or clinical data capture system |
-| [[tags/type/repository\|type/repository]] | Dedicated data archive or submission portal |
-| [[tags/type/infrastructure\|type/infrastructure]] | Shared research infrastructure (minimally on national scale) |
-| [[tags/type/facility\|type/facility]] | Institutional core technology platform or resource centre |
-| [[tags/type/institute\|type/institute]] | Research institute, hospital group, or research organisation |
-| [[tags/type/consortium\|type/consortium]] | Multi-institution research programme or federated collaboration |
-| [[tags/type/initiative\|type/initiative]] | Time-limited funded programme or project |
-| [[tags/type/working-group\|type/working-group]] | Expert sub-body operating within a standards organisation or infrastructure |
-| [[tags/type/policy\|type/policy]] | Open science mandate, legal framework, or regulatory instrument |
-| [[tags/type/biobank\|type/biobank]] | Biospecimen or cohort collection providing data access to researchers |
-| [[tags/type/perspective\|type/perspective]] | Curated thematic or geographic overview (Perspectives directory only) |
-
-### `domain/` — subject area
+#### tag: domain/
 
 | Value | Description |
 | --- | --- |
@@ -77,6 +68,13 @@ The `icm/` prefix marks relationships specific to the Paris Brain Institute cont
 | [[tags/domain/behavior\|domain/behavior]] | Behavioural, cognitive, and psychophysiological measurements |
 | [[tags/domain/health\|domain/health]] | Health data infrastructure, interoperability standards, and health data governance |
 | [[tags/domain/reproducibility\|domain/reproducibility]] | Open code, workflow management, provenance tracking, and replication infrastructure |
+
+#### tag: icm/
+
+| Value                                       | Description                                            |
+| ------------------------------------------- | ------------------------------------------------------ |
+| [[tags/icm/uses\|icm/uses]]                 | ICM actively uses this resource                        |
+| [[tags/icm/participates\|icm/participates]] | ICM participates in this initiative or governance body |
 
 ## YAML frontmatter
 
@@ -92,5 +90,3 @@ YAML fields are only accessible offline, e.g. in Obsidian via Dataview queries. 
 | `parent_org` | Parent organisation — plain text only, no wikilinks in YAML |
 | `verified` | `true` once all claims have been checked against primary sources |
 | `last_reviewed` | Date of last fact-check pass (`YYYY-MM-DD`) |
-
-This work is supported by [[Paris Brain Institute]] and [[IFB]].

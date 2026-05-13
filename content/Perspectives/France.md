@@ -18,6 +18,10 @@ The [[Ouvrir la Science]] national plan, first published in 2018 and extended in
 
 France has three dedicated national platforms for research data and open science. [[Recherche Data Gouv]] is the national multidisciplinary research data repository, with disciplinary Centres de Référence Thématiques including [[IFB]] for life sciences and [[Huma-Num]] for humanities. [[OPIDoR]] provides the national data management planning infrastructure, with dedicated DMP templates for ANR and other funders. [[HAL]] is the national open access publication repository, with institutional portals for each major research organisation.
 
+### Trusted repositories and US funding uncertainty
+
+The Collège des Données de la Recherche publishes and maintains a list of trusted thematic repositories endorsed for data deposit under the French open science policy framework. The April 2025 revision of this list (v2) removed [[OpenNeuro]], [[DANDI Archive]], [[NeMO Archive]], and PRIME-DE. All four are NIH-funded, US-based repositories. No reason was given publicly. The removal coincides with a period of severe NIH funding instability, in which the BRAIN Initiative budget fell by more than half between 2023 and 2025 and overall NIH grant award rates dropped sharply. The current list is published on [Ouvrir la Science](https://www.ouvrirlascience.fr/selectionner-un-entrepot-thematique-de-confiance-pour-le-depot-de-donnees-methodologie-et-analyse-de-loffre-existante/).
+
 ## National Research Infrastructures (INBS)
 
 [[France Life Imaging]], [[France BioImaging]], [[IFB]], [[NeurATRIS]], and [[France Génomique]] are the French national research infrastructures connecting upward to their European counterparts ([[Euro-BioImaging]], [[ELIXIR]], [[EATRIS]], [[EOSC]]), which in turn participate in global networks including [[GA4GH]], [[INCF]], and [[RDA]]. Individual platforms are labelled and funded through [[IBiSA]], which feeds into the [[INBS]] umbrella. At the institute level, European neurodegeneration research alliances including [[CURE-ND]] and [[JPND]] link institutes such as [[DZNE]], [[UK DRI]], [[Mission Lucidity]], and [[Paris Brain Institute]] across borders.

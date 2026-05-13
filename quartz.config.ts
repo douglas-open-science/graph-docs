@@ -18,7 +18,7 @@ const config: QuartzConfig = {
     },
     locale: "en-US",
     baseUrl: "openneuroscience.org",
-    ignorePatterns: ["private", "_templates", ".obsidian", "README.md", "LICENSE.md", "CONTRIBUTE.md", "TODO.md", "DASHBOARD.md", "QUARTZ.md"],
+    ignorePatterns: ["private", "_templates", ".obsidian", "README.md", "LICENSE.md", "CONTRIBUTE.md", "TODO.md", "DASHBOARD.md", "QUARTZ.md", "publish-notice.md", "publish.js"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",

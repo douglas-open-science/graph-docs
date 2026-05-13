@@ -2,14 +2,14 @@
 hidefolderlist: true
 type: MOC
 hideInGraph: true
-description: "Geographic and domain perspectives on open neuroscience: France, Europe, UK, Germany, North America, Japan, neuroimaging, electrophysiology, and genomics."
+description: "Geographic and domain perspectives on open neuroscience: France, Europe, UK, Germany, North America, Japan, Global South, neuroimaging, electrophysiology, and genomics."
 tags:
   - type/MOC
 ---
 
 # Perspectives
 
-Here you find curated overviews of the open neuroscience ecosystem, from two complementary angles: geographical perspectives describe the ecosystem as it exists in a country or region, and from the perspective of scientific (data) domains.
+Here you find curated overviews of the open neuroscience ecosystem, from two complementary angles: geographical perspectives describe the ecosystem as it exists in a country or region, and domain perspective on data and research.
 
 ## Geographical
 
@@ -21,6 +21,7 @@ Here you find curated overviews of the open neuroscience ecosystem, from two com
 - [[North America]]
 - [[Australia]]
 - [[Japan]]
+- [[Global South]]
 
 ## Domain
 

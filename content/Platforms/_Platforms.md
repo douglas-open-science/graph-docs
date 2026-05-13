@@ -41,6 +41,7 @@ Cross-domain tools for data management planning, persistent identification, and 
 Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related modalities.
 
 - [[C-BIG]] is the Montreal Neurological Institute's institutional open science repository for clinical, neuroimaging, genomic, and biospecimen data, built on [[LORIS]] and part of [[TOSI]].
+- [[Public-nEUro]] is a GDPR-compliant European open-access repository for human brain imaging data in [[BIDS]] format, funded by the Novo Nordisk Foundation and hosted at the University of Copenhagen.
 - [[EBRAINS]] is the EU brain research infrastructure supporting [[BIDS]], [[NWB]], and [[openMINDS]], with brain atlas services and simulation environments.
 - [[NEMAR]] is an open-access EEG, MEG, and iEEG data portal and compute gateway that automatically mirrors relevant datasets from [[OpenNeuro]] and adds quality checks and HPC processing via the Neuroscience Gateway.
 - [[Neurosynth]] is a platform for large-scale automated fMRI meta-analysis, mapping activation coordinates from thousands of publications to [[Cognitive Atlas]] terms.
@@ -54,12 +55,15 @@ Archives, management platforms, and format tools for biological microscopy data.
 
 - [[Bio-Formats]] is the [[OME]] Java library for reading over 160 proprietary microscopy file formats and converting them to the OME data model. It is embedded in [[OMERO]], Fiji, and most open-source bioimaging software.
 - [[BioImage Archive]] is the [[EMBL]]-EBI broad-intake repository for all biological image data accompanying publications.
+- [[EMPIAR]] (Electron Microscopy Public Image Archive) is the [[EMBL]]-EBI repository for raw cryo-electron microscopy image data, three-dimensional reconstructions, and X-ray tomography datasets.
 - [[IDR]] (Image Data Resource) is the [[EMBL]]-EBI reference image repository built on [[OMERO]], hosting published microscopy datasets.
+- [[NeuroMorpho.Org]] is the primary open archive for digitally reconstructed neuron and glia morphologies, standardising all reconstructions in [[SWC]] format.
 - [[OMERO]] is the [[OME]] institutional image management platform, deployed at [[Euro-BioImaging]] and [[France BioImaging]] nodes worldwide.
 
 ## Neurophysiology repositories
 
 - [[DANDI Archive]] is the open archive for neurophysiology data funded by the [[NIH BRAIN Initiative]]. All submissions must be in [[NWB]] format.
+- [[G-Node]] (German Neuroinformatics Node) is the German national neuroinformatics repository for electrophysiology, neurophysiology, and neuroimaging data, with ten-year preservation and GDPR compliance.
 
 ## Neuroscience data management tools
 

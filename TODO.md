@@ -40,12 +40,21 @@ See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty C
 ## Missing nodes
 
 ### To validate
-https://fairsharing.org
-https://biii.eu/
-orphanet
-https://bio.tools/
-https://irdirc.org/
-French National Database on Rare Diseases (BNDMR)
+- [x] **ISA framework** (Investigation, Study, Assay) — evaluated 2026-05-13. Primary adoption is in metabolomics (MetaboLights), plant biology (DataPLANT/ARC), and systems biology (FAIRDOM/SEEK). No demonstrable use in neuroscience data sharing workflows. None of the neuroscience repositories or standards in the vault use ISA. Closed as out of scope.
+
+### Recent additions — verification pending
+Five nodes created 2026-05-13 with `verified: false`. Each needs a primary source pass before `verified: true` can be set.
+- [x] **The Turing Way** (`Governance/The Turing Way.md`) — verified 2026-05-13. Governance transition confirmed: ATI hosted 2019-2025, funding ended June 2025, now community-led Steering Committee + Working Groups. Counts confirmed from NCCPE case study (2024): 350+ chapters, ~500 contributors, 6,000+ monthly users. No formal INCF or RDA connections found. `verified: true` set. Primary sources added to Resources.
+- [x] **G-Node** (`Platforms/G-Node.md`) — verified 2026-05-13. Founded 2008 confirmed from original paper. INCF national node for Germany confirmed from INCF website and G-Node site footer. Bernstein Network membership confirmed. INCF connection added to Connections and Overview. 10-year preservation and GDPR claims from Recherche Data Gouv spreadsheet, not G-Node’s own docs; verified: false retained.
+- [x] **NeuroMorpho.Org** (`Platforms/NeuroMorpho.md`) — verified 2026-05-13. Site active with agile releases continuing into late 2024. Reconstruction count corrected: 100,000 milestone confirmed 2018, figure grows continuously. Unverifiable 180,000 figure removed. NIF connection added. NIH grant renewal status unconfirmable from public sources but operation is ongoing.
+- [x] **Public-nEUro** (`Platforms/Public-nEUro.md`) — verified 2026-05-13. URL publicneuro.eu confirmed. Funder Novo Nordisk Foundation confirmed (grant NNF20OC0063277). Host corrected to Neurobiology Research Unit, Copenhagen University Hospital. OpenNeuro PET context added to Overview. Founded year and post-2027 funding horizon not precisely confirmed; verified: false retained.
+- [x] **EMPIAR** (`Platforms/EMPIAR.md`) — verified 2026-05-13. Confirmed from primary source (ebi.ac.uk/empiar/about): CC0 licence, 2,860 entries/8.31 PiB as of April 2026, UKRI Strategic Priorities Fund funder, BioImage Archive integration. ELIXIR deposition claim removed (not stated on About page). EMDB and BioImage Archive Connections added. Wellcome Trust funding not confirmed from primary source; removed. NAR 2023 reference added.
+
+### Global South nodes — verification pending
+Three nodes created 2026-05-13.
+- [ ] **BRIDGE** (`Governance/BRIDGE.md`) — verify founding year (estimated 2023 from activity timeline), confirm current funding status (three-year Wellcome grant), add Neuron 2021 paper DOI check.
+- [ ] **ABDN** (`Governance/ABDN.md`) — verify founding year, confirm current network scale figures (300+ researchers, 20+ countries), check for updated Kavli or ABDS Academy resources.
+- [ ] **Global South.md** — perspective document intentionally sparse; expand as new nodes are added. IDOR (Brazil) is a natural next candidate once a Latin America section warrants it.
 
 ### High priority
 - [x] **GDPR / RGPD** (`Governance/GDPR.md`) — node written. Connections added to CNIL.md and EHDS.md. Entry added to `_Governance.md`.
@@ -79,13 +88,17 @@ French National Database on Rare Diseases (BNDMR)
 
 - [x] **OpenNeuro.md**: expanded with Submission, Versioning and Identifiers, and Access sections. DataCite added to Connections.
 - [x] **EOSC.md**: Connections expanded with `EC Open Science Policy`, `Recherche Data Gouv`, and `ESFRI`.
+- [x] **index.md tag tables**: merged the compact summary table and two separate detail tables into a single unified tag reference section with three subsections (`type/`, `domain/`, `icm/`).
+- [x] **Directory indexes**: five new nodes need entries in their directory summary files. Add G-Node, NeuroMorpho.Org, Public-nEUro, EMPIAR to `_Platforms.md`. Add The Turing Way to `_Governance.md`.
+- [x] **OpenNeuro.md, DANDI Archive.md, NeMO Archive.md**: add a note that these three repositories were removed from the Recherche Data Gouv trusted repositories list in April 2025 (v2). The France.md perspective covers the context; individual nodes should carry a brief pointer for discoverability from the node itself.
+- [ ] **Alan Turing Institute**: consider adding as a `type/institute` node. The Turing Way node currently lists it only as `parent_org` plain text. If added, update The Turing Way Connections section with a `Originally hosted by` link.
 - [ ] **TODO.md** (this file): keep populated as a living document; archive completed items below.
 
 ---
 
 ## Quartz / build
 
-- [ ] **Graph: hide MOC nodes**: implement a `hideInGraph: true` frontmatter flag, propagate it through `contentIndex.tsx` (`ContentDetails`), and filter those nodes out in `graph.inline.ts`. Then set the flag on `MOC.md` and each `_FolderName.md`.
+- [x] **Graph: hide MOC nodes**: implement a `hideInGraph: true` frontmatter flag, propagate it through `contentIndex.tsx` (`ContentDetails`), and filter those nodes out in `graph.inline.ts`. Then set the flag on `MOC.md` and each `_FolderName.md`.
 - [ ] **SubMOC tag links: show full prefixed label**: the tag links under section headers in `_Actors.md`, `_Standards.md`, `_Platforms.md`, `_Governance.md`, and `_Perspectives.md` currently display only the leaf node (e.g. `institute` instead of `type/institute`). Quartz strips the prefix when rendering inline hashtags. The current workaround uses wikilinks (`[[tags/type/institute|type/institute]]`) which render the full path as a clickable link but without tag-pill styling. To get pill styling with the full prefixed label requires a custom Quartz component.
 
 ---

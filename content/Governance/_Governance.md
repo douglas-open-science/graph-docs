@@ -83,12 +83,15 @@ International bodies that govern technical data standards, interoperability fram
 - [[RDA]] (Research Data Alliance) produces the FAIR Data Maturity Model and coordinates over 120 working groups on open research data.
 - [[ReproducibiliTea]] is a grassroots journal club initiative for open and reproducible research, founded at the University of Oxford in 2018 and now active at over 120 institutions across more than 25 countries.
 - [[ReproNim]] develops shared reproducibility infrastructure including [[NIDM]], ReproIn, and [[DataLad]], funded by NIH.
+- [[The Turing Way]] is a community-led open handbook covering reproducible research, project design, collaboration, and research ethics, originally developed at the Alan Turing Institute.
 
 ## Research alliances and funding frameworks
 
 Multi-institute alliances, transnational funding programmes, and clinical research consortia.
 
 - [[CURE-ND]] is the alliance for neurodegenerative disease research linking [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]].
+- [[ABDN]] (African Brain Data Network) is a network of researchers and stakeholders across more than 20 African countries, building FAIR data capacity for African neuroimaging, supported by the Kavli Foundation.
+- [[BRIDGE]] (Brain Research International Data Governance & Exchange) is a Wellcome Trust-funded initiative hosted by [[INCF]], building an International Data Governance Framework to enable responsible cross-border sharing of brain and mental health data.
 - [[Human Brain Project]] was the EU Horizon Flagship initiative (2013–2023) that created [[EBRAINS]], the Julich Brain Atlas, and [[openMINDS]].
 - [[IRDIRC]] (International Rare Diseases Research Consortium) is the international consortium of funders and research organisations coordinating global rare disease research and data sharing standards.
 - [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration.
