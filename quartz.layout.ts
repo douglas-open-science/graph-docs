@@ -48,6 +48,11 @@ const GraphOnContentPages = ConditionalRender({
     props.fileData.slug !== "tags/type/MOC",
 })
 
+const TagListOnContentPages = ConditionalRender({
+  component: Component.TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) }),
+  condition: (props) => props.fileData.frontmatter?.type !== "MOC",
+})
+
 // components for pages that display a single page (e.g. a single note)
 
 export const defaultContentPageLayout: PageLayout = {
@@ -66,7 +71,7 @@ export const defaultContentPageLayout: PageLayout = {
   ],
   right: [
     GraphOnContentPages,
-    Component.TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) }),
+    TagListOnContentPages,
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],
@@ -85,7 +90,7 @@ export const defaultListPageLayout: PageLayout = {
   ],
   right: [
     GraphOnContentPages,
-    Component.TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) }),
+    TagListOnContentPages,
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],

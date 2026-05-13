@@ -19,7 +19,7 @@ The goal is to keep modifications **minimal and surgical**. Upstream Quartz file
 The main Quartz configuration. Customisations relative to the upstream default:
 
 - **`FolderMocSlug`** is inserted into the transformer chain before `CrawlLinks`. This ordering is required: slug aliases must be set before link resolution runs. See [FolderMocSlug](#foldermocslug-transformer) below.
-- **`ignorePatterns`** excludes `README.md`, `LICENSE.md`, `CONTRIBUTE.md`, `TODO.md`, and `DASHBOARD.md` from the build. These are project management files, not content.
+- **`ignorePatterns`** excludes `README.md`, `LICENSE.md`, `CONTRIBUTE.md`, `TODO.md`, `DATAVIEW.md`, and `DASHBOARD.md` from the build. These are project management files, not content.
 - **`pageTitleSuffix`** is set to the site tagline.
 - **`analytics`** uses Plausible (privacy-preserving, no cookies).
 - **`baseUrl`** is `openneuroscience.org`.
@@ -33,6 +33,7 @@ Full custom layout. Key decisions:
 - **Explorer `filterFn`**: hides the `tags` index page and `CONTRIBUTE` from the sidebar. The CONTRIBUTE link is in the footer instead.
 - **Graph `removeTags`**: `icm/uses`, `icm/participates`, `MOC`, and `type/MOC` are stripped from the graph's tag-node list. `icm/` tags encode internal relationship types useful in Obsidian but not meaningful as graph nodes. `MOC`/`type/MOC` are structural tags, not domain concepts.
 - **`GraphOnContentPages`**: the Graph component is wrapped with `ConditionalRender` and suppressed on two kinds of pages: (1) pages where `frontmatter.type === "MOC"` (their nodes are filtered from the graph index, so the local graph is always empty); (2) the `tags/type/MOC` tag index page (all nodes tagged `type/MOC` have `hideInGraph:true`, so the neighbourhood BFS from that slug also finds nothing).
+- **`TagListOnContentPages`**: the TagList component is wrapped with `ConditionalRender` and suppressed on all pages where `frontmatter.type === "MOC"`. MOC pages are structural index documents whose tag list adds no navigation value and clutters the right panel.
 
 ---
 

@@ -78,7 +78,7 @@ Tags are the primary way to filter and slice across the graph. `type/` tags iden
 
 ## YAML frontmatter
 
-YAML fields are only accessible offline, e.g. in Obsidian via Dataview queries. They are not rendered on the published site but enable structured search and maintenance across the vault. For explanation and examples see [DASHBOARD.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/DASHBOARD.md)
+YAML fields are only accessible offline, e.g. in Obsidian via Dataview queries. They are not rendered on the published site but enable structured search and maintenance across the vault. For explanation and examples see [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/DATAVIEW.md)
 
 | Field | Description |
 | --- | --- |

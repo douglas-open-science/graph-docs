@@ -15,7 +15,7 @@ See `CONTRIBUTE.md` for the full editing workflow, pre-edit gate, link disciplin
 5. Draft edits and run through the pre-edit gate before submitting
 6. Add `verified: true` to frontmatter only if all information is verified from direct sources; ensure primary sources are in `## Resources`
 
-See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty Connections sections, and other maintenance signals.
+See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Connections sections, and other maintenance signals.
 
 ---
 
@@ -32,7 +32,7 @@ See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty C
 - [x] **`Preprint Servers.md`**: split into [[bioRxiv]] and [[medRxiv]] as separate nodes. Old file replaced with redirect stub. `_Platforms.md` and `cOAlition S.md` references updated.
 - [x] **INCF.md**: added `verified: true` and `parent_org: Karolinska Institutet`.
 - [x] **Paris Brain Institute.md**: CONTRIBUTE.md updated — `parent_org` field note now documents YAML list syntax for multi-governed entities.
-- [x] **`last_reviewed` field**: added optional `last_reviewed: YYYY-MM-DD` to node template and to CONTRIBUTE.md Frontmatter Field Reference. DASHBOARD.md already includes the corresponding Dataview query.
+- [x] **`last_reviewed` field**: added optional `last_reviewed: YYYY-MM-DD` to node template and to CONTRIBUTE.md Frontmatter Field Reference. DATAVIEW.md already includes the corresponding Dataview query.
 - [ ] **`multimodal` domain — reconsider as a controlled value**: `multimodal` currently acts as a catch-all for entities covering many domains, but it discards information that specific tags would preserve. Consider replacing it entirely with exhaustive specific tagging: e.g. a node now tagged `multimodal` would instead list `neuroimaging`, `genomics`, `clinical`, etc. The main open question is how to handle genuinely domain-agnostic platforms (Zenodo, HAL, Dublin Core) — options include exhaustive tagging, omitting `domain` entirely, or introducing a dedicated `infrastructure` value. Requires auditing ~40 nodes currently carrying `multimodal` and updating CONTRIBUTE.md vocabulary and rules.
 
 ---
@@ -40,6 +40,7 @@ See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty C
 ## Missing nodes
 
 ### To validate
+- [ ] Protocols.io as new node
 - [x] **ISA framework** (Investigation, Study, Assay) — evaluated 2026-05-13. Primary adoption is in metabolomics (MetaboLights), plant biology (DataPLANT/ARC), and systems biology (FAIRDOM/SEEK). No demonstrable use in neuroscience data sharing workflows. None of the neuroscience repositories or standards in the vault use ISA. Closed as out of scope.
 
 ### Recent additions — verification pending
@@ -106,8 +107,8 @@ Three nodes created 2026-05-13.
 ## Structural enhancements
 
 - [ ] **MOC.md**: add a "Computational neuroscience and reproducibility" structural axis (pending decision on `computational` domain above).
-- [ ] **DASHBOARD.md**: keep Dataview queries current as the vault grows (see file).
-- [ ] **Dataview documentation**: add a guide explaining how to use Dataview for node navigation and exploration. Should cover not just the coded query snippets but also how to run them in Obsidian (enabling the Dataview plugin, live preview vs reading mode), how to adapt queries for custom searches, and whether/how queries can be used outside Obsidian (e.g. in the published Quartz site, where Dataview does not render natively).
+- [x] **DATAVIEW.md** (formerly DASHBOARD.md): renamed and expanded with Dataview setup guide, query syntax reference, example queries, and corrected maintenance queries. Broken `sources` query removed. Isolated nodes query added. 2026-05-13.
+- [x] **Dataview documentation**: added to DATAVIEW.md — covers plugin setup, reading mode, Quartz limitation, query syntax with vault-specific fields, and how to adapt queries. 2026-05-13.
 
 ---
 
