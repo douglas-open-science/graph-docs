@@ -70,6 +70,7 @@ Each node is tagged with the type of entity (`#type/`), and its research domain 
 | [[tags/domain/behavior\|domain/behavior]]                   | Behavioural, cognitive, and psychophysiological measurements                        |
 | [[tags/domain/health\|domain/health]]                       | Health data infrastructure, interoperability standards, and health data governance  |
 | [[tags/domain/reproducibility\|domain/reproducibility]]     | Open code, workflow management, provenance tracking, and replication infrastructure |
+
 ### Additional tags
 The `icm/` tag is used to map our institute onto this graph, but can be ignored.
 
@@ -77,6 +78,7 @@ The `icm/` tag is used to map our institute onto this graph, but can be ignored.
 | ------------------------------------------- | ------------------------------------------------------ |
 | [[tags/icm/uses\|icm/uses]]                 | ICM actively uses this resource                        |
 | [[tags/icm/participates\|icm/participates]] | ICM participates in this initiative or governance body |
+
 ## Navigating with Dataview
 Each node has a YAML frontmatter that are to search and maintain the database using queries via the Dataview [Obsidian](https://obsidian.md/) plugin. These fields are not rendered on the published site. The fields are shown below. For further explanation and examples see [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/DATAVIEW.md)
 
@@ -90,7 +92,9 @@ Each node has a YAML frontmatter that are to search and maintain the database us
 | `parent_org`    | Parent organisation — plain text only, no wikilinks in YAML                                                                                      |
 | `verified`      | `true` once all claims have been checked against primary sources                                                                                 |
 | `last_reviewed` | Date of last fact-check pass (`YYYY-MM-DD`)                                                                                                      |
+
 ## Contribute
 Technical details, rules and conventions are documented in [CONTRIBUTE.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTE.md) for those who would like to know more, or who would like to contribute.
+
 ## License
 This work is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Copyright (c) 2026 Stephen Whitmarsh, Paris Brain Institute. See [LICENSE.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md) for the full terms.

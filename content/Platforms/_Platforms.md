@@ -13,7 +13,6 @@ tags:
 This index covers all data platforms, repositories, and data capture systems in the graph.
 
 ## Research data repositories and publications
-
 General-purpose open repositories, publication archives, and preprint servers used across research domains.
 
 - [[data.gouv.fr]] is the French government open data portal operated by Etalab/DINUM, the umbrella infrastructure within which [[Recherche Data Gouv]] and [[Health Data Hub]] operate.
@@ -29,7 +28,6 @@ General-purpose open repositories, publication archives, and preprint servers us
 - [[Figshare]] is a Digital Science general-purpose repository accepting all file types with DOI assignment and [[ORCID]] integration, operated alongside institutional and publisher deployments and widely used for supplementary data sharing.
 
 ## Research infrastructure, tools, and identifiers
-
 Cross-domain tools for data management planning, persistent identification, and FAIR guidance.
 
 - [[DataCite]] is the international DOI registration agency for research data and software, underpinning [[Zenodo]], [[OpenNeuro]], [[DANDI Archive]], and [[Recherche Data Gouv]].
@@ -40,7 +38,6 @@ Cross-domain tools for data management planning, persistent identification, and 
 - [[RDMkit]] is the [[ELIXIR]] research data management toolkit providing life sciences FAIR guidance, with French resources maintained by [[IFB]].
 
 ## Neuroimaging repositories
-
 Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related modalities.
 
 - [[C-BIG]] is the Montreal Neurological Institute's institutional open science repository for clinical, neuroimaging, genomic, and biospecimen data, built on [[LORIS]] and part of [[TOSI]].
@@ -53,7 +50,6 @@ Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related 
 - [[OpenNeuro]] is an open repository for [[BIDS]]-formatted datasets (MRI, EEG, MEG, iEEG, PET) released under CC0/PDDL licences.
 
 ## Bioimaging
-
 Archives, management platforms, and format tools for biological microscopy data.
 
 - [[Bio-Formats]] is the [[OME]] Java library for reading over 160 proprietary microscopy file formats and converting them to the OME data model. It is embedded in [[OMERO]], Fiji, and most open-source bioimaging software.
@@ -64,12 +60,10 @@ Archives, management platforms, and format tools for biological microscopy data.
 - [[OMERO]] is the [[OME]] institutional image management platform, deployed at [[Euro-BioImaging]] and [[France BioImaging]] nodes worldwide.
 
 ## Neurophysiology repositories
-
 - [[DANDI Archive]] is the open archive for neurophysiology data funded by the [[NIH BRAIN Initiative]]. All submissions must be in [[NWB]] format.
 - [[G-Node]] (German Neuroinformatics Node) is the German national neuroinformatics repository for electrophysiology, neurophysiology, and neuroimaging data, with ten-year preservation and GDPR compliance.
 
 ## Neuroscience data management tools
-
 Tools and platforms for managing, harmonising, and federating neuroscience datasets across sites.
 
 - [[BrainLife.io]] is a cloud platform for [[BIDS]] and [[NWB]] analysis with automatic provenance tracking.
@@ -83,7 +77,6 @@ Tools and platforms for managing, harmonising, and federating neuroscience datas
 - [[XNAT]] is a [[DICOM]] management and pipeline platform used at [[EBRAINS]] member sites.
 
 ## Genomics, single-cell, and multiomics
-
 Sequence archives, controlled-access genomics repositories, expression databases, and single-cell portals.
 
 - [[Brain-CODE]] is the [[Ontario Brain Institute]] neuroinformatics platform serving 240+ researchers, federating data across [[LORIS]], [[XNAT]], and [[CONP]].
@@ -100,11 +93,9 @@ Sequence archives, controlled-access genomics repositories, expression databases
 - [[Synapse AMP-AD]] is the Sage Bionetworks platform hosting the AMP-AD Knowledge Portal, CommonMind, and PsychENCODE open Alzheimer's and psychiatric brain multiomics datasets.
 
 ## Rare disease
-
 - [[Orphanet]] is the European rare disease reference portal managed by INSERM, providing ORPHAcodes, the [[ORDO]] ontology, and structured disease information across 6,000+ rare disease entities.
 
 ## Clinical research
-
 Platforms for clinical trial registration, data capture, health data warehousing, and trial data sharing.
 
 - [[BNDMR]] (Base Nationale de Données Maladies Rares) is the French national patient registry for rare diseases, operated by [[AP-HP]] using [[Orphanet]] ORPHAcodes across over 200 reference centres.

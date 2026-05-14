@@ -37,5 +37,4 @@ RTmfm and [[France BioImaging]] are complementary: France BioImaging is an ESFRI
 - International counterpart: [[QUAREP-LiMi]]
 
 ## Resources
-
 - https://rtmfm.cnrs.fr

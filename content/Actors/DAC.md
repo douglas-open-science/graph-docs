@@ -24,7 +24,6 @@ The Data Analysis Core (DAC) is [[Paris Brain Institute]] (ICM)'s bioinformatics
 The DAC is staffed by bioinformaticians, statisticians, and data scientists who work embedded in or in close collaboration with [[Paris Brain Institute|ICM]] research teams. It implements [[FAIR Principles]] in [[Paris Brain Institute|ICM]] data management workflows and serves as the primary interface between [[Paris Brain Institute|ICM]] and national infrastructure providers [[IFB]] and [[OPIDoR]].
 
 ## Divisions and Services
-
 The DAC is organised into four divisions serving both internal [[Paris Brain Institute|ICM]] teams and external biomedical research projects, on a fee-for-service.
 
 ### Omics Analysis

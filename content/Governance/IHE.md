@@ -45,7 +45,6 @@ The [[EHDS]] regulation (EU 2025/327) mandates [[HL7 FHIR]] for EHR exchange but
 - National node: IHE France (coordinated via [[ANS]])
 
 ## Resources
-
 - https://www.ihe.net
 - https://www.ihe-europe.net
 - IHE Technical Frameworks: https://www.ihe.net/resources/technical_frameworks/

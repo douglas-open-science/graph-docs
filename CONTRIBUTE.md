@@ -11,7 +11,6 @@ The sections below define how to create, edit, and verify nodes so the graph sta
 ---
 
 ## Contents
-
 - [Inclusion Criteria](#inclusion-criteria)
 - [Directory Assignment](#directory-assignment)
 - [Node Template](#node-template)
@@ -293,7 +292,6 @@ Wikilinks in the Overview and descriptive sections are permitted only when the t
 ---
 
 ## Pre-Edit Gate
-
 > **For human and automated editors.** Scan every proposed edit against each item below before submitting. Do not submit if any item fails.
 
 ### Style
@@ -386,7 +384,6 @@ Wikilinks in the Overview and descriptive sections are permitted only when the t
 ---
 
 ## Publishing Checklist
-
 Before publishing a new node:
 
 - [ ] Frontmatter is complete and valid YAML (no wikilinks in YAML values)
@@ -407,7 +404,6 @@ Before publishing a new node:
 ---
 
 ## Worked Example
-
 The following is a correctly formatted node for reference. It is not a real vault entry.
 
 ```markdown

@@ -13,7 +13,6 @@ tags:
 This index covers entities whose primary activity is governing, standardising, regulating, or providing shared infrastructure for research: policy bodies, national and European research infrastructures, legal frameworks, standards consortia, shared infrastructure initiatives, and working groups. Entities whose primary role is conducting or funding research belong in [[_Actors|Actors]].
 
 ## Open science policy
-
 Policy mandates, monitoring, and open science frameworks at all scopes — French national, European, and international.
 
 - [[ANR Open Science Policy]] mandates a Data Management Plan, open access publication, and [[FAIR Principles]] deposit for all ANR-funded projects.
@@ -32,7 +31,6 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[UNESCO Open Science Recommendation]] is the 2021 global framework providing internationally agreed principles and definitions for open science policy.
 
 ## Research infrastructures
-
 National and European research infrastructure networks, ERICs, data commons, and shared computing environments.
 
 - [[ARDC]] (Australian Research Data Commons) is Australia's national FAIR and RDM infrastructure and an active [[RDA]] partner.
@@ -57,7 +55,6 @@ National and European research infrastructure networks, ERICs, data commons, and
 - [[NeurATRIS]] is the French national translational neuroscience infrastructure and the French node of [[EATRIS]].
 
 ## Health data and regulation
-
 Legal frameworks, regulatory authorities, health IT standardisation, and health data access governance.
 
 - [[ANS]] (Agence du Numérique en Santé) is the French health IT standardisation agency. It manages the French [[SNOMED CT]] national release and publishes French [[HL7 FHIR]] implementation guides.
@@ -71,7 +68,6 @@ Legal frameworks, regulatory authorities, health IT standardisation, and health 
 - [[IHE]] (Integrating the Healthcare Enterprise) produces implementation profiles specifying how [[HL7 FHIR]], [[DICOM]], and [[SNOMED CT]] are used together in healthcare settings.
 
 ## Data standards and reproducibility
-
 International bodies that govern technical data standards, interoperability frameworks, and reproducibility infrastructure.
 
 - [[FAIR Principles]] are the 15 Findable, Accessible, Interoperable, and Reusable principles published by Wilkinson et al. in 2016.
@@ -86,7 +82,6 @@ International bodies that govern technical data standards, interoperability fram
 - [[The Turing Way]] is a community-led open handbook covering reproducible research, project design, collaboration, and research ethics, originally developed at the Alan Turing Institute.
 
 ## Research alliances and funding frameworks
-
 Multi-institute alliances, transnational funding programmes, and clinical research consortia.
 
 - [[CURE-ND]] is the alliance for neurodegenerative disease research linking [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]].
@@ -100,7 +95,6 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 - [[YODA Project]] (Yale Open Data Access) is an independent third-party platform for clinical trial data sharing.
 
 ## Working groups
-
 Sub-bodies and expert groups operating within larger standards organisations or infrastructures.
 
 - [[BIDS Steering Group]] is the independent community governance body for the [[BIDS]] specification and the BEP extension process, endorsed by [[INCF]].

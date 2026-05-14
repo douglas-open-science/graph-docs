@@ -11,12 +11,11 @@ tags:
 # Actors
 
 This index covers entities whose primary activity is conducting or funding research: research institutes, cohort projects, biobanks, funding bodies, and core facilities. Entities whose primary role is governing, standardising, or providing shared infrastructure belong in [[_Governance|Governance]]. 
-## Global and Training Organisations
 
+## Global and Training Organisations
 - [[IBRO]] (International Brain Research Organization) is the global association of neuroscience societies, founded in 1961, supporting research and training worldwide through grants, fellowships, and capacity-building programmes, with an explicit equity and Global South mandate.
 
 ## Neuroscience Institutes
-
 - [[Allen Institute for Brain Science]] co-founded [[NWB]] and produces open-access brain atlases and large-scale electrophysiology datasets archived on [[DANDI Archive]].
 - [[Donders Institute]] (Radboud University) is a European open-data pioneer with a mandatory data sharing policy and the home of the FieldTrip MEG/EEG analysis toolbox.
 - [[DZNE]] (German Centre for Neurodegenerative Diseases) is a Helmholtz Association institute, an active contributor to [[EBRAINS]], and a participant in [[JPND]].
@@ -32,7 +31,6 @@ This index covers entities whose primary activity is conducting or funding resea
 - [[Vrije Universiteit Amsterdam]] operates a formal university-wide Open Science Programme since 2022, committing to exclusive open access and FAIR-aligned research data management across all faculties.
 
 ## Consortia and Cohort Projects
-
 - [[ADNI]] (Alzheimer's Disease Neuroimaging Initiative) is a multisite open clinical neuroimaging cohort covering the full Alzheimer's disease spectrum, with data accessible via LONI IDA and [[LORIS]].
 - [[BICAN]] (BRAIN Initiative Cell Atlas Network) is an NIH-funded programme building a comprehensive multi-resolution mammalian brain cell atlas, with data deposited in [[NeMO Archive]] and [[CELLxGENE]].
 - [[Brain-MINDS]] is the Japan AMED-funded brain mapping programme producing an open marmoset atlas, with its SRPBS human fMRI dataset available on [[OpenNeuro]].

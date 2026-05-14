@@ -13,7 +13,6 @@ tags:
 This index covers all data format standards, metadata frameworks, terminologies, and ontologies in the graph.
 
 ## Research data management
-
 Metadata vocabularies, provenance standards, and persistent identifier schemes that enable FAIR data management across all research domains.
 
 - [[DCAT]] (Data Catalog Vocabulary) is the W3C standard that powers discoverability across [[EOSC]] and [[Recherche Data Gouv]].
@@ -24,7 +23,6 @@ Metadata vocabularies, provenance standards, and persistent identifier schemes t
 - [[ROR]] (Research Organization Registry) provides persistent identifiers for research institutions.
 
 ## Neuroimaging
-
 Data format standards, metadata frameworks, and annotation vocabularies for brain imaging data.
 
 - [[BIDS]] is the Brain Imaging Data Structure, the widely adopted community standard for organising neuroimaging datasets.
@@ -38,7 +36,6 @@ Data format standards, metadata frameworks, and annotation vocabularies for brai
 - [[UBERON]] is a cross-species anatomy ontology used for brain region annotation in [[EBRAINS]], [[NWB]], and the [[Allen Institute for Brain Science]].
 
 ## Bioimaging
-
 File formats and metadata standards for biological microscopy and bioimaging data.
 
 - [[OME File Formats]] covers the two [[OME]] file formats: OME-TIFF for archival use and OME-Zarr for cloud-native large datasets.
@@ -46,7 +43,6 @@ File formats and metadata standards for biological microscopy and bioimaging dat
 - [[SWC]] is a widely adopted format for three-dimensional neuronal and glial morphology reconstructions, endorsed by [[INCF]] in 2024.
 
 ## Neurophysiology
-
 File formats and annotation standards for electrophysiology, EEG, and computational neuroscience data.
 
 - [[BrainVision]] is the Brain Products three-file EEG format (.vhdr/.vmrk/.eeg), one of the formats accepted by [[BIDS]].
@@ -58,7 +54,6 @@ File formats and annotation standards for electrophysiology, EEG, and computatio
 - [[SPARC SDS]] is the SPARC Data Structure, the NIH SPARC programme standard for peripheral nervous system data.
 
 ## Genomics and single-cell
-
 Sequencing file formats, variant standards, and single-cell data formats covering the pipeline from raw reads through to annotated expression matrices.
 
 - [[AnnData]] is the widely adopted standard format (h5ad) for single-cell genomics data in the Scanpy and scverse ecosystem.
@@ -72,7 +67,6 @@ Sequencing file formats, variant standards, and single-cell data formats coverin
 - [[VRS]] (Variant Representation Specification) is the [[GA4GH]] standard for computationally precise, globally unique variant identifiers that complement [[VCF]] notation across genome builds.
 
 ## Clinical data models and interoperability
-
 Data models and exchange standards for structuring, querying, and sharing clinical and health data across systems and institutions.
 
 - [[CDISC]] provides clinical trial data standards (SDTM, ADaM, CDASH) for regulatory submissions.
@@ -81,7 +75,6 @@ Data models and exchange standards for structuring, querying, and sharing clinic
 - [[openEHR]] is a semantic EHR specification built around reusable archetypes and templates.
 
 ## Clinical classification and coding
-
 Terminologies and classification systems for diagnoses, procedures, observations, and research data coding in clinical and health settings.
 
 - [[CCAM]] is the French national procedure classification present in [[SNDS]] and [[AP-HP]] PMSI billing data.
@@ -94,7 +87,6 @@ Terminologies and classification systems for diagnoses, procedures, observations
 - [[SNOMED CT]] is a comprehensive clinical terminology and the core vocabulary in [[OMOP CDM]] and [[HL7 FHIR]].
 
 ## Drug and chemical terminologies
-
 Controlled vocabularies for drugs, chemicals, and adverse events used in pharmacological research and clinical trials.
 
 - [[ATC]] is the WHO Anatomical Therapeutic Chemical classification, the international standard for drug utilisation and an [[OMOP CDM]] vocabulary.
@@ -104,7 +96,6 @@ Controlled vocabularies for drugs, chemicals, and adverse events used in pharmac
 - [[RxNorm]] is the NLM standard for clinical drug names and identifiers and the primary drug vocabulary in [[OMOP CDM]].
 
 ## Disease, phenotype, and variant curation
-
 Ontologies and reference resources for classifying diseases, annotating phenotypes, and curating the clinical significance of genomic variants.
 
 - [[ADO]] (Alzheimer's Disease Ontology) covers biomarkers, staging, and genetics relevant to Alzheimer's cohort data annotation.

@@ -12,7 +12,6 @@ tags:
 Here you find curated overviews of the open neuroscience ecosystem, from two complementary angles: geographical perspectives describe the ecosystem as it exists in a country or region, and domain perspective on data and research.
 
 ## Geographical
-
 - [[France]]
 - [[Europe]]
 - [[Germany]]
@@ -24,7 +23,6 @@ Here you find curated overviews of the open neuroscience ecosystem, from two com
 - [[Global South]]
 
 ## Domain
-
 - [[Neuroimaging Data]]
 - [[Electrophysiology]]
 - [[Cognitive and Behavioural Neuroscience]]

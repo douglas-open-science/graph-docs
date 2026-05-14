@@ -33,7 +33,6 @@ dbGaP is the NIH primary controlled-access repository. NCBI GEO hosts open-acces
 - Phenotype annotation: [[HPO]]
 - Part of: INSDC data sharing ecosystem (with [[DDBJ]], [[ENA]])
 
-
 ## Resources
 - https://dbgap.ncbi.nlm.nih.gov
 - https://dbgap.ncbi.nlm.nih.gov/aa/wga.cgi?page=login (access request portal)

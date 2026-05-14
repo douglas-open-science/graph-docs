@@ -38,7 +38,6 @@ cOAlition S actively supports open access infrastructure over commercial platfor
 - Technical partner: [[OpenAIRE]]
 
 ## Resources
-
 - https://www.coalition-s.org
 - Journal checker tool: https://journalcheckertool.org
 - Rights Retention Strategy: https://www.coalition-s.org/rights-retention-strategy/
