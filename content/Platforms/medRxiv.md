@@ -25,6 +25,7 @@ medRxiv covers clinical medicine, epidemiology, health informatics, public healt
 medRxiv is a Plan S compliant open access deposit route under [[cOAlition S]]'s Rights Retention Strategy. It integrates [[ORCID]] for author attribution. Preprint DOIs are assigned by [[DataCite]].
 
 ## Connections
+- Preceded by: [[arXiv]]
 - Sister platform: [[bioRxiv]]
 - Author identification: [[ORCID]]
 - DOI registration: [[DataCite]]
