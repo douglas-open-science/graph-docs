@@ -26,7 +26,7 @@ Each entity is a "node" in the open science network, or "graph". The connections
 
 # Open neuroscience abbreviations...
 
-What's up with all these abbreviations? Lost already? Luckily you can always check the [[glossary]].
+What's up with all these abbreviations? Lost already? Then check the [[glossary]].
 
 # Navigating by directory
 
