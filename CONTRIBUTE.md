@@ -67,12 +67,6 @@ A proposed node must generate at least one new, direct, labelable edge to an exi
 ### Test 4: participation is not sufficient
 Participation in a vault-relevant activity — leading a working group, endorsing a standard, being a consortium member — does not by itself justify a node. The entity must independently pass tests 1, 2, and 3 above. If the only reason to add an entity is "it participates in X", record that participation as plain text in the X node instead.
 
-| Sufficient | Not sufficient |
-|---|---|
-| **ABDN**: directly builds FAIR neuroimaging capacity in Africa; multiple vault connections | **University of Belgrade**: leads EEG101 WG1; no independent vault connections |
-| **IBRO**: directly co-funds ABDN; operational capacity-building in neuroscience open science | **FENS**: co-founded ALBA; no direct open science infrastructure beyond that |
-| **EEG101**: produces BIDS-compliant datasets; ICM leads WG3; COST-funded network with concrete deliverables | **University of Sheffield**: co-leads EEG101 WG2; no independent vault connections |
-
 ### Test 5: the precedent test
 Before adding an entity, ask: does this commit the vault to adding a large class of similar entities? If adding X logically requires adding Y and Z of the same kind, either X does not belong here, or Y and Z do too and the policy should say so explicitly.
 
