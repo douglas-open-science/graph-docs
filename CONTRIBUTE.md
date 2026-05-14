@@ -26,11 +26,9 @@ The sections below define how to create, edit, and verify nodes so the graph sta
 ---
 
 ## Inclusion Criteria
-
 Before creating a node, verify that the entity clears the tests below. The vault maps the open neuroscience ecosystem: the standards, platforms, infrastructure, governance bodies, and policies that shape how neuroscience data is produced, shared, reused, and governed. An entity that does not contribute to that ecosystem does not belong here, regardless of how prominent it is in the field.
 
 ### Test 1: domain scope
-
 The entity must plausibly carry at least one `domain/` tag from the controlled vocabulary. Those tags define what "neuroscience" means for this vault:
 
 | Tag | Covers |
@@ -50,7 +48,6 @@ If the entity maps only to `multimodal` — because it is entirely domain-agnost
 If the entity cannot be tagged with any of these domain tags, it is outside scope.
 
 ### Test 2: type-appropriate function
-
 The function bar differs by node type. Use the `type/` tag the entity would carry to find the relevant bar:
 
 | Type | Bar for inclusion |
@@ -63,13 +60,11 @@ The function bar differs by node type. Use the `type/` tag the entity would carr
 | `perspective` | Not a discrete entity. Created when there is already enough vault content in a region or thematic area to warrant a navigational entry point. Requires at least two or three existing vault nodes in scope before creating. |
 
 ### Test 3: edge generation
-
 A proposed node must generate at least one new, direct, labelable edge to an existing vault node: a relationship expressible in the Connections section using the controlled vocabulary. If the Connections section would be empty, the entity does not yet belong as a standalone node. Record the relationship as plain text in the node it connects to instead.
 
 **Exception:** a newly launched initiative may have a sparse Connections section if direct relationships to existing nodes are clearly forthcoming. Explain the anticipated connections in a comment.
 
 ### Test 4: participation is not sufficient
-
 Participation in a vault-relevant activity — leading a working group, endorsing a standard, being a consortium member — does not by itself justify a node. The entity must independently pass tests 1, 2, and 3 above. If the only reason to add an entity is "it participates in X", record that participation as plain text in the X node instead.
 
 | Sufficient | Not sufficient |
@@ -79,17 +74,14 @@ Participation in a vault-relevant activity — leading a working group, endorsin
 | **EEG101**: produces BIDS-compliant datasets; ICM leads WG3; COST-funded network with concrete deliverables | **University of Sheffield**: co-leads EEG101 WG2; no independent vault connections |
 
 ### Test 5: the precedent test
-
 Before adding an entity, ask: does this commit the vault to adding a large class of similar entities? If adding X logically requires adding Y and Z of the same kind, either X does not belong here, or Y and Z do too and the policy should say so explicitly.
 
 Example: adding a university because it leads a COST Action working group commits the vault to adding every university that leads any COST Action working group. If that class is not within scope, decline the precedent.
 
 ### Test 6: the removal test
-
 If the entity were removed from the vault, would any existing node have a dangling wikilink? If yes, the node is generating value. If no, the entity can be represented as plain text elsewhere, and a standalone node may not be warranted.
 
 ### Domain-agnostic entities
-
 An entity tagged only with `domain/multimodal` requires additional justification: it must be infrastructure or a standard that vault-domain nodes demonstrably depend on. Zenodo qualifies because vault-domain platforms recommend it for deposit. Dublin Core qualifies because vault repositories use it as a base metadata layer. A general university with an open access policy does not qualify, because that policy does not make any vault-domain node depend on it.
 
 The distinction is between **compliance** (adopting the field-wide norm) and **infrastructure** (building or governing something vault-domain nodes depend on).
@@ -97,7 +89,6 @@ The distinction is between **compliance** (adopting the field-wide norm) and **i
 ---
 
 ## Directory Assignment
-
 When creating a new node, place it in the directory that best matches its primary function:
 
 | Directory | Primary function | Examples |
@@ -118,7 +109,6 @@ When creating a new node, place it in the directory that best matches its primar
 ---
 
 ## Node Template
-
 Every node follows this skeleton. Copy it when creating a new file. Comments in `<!-- -->` are instructions; remove them before publishing.
 
 ```markdown
@@ -214,7 +204,6 @@ Only add ICM tags when the connection is confirmed and substantive.
 ---
 
 ## Naming Conventions
-
 Node titles follow one of two patterns:
 
 - **Abbreviation-primary** is used for entities known by their abbreviation in practice. Title format: `# ABBREVIATION — Full Name`
@@ -227,7 +216,6 @@ Node titles follow one of two patterns:
 ## Accuracy and Verification
 
 ### Governance claims require verification
-
 Governance claims are among the most error-prone in the vault. The distinction between **governing** and **endorsing** must be verified against the entity's own documentation before writing:
 
 - **`Governed by`** means the body sets the rules, owns the specification, and controls the process. Only use this if verified from the governing body's own documentation.
@@ -237,7 +225,6 @@ Governance claims are among the most error-prone in the vault. The distinction b
 The INCF mistake (assuming INCF governs BIDS and NWB because it endorsed them and hosted early working groups) is a canonical example of this error. When in doubt, search the entity's own governance page before writing a governance claim.
 
 ### Epistemic vocabulary for regulatory and technical claims
-
 Use the following terms precisely. This is the most frequent source of errors in the vault.
 
 | Term | Meaning | When to use |
@@ -251,7 +238,6 @@ Use the following terms precisely. This is the most frequent source of errors in
 **Default to the weakest accurate term.** If you are not certain whether a relationship is mandatory or merely recommended, write "used by" or "aligned with" until you can verify the stronger claim. Never write "mandated" on the basis of secondary sources or general knowledge. Read the primary text.
 
 ### Verification and the `verified` flag
-
 Set `verified: true` only after an active fact-check pass against primary sources: reading the actual legislation, the organisation's own documentation, or the standard specification. The `## Resources` section should reflect the primary sources consulted: if a URL was important enough to verify a claim, it belongs in Resources. Remove the flag (or set `false`) after any edit that changes a substantive claim, until that edit is itself verified.
 
 A Dataview query to surface all unverified nodes:
@@ -261,11 +247,9 @@ TABLE type, scope FROM "" WHERE !verified OR verified = false
 ```
 
 ### Staleness conventions for figures
-
 Quantitative claims (population counts, network sizes, concept counts) go out of date silently. When writing a figure that could change, append an approximate date: `"over 500 data sources as of 2024"`, not `"500+ data sources"`. This makes staleness visible. For figures that are structurally stable (e.g. the number of FAIR principles), no date is needed.
 
 ### Naming individuals
-
 The vault's focus is on entities (organisations, standards, platforms, and infrastructure) and not on individuals.
 
 **Individuals must not appear in node body text**, including historical founders. Attribute founding, creation, or authorship to the institution or initiative rather than to the individual. Credit individuals for their academic work via DOI citation in `## Resources` only.
@@ -277,11 +261,9 @@ The vault's focus is on entities (organisations, standards, platforms, and infra
 ---
 
 ## Link Discipline
-
 Wikilinks create edges in the graph. Every edge is a claim that two nodes have a direct relationship. The graph is only useful if that claim is true. An over-connected graph where every thematic neighbour is linked is no more informative than no graph at all.
 
 ### The test for a wikilink
-
 Before adding a `[[wikilink]]` anywhere in a node, ask: **does this node have a direct relationship with the target, independent of any intermediary?** Direct means one of the following:
 
 | Relationship type | Label in Connections section | Example |
@@ -300,7 +282,6 @@ The table is exemplary, not exhaustive. Additional labels are permitted (for exa
 If a proposed link does not fit any of these labels, it is not a direct relationship and must not be a wikilink.
 
 ### Directionality and the contextual user antipattern
-
 Links are added from the node that depends on or is governed by the target, not from the target node to all the nodes that use it. A standard does not depend on its users. Its users depend on it.
 
 This means: if OpenNeuro requires BIDS, add `[[BIDS]]` to the OpenNeuro Connections section. Do not add `[[OpenNeuro]]` to the BIDS Connections section on that basis alone. The edge exists in the graph via backlinks without needing to be written in both directions.
@@ -308,13 +289,11 @@ This means: if OpenNeuro requires BIDS, add `[[BIDS]]` to the OpenNeuro Connecti
 The most common failure mode is the **contextual user antipattern**: a Connections section that lists the institutions, projects, or workflows that use the node. Any line of the form `Used by: [[X]]`, `Adopted by: [[X]]`, `Deployed at: [[X]]`, or `Members: [[X]], [[Y]]` almost always fails this test. Remove it. The relationship is correctly expressed from the dependent node's Connections section, not from this one.
 
 ### What to do instead of linking
-
 If a relationship is real but indirect (two nodes share a domain, both connect to a common third node, or one is used in workflows that involve the other), write it in plain text without a wikilink, or omit it entirely. A node should be fully intelligible without following any links.
 
 Comparisons and analogies (`similar to [[AnnData]]`, `the European counterpart of [[France BioImaging]]`) are not direct relationships. Write them in plain text or rewrite the sentence to be self-sufficient.
 
 ### Wikilinks in body prose
-
 Wikilinks in the Overview and descriptive sections are permitted only when the target is a direct dependency or governance relationship intrinsic to explaining the node. For example, "[[BIDS]] is the organising standard" in the OpenNeuro overview, or "governed by [[INCF]]" in the BIDS overview. A link in body prose that could be removed without making the sentence less accurate is a weak link and should be removed.
 
 ---
@@ -336,6 +315,9 @@ Wikilinks in the Overview and descriptive sections are permitted only when the t
 - [ ] Exception: Connections section label:value lines are permitted
 - [ ] Resources section parentheticals use commas, not em-dashes: `(description, more detail)` not `(description — more detail)`
 - [ ] If `—` appears anywhere else: replace with a comma, colon, or new sentence
+
+**Heading spacing**
+- [ ] No blank line between a section heading and its first line of content. A blank line between a `##` and a `###` heading is acceptable; a blank line between a heading and a paragraph or list is not.
 
 **Bold + em-dash bullet pattern**
 - [ ] No `**Term** — explanation` anywhere in the text (search for `**` followed by `—`)

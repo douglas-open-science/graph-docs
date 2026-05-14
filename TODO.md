@@ -20,6 +20,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [x] In narrow / phone display, the search and dark toggle shouldn't jump to a right panel, but stay under logo.
 - [x] Consider moving the dday/night toggle somewhere less annoying between widgets.
 - [ ] Make the repo itself FAIR: see `FAIR registration.md`
+- [ ] look into the reproducibility initiatives mentioned here (any relevance to neuroscience?) https://irise-project.eu/news/#!/Detail/id:22
 ### Content — new nodes
 
 - [x] **Protocols.io** — evaluated and added 2026-05-13. `type/platform`, `domain/reproducibility`. Acquired by Springer Nature 2024. Founded 2014 (Betty Moore Foundation). DOI assignment, versioning, freemium model. Added to `_Platforms.md`.
