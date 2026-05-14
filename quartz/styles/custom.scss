@@ -19,8 +19,11 @@
   }
 
   // Search expands to fill the remaining width next to the darkmode toggle.
+  // Override the 14rem max-width from search.scss so it reaches the same right
+  // edge as the logo above it.
   .sidebar.left .search {
     flex: 1 1 auto;
+    max-width: none;
   }
 
   // Darkmode sits to the right of search on the second row.

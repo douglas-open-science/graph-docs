@@ -18,7 +18,7 @@ Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neur
 
 # Scope
 
-The graph aims to cover the full (global) **open neuroscience** ecosystem. However, it currently maintains a particular depth in the French and European context, due to my physical location. However, there are more systemic issues in [(br)open science.](https://www.bps.org.uk/psychologist/bropenscience-broken-science) as well. Please feel free to contact me if you have content to make this graph (and the field) more inclusive.
+The graph aims to cover the full (global) **open neuroscience** ecosystem. However, it currently maintains a particular depth in the French and European context, due to my physical location. However, there are systemic issues in [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) as well. Please feel free to contact me if you have content to make this graph (and the field) more inclusive.
 
 # Open neuroscience as an interconnected network
 

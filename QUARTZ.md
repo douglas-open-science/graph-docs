@@ -37,6 +37,19 @@ Full custom layout. Key decisions:
 - **Darkmode placement**: `Component.Darkmode()` sits at the bottom of the left column, after the Explorer. On desktop it appears below the file tree. On mobile (with the flex-wrap layout in `custom.scss`) it appears to the right of the Search bar on the second row beneath the logo.
 - **Mobile sidebar layout**: `Component.MobileOnly(Component.Spacer())` has been removed. The mobile layout is now controlled by CSS in `custom.scss`: the left sidebar wraps, the logo takes the full first row, and Search with Darkmode share the row below.
 
+### `quartz/styles/custom.scss`
+
+The intended extension point for all project-specific CSS. Upstream Quartz leaves this file empty. Current contents:
+
+**Mobile sidebar layout.** On narrow screens the upstream layout places Search and Darkmode to the right of the logo in a single flex row (pushed there by `MobileOnly(Spacer())`). The custom CSS replaces this with a two-row layout: logo full-width on the first row, Search and Darkmode on the second.
+
+- `flex-wrap: wrap` on `.sidebar.left` allows the flex items to wrap.
+- `flex: 0 0 100%` on `.logo-title` forces the logo to occupy the full first row.
+- `flex: 1 1 auto` and `max-width: none` on `.search` let the search bar expand to fill the remaining width on the second row. The `max-width: none` override is necessary because `search.scss` caps `.search` at `14rem` — appropriate on desktop but wrong here, where it would leave the search bar's right edge short of the logo's.
+- `flex-shrink: 0` on `.darkmode` keeps the toggle icon at its natural size to the right of the search bar.
+
+**Upgrade note:** if upstream Quartz changes the mobile breakpoint value in `variables.scss` from `800px`, update the `max-width` media query in `custom.scss` to match.
+
 ---
 
 ## Custom components
@@ -157,7 +170,7 @@ Any new MOC or structural index page added to the vault should also receive `hid
 When rebasing onto a newer Quartz version:
 
 1. **`contentIndex.tsx`** — check whether `ContentDetails` or the emit loop changed. Re-apply the `hideInGraph` field and the frontmatter read.
-2. **`graph.inline.ts`** — check whether the `data` map construction changed. Re-apply the `.filter()` line.
+2. **`graph.inline.ts`** — check whether the `data` map construction or the tag-link loop changed. Re-apply both the `hideInGraph` `.filter()` line and the `currentTagSlug` exemption in the `removeTags` filter.
 3. **`FolderMocSlug`** — verify that `simplifySlug()`, `AliasRedirects`, and the `data-slug` attribute on the body element still behave as expected. The transformer is self-contained so re-applying it is low risk.
 4. Custom components in `quartz/components/` are additive and do not touch upstream files. They should survive upgrades without changes.
 5. Delete `quartz/plugins/transformers/folderMocSlug - Copy.ts` if it is still present.
