@@ -89,6 +89,15 @@ Thin wrappers that pass `displayClass="desktop-only"` or `"mobile-only"` to the 
 
 Renders a reader-mode toggle button using an inline SVG icon. Delegates all behaviour to `quartz/components/scripts/readermode.inline.ts` and `quartz/components/styles/readermode.scss`, both of which are upstream Quartz files. This component is a custom shell that replaces any upstream equivalent.
 
+### `SchemaOrg.tsx`
+
+Injects a `<script type="application/ld+json">` block into every page at build time via `sharedPageComponents.afterBody`. Two block types:
+
+- **MOC pages** (`frontmatter.type === "MOC"`) — `WebSite / LearningResource` block for the knowledge base as a whole, using `https://w3id.org/openneuroscience` as `@id`.
+- **All other pages** — `Article` block with `@id` set to `https://w3id.org/openneuroscience/{slug}`, linking back to the site-wide `@id` via `isPartOf`.
+
+`dateModified` is read from `fileData.dates?.modified`, which is populated from Git history by the `CreatedModifiedDate` transformer. `cfg.baseUrl` provides the site URL without hard-coding it. The publisher name is set to `"Open Neuroscience Graph Contributors"` and can be updated in the `PUBLISHER` constant at the top of the file once a permanent affiliation is decided.
+
 ---
 
 ## Custom plugins and transformers

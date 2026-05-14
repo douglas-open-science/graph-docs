@@ -155,70 +155,31 @@ Add a `LICENSE` file for the **content** (CC-BY-4.0 is standard for open knowled
 
 ## Phase 3 — Website Template Injection
 
-Add the following blocks to the global HTML `<head>` template. Use your static-site generator's "last modified" date logic for dynamic values.
+All three items in this phase are implemented as a single custom Quartz component plus one static file. No generic template placeholders are used — the component reads Quartz's build-time data directly.
 
-### 3.1 Default `<head>` additions
+### 3.1 What Quartz already provides
 
-Every page should include:
+Quartz's `Head.tsx` already emits a `<link rel="canonical">` on every page. No custom code is needed for this. `dateModified` metadata is available via `fileData.dates?.modified`, populated from Git commit history because `quartz.config.ts` sets `CreatedModifiedDate` with `priority: ["frontmatter", "git", "filesystem"]`.
 
-```html
-<link rel="canonical" href="https://openneuroscience.org{{ PAGE_PATH }}">
-<meta name="dateModified" content="{{ PAGE_LAST_MODIFIED }}">
-```
+### 3.2 `SchemaOrg.tsx` component
 
-### 3.2 Site-wide Schema.org JSON-LD
+**File:** `quartz/components/SchemaOrg.tsx`  
+**Registered in:** `quartz.layout.ts` → `sharedPageComponents.afterBody`
 
-Inject this on every page (usually via a base layout):
+This component injects a `<script type="application/ld+json">` block into every page at build time. JSON-LD in `<body>` is valid HTML and is processed by Google and other crawlers. Each page's static HTML file has the correct block.
 
-```html
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": ["WebSite", "LearningResource"],
-  "@id": "https://w3id.org/openneuroscience",
-  "name": "Open Neuroscience Graph",
-  "url": "https://openneuroscience.org",
-  "description": "A map of the open science ecosystem for neuroscience.",
-  "license": "https://creativecommons.org/licenses/by/4.0/",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Paris Brain Institute"
-  },
-  "dateModified": "{{ BUILD_DATE_ISO }}"
-}
-</script>
-```
+- **MOC pages** (`frontmatter.type === "MOC"`) receive a `WebSite / LearningResource` block describing the knowledge base as a whole.
+- **All other pages** receive an `Article` block with a w3id.org persistent `@id` for that specific concept node.
 
-### 3.3 Per-Page Schema.org JSON-LD
+The `@id` for a concept node is `https://w3id.org/openneuroscience/{slug}`, where `slug` is the Quartz slug (e.g. `Standards/BIDS`). The w3id.org `.htaccess` rule `RewriteRule ^(.+)$ https://openneuroscience.org/$1` maps this to the correct live URL.
 
-Inject this on article/concept pages:
+The component is already created at `quartz/components/SchemaOrg.tsx` and registered in the layout.
 
-```html
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "@id": "https://w3id.org/openneuroscience/{{ PAGE_SLUG }}",
-  "isPartOf": { "@id": "https://w3id.org/openneuroscience" },
-  "headline": "{{ PAGE_TITLE }}",
-  "url": "https://openneuroscience.org/{{ PAGE_SLUG }}",
-  "dateModified": "{{ PAGE_LAST_MODIFIED }}",
-  "license": "https://creativecommons.org/licenses/by/4.0/",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Paris Brain Institute"
-  }
-}
-</script>
-```
+### 3.3 `robots.txt`
 
-**Quartz-specific implementation:** Inject the JSON-LD blocks via a custom component added to `afterBody` in `quartz.layout.ts`, or by editing `Head.tsx`. The `PAGE_LAST_MODIFIED` value is available via `fileData.dates?.modified`.
+Placed at `quartz/static/robots.txt`. Quartz copies everything in `quartz/static/` to the root of the build output, so this file is served at `https://openneuroscience.org/robots.txt`.
 
-**Pro tip for `dateModified`:** Query Git at build time:
-
-```bash
-git log -1 --format=%cI -- "content/{{ PAGE_SOURCE_PATH }}"
-```
+The file is already created at `quartz/static/robots.txt`.
 
 ---
 

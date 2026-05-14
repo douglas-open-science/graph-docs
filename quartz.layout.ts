@@ -2,6 +2,7 @@ import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import ConditionalRender from "./quartz/components/ConditionalRender"
 import LogoTitle from "./quartz/components/LogoTitle"
+import SchemaOrg from "./quartz/components/SchemaOrg"
 
 // Tags that are structural/internal and should not appear in the public tag list.
 // type/MOC is intentionally NOT in this set so it renders as a tag pill on MOC pages.
@@ -19,7 +20,7 @@ const explorerConfig = {
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [],
+  afterBody: [SchemaOrg()],
   footer: Component.Footer({
     copyright: "Stephen Whitmarsh, Paris Brain Institute",
     licenseUrl: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md",
