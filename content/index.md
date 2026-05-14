@@ -30,7 +30,7 @@ What's up with all these abbreviations? Lost already? Luckily you can always che
 
 # Navigating by directory
 
-Nodes are organised across directories, each with a curated summaries or broad perspectives.
+Nodes are organised across directories, each with a curated summary.
 
 | Directory                       | Description                                                                |
 | ------------------------------- | -------------------------------------------------------------------------- |
