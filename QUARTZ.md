@@ -130,16 +130,16 @@ hideInGraph: file.data.frontmatter?.hideInGraph === true,
 
 The field passes through into `static/contentIndex.json` automatically (it is not stripped by the `simplifiedIndex` pass, which only removes `description` and `date`). The graph renderer reads this field client-side.
 
-### `graph.inline.ts` — `hideInGraph` filter and tag-page exemption
+### `graph.inline.ts` — `hideInGraph` filter, tag-page exemption, initial zoom
 
 **File:** `quartz/components/scripts/graph.inline.ts`  
 **Upstream file, modified**
 
-Two modifications have been made to this file.
+Three modifications have been made to this file.
 
-**1. `hideInGraph` filter** (existing): nodes with `hideInGraph: true` are filtered from the `data` map before graph construction, so they never appear in the graph or generate edges.
+**1. `hideInGraph` filter:** nodes with `hideInGraph: true` are filtered from the `data` map before graph construction, so they never appear in the graph or generate edges.
 
-**2. Tag-page exemption** (added): when building the tag links for each node, tags listed in `removeTags` are normally excluded. However, if the current page is a tag overview page (e.g. `tags/icm/uses`), that page's own tag is exempted from the filter:
+**2. Tag-page exemption:** when building the tag links for each node, tags listed in `removeTags` are normally excluded. However, if the current page is a tag overview page (e.g. `tags/icm/uses`), that page's own tag is exempted from the filter:
 
 ```ts
 const currentTagSlug = slug.startsWith("tags/") ? slug.substring(5) : null
@@ -149,9 +149,19 @@ const localTags = details.tags
   .map((tag) => simplifySlug(("tags/" + tag) as FullSlug))
 ```
 
-Without this, `tags/icm/uses` and `tags/icm/participates` produce empty graphs: `removeTags` strips all edges connecting content nodes to those tag nodes globally, including during the BFS from those tag slugs. The exemption is self-correcting — it only activates when the current page IS the removed tag, so the behaviour on all other pages is unchanged.
+Without this, `tags/icm/uses` and `tags/icm/participates` produce empty graphs: `removeTags` strips all edges connecting content nodes to those tag nodes globally, including during the BFS from those tag slugs. The exemption is self-correcting — it only activates when the current page IS the removed tag.
 
-**Affected pages.** The following pages carry `hideInGraph: true` in their frontmatter:
+**3. Initial zoom:** `D3Config` now accepts an optional `initialZoom` field (default `1`). When set, the zoom transform is applied immediately after the zoom behavior is attached, centred on the canvas midpoint:
+
+```ts
+const tx = (width / 2) * (1 - initialZoom)
+const ty = (height / 2) * (1 - initialZoom)
+canvasSelection.call(zoomBehavior.transform, zoomIdentity.translate(tx, ty).scale(initialZoom))
+```
+
+The local graph uses `initialZoom: 1.3`, equivalent to approximately two scroll-wheel ticks up from the default (`2^0.2 ≈ 1.15` per tick). The global graph uses the default of `1`. Adjust `initialZoom` in `graphConfig` in `quartz.layout.ts` to tune.
+
+**Affected pages** (for the `hideInGraph` filter). The following pages carry `hideInGraph: true` in their frontmatter:
 
 | File | Role |
 |---|---|
@@ -171,7 +181,7 @@ Any new MOC or structural index page added to the vault should also receive `hid
 When rebasing onto a newer Quartz version:
 
 1. **`contentIndex.tsx`** — check whether `ContentDetails` or the emit loop changed. Re-apply the `hideInGraph` field and the frontmatter read.
-2. **`graph.inline.ts`** — check whether the `data` map construction or the tag-link loop changed. Re-apply both the `hideInGraph` `.filter()` line and the `currentTagSlug` exemption in the `removeTags` filter.
+2. **`graph.inline.ts`** — check whether the `data` map construction or the tag-link loop changed. Re-apply the `hideInGraph` filter, the `currentTagSlug` exemption in the `removeTags` filter, and the `initialZoom` transform block.
 3. **`FolderMocSlug`** — verify that `simplifySlug()`, `AliasRedirects`, and the `data-slug` attribute on the body element still behave as expected. The transformer is self-contained so re-applying it is low risk.
 4. Custom components in `quartz/components/` are additive and do not touch upstream files. They should survive upgrades without changes.
 5. Delete `quartz/plugins/transformers/folderMocSlug - Copy.ts` if it is still present.
