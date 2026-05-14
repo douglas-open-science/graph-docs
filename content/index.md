@@ -96,5 +96,9 @@ Each node has a YAML frontmatter that are to search and maintain the database us
 ## Contributing
 Technical details, rules and conventions are documented in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) for those who would like to know more, or who would like to contribute.
 
+## Citing
+Please cite this work as:
+Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181901
+
 ## License
 This work is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Copyright (c) 2026 Stephen Whitmarsh, Paris Brain Institute. See [LICENSE.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md) for the full terms.
