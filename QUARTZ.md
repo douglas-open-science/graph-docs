@@ -45,7 +45,8 @@ The intended extension point for all project-specific CSS. Upstream Quartz leave
 
 - `flex-wrap: wrap` on `.sidebar.left` allows the flex items to wrap.
 - `flex: 0 0 100%` on `.logo-title` forces the logo to occupy the full first row.
-- `flex: 1 1 auto` and `max-width: none` on `.search` let the search bar expand to fill the remaining width on the second row. The `max-width: none` override is necessary because `search.scss` caps `.search` at `14rem` — appropriate on desktop but wrong here, where it would leave the search bar's right edge short of the logo's.
+- `flex: 1 1 auto` on `.search` (mobile only) lets the search bar expand to fill the remaining width on the second row.
+- `max-width: none` on `.search` (all screen sizes, outside the media query) overrides the `14rem` cap in `search.scss`. That cap is appropriate in other contexts but clips the search bar in the sidebar on both desktop (where the sidebar is 320px wide) and mobile, leaving a visible gap to the right of the logo.
 - `flex-shrink: 0` on `.darkmode` keeps the toggle icon at its natural size to the right of the search bar.
 
 **Upgrade note:** if upstream Quartz changes the mobile breakpoint value in `variables.scss` from `800px`, update the `max-width` media query in `custom.scss` to match.

@@ -2,6 +2,13 @@
 
 // put your custom CSS here!
 
+// In the left sidebar the search bar should fill the full sidebar width to align
+// with the logo above it. The 14rem max-width in search.scss is appropriate for
+// other contexts but clips the bar here on both desktop and mobile.
+.sidebar.left .search {
+  max-width: none;
+}
+
 // Mobile: wrap the left sidebar so search and darkmode appear under the logo
 // rather than being pushed to the right by the flex row.
 @media all and (max-width: 800px) {
@@ -19,11 +26,9 @@
   }
 
   // Search expands to fill the remaining width next to the darkmode toggle.
-  // Override the 14rem max-width from search.scss so it reaches the same right
-  // edge as the logo above it.
+  // max-width already removed above; flex sets the growth behaviour.
   .sidebar.left .search {
     flex: 1 1 auto;
-    max-width: none;
   }
 
   // Darkmode sits to the right of search on the second row.
