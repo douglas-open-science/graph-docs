@@ -32,7 +32,7 @@ cOAlition S membership includes major European and international funders. ANR is
 cOAlition S actively supports open access infrastructure over commercial platforms. The initiative funds and endorses [[OpenAIRE]] as a key technical implementation partner. [[Zenodo]], operated by CERN and [[OpenAIRE]], is one of the primary Plan S compliant repositories. The Rights Retention Strategy specifically encourages deposit in institutional repositories and subject repositories alongside or instead of publisher-hosted versions, strengthening the role of [[HAL]] in the French context and [[bioRxiv]] and [[medRxiv]] as compliant deposit routes.
 
 ## Connections
-- Secretariat: Science Europe
+- Secretariat: [[Science Europe]]
 - French implementation: [[ANR Open Science Policy]]
 - European implementation: [[EC Open Science Policy]], [[EOSC]]
 - Technical partner: [[OpenAIRE]]

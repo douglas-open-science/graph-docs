@@ -19,6 +19,7 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[Barometre Science Ouverte]] (French Open Science Monitor) tracks open-access rates and [[FAIR Principles]] data compliance across French publicly funded research.
 - [[CNRS Open Science]] is the CNRS institutional open science policy.
 - [[cOAlition S]] is the international funder consortium behind Plan S, requiring immediate open access for all publicly funded research.
+- [[Science Europe]] is the Brussels-based association of major European research funding and performing organisations, founded in 2011. It established [[cOAlition S]], co-governs [[EOSC]], contributes to [[CoARA]], and publishes the Practical Guide to International Alignment of Research Data Management.
 - [[CoSO]] (Comité pour la Science Ouverte) coordinates the implementation of [[Ouvrir la Science]] across French research organisations.
 - [[CoARA]] (Coalition for Advancing Research Assessment) is the European institutional reform agreement signed in 2022 committing signatories to transform research assessment in line with [[DORA]] principles.
 - [[DORA]] (San Francisco Declaration on Research Assessment) calls on funders, institutions, and publishers to end use of the Impact Factor as a surrogate for research quality.

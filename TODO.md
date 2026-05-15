@@ -19,15 +19,20 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [x] icm/uses and icm/participates overview pages don't show nodes in graph
 - [x] In narrow / phone display, the search and dark toggle shouldn't jump to a right panel, but stay under logo.
 - [x] Consider moving the dday/night toggle somewhere less annoying between widgets.
-- [ ] Make the repo itself FAIR: see `FAIR registration.md`
-- [ ] look into the reproducibility initiatives mentioned here (any relevance to neuroscience?) https://irise-project.eu/news/#!/Detail/id:22
-- [ ] Add full expanded graph in main panel in index.md
-- [ ] Investigate https://open-neuroscience.com/en/
-- [ ] Add "Science Europe" DMP
-- [ ] Add DMP to glossary - how?
+- [x] Make the repo itself FAIR — substantially complete; see `FAIR registration.md` for remaining items (w3id PR, FAIRsharing, Wikidata, Internet Archive)
+- [x] ~~look into the reproducibility initiatives mentioned here (any relevance to neuroscience?) https://irise-project.eu/news/#!/Detail/id:22~~ — evaluated and closed. iRISE (grant No. 101094853) and its sister projects OSIRIS and TIER2 are Horizon Europe meta-science policy projects studying reproducibility interventions across all disciplines. No neuroscience-specific connection; vault already covers this space (ReproNim, ReproducibiliTea, The Turing Way, GFRN). Out of scope.
+- [x] ~~Investigate https://open-neuroscience.com/en/~~ — evaluated: **add as a node**. User-led, community-curated database of open-source neuroscience projects (hardware, software, analysis tools). GitHub-based, active as of 2026, multilingual (English, Portuguese). Distinct from NITRC (neuroimaging tools), NIF (broader framework), Neurostars (Q&A). Direct connections: INCF (lists KnowledgeSpace, TrainingSpace, NeuroStars), DANDI Archive, NeuroML. Proposed: `type/platform`, `domain/multimodal`. Note Portuguese version and FENS/ERM conference coverage — relevant for Global South.md.
+- [x] ~~Add "Science Europe" DMP~~ — subsumed into Science Europe node above.
+
+- [ ] Add re3data?
+- [ ] Add Dryad? https://fairsharing.org/10.25504/FAIRsharing.wkggtx — evaluate as `type/repository`, `domain/multimodal`; comparable to Zenodo and Figshare
+
 ### Content — new nodes
 
 - [x] **Protocols.io** — evaluated and added 2026-05-13. `type/platform`, `domain/reproducibility`. Acquired by Springer Nature 2024. Founded 2014 (Betty Moore Foundation). DOI assignment, versioning, freemium model. Added to `_Platforms.md`.
+- [x] **re3data** — added 2026-05-15.
+- [x] **Science Europe** — added 2026-05-15.
+- [x] **Open Neuroscience** (open-neuroscience.com) — added 2026-05-15.
 - [ ] **IDOR** (Instituto D'Or de Pesquisa e Ensino, Brazil) — evaluated 2026-05-13. Passes Test 1 (neuroimaging, clinical) and Test 3 (edge: `Partners with: [[BRIDGE]]`, leads Latin America BRIDGE component). Fails Test 2 on current evidence: core facilities (3T MRI, genomics) serve internal research rather than the broader community; no public neuroscience data repository or open dataset documented; "Open D'Or" is an innovation agency, not data infrastructure. Coordination role in BRIDGE is substantive but primarily participatory. Re-evaluate if BRIDGE work produces an open regional data framework, or if neuroimaging infrastructure opens to external researchers.
 - [ ] **Alan Turing Institute** — consider as `type/institute` node. The Turing Way node lists it only as `parent_org` plain text. If added, update The Turing Way Connections section with an `Originally hosted by` link.
 
@@ -49,26 +54,29 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 - [x] **logo-dark.png** — dark mode logo pending export from `.ai` source. Drop `logo-dark.png` into `content/` when ready; `LogoTitle.tsx` already handles the toggle via `[saved-theme="dark"]`. ✓ 2026-05-13.
 - [ ] **SubMOC tag links: full prefixed label** — tag links under section headers in the directory index files currently display only the leaf (e.g. `institute` instead of `type/institute`). Current workaround uses wikilinks which render the full path but without tag-pill styling. Proper fix requires a custom Quartz component.
-
+- [ ] Add full expanded graph in main panel in index.md
 ### Structural
 
 - [ ] **MOC.md**: add a "Computational neuroscience and reproducibility" structural axis (pending decision on `multimodal` domain above).
-
+- [ ] Add DMP and other content to glossary - how?
 ---
 
 ## Completed
+
+### 2026-05-15
+
+- **FAIR registration**: Zenodo DOI minted (`https://doi.org/10.5281/zenodo.20181900`), Software Heritage archived (`swh:1:rev:5c2132d375da2233e60b5345dd6da92bab807af9`), bio.tools registered (`biotools:open_neuroscience_graph`). `CITATION.cff`, `codemeta.json`, `LICENSE.md` present in repo root. Schema.org JSON-LD component (`SchemaOrg.tsx`) implemented. `robots.txt` created. Remaining: w3id PR, FAIRsharing, Wikidata, Internet Archive.
+- **Quartz**: graph zoom on icm/ tag pages fixed (`graph.inline.ts` tag-page exemption). Mobile sidebar layout fixed (flex-wrap, logo full-width). Darkmode toggle moved to bottom of left column. Initial graph zoom set to 1.3. Search bar aligned with logo (`max-width: none`). All documented in QUARTZ.md.
+- **Style consistency**: blank lines after `##` headers removed across all violating nodes (INCF, EEG101, cOAlition S, CNIL, RTmfm, ORCID, DataCite, SNDS, IHE, i2b2, DAC). Missing blank lines before headers added in index.md and all five MOC files. CONTRIBUTE.md pre-edit gate updated with heading spacing rule.
 
 ### 2026-05-13
 
 - **README.md**: reorganised with proper section headers — `# Welcome!` replaced with `# Open Neuroscience Graph` as title; `## Structure` split into `## Repository` and `## Navigation`; typo fixed (`is build` → `is built`).
 - **New node**: ALBA Network (`Governance/ALBA Network.md`) — `type/initiative`, `domain/multimodal`, `verified: true`. Division of FENS, co-founded with IBRO and SfN in 2019. Added to `_Governance.md`. Mentioned in `Global South.md`. `Partners with: [[IBRO]]` added to Connections; `Partners with: [[ALBA Network]]` added to `IBRO.md`.
-
 - **scienceplusplus.org/metascience**: evaluated and closed as out of scope. The Nielsen & Qiu (2022) essay is a think piece, not a vault entity. COS/OSF already in vault. Led to: arXiv and Figshare nodes added; Registered Reports added as inline text in Reproducibility and Provenance and Study Registration and Data Management perspectives. FENS and SfN confirmed as intentionally absent (associative, not operational open science roles). UKRN already present as inline text in GFRN.md and United Kingdom.md.
 - **arXiv, Figshare**: Glossary entries added. arXiv added to Reproducibility and Provenance perspective; Figshare added to Data Description and Discoverability perspective alongside Zenodo.
 - **CONTRIBUTE.md publishing checklist**: added Glossary and Perspectives steps; corrected `MOC.md` reference to `_<Directory>.md`.
-
 - **EEG101** (`Governance/EEG101.md`) — COST Action CA24148, launched November 2025, running 2025–2029. `type/initiative`, `domain/electrophysiology`, `icm/participates` (WG3 led by Paris Brain Institute). Added to `_Governance.md` (Working groups), Electrophysiology and Europe perspectives. Glossary entries: EEG101, CA24148. `Participates in: [[EEG101]]` added to `Paris Brain Institute.md`.
-
 - **index.md tag tables**: merged the compact summary table and two separate detail tables into a single unified tag reference section with three subsections (`type/`, `domain/`, `icm/`).
 - **New nodes**: The Turing Way, G-Node, NeuroMorpho.Org, Public-nEUro, EMPIAR, BRIDGE, ABDN.
 - **New perspective**: Global South.md — frames the representation gap, documents BRIDGE and ABDN, names IDOR and Neuromatch as plain-text references.

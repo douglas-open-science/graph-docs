@@ -2,6 +2,23 @@ Here is a self-contained **Implementation Brief** you can hand to any developer 
 
 ---
 
+# Registered Identifiers
+
+| Identifier | Value | Status |
+|---|---|---|
+| Live site | https://openneuroscience.org | ✅ |
+| GitLab repository | https://gitlab.com/icm-institute/dac/opensciencegraph | ✅ |
+| Zenodo Concept DOI | https://doi.org/10.5281/zenodo.20181900 | ✅ |
+| bio.tools | https://bio.tools/open_neuroscience_graph (`biotools:open_neuroscience_graph`) | ✅ |
+| Software Heritage | `swh:1:rev:5c2132d375da2233e60b5345dd6da92bab807af9` | ✅ |
+| w3id namespace | https://w3id.org/openneuroscience | ⏳ PR pending |
+| FAIRsharing | — | ⏳ to do |
+| Wikidata | — | ⏳ to do |
+| re3data | — | ⏳ optional |
+| Internet Archive | — | ⏳ to do |
+
+---
+
 # Implementation Brief: FAIR Registration for openneuroscience.org
 
 **Goal:** Register the continuously-updating knowledge base as a Findable, citable, machine-readable resource without minting new DOIs on every edit.
@@ -10,58 +27,21 @@ Here is a self-contained **Implementation Brief** you can hand to any developer 
 
 ## Phase 1 — Persistent Identifiers (Do This First)
 
-### 1.1 Create a Zenodo Concept DOI (One-time setup)
+### 1.1 Zenodo Concept DOI
 
-**Important:** Zenodo has no native GitLab integration equivalent to its GitHub "flip the switch" feature. There are three viable approaches; the recommended one is described first.
+The DOI was minted via manual upload. For each quarterly release:
 
-#### Recommended: `deploy2zenodo` via GitLab CI/CD
+1. In GitLab, create a release with a version tag (e.g., `v2026.3.0`) and download the repository archive (zip).
+2. Go to [https://zenodo.org/uploads](https://zenodo.org/uploads), open the existing record, click **New version**, upload the new zip, and publish.
+3. Zenodo mints a new **Version DOI** for this snapshot. The **Concept DOI** (`https://doi.org/10.5281/zenodo.20181900`) stays the same and always resolves to the latest version.
 
-`deploy2zenodo` ([https://gitlab.com/deploy2zenodo/deploy2zenodo](https://gitlab.com/deploy2zenodo/deploy2zenodo)) is a GitLab-native pipeline script that deposits to Zenodo automatically when a version tag is pushed.
+The manual upload takes around five minutes and is entirely adequate for a quarterly release cadence.
 
-**One-time setup:**
-
-1. Log in to [https://zenodo.org](https://zenodo.org) and go to **Applications → Personal access tokens**.
-2. Create a token with `deposit:write` and `deposit:actions` scopes. Copy it immediately.
-3. In GitLab, go to **Settings → CI/CD → Variables** and add a variable named `DEPLOY2ZENODO_ACCESS_TOKEN` with the token as its value. Enable **Mask variable** and **Protect variable**.
-4. Create a `.zenodo.json` file in the repo root with the deposit metadata (title, description, creators, licence, etc.). See the [InvenioRDM metadata schema](https://inveniordm.docs.cern.ch/reference/metadata/) for field names.
-5. Add the following job to `.gitlab-ci.yml`:
-
-```yaml
-include:
-  - remote: 'https://gitlab.com/deploy2zenodo/deploy2zenodo/-/releases/permalink/latest/downloads/deploy2zenodo.yaml'
-
-deploy2zenodo:
-  rules:
-    - if: '$CI_COMMIT_TAG =~ /^v\d+/'  # trigger on version tags like v1.0.0
-```
-
-**First release:**
-
-6. Create a GitLab release with tag `v1.0.0`. The pipeline runs, deposits to Zenodo, but does **not** publish automatically by default — allowing you to review and publish manually in the Zenodo interface.
-7. After publishing, Zenodo mints:
-    - A **Version DOI** (e.g., `10.5281/zenodo.1234568`) for this specific snapshot.
-    - A **Concept DOI** (e.g., `10.5281/zenodo.1234567`) that always resolves to the latest version.
-8. **Record the Concept DOI.** All citation assets below use this Concept DOI.
-9. Add `zenodo_record: <record-number>` as a GitLab CI/CD variable so future tags create new *versions* of the same record rather than new deposits.
-
-> To publish automatically on each tag (no manual review step), add `-p` to the deploy2zenodo script call. Use with care — published deposits cannot be edited or deleted.
-
-#### Alternative A: Manual upload (simplest, adequate for quarterly releases)
-
-1. In GitLab, create a release with a version tag (e.g., `v1.0.0`) and download the repository archive (zip).
-2. Go to [https://zenodo.org/uploads/new](https://zenodo.org/uploads/new), upload the zip, fill in metadata, and publish.
-3. Zenodo mints a Version DOI and Concept DOI. Record the Concept DOI.
-4. For future releases: open the existing Zenodo record, click **New version**, upload the new archive.
-
-This approach requires no CI setup and takes around five minutes per release. It is entirely adequate for a vault that releases quarterly.
-
-#### Alternative B: Mirror to GitHub (uses Zenodo's native GitHub integration)
-
-GitLab can mirror a repository to GitHub automatically. Once mirrored, Zenodo's native GitHub integration works as documented. This approach requires creating and maintaining a public GitHub repository solely as a Zenodo relay, which adds a dependency with no other benefit for this project. Not recommended.
+> **Note:** A GitLab CI/CD pipeline approach (`deploy2zenodo`) exists if automation becomes desirable in future. See the original brief in git history for setup instructions.
 
 ---
 
-**From this point on, all phases assume a Concept DOI has been minted.** Replace `10.5281/zenodo.XXXXXXX` throughout with the real value.
+**From this point on, all phases assume a Concept DOI has been minted.** Replace `10.5281/zenodo.20181900` throughout with the real value.
 
 _(Release cadence: create a new GitLab release only quarterly or at major milestones. The Concept DOI never changes; only the Version DOI increments.)_
 
@@ -139,7 +119,7 @@ _(Replace `XXXXXXX` with the real Zenodo Concept DOI and update `date-released` 
   "url": "https://openneuroscience.org",
   "codeRepository": "https://gitlab.com/icm-institute/dac/opensciencegraph",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "identifier": "https://doi.org/10.5281/zenodo.XXXXXXX",
+  "identifier": "https://doi.org/10.5281/zenodo.20181900",
   "author": {
     "@type": "Organization",
     "name": "Open Neuroscience Graph Contributors"
@@ -206,15 +186,16 @@ Sitemap: https://openneuroscience.org/sitemap.xml
 
 ## Phase 5 — External Registry Submissions
 
-Once the above is live, submit the resource to these indexes. Use the **Concept DOI** and `https://w3id.org/openneuroscience` as the canonical persistent URLs in every form.
+Once the above is live, submit the resource to these indexes. Each registry has a different expectation: use `https://openneuroscience.org` in **URL / website fields** (the live resource), the **Zenodo Concept DOI** in **PID / identifier fields**, and `https://w3id.org/openneuroscience` only where a persistent namespace URI is explicitly requested (e.g. Wikidata's `described at URL`).
 
-| Registry | Action |
-|---|---|
-| **FAIRsharing.org** | Create account → "Submit" → Resource type: `Knowledge Base`. Provide: name=`Open Neuroscience Graph`, URL=`https://openneuroscience.org`, PID=`https://doi.org/10.5281/zenodo.XXXXXXX`. |
-| **re3data** | If the vault curates/archives research outputs, submit at [https://www.re3data.org/suggest](https://www.re3data.org/suggest). Type: `Disciplinary repository` or `Multidisciplinary database`. |
-| **Wikidata** | Create new item. Add: `instance of`=`website` (Q35120); `official website`=`https://openneuroscience.org`; `source code repository`=`https://gitlab.com/icm-institute/dac/opensciencegraph`; `DOI`=`10.5281/zenodo.XXXXXXX`; `described at URL`=`https://w3id.org/openneuroscience`. |
-| **Software Heritage** | Go to [https://save.softwareheritage.org](https://save.softwareheritage.org/) and archive the GitLab repository (`https://gitlab.com/icm-institute/dac/opensciencegraph`). Record the resulting SWHID. |
-| **Internet Archive** | Use "Save Page Now" on `https://openneuroscience.org` and on 3–5 canonical concept pages. |
+| Registry              | Action                                                                                                                                                                                                                                                                                |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **FAIRsharing.org**   | Create account → "Submit" → Resource type: `Knowledge Base`. Provide: name=`Open Neuroscience Graph`, URL=`https://openneuroscience.org`, PID=`https://doi.org/10.5281/zenodo.20181900`.                                                                                              |
+| **bio.tools**         | Register at [https://bio.tools](https://bio.tools). Resource type: `Database`. Homepage URL: `https://openneuroscience.org`. Add DOI as publication. Note: bio.tools targets bioinformatics tools; select type carefully (Database or Bioinformatics portal). |
+| **re3data**           | If the vault curates/archives research outputs, submit at [https://www.re3data.org/suggest](https://www.re3data.org/suggest). Type: `Disciplinary repository` or `Multidisciplinary database`.                                                                                        |
+| **Wikidata**          | Create new item. Add: `instance of`=`website` (Q35120); `official website`=`https://openneuroscience.org`; `source code repository`=`https://gitlab.com/icm-institute/dac/opensciencegraph`; `DOI`=`10.5281/zenodo.20181900`; `described at URL`=`https://w3id.org/openneuroscience`. |
+| **Software Heritage** | Go to [https://save.softwareheritage.org](https://save.softwareheritage.org/) and archive the GitLab repository (`https://gitlab.com/icm-institute/dac/opensciencegraph`). Record the resulting SWHID.                                                                                |
+| **Internet Archive**  | Use "Save Page Now" on `https://openneuroscience.org` and on 3–5 canonical concept pages.                                                                                                                                                                                             |
 
 ---
 
@@ -233,21 +214,24 @@ Because the site evolves continuously, **do not mint new DOIs on every rebuild**
 
 Add a small snippet to the site footer:
 
-> **Cite this knowledge base:** _Open Neuroscience Graph_ (n.d.). [https://doi.org/10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)
+> **Cite this knowledge base:** _Open Neuroscience Graph_ (n.d.). [https://doi.org/10.5281/zenodo.20181900](https://doi.org/10.5281/zenodo.20181900)
 > Concepts: `https://w3id.org/openneuroscience/<name>`
 
 ---
 
-## Appendix: Quick-Reference Checklist for the Implementer
+## Appendix: Quick-Reference Checklist
 
-- [ ] Zenodo deposit configured (deploy2zenodo CI pipeline, or manual upload) → Concept DOI recorded
+- [x] Zenodo deposit done (manual upload) → Concept DOI `https://doi.org/10.5281/zenodo.20181900`
+- [x] `CITATION.cff`, `codemeta.json`, `LICENSE` present in repo root
+- [x] Schema.org JSON-LD component (`SchemaOrg.tsx`) implemented and registered in `afterBody`
+- [x] `robots.txt` present at `quartz/static/robots.txt`
+- [x] Software Heritage archived → `swh:1:rev:5c2132d375da2233e60b5345dd6da92bab807af9`
+- [x] bio.tools registered → `biotools:open_neuroscience_graph`
 - [ ] `w3id.org/openneuroscience` namespace PR submitted and merged
-- [ ] Repo root contains: `CITATION.cff`, `codemeta.json`, `LICENSE`
-- [ ] Global site template contains site-wide Schema.org JSON-LD
-- [ ] Article/concept template contains per-page `Article` JSON-LD with `@id` pointing to `w3id.org/openneuroscience/...`
-- [ ] `<link rel="canonical">` and `<meta name="dateModified">` present on every page
-- [ ] `sitemap.xml` generated with accurate `<lastmod>` (Quartz `ContentIndex` emitter)
-- [ ] RSS/Atom feed live at `/index.xml` (Quartz `ContentIndex` emitter)
-- [ ] `robots.txt` points to sitemap
-- [ ] Submitted to: FAIRsharing, Wikidata, re3data (if applicable), Software Heritage, Internet Archive
-- [ ] Release cadence documented: only GitLab releases (not commits) trigger new Version DOIs
+- [x] FAIRsharing submitted
+- [ ] Wikidata item created
+- [ ] Internet Archive saved
+- [ ] re3data submitted (optional)
+- [ ] `sitemap.xml` verified with accurate `<lastmod>` (Quartz `ContentIndex` emitter)
+- [ ] RSS/Atom feed verified at `/index.xml`
+- [ ] Release cadence in practice: create a new GitLab release quarterly; upload zip to Zenodo as new version

@@ -36,6 +36,8 @@ Cross-domain tools for data management planning, persistent identification, and 
 - [[OPIDoR]] is the French national RDM tools suite operated by INIST-CNRS, comprising DMP OPIDoR, Cat OPIDoR, DORANum, and JurisDoR.
 - [[Protocols.io]] is an open-access platform for creating, versioning, and sharing step-by-step research protocols with DOI assignment and version control, acquired by Springer Nature in 2024.
 - [[RDMkit]] is the [[ELIXIR]] research data management toolkit providing life sciences FAIR guidance, with French resources maintained by [[IFB]].
+- [[re3data]] is the global registry of over 3,000 research data repositories across all disciplines, the standard reference for identifying appropriate repositories recommended by funders and publishers worldwide.
+- [[Open Neuroscience]] (open-neuroscience.com) is a community-led database of open-source neuroscience projects spanning hardware, software, analysis tools, and data repositories, available in English and Portuguese.
 
 ## Neuroimaging repositories
 Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related modalities.
