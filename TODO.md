@@ -24,6 +24,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [x] ~~Investigate https://open-neuroscience.com/en/~~ — evaluated: **add as a node**. User-led, community-curated database of open-source neuroscience projects (hardware, software, analysis tools). GitHub-based, active as of 2026, multilingual (English, Portuguese). Distinct from NITRC (neuroimaging tools), NIF (broader framework), Neurostars (Q&A). Direct connections: INCF (lists KnowledgeSpace, TrainingSpace, NeuroStars), DANDI Archive, NeuroML. Proposed: `type/platform`, `domain/multimodal`. Note Portuguese version and FENS/ERM conference coverage — relevant for Global South.md.
 - [x] ~~Add "Science Europe" DMP~~ — subsumed into Science Europe node above.
 
+- [ ] add https://opendoar.ac.uk/
 - [ ] Add re3data?
 - [ ] Add Dryad? https://fairsharing.org/10.25504/FAIRsharing.wkggtx — evaluate as `type/repository`, `domain/multimodal`; comparable to Zenodo and Figshare
 
@@ -47,6 +48,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ### Content — quality
 
+- [ ] Many perspective pages are dense prose  - should be revisited for clarity.
 - [ ] **`multimodal` domain audit** — `multimodal` currently acts as a catch-all, discarding domain information that specific tags would preserve. Consider replacing with exhaustive specific tagging. Genuinely domain-agnostic platforms (Zenodo, HAL, Dublin Core) are the hard case: options include exhaustive tagging, omitting `domain` entirely, or a dedicated `infrastructure` value. Requires auditing ~40 nodes and updating CONTRIBUTE.md vocabulary.
 - [ ] **Global South.md** — perspective document intentionally sparse. Expand as new nodes are added. IDOR (Brazil) is the most natural next addition.
 
@@ -59,6 +61,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 - [ ] **MOC.md**: add a "Computational neuroscience and reproducibility" structural axis (pending decision on `multimodal` domain above).
 - [ ] Add DMP and other content to glossary - how?
+- [ ] Add metadata (number of nodes, connections, lines) in index.md
 ---
 
 ## Completed
