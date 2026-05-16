@@ -64,6 +64,9 @@ export default ((opts?: Partial<GraphOptions>) => {
   const Graph: QuartzComponent = ({ displayClass, cfg }: QuartzComponentProps) => {
     const localGraph = { ...defaultOptions.localGraph, ...opts?.localGraph }
     const globalGraph = { ...defaultOptions.globalGraph, ...opts?.globalGraph }
+    // Expanded modal config: same neighbourhood as the sidebar (depth 1) but zoomed
+    // in to make use of the larger 80 vh canvas. Depth is intentionally unchanged.
+    const expandedGraph = { ...localGraph, initialZoom: 5 }
     return (
       <div class={classNames(displayClass, "graph")}>
         <h3>{i18n(cfg.locale).components.graph.title}</h3>
@@ -97,7 +100,7 @@ export default ((opts?: Partial<GraphOptions>) => {
           </button>
         </div>
         <div class="global-graph-outer">
-          <div class="global-graph-container" data-cfg={JSON.stringify(localGraph)}></div>
+          <div class="global-graph-container" data-cfg={JSON.stringify(expandedGraph)}></div>
         </div>
       </div>
     )

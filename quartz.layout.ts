@@ -33,22 +33,22 @@ export const sharedPageComponents: SharedLayout = {
 }
 
 
-// Graph shown on non-MOC pages only; MOC pages have no graph content (their node is
-// hidden from the index), so the local graph would always be empty there.
+// Graph shown on non-MOC, non-tag pages. Tag nodes are hidden globally (showTags:
+// false) so tag overview pages have no graph content; the condition below suppresses
+// the component on all tags/ pages to avoid rendering an empty graph there.
+// removeTags is retained for reference but is a no-op while showTags is false.
 const graphConfig = {
-  localGraph: { removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"], initialZoom: 1.3 },
-  globalGraph: { removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"] },
+  localGraph: { showTags: false, removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"], initialZoom: 1.3 },
+  globalGraph: { showTags: false, removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"] },
 }
 const GraphOnContentPages = ConditionalRender({
   component: Component.Graph(graphConfig),
-  // Hide on MOC pages (their nodes are filtered from the graph index, so the local
-  // graph is always empty there) and on the type/MOC tag index page (same reason:
-  // all nodes tagged type/MOC have hideInGraph:true, so the neighbourhood is empty).
-  // icm/* tag overview pages are handled correctly by graph.inline.ts, which exempts
-  // the current page's own tag from the removeTags filter.
+  // Hide on MOC pages (hideInGraph:true means the local graph is always empty)
+  // and on all tags/ pages (with showTags:false, tag slugs are not in the data
+  // map so the neighbourhood is empty regardless of which tag page is visited).
   condition: (props) =>
     props.fileData.frontmatter?.type !== "MOC" &&
-    props.fileData.slug !== "tags/type/MOC",
+    !props.fileData.slug?.startsWith("tags/"),
 })
 
 const TagListOnContentPages = ConditionalRender({

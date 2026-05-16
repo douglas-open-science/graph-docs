@@ -26,7 +26,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 - [x] add https://opendoar.ac.uk/
 - [x] Add re3data?
-- [ ] Add Dryad? https://fairsharing.org/10.25504/FAIRsharing.wkggtx — evaluate as `type/repository`, `domain/multimodal`; comparable to Zenodo and Figshare
+- [x] Add Dryad? https://fairsharing.org/10.25504/FAIRsharing.wkggtx — evaluate as `type/repository`, `domain/multimodal`; comparable to Zenodo and Figshare No: not directly relevant to neuroscience
 
 ### Content — new nodes
 
@@ -46,7 +46,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **Public-nEUro** (`Platforms/Public-nEUro.md`) — founding year and post-2027 funding horizon unconfirmed. Verify from primary source.
 - [ ] **NeuroMorpho.Org** (`Platforms/NeuroMorpho.md`) — NIH grant renewal status unconfirmable from public sources. Check periodically; update `status` field if funding lapses.
 - [ ] How to add https://scienceeurope.org/our-resources/practical-guide-to-the-international-alignment-of-research-data-management/
-- [ ] Neuromatch (see global south perspective)
+- [x] ~~add Neuromatch (see global south perspective)~~ — evaluated 2026-05-16. Fails Tests 1, 2, 4, and 5: primary activity is training, not data infrastructure; only connection is informal INCF listing (participation, not structural dependency); adding commits vault to all major neuroscience training programmes. Remains plain text in Global South.md.
 
 ### Content — quality
 
@@ -59,20 +59,32 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [x] **logo-dark.png** — dark mode logo pending export from `.ai` source. Drop `logo-dark.png` into `content/` when ready; `LogoTitle.tsx` already handles the toggle via `[saved-theme="dark"]`. ✓ 2026-05-13.
 - [ ] **SubMOC tag links: full prefixed label** — tag links under section headers in the directory index files currently display only the leaf (e.g. `institute` instead of `type/institute`). Current workaround uses wikilinks which render the full path but without tag-pill styling. Proper fix requires a custom Quartz component.
 - [x] Add full expanded graph in main panel in index.md
-- [ ] Remove type/perspective from graphs (currently already MOC is removed) 
-- [ ] Add expansion button in the graph in index.md, similar as in the widget in the right pane;l
-- [ ] Expansion button in graph widget in right panel (all except MOCs) should expand only the local graph, not the full graph
+- [x] Remove type/perspective from graphs (currently already MOC is removed) 
+- [x] Add expansion button in the graph in index.md, similar as in the widget in the right pane;l
+- [x] Expansion button in graph widget in right panel (all except MOCs) should expand only the local graph, not the full graph
+- [x] expansion button in right widget (and maybe hero graph) should zoom in, and perhaps add more depth — tried depth 2 / initialZoom 1; reverted. Depth 2 added confusion, zoom offset made nodes smaller. Modal now uses localGraph directly; interactive zoom available.
 
 ### Structural
 
 - [ ] **MOC.md**: add a "Computational neuroscience and reproducibility" structural axis (pending decision on `multimodal` domain above).
 - [ ] Add DMP and other content to glossary - how?
 - [x] Add metadata (number of nodes, connections, lines) in index.md
-- [ ] Remove nr of nodes column from index
+- [x] Remove nr of nodes column from index
 - [ ] Seemingly inconsistent use of #MOC and #type/MOC 
 ---
 
 ## Completed
+
+### 2026-05-16
+
+- **Perspectives — _Perspectives.md rewrite**: fragment bullets replaced with complete one-sentence descriptions for all 20 geographical and domain entries. First-person language removed; broken parallel grammar in intro fixed; warm contribution invitation restored using third-person phrasing. Domain bullet descriptions simplified to remove dense parenthetical node lists; each entry now describes scope rather than enumerating nodes.
+- **Perspectives — domain files, readability**: four domain perspective files edited. `Electrophysiology.md`: ICM-centric language removed from EEG101 sentence (Paris Brain Institute reference stripped from prose; expressed via `icm/participates` tag). `Genomics and Single-Cell Data.md`, `Reproducibility and Provenance.md`, `Data Description and Discoverability.md`: long sentences broken up, parenthetical node enumerations removed. Sections added to all three: `Genomics` gained `## Sequencing pipeline` and `## Single-cell data`; `Reproducibility` gained `## Advocacy and frameworks`, `## Pre-registration and protocols`, `## Computational provenance`; `Discoverability` gained `## Experiment-level description` and `## Repository and infrastructure`.
+- **Perspectives — hideInGraph**: `hideInGraph: true` added to all 20 individual perspective content files (Australia, Clinical Trials, Cognitive and Behavioural Neuroscience, Data Description and Discoverability, Electrophysiology, Europe, France, Genomics and Single-Cell Data, Germany, Global South, Health Data and Interoperability, Japan, Microscopy and Bioimaging, Netherlands, Neuroimaging Data, North America, Rare Disease and Phenotyping, Reproducibility and Provenance, Study Registration and Data Management, United Kingdom). Rationale documented in QUARTZ.md: perspective nodes created hub-based clustering that obscured the entity network.
+- **Quartz — graph**: `type/perspective` added to `removeTags` in both local and global graph configs (`quartz.layout.ts`). `Graph.tsx` expand button now renders `localGraph` config in overlay (local neighbourhood, not full vault graph). `index.md` hero graph wrapped in `.hero-graph-outer` with `.global-graph-icon` expand button and `.global-graph-outer` modal using full-graph config. `custom.scss` extended with `.hero-graph-outer` positioning CSS and standalone `.global-graph-outer` overlay rules. `QUARTZ.md` updated throughout.
+- **ADNI.md**: `Registered in: [[ClinicalTrials.gov]]` added to Connections (NCT00106899).
+- **LONI IDA.md**: `Integrates with: [[BIDS]]` added to Connections (BIDS-formatted downloads available via portal for ADNI3+ data).
+- **ENIGMA Consortium.md**: `## Connections` added (`Analyses data from: [[ADNI]]`, `Analyses data from: [[UK Biobank]]`, `Uses atlas from: [[Human Connectome Project]]`). Two fragment bullets in `## Key Outputs` rewritten as complete sentences. `## Selected Contributing Sites` section removed (ICM-centric language in a non-ICM node; connection expressed via `icm/participates` tag).
+- **Neuromatch**: evaluated against all six inclusion criteria. Does not qualify: primary activity is training, not data infrastructure; only connection is informal INCF TrainingSpace listing (participation-level); precedent would require adding all major neuroscience training programmes. Remains plain text in `Global South.md`.
 
 ### 2026-05-15
 

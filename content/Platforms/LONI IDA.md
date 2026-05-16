@@ -25,6 +25,7 @@ Beyond ADNI, the IDA hosts studies including PPMI (Parkinson's Progression Marke
 
 ## Connections
 - Primary access platform for: [[ADNI]]
+- Integrates with: [[BIDS]]
 
 ## Resources
 - https://ida.loni.usc.edu

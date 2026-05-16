@@ -31,8 +31,9 @@ Full custom layout. Key decisions:
 
 - **`HIDDEN_TAGS`** (`MOC`): tags that exist in frontmatter for Obsidian/Dataview use but should not appear as clickable pills on the published site. Applied via `TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) })`. Note: `type/MOC` is intentionally *not* in this set — it is shown as a tag pill on MOC pages so visitors can navigate to the `type/MOC` tag index.
 - **Explorer `filterFn`**: hides the `tags` index page and `CONTRIBUTE` from the sidebar. The CONTRIBUTE link is in the footer instead.
-- **Graph `removeTags`**: `icm/uses`, `icm/participates`, `MOC`, `type/MOC`, and `type/perspective` are stripped from the graph's tag-node list. `icm/` tags encode internal relationship types useful in Obsidian but not meaningful as graph nodes. `MOC`/`type/MOC` are structural tags. `type/perspective` is excluded so that Perspective content nodes appear as regular nodes in the graph rather than as tagged satellites of a structural tag node.
-- **`GraphOnContentPages`**: the Graph component is wrapped with `ConditionalRender` and suppressed on two kinds of pages: (1) pages where `frontmatter.type === "MOC"`; (2) the `tags/type/MOC` tag index page. `icm/*` tag overview pages are intentionally not excluded: `graph.inline.ts` handles them correctly by exempting the current page's own tag from `removeTags`.
+- **Graph `removeTags`**: retained for reference but is a no-op while `showTags: false`. The list (`icm/uses`, `icm/participates`, `MOC`, `type/MOC`, `type/perspective`) documents which tag nodes would be excluded if tags were re-enabled.
+- **Graph `showTags`**: set to `false` in both `localGraph` and `globalGraph`. Tag nodes were distorting the graph by creating artificial clustering hubs (similar to the problem previously identified with MOC and perspective nodes). With tags hidden, the graph shows only direct content-node relationships.
+- **`GraphOnContentPages`**: the Graph component is suppressed on pages where `frontmatter.type === "MOC"` and on all `tags/` pages. With `showTags: false`, tag overview pages have no graph content (tag slugs are absent from the data map), so the component is hidden there to avoid rendering an empty canvas. The previous specific exclusion of `tags/type/MOC` and the `icm/*` tag-page exemption in `graph.inline.ts` are both superseded by this broader rule.
 - **`TagListOnContentPages`**: the TagList component is wrapped with `ConditionalRender` and suppressed on all pages where `frontmatter.type === "MOC"`. MOC pages are structural index documents whose tag list adds no navigation value.
 - **Darkmode placement**: `Component.Darkmode()` sits at the bottom of the left column, after the Explorer. On desktop it appears below the file tree. On mobile (with the flex-wrap layout in `custom.scss`) it appears to the right of the Search bar on the second row beneath the logo.
 - **Mobile sidebar layout**: `Component.MobileOnly(Component.Spacer())` has been removed. The mobile layout is now controlled by CSS in `custom.scss`: the left sidebar wraps, the logo takes the full first row, and Search with Darkmode share the row below.
@@ -148,17 +149,7 @@ Three modifications have been made to this file.
 
 **1. `hideInGraph` filter:** nodes with `hideInGraph: true` are filtered from the `data` map before graph construction, so they never appear in the graph or generate edges.
 
-**2. Tag-page exemption:** when building the tag links for each node, tags listed in `removeTags` are normally excluded. However, if the current page is a tag overview page (e.g. `tags/icm/uses`), that page's own tag is exempted from the filter:
-
-```ts
-const currentTagSlug = slug.startsWith("tags/") ? slug.substring(5) : null
-
-const localTags = details.tags
-  .filter((tag) => !removeTags.includes(tag) || tag === currentTagSlug)
-  .map((tag) => simplifySlug(("tags/" + tag) as FullSlug))
-```
-
-Without this, `tags/icm/uses` and `tags/icm/participates` produce empty graphs: `removeTags` strips all edges connecting content nodes to those tag nodes globally, including during the BFS from those tag slugs. The exemption is self-correcting — it only activates when the current page IS the removed tag.
+**2. Tag-page exemption:** ~~removed~~. Previously, when building tag links for each node, if the current page was a tag overview page (e.g. `tags/icm/uses`) its own tag was exempted from the `removeTags` filter so the graph would not be empty. This exemption became dead code once `showTags: false` was set globally in `quartz.layout.ts`, and has been removed. The `if (showTags)` block itself is retained unchanged from upstream.
 
 **3. Initial zoom:** `D3Config` now accepts an optional `initialZoom` field (default `1`). When set, the zoom transform is applied immediately after the zoom behavior is attached, centred on the canvas midpoint:
 
@@ -187,7 +178,7 @@ At `initialZoom: 0.9` and `opacityScale: 1` this resolves to `0`, so labels fade
 
 The hero graph in `content/index.md` is wrapped in a `.hero-graph-outer` div that contains a `.global-graph-icon` button and is followed by a `.global-graph-outer` / `.global-graph-container` pair. Clicking the button calls the existing `renderGlobalGraph()` handler, which finds the `.global-graph-outer` by class name and renders the full graph into the overlay modal. No script changes were needed: because `index.md` is a MOC page, the `Graph` component is suppressed there, so the content-area `global-graph-outer` is the only one on that page and is unambiguously picked up by `getElementsByClassName`. CSS for `.hero-graph-outer` and the standalone `.global-graph-outer` is in `custom.scss`.
 
-The right-panel expand button (`global-graph-icon` in `Graph.tsx`) now passes the `localGraph` config (not `globalGraph`) to the `global-graph-container`. Clicking expand on a content page shows the local neighbourhood (depth 1) in a full-screen overlay rather than the full vault graph. The full vault graph remains accessible on the index page via its hero graph expand button.
+The right-panel expand button (`global-graph-icon` in `Graph.tsx`) passes an `expandedGraph` config to the `global-graph-container`. `expandedGraph` inherits all `localGraph` settings and overrides only `initialZoom: 2`, making the same depth-1 neighbourhood fill the larger 80vh canvas proportionally. The user can zoom further interactively. The full vault graph remains accessible on the index page via its hero graph expand button.
 
 **Affected pages** (for the `hideInGraph` filter). The following pages carry `hideInGraph: true` in their frontmatter:
 

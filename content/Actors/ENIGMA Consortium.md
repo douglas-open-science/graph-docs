@@ -20,12 +20,14 @@ tags:
 ENIGMA conducts coordinated neuroimaging and genetics studies across 45+ working groups and hundreds of sites using federated meta-analysis: sites share derived statistics rather than raw data, enabling population-scale power while preserving privacy.
 
 ## Key Outputs
-- Over 200 publications on brain structure in psychiatric and neurological disorders.
-- ENIGMA Toolbox (open-source surface-based analysis).
-- Harmonised MRI acquisition protocols and processing pipelines.
+- Over 200 publications on brain structure in psychiatric and neurological disorders have been produced across ENIGMA working groups.
+- The ENIGMA Toolbox is an open-source toolset for surface-based neuroimaging analysis and contextualisation of findings against ENIGMA normative data.
+- ENIGMA maintains harmonised MRI acquisition protocols and standardised processing pipelines for use across contributing sites.
 
-## Selected Contributing Sites
-Researchers affiliated with Paris Brain Institute appear as named authors in ENIGMA-MDD (Major Depressive Disorder), ENIGMA-STB (Suicidal Thoughts and Behaviours), and ENIGMA-TS (Tourette Syndrome) working group publications.
+## Connections
+- Analyses data from: [[ADNI]]
+- Analyses data from: [[UK Biobank]]
+- Uses atlas from: [[Human Connectome Project]]
 
 ## Resources
 - https://enigma.ini.usc.edu
