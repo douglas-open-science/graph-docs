@@ -36,8 +36,8 @@ export const sharedPageComponents: SharedLayout = {
 // Graph shown on non-MOC pages only; MOC pages have no graph content (their node is
 // hidden from the index), so the local graph would always be empty there.
 const graphConfig = {
-  localGraph: { removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC"], initialZoom: 1.3 },
-  globalGraph: { removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC"] },
+  localGraph: { removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"], initialZoom: 1.3 },
+  globalGraph: { removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"] },
 }
 const GraphOnContentPages = ConditionalRender({
   component: Component.Graph(graphConfig),

@@ -31,7 +31,7 @@ Full custom layout. Key decisions:
 
 - **`HIDDEN_TAGS`** (`MOC`): tags that exist in frontmatter for Obsidian/Dataview use but should not appear as clickable pills on the published site. Applied via `TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) })`. Note: `type/MOC` is intentionally *not* in this set — it is shown as a tag pill on MOC pages so visitors can navigate to the `type/MOC` tag index.
 - **Explorer `filterFn`**: hides the `tags` index page and `CONTRIBUTE` from the sidebar. The CONTRIBUTE link is in the footer instead.
-- **Graph `removeTags`**: `icm/uses`, `icm/participates`, `MOC`, and `type/MOC` are stripped from the graph's tag-node list. `icm/` tags encode internal relationship types useful in Obsidian but not meaningful as graph nodes. `MOC`/`type/MOC` are structural tags, not domain concepts.
+- **Graph `removeTags`**: `icm/uses`, `icm/participates`, `MOC`, `type/MOC`, and `type/perspective` are stripped from the graph's tag-node list. `icm/` tags encode internal relationship types useful in Obsidian but not meaningful as graph nodes. `MOC`/`type/MOC` are structural tags. `type/perspective` is excluded so that Perspective content nodes appear as regular nodes in the graph rather than as tagged satellites of a structural tag node.
 - **`GraphOnContentPages`**: the Graph component is wrapped with `ConditionalRender` and suppressed on two kinds of pages: (1) pages where `frontmatter.type === "MOC"`; (2) the `tags/type/MOC` tag index page. `icm/*` tag overview pages are intentionally not excluded: `graph.inline.ts` handles them correctly by exempting the current page's own tag from `removeTags`.
 - **`TagListOnContentPages`**: the TagList component is wrapped with `ConditionalRender` and suppressed on all pages where `frontmatter.type === "MOC"`. MOC pages are structural index documents whose tag list adds no navigation value.
 - **Darkmode placement**: `Component.Darkmode()` sits at the bottom of the left column, after the Explorer. On desktop it appears below the file tree. On mobile (with the flex-wrap layout in `custom.scss`) it appears to the right of the Search bar on the second row beneath the logo.
@@ -185,6 +185,10 @@ At `initialZoom: 0.9` and `opacityScale: 1` this resolves to `0`, so labels fade
 
 **5. Hero graph container:** The `nav` event listener now also scans for `.hero-graph-container` elements and renders the full graph (depth: -1) into them using the same `renderGraph()` path as the local sidebar graph. Cleanup is registered in `localGraphCleanups` so the PixiJS application is destroyed on SPA navigation. The hero graph is configured via a `data-cfg` attribute on the div, exactly like `graph-container` and `global-graph-container`. See `content/index.md` for the div and `custom.scss` for its sizing CSS.
 
+The hero graph in `content/index.md` is wrapped in a `.hero-graph-outer` div that contains a `.global-graph-icon` button and is followed by a `.global-graph-outer` / `.global-graph-container` pair. Clicking the button calls the existing `renderGlobalGraph()` handler, which finds the `.global-graph-outer` by class name and renders the full graph into the overlay modal. No script changes were needed: because `index.md` is a MOC page, the `Graph` component is suppressed there, so the content-area `global-graph-outer` is the only one on that page and is unambiguously picked up by `getElementsByClassName`. CSS for `.hero-graph-outer` and the standalone `.global-graph-outer` is in `custom.scss`.
+
+The right-panel expand button (`global-graph-icon` in `Graph.tsx`) now passes the `localGraph` config (not `globalGraph`) to the `global-graph-container`. Clicking expand on a content page shows the local neighbourhood (depth 1) in a full-screen overlay rather than the full vault graph. The full vault graph remains accessible on the index page via its hero graph expand button.
+
 **Affected pages** (for the `hideInGraph` filter). The following pages carry `hideInGraph: true` in their frontmatter:
 
 | File | Role |
@@ -195,6 +199,8 @@ At `initialZoom: 0.9` and `opacityScale: 1` this resolves to `0`, so labels fade
 | `content/Platforms/_Platforms.md` | Platforms sub-MOC |
 | `content/Governance/_Governance.md` | Governance sub-MOC |
 | `content/Perspectives/_Perspectives.md` | Perspectives sub-MOC |
+
+All 20 individual Perspective pages (e.g. `France.md`, `Neuroimaging Data.md`) also carry `hideInGraph: true`. Perspective pages are curatorial overviews that link to many entity nodes; leaving them in the graph creates artificial clustering around those overview hubs rather than reflecting the entity network itself. Perspective pages remain fully navigable and their backlinks are unaffected — only the graph node and its edges are suppressed.
 
 Any new MOC or structural index page added to the vault should also receive `hideInGraph: true`.
 

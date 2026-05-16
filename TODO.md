@@ -60,9 +60,9 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **SubMOC tag links: full prefixed label** — tag links under section headers in the directory index files currently display only the leaf (e.g. `institute` instead of `type/institute`). Current workaround uses wikilinks which render the full path but without tag-pill styling. Proper fix requires a custom Quartz component.
 - [x] Add full expanded graph in main panel in index.md
 - [ ] Remove type/perspective from graphs (currently already MOC is removed) 
-- [ ] Add expansion button in graph in index.md
-- [ ] Expansion button in graph widget should expand only local graph, not full graph
-- [ ] Graph widget should not show all labels in muted grey background, only fujlly when selectged by hovering sismilar as main graph in index.ms
+- [ ] Add expansion button in the graph in index.md, similar as in the widget in the right pane;l
+- [ ] Expansion button in graph widget in right panel (all except MOCs) should expand only the local graph, not the full graph
+
 ### Structural
 
 - [ ] **MOC.md**: add a "Computational neuroscience and reproducibility" structural axis (pending decision on `multimodal` domain above).

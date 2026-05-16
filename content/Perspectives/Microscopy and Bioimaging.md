@@ -1,4 +1,5 @@
 ---
+hideInGraph: true
 tags:
   - type/perspective
   - domain/bioimaging
