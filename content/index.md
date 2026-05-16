@@ -15,28 +15,24 @@ tags:
 # Open Neuroscience Graph
 Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. Are you lost? This is why this site is here! It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today. Whether you are a researcher, data steward or developer, this site can help you understand and navigate the ecosystem.
 
-## Scope
-The graph aims to cover the full (global) **open neuroscience** ecosystem. However, it currently maintains a particular depth in the French and European context, due to my physical location. However, there are systemic issues in [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) as well. Please feel free to contact me if you have content to make this graph (and the field) more inclusive.
-
 ## Open neuroscience as an interconnected network
-Each entity is a "node" in the open science network, or "graph". The connections between nodes reflect real relationships: a platform implements a standard, an infrastructure endorses a policy, and a repository uses a file format. The graph view (top right in most pages) makes these connections visible (and you can click them to navigate). 
+Each entity is rendered as a node in the open science network. The connections between nodes reflect real relationships: a platform implements a standard, an infrastructure endorses a policy, and a repository uses a file format. The graph currently covers 235 entity nodes across four directories, 20 Perspectives and an exhaustive [[glossary]].
 
-## Open neuroscience abbreviations...
-What's up with all these abbreviations? Lost already? Then check the [[glossary]].
+<div class="hero-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.5,"centerForce":0.2,"linkDistance":30,"fontSize":0.6,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.9,"removeTags":[]}'></div>
 
-## Navigating by directory
+## Directories
 Nodes are organised across directories, each with a curated summary.
 
-| Directory                       | Description                                                                |
-| ------------------------------- | -------------------------------------------------------------------------- |
-| [[_Actors\|Actors]]             | Research institutes, consortia, initiatives, biobanks and core facilities. |
-| [[_Standards\|Standards]]       | Data format standards, terminologies, ontologies, and metadata frameworks  |
-| [[_Platforms\|Platforms]]       | Repositories, data platforms, and clinical data capture systems            |
-| [[_Governance\|Governance]]     | (Inter-)national infrastructures, policies, working groups, and frameworks |
-| [[_Perspectives\|Perspectives]] | Overviews by geography and research or data domain.                        |
+| Directory                       | Description                                                                | Nodes |
+| ------------------------------- | -------------------------------------------------------------------------- | ----: |
+| [[_Actors\|Actors]]             | Research institutes, consortia, initiatives, biobanks and core facilities. | 34    |
+| [[_Standards\|Standards]]       | Data format standards, terminologies, ontologies, and metadata frameworks  | 59    |
+| [[_Platforms\|Platforms]]       | Repositories, data platforms, and clinical data capture systems            | 69    |
+| [[_Governance\|Governance]]     | (Inter-)national infrastructures, policies, working groups, and frameworks | 73    |
+| [[_Perspectives\|Perspectives]] | Overviews by geography and research or data domain.                        | 20    |
 
-## Navigating by tags
-Each node is tagged with the type of entity (`#type/`), and its research domain or topic (`domain/`). Use these tags to filter and slice across the graph. Clicking any tag opens an index of all tagged nodes. 
+## Tags
+Each node is tagged with the type of entity (`#type/`), and its research domain or topic (`domain/`). Clicking any tag opens an index of all tagged nodes. 
 
 ### Entity type
 
@@ -57,7 +53,7 @@ Each node is tagged with the type of entity (`#type/`), and its research domain 
 | [[tags/type/biobank\|type/biobank]]               | Biospecimen or cohort collection providing data access to researchers       |
 | [[tags/type/perspective\|type/perspective]]       | Curated thematic or geographic overview (Perspectives directory only)       |
 
-### Research or data domain
+### Entity domain
 
 | Value                                                       | Description                                                                         |
 | ----------------------------------------------------------- | ----------------------------------------------------------------------------------- |
@@ -79,8 +75,8 @@ The `icm/` tag is used to map our institute onto this graph, but can be ignored.
 | [[tags/icm/uses\|icm/uses]]                 | ICM actively uses this resource                        |
 | [[tags/icm/participates\|icm/participates]] | ICM participates in this initiative or governance body |
 
-## Navigating with Dataview
-Each node has a YAML frontmatter that are to search and maintain the database using queries via the Dataview [Obsidian](https://obsidian.md/) plugin. These fields are not rendered on the published site. The fields are shown below. For further explanation and examples see [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/DATAVIEW.md)
+## Dataview
+Each node has a YAML frontmatter that can be used to make queries via the Dataview [Obsidian](https://obsidian.md/) plugin. These fields are not rendered on the published site. The fields are shown below. For further explanation and examples see [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/DATAVIEW.md)
 
 | Field           | Description                                                                                                                                      |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -94,7 +90,7 @@ Each node has a YAML frontmatter that are to search and maintain the database us
 | `last_reviewed` | Date of last fact-check pass (`YYYY-MM-DD`)                                                                                                      |
 
 ## Contributing
-Technical details, rules and conventions are documented in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) for those who would like to know more, or who would like to contribute.
+Technical details, rules and conventions for contributing and documenting nodes can be found in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
 
 ## Citing
 Please cite this work as:

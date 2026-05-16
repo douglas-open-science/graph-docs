@@ -386,6 +386,7 @@ Wikilinks in the Overview and descriptive sections are permitted only when the t
 ## Publishing Checklist
 Before publishing a new node:
 
+- [ ] Node count in `content/index.md` updated (Navigating by directory table + summary sentence in the network section)
 - [ ] Frontmatter is complete and valid YAML (no wikilinks in YAML values)
 - [ ] Title follows the naming convention (abbreviation-primary or name-primary)
 - [ ] Overview is written in prose, not bullet points

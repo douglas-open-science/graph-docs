@@ -25,7 +25,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [x] ~~Add "Science Europe" DMP~~ — subsumed into Science Europe node above.
 
 - [ ] add https://opendoar.ac.uk/
-- [ ] Add re3data?
+- [x] Add re3data?
 - [ ] Add Dryad? https://fairsharing.org/10.25504/FAIRsharing.wkggtx — evaluate as `type/repository`, `domain/multimodal`; comparable to Zenodo and Figshare
 
 ### Content — new nodes

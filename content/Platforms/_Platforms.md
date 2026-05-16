@@ -38,6 +38,7 @@ Cross-domain tools for data management planning, persistent identification, and 
 - [[RDMkit]] is the [[ELIXIR]] research data management toolkit providing life sciences FAIR guidance, with French resources maintained by [[IFB]].
 - [[re3data]] is the global registry of over 3,000 research data repositories across all disciplines, the standard reference for identifying appropriate repositories recommended by funders and publishers worldwide.
 - [[Open Neuroscience]] (open-neuroscience.com) is a community-led database of open-source neuroscience projects spanning hardware, software, analysis tools, and data repositories, available in English and Portuguese.
+- [[OpenDOAR]] is the global quality-assured directory of open access publication repositories, operated by Jisc, used by funders and publishers to verify cOAlition S-compliant deposit routes.
 
 ## Neuroimaging repositories
 Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related modalities.

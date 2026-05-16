@@ -285,10 +285,16 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
 
     const defaultScale = 1 / scale
     const activeScale = defaultScale * 1.1
-    for (const n of nodeRenderData) {
-      const nodeId = n.simulationData.id
+    // Mirror the zoom-handler formula so labels return to zoom-based opacity on
+    // pointerleave. Tweening to n.label.alpha would freeze labels at 1 after hover.
+    const currentZoomScale = currentTransform.k * opacityScale
+    const restingAlpha = Math.max((currentZoomScale - 1) / 3.75, 0)
 
-      if (hoveredNodeId === nodeId) {
+    for (const n of nodeRenderData) {
+      // Show labels for the hovered node AND all direct neighbours.
+      // n.active is set to true for both by updateHoverInfo().
+      // Upstream only showed the exact hovered node (hoveredNodeId === nodeId).
+      if (n.active) {
         tweenGroup.add(
           new Tweened<Text>(n.label).to(
             {
@@ -302,7 +308,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
         tweenGroup.add(
           new Tweened<Text>(n.label).to(
             {
-              alpha: n.label.alpha,
+              alpha: restingAlpha,
               scale: { x: defaultScale, y: defaultScale },
             },
             100,
@@ -598,6 +604,12 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     cleanupLocalGraphs()
     const localGraphContainers = document.getElementsByClassName("graph-container")
     for (const container of localGraphContainers) {
+      localGraphCleanups.push(await renderGraph(container as HTMLElement, slug))
+    }
+    const heroGraphContainers = document.getElementsByClassName("hero-graph-container")
+    // Hero graph: full-vault graph embedded directly in content (e.g. index.md).
+    // Uses the same renderGraph() path as the local graph; cleanup is shared.
+    for (const container of heroGraphContainers) {
       localGraphCleanups.push(await renderGraph(container as HTMLElement, slug))
     }
   }

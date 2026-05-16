@@ -170,6 +170,21 @@ canvasSelection.call(zoomBehavior.transform, zoomIdentity.translate(tx, ty).scal
 
 The local graph uses `initialZoom: 1.3`, equivalent to approximately two scroll-wheel ticks up from the default (`2^0.2 ≈ 1.15` per tick). The global graph uses the default of `1`. Adjust `initialZoom` in `graphConfig` in `quartz.layout.ts` to tune.
 
+**4. Label hover — neighbour labels and correct resting opacity:** Two related fixes to `renderLabels()`.
+
+First, the condition that determines which labels become visible on hover was changed from `hoveredNodeId === nodeId` (exact hovered node only) to `n.active` (hovered node plus all direct neighbours). `n.active` is already set for both by `updateHoverInfo()`, so no data-structure change was needed.
+
+Second, the tween target for non-active labels was changed from `n.label.alpha` (the label's current alpha) to `restingAlpha` (computed from `currentTransform`). The original code froze labels at alpha 1 after hover because `n.label.alpha` was already 1 at the moment `pointerleave` fired — the tween target equalled the current value and nothing changed. The fix mirrors the formula already used in the zoom handler:
+
+```ts
+const currentZoomScale = currentTransform.k * opacityScale
+const restingAlpha = Math.max((currentZoomScale - 1) / 3.75, 0)
+```
+
+At `initialZoom: 0.9` and `opacityScale: 1` this resolves to `0`, so labels fade out cleanly on pointerleave. If the user has zoomed in before hovering, `restingAlpha` is correctly non-zero and labels return to whatever the zoom level warrants.
+
+**5. Hero graph container:** The `nav` event listener now also scans for `.hero-graph-container` elements and renders the full graph (depth: -1) into them using the same `renderGraph()` path as the local sidebar graph. Cleanup is registered in `localGraphCleanups` so the PixiJS application is destroyed on SPA navigation. The hero graph is configured via a `data-cfg` attribute on the div, exactly like `graph-container` and `global-graph-container`. See `content/index.md` for the div and `custom.scss` for its sizing CSS.
+
 **Affected pages** (for the `hideInGraph` filter). The following pages carry `hideInGraph: true` in their frontmatter:
 
 | File | Role |
@@ -190,7 +205,7 @@ Any new MOC or structural index page added to the vault should also receive `hid
 When rebasing onto a newer Quartz version:
 
 1. **`contentIndex.tsx`** — check whether `ContentDetails` or the emit loop changed. Re-apply the `hideInGraph` field and the frontmatter read.
-2. **`graph.inline.ts`** — check whether the `data` map construction or the tag-link loop changed. Re-apply the `hideInGraph` filter, the `currentTagSlug` exemption in the `removeTags` filter, and the `initialZoom` transform block.
+2. **`graph.inline.ts`** — check whether the `data` map construction, the tag-link loop, or `renderLabels()` changed. Re-apply: the `hideInGraph` filter; the `currentTagSlug` exemption in the `removeTags` filter; the `initialZoom` transform block; the `n.active` condition and `restingAlpha` formula in `renderLabels()`; and the `.hero-graph-container` scan in the `nav` listener.
 3. **`FolderMocSlug`** — verify that `simplifySlug()`, `AliasRedirects`, and the `data-slug` attribute on the body element still behave as expected. The transformer is self-contained so re-applying it is low risk.
 4. Custom components in `quartz/components/` are additive and do not touch upstream files. They should survive upgrades without changes.
 5. Delete `quartz/plugins/transformers/folderMocSlug - Copy.ts` if it is still present.

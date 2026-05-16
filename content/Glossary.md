@@ -129,6 +129,10 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Commissariat à l'énergie atomique et aux énergies alternatives | [[CEA]] |
 | CONP | [[CONP\|Canadian Open Neuroscience Platform]] |
 | Connectivity Informatics Technology Initiative File Format | [[CIFTI]] |
+| COAR | [[COAR\|Confederation of Open Access Repositories]] |
+| COAR Notify | [[COAR]] |
+| COAR Vocabularies | [[COAR]] |
+| Confederation of Open Access Repositories | [[COAR]] |
 | CoSO | [[CoSO\|Comité pour la Science Ouverte]] |
 | CRAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
 | CSP | [[Code de la Sante Publique\|Code de la Santé Publique]] |
@@ -420,11 +424,15 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Open Biological and Biomedical Ontology Foundry | [[OBO Foundry]] |
 | Open Brain Consent | [[Open Brain Consent]] |
 | Open Microscopy Environment | [[OME]] |
+| Open Neuroscience | [[Open Neuroscience]] |
+| open-neuroscience.com | [[Open Neuroscience]] |
 | Open Researcher and Contributor ID | [[ORCID]] |
 | Open Science Framework | [[OSF]] |
 | openEHR | [[openEHR]] |
 | openMINDS | [[openMINDS\|Open Metadata Initiative for Neuroscience Data Structures]] |
 | OpenAIRE | [[OpenAIRE]] |
+| OpenDOAR | [[OpenDOAR\|Directory of Open Access Repositories]] |
+| Directory of Open Access Repositories | [[OpenDOAR]] |
 | OpenNeuro | [[OpenNeuro]] |
 | OPIDoR | [[OPIDoR]] |
 | ORCID | [[ORCID\|Open Researcher and Contributor ID]] |
@@ -457,6 +465,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | RDA | [[RDA\|Research Data Alliance]] |
 | RDG | [[Recherche Data Gouv]] |
 | RDMkit | [[RDMkit\|ELIXIR Research Data Management Toolkit]] |
+| re3data | [[re3data\|Registry of Research Data Repositories]] |
+| re3data.org | [[re3data]] |
+| Registry of Research Data Repositories | [[re3data]] |
 | Recherche Data Gouv | [[Recherche Data Gouv]] |
 | Recommended Metadata for Biological Images | [[REMBI]] |
 | REDCap | [[REDCap\|Research Electronic Data Capture]] |
@@ -487,6 +498,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | SAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
 | SAM-BAM-CRAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
 | San Francisco Declaration on Research Assessment | [[DORA]] |
+| Science Europe | [[Science Europe]] |
 | SDS | [[SPARC SDS\|SPARC Data Structure]] |
 | Second PNSO | [[Ouvrir la Science]] |
 | Sequence Alignment Map / Binary Alignment Map / CRAM | [[SAM-BAM-CRAM]] |

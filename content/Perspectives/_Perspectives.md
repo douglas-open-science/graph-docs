@@ -9,7 +9,7 @@ tags:
 
 # Perspectives
 
-Here you find curated overviews of the open neuroscience ecosystem, from two complementary angles: geographical perspectives describe the ecosystem as it exists in a country or region, and domain perspective on data and research.
+Here you find curated overviews of the open neuroscience ecosystem, from two complementary angles: geographical perspectives describe the ecosystem as it exists in a country or region, and domain perspective on data and research. Currently the vault maintains a particular depth in the French and European context. This is due to my physical location, but also systemic issues in [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science). Please contact me if you have content to make this graph (and the field) more inclusive.
 
 ## Geographical
 - [[France]]
