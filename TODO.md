@@ -24,7 +24,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [x] ~~Investigate https://open-neuroscience.com/en/~~ — evaluated: **add as a node**. User-led, community-curated database of open-source neuroscience projects (hardware, software, analysis tools). GitHub-based, active as of 2026, multilingual (English, Portuguese). Distinct from NITRC (neuroimaging tools), NIF (broader framework), Neurostars (Q&A). Direct connections: INCF (lists KnowledgeSpace, TrainingSpace, NeuroStars), DANDI Archive, NeuroML. Proposed: `type/platform`, `domain/multimodal`. Note Portuguese version and FENS/ERM conference coverage — relevant for Global South.md.
 - [x] ~~Add "Science Europe" DMP~~ — subsumed into Science Europe node above.
 
-- [ ] add https://opendoar.ac.uk/
+- [x] add https://opendoar.ac.uk/
 - [x] Add re3data?
 - [ ] Add Dryad? https://fairsharing.org/10.25504/FAIRsharing.wkggtx — evaluate as `type/repository`, `domain/multimodal`; comparable to Zenodo and Figshare
 
@@ -45,10 +45,12 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **G-Node** (`Platforms/G-Node.md`) — 10-year preservation and GDPR claims are from the Recherche Data Gouv spreadsheet, not from G-Node's own documentation. Verify from primary source before setting `verified: true`.
 - [ ] **Public-nEUro** (`Platforms/Public-nEUro.md`) — founding year and post-2027 funding horizon unconfirmed. Verify from primary source.
 - [ ] **NeuroMorpho.Org** (`Platforms/NeuroMorpho.md`) — NIH grant renewal status unconfirmable from public sources. Check periodically; update `status` field if funding lapses.
+- [ ] How to add https://scienceeurope.org/our-resources/practical-guide-to-the-international-alignment-of-research-data-management/
+- [ ] Neuromatch (see global south perspective)
 
 ### Content — quality
 
-- [ ] Many perspective pages are dense prose  - should be revisited for clarity.
+- [x] Many perspective pages are dense prose  - should be revisited for clarity.
 - [ ] **`multimodal` domain audit** — `multimodal` currently acts as a catch-all, discarding domain information that specific tags would preserve. Consider replacing with exhaustive specific tagging. Genuinely domain-agnostic platforms (Zenodo, HAL, Dublin Core) are the hard case: options include exhaustive tagging, omitting `domain` entirely, or a dedicated `infrastructure` value. Requires auditing ~40 nodes and updating CONTRIBUTE.md vocabulary.
 - [ ] **Global South.md** — perspective document intentionally sparse. Expand as new nodes are added. IDOR (Brazil) is the most natural next addition.
 
@@ -56,12 +58,18 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 - [x] **logo-dark.png** — dark mode logo pending export from `.ai` source. Drop `logo-dark.png` into `content/` when ready; `LogoTitle.tsx` already handles the toggle via `[saved-theme="dark"]`. ✓ 2026-05-13.
 - [ ] **SubMOC tag links: full prefixed label** — tag links under section headers in the directory index files currently display only the leaf (e.g. `institute` instead of `type/institute`). Current workaround uses wikilinks which render the full path but without tag-pill styling. Proper fix requires a custom Quartz component.
-- [ ] Add full expanded graph in main panel in index.md
+- [x] Add full expanded graph in main panel in index.md
+- [ ] Remove type/perspective from graphs (currently already MOC is removed) 
+- [ ] Add expansion button in graph in index.md
+- [ ] Expansion button in graph widget should expand only local graph, not full graph
+- [ ] Graph widget should not show all labels in muted grey background, only fujlly when selectged by hovering sismilar as main graph in index.ms
 ### Structural
 
 - [ ] **MOC.md**: add a "Computational neuroscience and reproducibility" structural axis (pending decision on `multimodal` domain above).
 - [ ] Add DMP and other content to glossary - how?
-- [ ] Add metadata (number of nodes, connections, lines) in index.md
+- [x] Add metadata (number of nodes, connections, lines) in index.md
+- [ ] Remove nr of nodes column from index
+- [ ] Seemingly inconsistent use of #MOC and #type/MOC 
 ---
 
 ## Completed

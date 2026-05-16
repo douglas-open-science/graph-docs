@@ -42,7 +42,7 @@ Sorbonne Université is one of [[Paris Brain Institute|ICM]]'s five founding and
 - Masters and doctoral programmes in neuroscience and clinical research train [[Paris Brain Institute|ICM]]'s next generation of researchers
 
 ## Key Research Structures
-- [[Paris Brain Institute]] covers brain and spine neuroscience.
+- [[Paris Brain Institute]] covers brain neuroscience.
 - [[Institut de Myologie]] covers neuromuscular diseases.
 - APHP.Sorbonne Université is the clinical research partnership with [[AP-HP]].
 - Multiple joint CNRS/Inserm UMR units are hosted at Sorbonne Université campuses.

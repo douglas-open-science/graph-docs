@@ -23,13 +23,13 @@ Each entity is rendered as a node in the open science network. The connections b
 ## Directories
 Nodes are organised across directories, each with a curated summary.
 
-| Directory                       | Description                                                                | Nodes |
-| ------------------------------- | -------------------------------------------------------------------------- | ----: |
-| [[_Actors\|Actors]]             | Research institutes, consortia, initiatives, biobanks and core facilities. | 34    |
-| [[_Standards\|Standards]]       | Data format standards, terminologies, ontologies, and metadata frameworks  | 59    |
-| [[_Platforms\|Platforms]]       | Repositories, data platforms, and clinical data capture systems            | 69    |
-| [[_Governance\|Governance]]     | (Inter-)national infrastructures, policies, working groups, and frameworks | 73    |
-| [[_Perspectives\|Perspectives]] | Overviews by geography and research or data domain.                        | 20    |
+| Directory                       | Description                                                                |
+| ------------------------------- | -------------------------------------------------------------------------- |
+| [[_Actors\|Actors]]             | Research institutes, consortia, initiatives, biobanks and core facilities. |
+| [[_Standards\|Standards]]       | Data format standards, terminologies, ontologies, and metadata frameworks  |
+| [[_Platforms\|Platforms]]       | Repositories, data platforms, and clinical data capture systems            |
+| [[_Governance\|Governance]]     | (Inter-)national infrastructures, policies, working groups, and frameworks |
+| [[_Perspectives\|Perspectives]] | Overviews by geography and research or data domain.                        |
 
 ## Tags
 Each node is tagged with the type of entity (`#type/`), and its research domain or topic (`domain/`). Clicking any tag opens an index of all tagged nodes. 
