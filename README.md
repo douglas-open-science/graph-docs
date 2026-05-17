@@ -29,4 +29,5 @@ Thanks to the following people for comments, suggestions, and contributions:
 - Robert Oostenveld (Donders)
 - Jean-Baptiste Poline (TOSI)
 - Lamia Sasaoud (DAC)
+- Samon Takahashi
 - Zahia Yanes (DAC)

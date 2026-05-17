@@ -41,7 +41,7 @@ const defaultOptions: GraphOptions = {
     showTags: true,
     removeTags: [],
     focusOnHover: false,
-    enableRadial: false,
+    enableRadial: true,
   },
   globalGraph: {
     drag: true,
