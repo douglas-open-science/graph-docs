@@ -26,7 +26,7 @@ Mission Lucidity's programme rests on three pillars. Nanoscale technologies appl
 As a CURE-ND member, Mission Lucidity participates in shared ECR training, joint scientific workshops, and cross-institutional data and expertise exchange with DZNE, Paris Brain Institute, and UK DRI.
 
 ## Connections
-- Alliance: [[CURE-ND]]
+- relatedTo: [[CURE-ND]]
 
 ## Resources
 - https://www.missionlucidity.com/about

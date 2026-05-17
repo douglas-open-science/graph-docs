@@ -34,7 +34,6 @@ Dublin Core is a metadata standard providing 15 basic elements (title, creator, 
 | `dc:rights` | License | "CC BY 4.0" |
 
 ## Connections
-- Extended by: [[DCAT]] (adds dataset-specific concepts)
 
 ## Resources
 - https://dublincore.org

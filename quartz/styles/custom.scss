@@ -8,10 +8,10 @@
 // Edit the values here to change the colours; edit nodeColorMap in graph.inline.ts
 // to change which type/ tags map to which category.
 :root {
-  --color-node-standard:   #4878c0;   // standards, terminologies, frameworks  → blue
-  --color-node-platform:   #3a9c6d;   // platforms, repositories, facilities   → green
-  --color-node-governance: #c07830;   // governance, infrastructure, policy    → amber
-  --color-node-actor:      #8855b8;   // institutes, consortia, initiatives    → purple
+  --color-node-standard:   #4878c0;   // fileformat, ontology, datamodel, protocol        → blue
+  --color-node-platform:   #3a9c6d;   // repository, tool                                 → green
+  --color-node-governance: #c07830;   // policy, principles, network, working-group       → amber
+  --color-node-actor:      #8855b8;   // institute, consortium, programme, biobank, facility → purple
 }
 
 [saved-theme="dark"] {
@@ -19,6 +19,20 @@
   --color-node-platform:   #65bf94;
   --color-node-governance: #dea860;
   --color-node-actor:      #aa7ed8;
+}
+
+// Mobile: stack right-sidebar widgets (graph, tags, backlinks) vertically.
+// Without this, Quartz places them in a flex row on narrow screens which
+// squeezes the graph and tag list together horizontally.
+@media all and (max-width: 800px) {
+  .sidebar.right {
+    flex-direction: column;
+    gap: 1rem;
+
+    & > * {
+      width: 100%;
+    }
+  }
 }
 
 // Shared coloured dot — used in the graph legend and in index.md tables.

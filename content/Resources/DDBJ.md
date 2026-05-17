@@ -22,7 +22,7 @@ The DNA Data Bank of Japan (DDBJ) is Japan's national nucleotide sequence databa
 DDBJ operates several specialised archives under a unified submission portal (D-way). The core DDBJ database archives annotated nucleotide sequences, equivalent to GenBank and [[ENA]]. DRA (DDBJ Sequence Read Archive) stores sequencing data at two levels: raw reads in [[FASTQ]] format as the direct sequencer output, and aligned reads in [[SAM-BAM-CRAM]] format after mapping to a reference genome. It is equivalent to NCBI SRA and [[ENA]]. GEA (Genomic Expression Archive) hosts functional genomics data including RNA-seq and microarray datasets, equivalent to [[NCBI GEO]]. JGA (Japanese Genotype-phenotype Archive) provides controlled-access storage for sensitive human genomic and phenotypic data, equivalent to [[EGA]].
 
 ## Connections
-- Part of: INSDC (with [[NCBI GEO|NCBI SRA]] and [[ENA]] / [[EMBL]]-EBI; see https://www.insdc.org)
+- isPartOf: INSDC (with [[NCBI GEO|NCBI SRA]] and [[ENA]] / [[EMBL]]-EBI; see https://www.insdc.org)
 - Controlled-access equivalent: JGA (equivalent to [[EGA]])
 - Open-access expression data: GEA (equivalent to [[NCBI GEO]])
 

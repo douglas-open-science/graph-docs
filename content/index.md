@@ -16,7 +16,7 @@ tags:
 Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, repositories and tools, coordinating networks, policies, and research actors that shape the field today. Whether you are a researcher, data steward or developer, this site can help you understand and navigate the ecosystem.
 
 ## Open neuroscience as an interconnected network
-Each entity is rendered as a node in the open science network. The connections between nodes reflect real relationships: a platform implements a standard, an infrastructure endorses a policy, and a repository uses a file format. The graph currently covers 235 entity nodes across four directories, 20 Perspectives and an exhaustive [[glossary]].
+Each entity is a node in the open science network, and each connection represents a typed, verified relationship — a repository accepts data in a standard format, a working group governs a specification, a policy recommends a repository. Relationship types are drawn from a controlled predicate vocabulary combining terms from FAIRsharing, schema.org, and DCTerms, supplemented by governance-specific predicates, to support interoperability with open science registries and knowledge graphs. The graph currently covers 235 entity nodes across four directories, 20 Perspectives and an exhaustive [[glossary]].
 
 <div class="hero-graph-outer">
 <div class="hero-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.5,"centerForce":0.2,"linkDistance":30,"fontSize":0.6,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.9,"removeTags":[]}'></div>
@@ -30,10 +30,10 @@ Each entity is rendered as a node in the open science network. The connections b
 <div class="global-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.5,"centerForce":0.2,"linkDistance":30,"fontSize":0.6,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.9,"removeTags":[]}'></div>
 </div>
 <div class="graph-legend">
+<span><span class="node-dot" style="background:var(--color-node-actor)"></span>Actors</span>
 <span><span class="node-dot" style="background:var(--color-node-standard)"></span>Standards</span>
 <span><span class="node-dot" style="background:var(--color-node-platform)"></span>Resources</span>
 <span><span class="node-dot" style="background:var(--color-node-governance)"></span>Governance</span>
-<span><span class="node-dot" style="background:var(--color-node-actor)"></span>Actors</span>
 </div>
 
 ## Directories
@@ -54,6 +54,11 @@ Each node is tagged with the type of entity (`#type/`), and its research domain 
 
 | Value | Description |
 | ----- | ----------- |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/institute\|type/institute]] | Research-performing organisation |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/consortium\|type/consortium]] | Multi-institution research collaboration |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/programme\|type/programme]] | Time-limited or goal-oriented funded activity |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/biobank\|type/biobank]] | Biological or clinical population collection |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/facility\|type/facility]] | Physical or compute service provider with institutional identity |
 | <span class="node-dot" style="background:var(--color-node-standard)"></span>[[tags/type/fileformat\|type/fileformat]] | File-level encoding specification |
 | <span class="node-dot" style="background:var(--color-node-standard)"></span>[[tags/type/ontology\|type/ontology]] | Controlled vocabulary for annotation |
 | <span class="node-dot" style="background:var(--color-node-standard)"></span>[[tags/type/datamodel\|type/datamodel]] | Organisational or relational data structure |
@@ -64,11 +69,6 @@ Each node is tagged with the type of entity (`#type/`), and its research domain 
 | <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/principles\|type/principles]] | Voluntary normative framework that informs policy |
 | <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/network\|type/network]] | Coordinating or federating body connecting institutions or services |
 | <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/working-group\|type/working-group]] | Community body that develops specifications or governance norms |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/institute\|type/institute]] | Research-performing organisation |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/consortium\|type/consortium]] | Multi-institution research collaboration |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/programme\|type/programme]] | Time-limited or goal-oriented funded activity |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/biobank\|type/biobank]] | Biological or clinical population collection |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/facility\|type/facility]] | Physical or compute service provider with institutional identity |
 | [[tags/type/perspective\|type/perspective]] | Navigational overview — not a discrete entity |
 
 ### Entity domain

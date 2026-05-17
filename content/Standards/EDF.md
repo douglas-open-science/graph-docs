@@ -25,8 +25,7 @@ EDF (European Data Format) is a long-established open file format for storing an
 EDF and EDF+ are used for long-term video-EEG monitoring for epilepsy diagnosis, SEEG (stereo-EEG) for pre-surgical epilepsy evaluation, and polysomnography sleep EEG studies for sleep disorder research and neurodegenerative disease cohorts.
 
 ## Connections
-- Accepted by: [[BIDS]] (EEG and iEEG format)
-- Converts to: [[NWB]] (for DANDI deposit)
+- relatedTo: [[NWB]] (for DANDI deposit)
 - Event annotation: [[HED]] (HED tags can annotate EDF+ annotation channel events in BIDS)
 
 ## Resources

@@ -24,7 +24,7 @@ Neo implements a hierarchical data model in which a Block (the top-level contain
 Neo provides I/O classes for a broad range of neurophysiology formats, including Spike2, NeuroExplorer, AlphaOmega, Axon (ABF), Blackrock, Plexon, Tucker-Davis Technologies (TDT), and Igor Pro, as well as non-proprietary formats including HDF5 and EDF. The number and coverage of supported formats has expanded continuously through community contributions since the initial release.
 
 ## Connections
-- Endorsed by: [[INCF]] (INCFSN-22-02, 2022)
+- endorsedBy: [[INCF]] (INCFSN-22-02, 2022)
 
 ## Resources
 - https://www.incf.org/sbp/neo (INCF endorsement page)

@@ -32,8 +32,7 @@ HAL is the publication layer of the French open science stack, sitting alongside
 
 ## Connections
 - European integration: [[OpenAIRE]] (HAL metadata harvested for EU open access compliance)
-- Indexed by: [[OpenDOAR]]
-- Standards: [[COAR]] (OAI-PMH harvesting, Next Generation Repositories protocols)
+- relatedTo: [[COAR]] (OAI-PMH harvesting, Next Generation Repositories protocols)
 
 ## Resources
 - https://hal.science

@@ -21,7 +21,7 @@ tags:
 G-Node is a German national neuroinformatics repository and data infrastructure service funded by the German Federal Ministry of Education and Research and hosted at Ludwig Maximilian University Munich. It is the German national node of INCF and an integral part of the Bernstein Network Computational Neuroscience. It accepts a broad range of neuroscience data, including electrophysiology recordings, spike sorting outputs, and human and animal neuroimaging datasets. Data is preserved for a minimum of ten years and the repository is GDPR-compliant. Alongside the repository, G-Node develops GIN (G-Node Infrastructure), a web-based platform for versioned data management and sharing, and maintains the NIX and odML open formats for neurophysiology data and metadata.
 
 ## Connections
-- German node of: [[INCF]]
+- nationalNodeOf: [[INCF]]
 
 ## Resources
 - https://www.g-node.org

@@ -34,8 +34,8 @@ ICD-10 is the WHO standard classification of diseases, health conditions, and ca
 
 ## Connections
 - Source vocabulary in: [[OMOP CDM]]
-- Coded in: [[HL7 FHIR]] (Condition resource)
-- Maps to: [[SNOMED CT]], [[MONDO]], [[ORDO]], [[ICD-11]]
+- implements: [[HL7 FHIR]] (Condition resource)
+- relatedTo: [[SNOMED CT]], [[MONDO]], [[ORDO]], [[ICD-11]]
 
 ## Resources
 - https://www.who.int/classifications/icd

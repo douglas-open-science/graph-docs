@@ -28,6 +28,16 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [x] Add re3data?
 - [x] Add Dryad? https://fairsharing.org/10.25504/FAIRsharing.wkggtx — evaluate as `type/repository`, `domain/multimodal`; comparable to Zenodo and Figshare No: not directly relevant to neuroscience
 
+### Predicate vocabulary — Phase 6
+
+- [ ] **Run `phase6_predicates.sh`** — covers all 2+ occurrence labels and obvious 1-occurrence cases (~200 occurrences). After running, re-run the audit command printed at the end of the script to see what remains.
+- [ ] **Audit remaining labels** — after Phase 6, unknown labels will be a short list. Handle node by node.
+- [ ] **Review all `relatedTo:` lines** — the script conservatively maps `Integrates with:`, `Maps to:`, `Compatible with:` etc. to `relatedTo:`. Many of these can be refined: if A integrates with B by accepting B-format data → `accepts:`; if A outputs in B format → `outputs:`; if A uses B standard internally → `implements:`. Review each occurrence.
+- [ ] **Forward-direction completeness** — the script removes reverse-direction lines (`Required by:`, `Implemented by:`, `Accepted by:`). The relationships those expressed still need to be captured in the *other* node (the depending node should carry `accepts:` or `requires:` pointing back). Most common case: Standards nodes that had `Required by: [[OpenNeuro]]` type lines. Check OpenNeuro, DANDI Archive, LORIS, REDCap etc. carry the appropriate `accepts:` or `implements:` lines pointing to the standards they use.
+- [ ] **`produces:` vs `governedBy:` for `Governs:` lines** — the script maps `Governs: [[X]]` to `produces:` (from the governing body's perspective). In some cases `governedBy:` written in the governed node is more accurate. Verify 3 occurrences.
+- [ ] **`operatedBy:` vs `governedBy:` for `Produced by:` lines** — 5 occurrences converted to `operatedBy:`. For specification/standard nodes, `governedBy:` may be more accurate than `operatedBy:`. Review per node.
+- [ ] **Manually review untouched single-occurrence labels** — after running `phase6_predicates.sh`, run `phase6_review.sh` to generate `REVIEW_PREDICATES.md`. That file lists every remaining non-standard label with file path and line number. Work through it node by node: convert to the nearest formal predicate, move information to prose, or remove if redundant with the overview text.
+
 ### Content — new nodes
 
 - [x] **Protocols.io** — evaluated and added 2026-05-13. `type/platform`, `domain/reproducibility`. Acquired by Springer Nature 2024. Founded 2014 (Betty Moore Foundation). DOI assignment, versioning, freemium model. Added to `_Platforms.md`.
@@ -71,6 +81,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [x] Add metadata (number of nodes, connections, lines) in index.md
 - [x] Remove nr of nodes column from index
 - [ ] Seemingly inconsistent use of #MOC and #type/MOC 
+- [ ] add https://scienceeurope.org/our-resources/practical-guide-to-the-international-alignment-of-research-data-management/?
 ---
 
 ## Completed

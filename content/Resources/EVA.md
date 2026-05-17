@@ -25,10 +25,10 @@ EVA accepts variant data across multiple categories. Short variants (SNPs and in
 EVA, dbSNP (NCBI), and [[ClinVar]] together form the international variant data ecosystem. EVA is the European submission point for open-access variant data of all types. dbSNP (NCBI) is the US counterpart, assigning rs# identifiers to short variants. [[ClinVar]] (NCBI) provides clinical interpretation of variants and pathogenicity classifications. EVA and dbSNP exchange data via the INSDC framework, and EVA cross-references [[ClinVar]] for variants with clinical significance.
 
 ## Connections
-- Part of: [[ELIXIR]] data services
+- isPartOf: [[ELIXIR]] data services
 - International partners: dbSNP (NCBI), [[DDBJ]] (INSDC network)
 - Clinical cross-reference: [[ClinVar]]
-- Controlled-access complement: [[EGA]]
+- relatedTo: [[EGA]]
 
 ## Resources
 - https://www.ebi.ac.uk/eva/

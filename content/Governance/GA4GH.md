@@ -28,7 +28,7 @@ GA4GH works through eight thematic Work Streams (Clinical and Phenotypic Data Ca
 The [GA4GH Neuroscience Community](https://www.ga4gh.org/community/neuroscience-community/) is a cross-cutting community of practice co-led by GA4GH and [[INCF]], focused on applying GA4GH genomic data standards to neuroscience research.
 
 ## Connections
-- Co-leads with: [[INCF]] (GA4GH Neuroscience Community)
+- relatedTo: [[INCF]] (GA4GH Neuroscience Community)
 
 ## Resources
 - https://www.ga4gh.org

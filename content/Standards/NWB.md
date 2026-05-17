@@ -31,11 +31,11 @@ The NDX (NWB Data Extension) mechanism allows community-developed extensions to 
 NWB and [[BIDS]] serve complementary roles. BIDS organises datasets at the file and directory level across modalities, while NWB is a rich single-file format for neurophysiology recording sessions. BIDS has a dedicated extension proposal (BEP032) for organising NWB files within BIDS structure, and the [[DANDI Archive]] supports both formats.
 
 ## Connections
-- Governed by: [[NWB Working Group]]
-- Endorsed by: [[INCF]]
-- Co-founded with: [[Allen Institute for Brain Science]]
-- Funded by: [[NIH BRAIN Initiative]] (original development)
-- Integrates with: [[DANDI Archive]] (mandatory format), [[BIDS]] (BEP032), [[HED]] (event annotation)
+- governedBy: [[NWB Working Group]]
+- endorsedBy: [[INCF]]
+- relatedTo: [[Allen Institute for Brain Science]]
+- fundedBy: [[NIH BRAIN Initiative]] (original development)
+- relatedTo: [[DANDI Archive]] (mandatory format), [[BIDS]] (BEP032), [[HED]] (event annotation)
 
 ## Resources
 - https://www.nwb.org

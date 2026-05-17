@@ -31,7 +31,7 @@ GEO organises data into three levels. A Platform (GPL) record describes the arra
 GEO is part of the International Nucleotide Sequence Database Collaboration (INSDC) along with [[DDBJ]] (DNA Data Bank of Japan) and [[ENA]] (European Nucleotide Archive, EMBL-EBI). These three databases mirror each other's sequence data, ensuring global redundancy and access.
 
 ## Connections
-- Part of: INSDC (with [[DDBJ]] and [[ENA]])
+- isPartOf: INSDC (with [[DDBJ]] and [[ENA]])
 
 ## Resources
 - https://www.ncbi.nlm.nih.gov/geo/

@@ -27,7 +27,7 @@ The transverse hub, IAM (Information Analysis and Management), builds the hardwa
 ## Connections
 - ICM platform member: [[CENIR]]
 - CATI within FLI: [[CATI]]
-- Coordinated by: [[CEA]]
+- operatedBy: [[CEA]]
 - European: [[Euro-BioImaging]]
 
 ## Resources

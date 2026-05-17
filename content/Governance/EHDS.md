@@ -40,9 +40,9 @@ The EHDS Board coordinates implementation across Member States, with two represe
 
 ## Connections
 - Data protection framework: [[GDPR]]
-- Part of: EU Data Strategy
+- isPartOf: EU Data Strategy
 - French implementation: [[Health Data Hub]] (national HDAB candidate), [[ORAD]], [[SNDS]] (designated reference dataset)
-- Standards: [[HL7 FHIR]], [[OMOP CDM]], [[SNOMED CT]]
+- relatedTo: [[HL7 FHIR]], [[OMOP CDM]], [[SNOMED CT]]
 
 ## Resources
 - https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en

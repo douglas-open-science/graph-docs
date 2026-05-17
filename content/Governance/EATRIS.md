@@ -21,7 +21,7 @@ EATRIS is a European Research Infrastructure Consortium (ERIC) for translational
 
 ## Connections
 - [[ESFRI]] cluster: [[ELIXIR]], [[BBMRI-ERIC]], [[ECRIN]], [[Euro-BioImaging]]
-- French node: [[NeurATRIS]] (coordinated by [[CEA]])
+- nationalNodeOf: [[NeurATRIS]] (coordinated by [[CEA]])
 
 ## Resources
 - https://eatris.eu

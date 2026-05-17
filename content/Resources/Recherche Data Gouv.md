@@ -34,10 +34,10 @@ Recherche Data Gouv is tightly integrated with [[OPIDoR]]: DMP OPIDoR links dire
 Metadata is harvested by [[EOSC]] via DCAT-AP, making French research datasets discoverable across European research infrastructure. [[OpenAIRE]] harvests Recherche Data Gouv metadata for EU open science monitoring. Deposits with DOIs are indexed in DataCite, enabling citation tracking.
 
 ## Connections
-- Part of: [[data.gouv.fr]] ecosystem
-- Life sciences node: [[IFB]] (ELIXIR-FR Disciplinary Competence Centre)
+- isPartOf: [[data.gouv.fr]] ecosystem
+- nationalNodeOf: [[IFB]] (ELIXIR-FR Disciplinary Competence Centre)
 - DMP integration: [[OPIDoR]]
-- Humanities node: [[Huma-Num]] (Nakala)
+- nationalNodeOf: [[Huma-Num]] (Nakala)
 
 ## Resources
 - https://recherche.data.gouv.fr

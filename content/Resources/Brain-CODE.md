@@ -54,8 +54,8 @@ Datasets are described using a customised DATS (Data Tags Suite) metadata model 
 - Brain-CODE Governance Policy publicly available
 
 ## Connections
-- Operated by: [[Ontario Brain Institute]]
-- Federation: [[CONP]] (all data releases registered)
+- operatedBy: [[Ontario Brain Institute]]
+- relatedTo: [[CONP]] (all data releases registered)
 - Platform interoperability: [[LORIS]], [[XNAT]]
 
 ## Resources

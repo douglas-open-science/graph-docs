@@ -27,10 +27,10 @@ COAR's most significant technical contribution is the Next Generation Repositori
 COAR maintains controlled vocabularies for resource types (article, dataset, software, preprint, and others) and access rights used in repository metadata, enabling consistent description across repository systems and aggregators. These vocabularies are referenced in the W3C DCAT specification and used by [[OpenAIRE]] and [[EOSC]] aggregation pipelines.
 
 ## Connections
-- Partners with: [[OpenAIRE]], [[EOSC]], [[RDA]]
+- relatedTo: [[OpenAIRE]], [[EOSC]], [[RDA]]
 - Standards adopted by: [[HAL]], [[Recherche Data Gouv]]
 - Relevant to compliance with: [[cOAlition S]]
-- Aligned with: [[FAIR Principles]]
+- relatedTo: [[FAIR Principles]]
 
 ## Resources
 - https://coar-repositories.org

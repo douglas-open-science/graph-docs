@@ -32,8 +32,8 @@ VIVLI encourages [[CDISC]] SDTM/ADaM-formatted submissions (CDISC's Study Data T
 VIVLI hosts datasets relevant to neurological disease research including Alzheimer's disease trials (cholinesterase inhibitors, amyloid-targeting agents), Parkinson's disease trials, multiple sclerosis disease-modifying therapy trials, and ALS (amyotrophic lateral sclerosis) trials.
 
 ## Connections
-- Interoperates with: [[CDISC]] (SDTM/ADaM), [[OMOP CDM]]
-- Trial registry: [[ClinicalTrials.gov]]
+- relatedTo: [[CDISC]] (SDTM/ADaM), [[OMOP CDM]]
+- registeredIn: [[ClinicalTrials.gov]]
 
 ## Resources
 - https://vivli.org

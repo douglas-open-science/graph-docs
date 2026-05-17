@@ -22,7 +22,7 @@ NEMAR is an open-access data, tools, and compute portal for human neuroelectroma
 NEMAR adds value over plain [[OpenNeuro]] access through automated data quality checks (flat channels, noise levels), visualisations of EEG/MEG signals, and integration with the Neuroscience Gateway (NSG) for cloud-based HPC processing at the San Diego Supercomputer Center, without requiring data download and re-upload.
 
 ## Connections
-- Gateway to: [[OpenNeuro]]
+- relatedTo: [[OpenNeuro]]
 - Versioning: [[DataLad]]
 
 ## Resources

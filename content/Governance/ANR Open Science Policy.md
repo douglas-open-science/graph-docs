@@ -25,8 +25,8 @@ ANR is the main French public research funding agency. Since 2019, all funded pr
 - FAIR data deposit in [[Recherche Data Gouv]] or a discipline-specific repository is mandatory.
 
 ## Connections
-- Implements: [[Ouvrir la Science]], [[FAIR Principles]]
-- Infrastructure: [[Recherche Data Gouv]], [[OPIDoR]]
+- implements: [[Ouvrir la Science]], [[FAIR Principles]]
+- relatedTo: [[Recherche Data Gouv]], [[OPIDoR]]
 
 ## Resources
 - https://anr.fr/fr/lanr-et-la-recherche/engagements-et-valeurs/la-science-ouverte/

@@ -24,7 +24,7 @@ protocols.io is an open-access platform for creating, versioning, sharing, and d
 protocols.io is domain-agnostic but is widely used in neuroscience. Institutional pilots at UC, Harvard, and BIH QUEST Center have included neuroscience among the primary use cases. The NIH SPARC programme integrates protocols.io for sharing autonomic neuroscience methods. Neuroimaging pipelines such as the MELD cortical surface analysis protocol have been deposited and versioned on the platform. Researchers at the Paris Brain Institute (ICM) use protocols.io to publish computational methods, including ATAC-seq workflows for chromatin accessibility analysis.
 
 ## Connections
-- Aligned with: [[FAIR Principles]]
+- relatedTo: [[FAIR Principles]]
 
 ## Resources
 - https://www.protocols.io

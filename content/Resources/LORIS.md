@@ -34,9 +34,9 @@ McGill University / MNI / MCIN is the origin and development hub. CONP (Canadian
 ADNI (Alzheimer's Disease Neuroimaging Initiative) is one of LORIS's earliest large-scale multisite deployments.
 
 ## Connections
-- Developed at: [[MNI]]
-- Interoperates with: [[XNAT]], [[Neurobagel]]
-- Data portal: [[CONP]]
+- operatedBy: [[MNI]]
+- relatedTo: [[XNAT]], [[Neurobagel]]
+- relatedTo: [[CONP]]
 
 ## Resources
 - https://loris.ca

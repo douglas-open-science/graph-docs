@@ -28,8 +28,8 @@ All arXiv content is freely accessible without registration or cost. Authors cho
 ## Connections
 - Preceded: [[bioRxiv]]
 - Preceded: [[medRxiv]]
-- Author identification: [[ORCID]]
-- DOI registration: [[DataCite]]
+- implements: [[ORCID]]
+- implements: [[DataCite]]
 
 ## Resources
 - https://arxiv.org

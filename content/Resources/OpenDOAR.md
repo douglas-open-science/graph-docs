@@ -20,8 +20,8 @@ OpenDOAR is a global, quality-assured directory of open access repositories cove
 
 ## Connections
 - Used for compliance verification with: [[cOAlition S]]
-- Aggregated by: [[OpenAIRE]]
-- Indexes: [[HAL]]
+- relatedTo: [[OpenAIRE]]
+- relatedTo: [[HAL]]
 
 ## Resources
 - https://opendoar.ac.uk

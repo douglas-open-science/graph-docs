@@ -32,8 +32,7 @@ DCAT is the W3C standard for describing datasets and data catalogues in RDF (Res
 DCAT-AP is the European Application Profile of DCAT — a specification that adds requirements and recommendations specific to European public sector data. It is the standard for data portals in the EU Open Data Portal and for EOSC.
 
 ## Connections
-- Extends: [[Dublin Core]] (builds on DC terms)
-- Required by: [[EOSC]] (DCAT-AP for cross-portal discovery)
+- extends: [[Dublin Core]] (builds on DC terms)
 
 ## Resources
 - https://www.w3.org/TR/vocab-dcat/ (W3C DCAT specification)

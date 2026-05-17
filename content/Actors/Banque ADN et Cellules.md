@@ -37,11 +37,11 @@ The Banque ADN et Cellules is [[Paris Brain Institute]]'s biological resource ce
 - [[IBiSA]]-labelled (national platform quality label for French biology/health infrastructure).
 
 ## Connections
-- Hosted at: [[Paris Brain Institute]]
+- operatedBy: [[Paris Brain Institute]]
 - Regulatory framework: [[Code de la Sante Publique]]
-- Biobank networks: [[BBMRI-ERIC]]
-- Labelled by: [[IBiSA]]
-- Downstream platform: [[iGENSEQ]]
+- relatedTo: [[BBMRI-ERIC]]
+- endorsedBy: [[IBiSA]]
+- relatedTo: [[iGENSEQ]]
 
 ## Resources
 - https://banqueadn.institutducerveau.org

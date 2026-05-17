@@ -27,7 +27,7 @@ F-CRIN operates through two principal pillars. The CIC network comprises approxi
 F-CRIN's affiliation with [[ECRIN]] gives French academic sponsors access to a European network for multinational clinical trial conduct without requiring direct engagement with each national competent authority independently. ECRIN provides the international coordination layer while F-CRIN handles French national logistics, including submissions to ANSM (the French national medicines agency), CPP (ethics committee) processes, and interface with the EU [[CTIS]] portal.
 
 ## Connections
-- French partner of: [[ECRIN]]
+- nationalNodeOf: [[ECRIN]]
 
 ## Resources
 - https://www.f-crin.fr

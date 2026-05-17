@@ -45,9 +45,9 @@ NeurATRIS provides a one-stop access model for academic and industrial researche
 
 ## Connections
 - European parent: [[EATRIS]]
-- Core member: [[Institut de Myologie]]
-- Part of: [[INBS]]
-- Coordinated by: [[CEA]]
+- relatedTo: [[Institut de Myologie]]
+- isPartOf: [[INBS]]
+- operatedBy: [[CEA]]
 
 ## Resources
 - https://www.neuratris.com

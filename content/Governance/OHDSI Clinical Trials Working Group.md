@@ -26,7 +26,7 @@ The working group advocates minimal changes to the OMOP CDM to ensure compatibil
 SDTM-to-OMOP conversion remains uncommon in practice. The working group's output should be understood as community guidance and feasibility work rather than a mature, standardised ETL pipeline in widespread use.
 
 ## Connections
-- Part of: [[OHDSI]]
+- isPartOf: [[OHDSI]]
 - Interoperability work: [[CDISC]] (SDTM) ↔ [[OMOP CDM]]
 
 ## Resources

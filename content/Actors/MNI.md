@@ -26,9 +26,9 @@ The Montreal Neurological Institute-Hospital (MNI, known informally as The Neuro
 The MNI hosts several interconnected open science infrastructure components. [[LORIS]] is developed and maintained at MCIN and is deployed at dozens of sites worldwide, including as the data management backbone for [[ADNI]]. The [[C-BIG]] repository provides open multimodal brain data including neuroimaging, clinical, genetic, and cell data. [[TOSI]] coordinates an expanding Canadian Open Science Alliance of institutes adopting MNI-developed open science principles. The MNI is a founding sponsor and key institutional node of [[CONP]], the Canadian Open Neuroscience Platform.
 
 ## Connections
-- Develops: [[LORIS]]
+- produces: [[LORIS]]
 - Hosts: [[TOSI]]
-- Founding node of: [[CONP]]
+- nationalNodeOf: [[CONP]]
 
 ## Resources
 - https://www.mcgill.ca/neuro/

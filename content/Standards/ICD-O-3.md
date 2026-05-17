@@ -25,8 +25,7 @@ ICD-O-3 is a dual-axis classification for coding tumours in cancer registries, d
 
 ## Connections
 - Published by: WHO / IARC
-- Required by: [[OSIRIS]] (French oncology data model)
-- Maps to: [[ICD-10]] (shared topography codes)
+- relatedTo: [[ICD-10]] (shared topography codes)
 
 ## Resources
 - https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology (WHO page)

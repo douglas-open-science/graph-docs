@@ -39,10 +39,10 @@ IFB runs an active training programme in bioinformatics, research data managemen
 IFB is the operational life sciences bioinformatics node translating FAIR and open science policy into concrete tools and compute infrastructure. It has been labelled Centre de Référence Thématique (CRT) for biology and health within the [[Recherche Data Gouv]] ecosystem since 2022.
 
 ## Connections
-- European node: [[ELIXIR]]
-- Disciplinary node: [[Recherche Data Gouv]] (life sciences competence centre)
+- nationalNodeOf: [[ELIXIR]]
+- nationalNodeOf: [[Recherche Data Gouv]] (life sciences competence centre)
 - DMP tools: [[OPIDoR]]
-- Umbrella: [[INBS]]
+- isPartOf: [[INBS]]
 
 ## Resources
 - https://www.france-bioinformatique.fr

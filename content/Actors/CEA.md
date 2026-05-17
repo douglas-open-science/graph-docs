@@ -31,7 +31,7 @@ CEA's ultra-high-field MRI centre providing ultra-high-field human MRI (7T and 1
 
 ## Connections
 - Coordinates: [[NeurATRIS]]
-- Part of: [[France Life Imaging]]
+- isPartOf: [[France Life Imaging]]
 - European parent: [[EATRIS]]
 
 ## Resources

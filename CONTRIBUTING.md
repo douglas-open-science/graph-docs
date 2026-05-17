@@ -228,11 +228,11 @@ publish: false
      **SubUnit** does X and Y. -->
 
 ## Connections
-<!-- Label:value format. Every line must include a [[wikilink]]
-     and use a label from the controlled vocabulary.
-     Remove any line that cannot be labelled. -->
-- Governed by: [[Parent Org]]
-- Part of: [[Consortium or Infrastructure]]
+<!-- Each line uses a predicate from the controlled vocabulary followed by a [[wikilink]].
+     Predicates are camelCase for multi-word, lowercase for single-word.
+     Remove any line where no predicate from the vocabulary accurately fits. -->
+- governedBy: [[Governing Body]]
+- isPartOf: [[Parent Network or Consortium]]
 
 ## Resources
 - https://primary-website.org
@@ -320,8 +320,8 @@ Node titles follow one of two patterns:
 ### Governance claims require verification
 Governance claims are among the most error-prone in the vault. The distinction between **governing** and **endorsing** must be verified against the entity's own documentation before writing:
 
-- **`Governed by`** means the body sets the rules, owns the specification, and controls the process. Only use this if verified from the governing body's own documentation.
-- **`Endorsed by`** means the body has formally recognised the standard as meeting its criteria, but does not control it. INCF endorses BIDS, NWB, HED, NIDM, and NeuroML. It does not govern any of them.
+- **`governedBy`** means the body sets the rules, owns the specification, and controls the process. Only use this if verified from the governing body's own documentation.
+- **`endorsedBy`** means the body has formally recognised the standard as meeting its criteria, but does not control it. INCF endorses BIDS, NWB, HED, NIDM, and NeuroML. It does not govern any of them.
 - **`parent_org`** in frontmatter should reflect the primary developing or hosting organisation, not endorsing bodies. Do not list INCF as `parent_org` for BIDS, NWB, or HED.
 
 The INCF mistake — assuming INCF governs BIDS and NWB because it endorsed them and hosted early working groups — is a canonical example of this error. When in doubt, search the entity's own governance page before writing a governance claim.
@@ -354,32 +354,59 @@ When writing a figure that could change, append an approximate date: "over 500 d
 Wikilinks create edges in the graph. Every edge is a claim that two nodes have a direct relationship. The graph is only useful if that claim is true.
 
 ### The test for a wikilink
-Before adding a `[[wikilink]]` anywhere in a node, ask: **does this node have a direct relationship with the target, independent of any intermediary?** Direct means one of the following:
+Before adding a `[[wikilink]]` anywhere in a node, ask: **does this node have a direct relationship with the target, independent of any intermediary?** If yes, express it using a predicate from the controlled vocabulary below. If no predicate fits, the relationship is either indirect (write it as plain text without a wikilink) or too weak to include at all.
 
-| Relationship type | Label in Connections section | Example |
+### Predicate vocabulary
+Every Connections line uses one predicate from this vocabulary. Predicates are **camelCase** for multi-word terms and **lowercase** for single-word terms. FAIRsharing and schema.org predicates are intentionally aligned with those systems to support future interoperability and export.
+
+Format: `- predicate: [[Target Node]]`
+
+**Technical and data-flow**
+
+| Predicate | Source | Meaning and direction |
 |---|---|---|
-| Formal governance or standards body | `Governed by` | BIDS governed by INCF |
-| Produces or maintains | `Produces` / `Maintains` | OME produces OME File Formats |
-| Hard technical dependency | `Requires` | OpenNeuro requires BIDS |
-| Direct technical interoperability | `Integrates with` | NWB integrates with DANDI Archive |
-| Membership or funding | `Part of` | IFB part of ELIXIR |
-| Named national or institutional node | `French node of` / `National node of` | France BioImaging is French node of Euro-BioImaging |
-| Formal endorsement | `Endorsed by` | NWB endorsed by INCF |
-| Named bilateral partnership | `Partners with` | BBMRI-ERIC partners with GA4GH |
+| `implements` | FAIRsharing | This resource uses the target standard internally. Use when `accepts` or `outputs` are not more precise. *Direction: implementing resource → standard.* |
+| `accepts` | FAIRsharing | This repository or tool accepts data deposited or submitted in the target format or following the target standard. *Direction: resource → standard.* |
+| `outputs` | FAIRsharing | This repository or tool delivers or exports data in the target format. *Direction: resource → standard.* |
+| `requires` | DCTerms | This resource has a hard technical dependency on the target; it cannot function without it. *Direction: dependent resource → dependency.* |
+| `extends` | FAIRsharing | This resource extends, derives from, or is a constrained profile of the target. *Direction: extension → base.* |
 
-The table is exemplary, not exhaustive. Additional labels are permitted (for example, `Funded by`, `Maintained by`, `Operated by`, `Maps to`) provided the relationship is genuinely direct and passes the test above.
+**Structural and organisational**
 
-If a proposed link does not fit any of these labels, it is not a direct relationship and must not be a wikilink.
+| Predicate | Source | Meaning and direction |
+|---|---|---|
+| `isPartOf` | schema.org | This entity is a structural member, sub-unit, or named component of the target. Covers network membership, institutional hierarchy, and formal consortia. *Direction: member → parent.* |
+| `fundedBy` | schema.org | The target organisation or programme is a primary funder of this entity. *Direction: funded entity → funder.* |
+| `operatedBy` | custom | The target institution directly operates this digital resource. Use when the operator is distinct from the governing or funding body. *Direction: resource → operator.* |
+| `produces` | custom | This actor creates or maintains the target standard, resource, or tool. *Direction: producer → product.* |
+| `registeredIn` | custom | This entity's trials, datasets, or persistent identifiers are formally registered in the target registry or system. *Direction: registered entity → registry.* |
 
-### Directionality and the contextual user antipattern
-Links are added from the node that depends on or is governed by the target, not from the target node to all the nodes that use it. A standard does not depend on its users. Its users depend on it.
+**Governance**
 
-If OpenNeuro requires BIDS, add `[[BIDS]]` to the OpenNeuro Connections section. Do not add `[[OpenNeuro]]` to the BIDS Connections section on that basis alone. The edge exists in the graph via backlinks without needing to be written in both directions.
+| Predicate | Source | Meaning and direction |
+|---|---|---|
+| `governedBy` | custom | The target body sets the rules, owns the specification, and controls the development process. **Requires verification** from the governing body's own documentation — see [Accuracy and Verification](#accuracy-and-verification). *Direction: governed resource → governing body.* |
+| `endorsedBy` | custom | The target body has formally recognised this resource as meeting defined criteria, but does not control its development. The endorsing body cannot block or mandate changes. *Direction: endorsed resource → endorsing body.* |
+| `nationalNodeOf` | custom | This entity is the formally designated national representative of the target infrastructure or network. Use for ELIXIR national nodes, Euro-BioImaging national nodes, ECRIN national partners, and analogous structures. *Direction: national node → parent network.* |
+| `recommends` | FAIRsharing | This policy or governance body recommends the target standard or repository. Written from the recommending entity's perspective. *Direction: policy/governance body → recommended resource.* |
 
-The most common failure mode is the **contextual user antipattern**: a Connections section that lists the institutions, projects, or workflows that use the node. Any line of the form `Used by: [[X]]`, `Adopted by: [[X]]`, `Deployed at: [[X]]`, or `Members: [[X]], [[Y]]` almost always fails this test.
+**Generic fallback**
 
-### What to do instead of linking
-If a relationship is real but indirect, write it in plain text without a wikilink, or omit it entirely. Comparisons and analogies (`similar to [[AnnData]]`) are not direct relationships and must not be wikilinks.
+| Predicate | Source | Meaning |
+|---|---|---|
+| `relatedTo` | FAIRsharing | A direct relationship exists but no more specific predicate applies. Use sparingly; when in doubt, omit rather than weaken the graph with an uninformative edge. |
+
+### Directionality
+Each predicate has a defined direction: add the Connections line to the node whose perspective is the subject.
+
+**Correct examples:**
+- `OpenNeuro.md` → `accepts: [[BIDS]]` (OpenNeuro accepts BIDS; written in OpenNeuro, not BIDS)
+- `IFB.md` → `nationalNodeOf: [[ELIXIR]]` (IFB is ELIXIR's French node; written in IFB, not ELIXIR)
+- `BIDS.md` → `endorsedBy: [[INCF]]` (BIDS is endorsed by INCF; written in BIDS, not INCF)
+- `cOAlition S.md` → `recommends: [[Zenodo]]` (cOAlition S recommends Zenodo; written in cOAlition S)
+
+**The contextual user antipattern — avoid:**
+The most common failure is reverse-direction links. Any line of the form `usedBy: [[X]]`, `adoptedBy: [[X]]`, `deployedAt: [[X]]`, or `members: [[X]], [[Y]]` almost always violates directionality. Backlinks in Obsidian and Quartz surface reverse relationships automatically — you do not need to write them.
 
 ### Wikilinks in body prose
 Wikilinks in the Overview and descriptive sections are permitted only when the target is a direct dependency or governance relationship intrinsic to explaining the node. A link in body prose that could be removed without making the sentence less accurate is a weak link and should be removed.
@@ -437,7 +464,7 @@ Wikilinks in the Overview and descriptive sections are permitted only when the t
 - [ ] No claim asserts specifics on the basis of memory, inference, or plausibility alone
 
 **Governance claims**
-- [ ] `Governed by` used only when verified from the governing body's own documentation
+- [ ] `governedBy` used only when verified from the governing body's own documentation
 - [ ] Regulatory claims use precise vocabulary: `mandated` / `designated` / `recommended` / `used by` / `aligned with`
 - [ ] No claim uses "mandated" on the basis of secondary sources
 
@@ -523,9 +550,8 @@ BIDS is a community-driven specification for organising and describing neuroimag
 BIDS covers MRI, fMRI, EEG, MEG, iEEG, PET, and microscopy modalities as of 2024, with extension proposals managed through a public BEP (BIDS Extension Proposal) process. Conversion tools such as dcm2niix and MNE-BIDS exist to transform raw data into BIDS-compliant form, though these are not themselves vault entities.
 
 ## Connections
-- Endorsed by: [[INCF]]
-- Required by: [[OpenNeuro]]
-- Integrates with: [[DANDI Archive]]
+- endorsedBy: [[INCF]]
+- governedBy: [[BIDS Steering Group]]
 
 ## Resources
 - https://bids.neuroimaging.io

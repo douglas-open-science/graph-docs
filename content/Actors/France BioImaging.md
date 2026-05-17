@@ -23,7 +23,7 @@ France BioImaging is the French national research infrastructure for biological 
 France BioImaging provides open access to advanced microscopy platforms for French and European researchers via the [[Euro-BioImaging]] access programme. It promotes FAIR image data management across nodes, recommending tools such as OMERO for image storage and sharing. Image analysis support and training are provided at each node level, and the transversal BioImage Informatics node coordinates image analysis and data management infrastructure. FBI works with [[IFB]] (ELIXIR-FR) on data management interoperability, and participates in the international Global BioImaging network.
 
 ## Connections
-- European node: [[Euro-BioImaging]]
+- nationalNodeOf: [[Euro-BioImaging]]
 - Bioinformatics collaboration: [[IFB]]
 
 ## Resources

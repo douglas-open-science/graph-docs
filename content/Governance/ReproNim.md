@@ -26,8 +26,8 @@ ReproNim is a NIH-funded centre dedicated to improving reproducibility in neuroi
 - NIDM-Terms: shared neuroimaging vocabulary extending [[NIDM]]
 
 ## Connections
-- Develops: [[NIDM]]
-- Builds on: [[BIDS]]
+- produces: [[NIDM]]
+- extends: [[BIDS]]
 
 ## Resources
 - https://www.repronim.org

@@ -30,8 +30,8 @@ CL has detailed coverage of neural and glial cell types. Terms are organised fro
 - Vascular cells: endothelial cells, pericytes, smooth muscle cells
 
 ## Connections
-- Part of: [[OBO Foundry]]
-- Integrates with: [[UBERON]] (anatomy), [[GO]] (molecular function), [[HPO]] (phenotypes)
+- isPartOf: [[OBO Foundry]]
+- relatedTo: [[UBERON]] (anatomy), [[GO]] (molecular function), [[HPO]] (phenotypes)
 
 ## Resources
 - https://cell-ontology.github.io

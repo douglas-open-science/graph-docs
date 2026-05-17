@@ -23,8 +23,8 @@ The African Brain Data Network is a network of over 300 researchers, data scient
 ABDN runs the African Brain Data Science (ABDS) Academy, an intensive training programme in neuroimaging data collection, processing, and FAIR data practices for African researchers. The first Academy was held in Lagos, Nigeria in 2023. Subsequent editions have expanded to include neurophysiology data and additional hands-on training. The network also works to address structural barriers to African brain data sharing, including data localisation policies, ethics review infrastructure gaps, and limited access to open-source tools and computing resources.
 
 ## Connections
-- Deposits data on: [[BrainLife.io]]
-- Partners with: [[BRIDGE]]
+- registeredIn: [[BrainLife.io]]
+- relatedTo: [[BRIDGE]]
 
 ## Resources
 - https://africanbraindatanetwork.com

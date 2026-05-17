@@ -25,8 +25,8 @@ BIA accepts submissions across the full range of biological imaging modalities a
 BIA and [[IDR]] are complementary EMBL-EBI services operating at different levels of curation. BIA handles broad intake of all image data submitted to support open access mandates, while [[IDR]] selects and deeply curates a subset of high-value reference datasets for reanalysis.
 
 ## Connections
-- Operated by: [[EMBL]] (EMBL-EBI)
-- Curated counterpart: [[IDR]] (reference datasets from published studies)
+- operatedBy: [[EMBL]] (EMBL-EBI)
+- relatedTo: [[IDR]] (reference datasets from published studies)
 - Metadata standard: [[REMBI]]
 
 ## Resources

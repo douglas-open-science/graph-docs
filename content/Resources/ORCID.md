@@ -32,7 +32,7 @@ ORCID iDs are embedded throughout the infrastructure in this graph. Repositories
 ORCID is part of a broader persistent identifier ecosystem. ROR (Research Organization Registry) provides the institutional equivalent: a persistent identifier for research organisations. Together, ORCID (person) + ROR (institution) + [[DataCite]] DOI (output) form the core identifier stack for FAIR scholarly communications. The [[FAIR Principles]] explicitly require globally unique persistent identifiers; ORCID is the community answer for the researcher dimension.
 
 ## Connections
-- Integrates with: [[DataCite]] (preferred creator identifier in metadata schema)
+- relatedTo: [[DataCite]] (preferred creator identifier in metadata schema)
 
 ## Resources
 - https://orcid.org

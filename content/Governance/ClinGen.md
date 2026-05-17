@@ -27,9 +27,9 @@ Gene-disease validity curation answers the question: is there sufficient evidenc
 ClinGen operates expert panels covering hereditary neurological diseases, including hereditary spastic paraplegia, hereditary ataxia, Rett syndrome, brain malformations, and epilepsy genetics. These panels produce the authoritative gene-disease classifications used by neurogenetics laboratories worldwide. ENIGMA (which has a node) collaborates with ClinGen on cancer predisposition classification, and there is growing alignment between the ENIGMA/ClinGen community and clinical neurological disease curation.
 
 ## Connections
-- Funded by: NIH / NHGRI
-- Submits to: [[ClinVar]]
-- Uses: [[HPO]] (phenotype vocabulary), [[MONDO]] (disease ontology)
+- fundedBy: NIH / NHGRI
+- registeredIn: [[ClinVar]]
+- implements: [[HPO]] (phenotype vocabulary), [[MONDO]] (disease ontology)
 - Variant format: [[VRS]] (ClinGen Allele Registry assigns VRS-compatible identifiers)
 
 ## Resources

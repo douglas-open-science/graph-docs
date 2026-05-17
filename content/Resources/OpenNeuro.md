@@ -27,10 +27,10 @@ Every dataset version receives a persistent DOI minted via [[DataCite]], enablin
 Datasets can be accessed via direct web download, the [[DataLad]] CLI (lightweight install with deferred file retrieval), the OpenNeuro CLI, or direct Amazon S3 access. Metadata for each snapshot is indexed for search and accessible programmatically via the OpenNeuro GraphQL API.
 
 ## Connections
-- Requires: [[BIDS]]
-- Versioning backend: [[DataLad]]
+- requires: [[BIDS]]
+- implements: [[DataLad]]
 - DOI minting: [[DataCite]]
-- Gateway for EEG/MEG: [[NEMAR]]
+- relatedTo: [[NEMAR]]
 
 ## Resources
 - https://openneuro.org

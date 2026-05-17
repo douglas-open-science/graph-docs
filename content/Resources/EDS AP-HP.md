@@ -56,9 +56,9 @@ The Datalab is a secure private workspace for data analysis, providing up to 5 C
 - External access requires an AP-HP medical sponsor, URC feasibility review, CSE approval, and contractualisation before data access is granted.
 
 ## Connections
-- Operated by: [[AP-HP]]
+- operatedBy: [[AP-HP]]
 - Regulatory authorisation: [[CNIL]] (since January 2017)
-- Data model: [[OMOP CDM]] (primary), [[HL7 FHIR]] (API layer)
+- implements: [[OMOP CDM]] (primary), [[HL7 FHIR]] (API layer)
 - Query tools: Cohort360 (open source), [[i2b2]]
 
 ## Resources

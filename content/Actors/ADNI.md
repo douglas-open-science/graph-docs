@@ -25,7 +25,7 @@ ADNI is a longitudinal multicenter study tracking MRI, PET, biomarkers, clinical
 
 ## Connections
 - Primary data archive: [[LONI IDA]]
-- Registered in: [[ClinicalTrials.gov]]
+- registeredIn: [[ClinicalTrials.gov]]
 
 ## Resources
 - https://adni.loni.usc.edu

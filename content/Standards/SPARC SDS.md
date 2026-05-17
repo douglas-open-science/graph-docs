@@ -47,7 +47,7 @@ SDS and BIDS are complementary standards addressing different nervous system dom
 Convergence efforts are underway to harmonise BIDS and SDS metadata schemas for studies that span central and peripheral nervous systems.
 
 ## Connections
-- Uses: [[NWB]] (electrophysiology data files within SDS datasets)
+- implements: [[NWB]] (electrophysiology data files within SDS datasets)
 
 ## Resources
 - https://sparc.science (SPARC Portal — dataset repository)

@@ -40,9 +40,9 @@ DataCite is a key infrastructure component of [[EOSC]], providing the persistent
 
 ## Connections
 - Metadata schema aligns with: [[Dublin Core]], [[DCAT]]
-- Integrates with: [[EOSC]], [[OpenAIRE]], [[RDA]]
-- Creator identifiers: [[ORCID]]
-- Institution identifiers: [[ROR]]
+- relatedTo: [[EOSC]], [[OpenAIRE]], [[RDA]]
+- implements: [[ORCID]]
+- implements: [[ROR]]
 
 ## Resources
 - https://datacite.org

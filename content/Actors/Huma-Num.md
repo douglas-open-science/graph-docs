@@ -29,7 +29,7 @@ Nakala is a persistent storage and publication service for research data and col
 Huma-Num is the French node of two European ERICs. France is a founding member of DARIAH-EU, which supports digital methods and infrastructure for arts and humanities research across Europe. France joined CLARIN-EU as an observer member in 2017; CLARIN provides language resources and technology infrastructure for linguistics and language-based research.
 
 ## Connections
-- Operated by: CNRS / Aix-Marseille Université
+- operatedBy: CNRS / Aix-Marseille Université
 - Storage/publication: Nakala → [[Recherche Data Gouv]] (catalogue integration)
 
 ## Resources

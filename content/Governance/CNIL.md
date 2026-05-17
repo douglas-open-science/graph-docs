@@ -41,8 +41,8 @@ CNIL works in close coordination with [[ANS]] on health IT standardisation and d
 
 ## Connections
 - Designated supervisory authority under: [[GDPR]]
-- Oversees: [[Health Data Hub]], [[SNDS]]
-- Coordinates with: [[ANS]], [[Health Data Hub]]
+- produces: [[Health Data Hub]], [[SNDS]]
+- relatedTo: [[ANS]], [[Health Data Hub]]
 - Legislative basis: [[Code de la Sante Publique]]
 
 ## Resources

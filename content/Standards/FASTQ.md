@@ -24,7 +24,7 @@ FASTQ is the standard format for storing raw sequencing reads, the direct output
 FASTQ is the upstream input to alignment, which produces [[SAM-BAM-CRAM]] files. These are then processed for variant calling (producing [[VCF]]) or expression quantification (producing count matrices in [[AnnData]] for single-cell data).
 
 ## Connections
-- Downstream format: [[SAM-BAM-CRAM]] (after alignment)
+- relatedTo: [[SAM-BAM-CRAM]] (after alignment)
 
 ## Resources
 - https://doi.org/10.1093/nar/gkp1137 (Cock et al. 2010, Nucleic Acids Research)

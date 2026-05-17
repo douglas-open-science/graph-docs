@@ -19,7 +19,7 @@ verified: true
 XNAT is an open-source imaging informatics platform for managing, organising, and sharing neuroimaging and related data. Developed at Washington University School of Medicine (Marcus et al. 2007) and widely deployed at academic medical centres and research infrastructure nodes, XNAT provides DICOM ingestion, project-level data organisation, quality control workflows, containerised pipeline execution via Docker, and access-controlled data sharing.
 
 ## Connections
-- Interoperates with: [[LORIS]]
+- relatedTo: [[LORIS]]
 
 ## Resources
 - https://www.xnat.org

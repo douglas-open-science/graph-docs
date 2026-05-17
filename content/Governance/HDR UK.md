@@ -43,8 +43,8 @@ HDR UK implements FAIR principles across its programmes:
 
 ## Connections
 - Key datasets: [[UK Biobank]]
-- Data model: [[OMOP CDM]]
-- Access governance: [[GA4GH]]
+- implements: [[OMOP CDM]]
+- relatedTo: [[GA4GH]]
 - International: [[EOSC]], [[RDA]]
 
 ## Resources

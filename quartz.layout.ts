@@ -14,6 +14,21 @@ const explorerConfig = {
     "tags",        // Quartz tag index
     "CONTRIBUTE",  // linked from footer instead
   ].includes(node.slugSegment),
+  // Sort top-level directories in the same order as the graph legend and index tables.
+  // IMPORTANT: the order array must be inlined inside the function body.
+  // Explorer serialises sortFn with .toString() and evaluates it client-side;
+  // any outer-scope variable (e.g. a const above) is undefined at runtime.
+  // Node properties: use displayName (not name) and isFolder (not !file).
+  sortFn: (a: any, b: any) => {
+    const order = ["Actors", "Standards", "Resources", "Governance", "Perspectives"]
+    const aIdx = order.indexOf(a.displayName)
+    const bIdx = order.indexOf(b.displayName)
+    if (aIdx !== -1 && bIdx !== -1) return aIdx - bIdx       // both known dirs: use list position
+    if (aIdx !== -1) return -1                                // only a is a known dir: a first
+    if (bIdx !== -1) return 1                                 // only b is a known dir: b first
+    if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1 // folders before files
+    return a.displayName.localeCompare(b.displayName, undefined, { numeric: true, sensitivity: "base" })
+  },
 }
 
 // components shared across all pages
@@ -33,9 +48,9 @@ export const sharedPageComponents: SharedLayout = {
 }
 
 
-// Graph shown on non-MOC, non-tag pages. Tag nodes are hidden globally (showTags:
-// false) so tag overview pages have no graph content; the condition below suppresses
-// the component on all tags/ pages to avoid rendering an empty graph there.
+// Graph shown on all content pages except MOC pages. Tag overview pages show a
+// graph seeded from all nodes carrying that tag; perspective pages seed from their
+// outgoing wikilinks. Both behaviours are implemented in graph.inline.ts.
 // removeTags is retained for reference but is a no-op while showTags is false.
 const graphConfig = {
   localGraph: { showTags: false, removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"], initialZoom: 1.3 },
@@ -43,12 +58,9 @@ const graphConfig = {
 }
 const GraphOnContentPages = ConditionalRender({
   component: Component.Graph(graphConfig),
-  // Hide on MOC pages (hideInGraph:true means the local graph is always empty)
-  // and on all tags/ pages (with showTags:false, tag slugs are not in the data
-  // map so the neighbourhood is empty regardless of which tag page is visited).
+  // Hide on MOC pages only. Tag and perspective pages are handled in graph.inline.ts.
   condition: (props) =>
-    props.fileData.frontmatter?.type !== "MOC" &&
-    !props.fileData.slug?.startsWith("tags/"),
+    props.fileData.frontmatter?.type !== "MOC",
 })
 
 const TagListOnContentPages = ConditionalRender({

@@ -30,7 +30,7 @@ ERN-EpiCARE coordinates the EpiCARE registry covering rare epilepsy syndromes. I
 ## Connections
 - Disease coding: [[ORDO]], [[ICD-10]], [[ICD-11]]
 - Phenotype coding: [[HPO]]
-- Data model: [[OMOP CDM]] (ERN-RND registry)
+- implements: [[OMOP CDM]] (ERN-RND registry)
 
 ## Resources
 - https://ern-rnd.eu (ERN-RND — Rare Neurological Diseases)

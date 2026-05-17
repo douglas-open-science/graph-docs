@@ -53,9 +53,9 @@ DAC activities run on [[Paris Brain Institute|ICM]] IT-managed high-performance 
 The DAC is [[Paris Brain Institute|ICM]]'s primary interface with the French and European open science infrastructure. It is a member of [[IFB]] and participates in the [[MUDIS4LS]] initiative managed by IFB. DAC participates in [[GT-GeDeM]], [[INCF]] and [[GFRN]] working groups. DMP training and support is provided using [[OPIDoR]] tools. The Data Management division implements FAIR data management across [[Paris Brain Institute|ICM]] through databases, data models, and policy development. Omics pipelines use Snakemake, Conda, and open-source tools throughout.
 
 ## Connections
-- Hosted at: [[Paris Brain Institute]]
-- Member of: [[IFB]]
-- Participates in: [[MUDIS4LS]]
+- operatedBy: [[Paris Brain Institute]]
+- isPartOf: [[IFB]]
+- isPartOf: [[MUDIS4LS]]
 - Upstream platforms: [[iGENSEQ]], [[CENIR]]
 
 ## Resources

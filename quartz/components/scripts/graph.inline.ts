@@ -9,6 +9,8 @@ import {
   forceLink,
   forceCollide,
   forceRadial,
+  forceX,
+  forceY,
   zoomIdentity,
   select,
   drag,
@@ -148,22 +150,34 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     }
   }
 
-  // For pages hidden from the graph (e.g. perspective pages), the slug is absent
-  // from the data map, so the BFS would produce an empty canvas. Instead, seed from
-  // the page's outgoing wikilinks so the graph shows the entities it references.
-  // Also reduce initialZoom: with many seed nodes the layout is wider, and the
-  // default 1.3 shows a zoomed-in slice rather than the full subgraph.
+  // Tag overview pages, perspective pages, and other hidden pages need special
+  // seeding so the graph shows something useful rather than an empty canvas.
   let initialSeeds: SimpleSlug[] = [slug]
-  if (depth >= 0 && !data.has(slug)) {
-    const allData = await fetchData
-    const hiddenEntry = Object.entries<ContentDetails>(allData)
-      .find(([k]) => simplifySlug(k as FullSlug) === slug)
-    if (hiddenEntry) {
-      const pageLinks = (hiddenEntry[1].links ?? []).filter((l) => data.has(l))
-      if (pageLinks.length > 0) {
-        initialSeeds = pageLinks
-        depth = 0        // show only the mentioned nodes, not their neighbours
-        initialZoom = 1.3
+  if (depth >= 0) {
+    if (slug.startsWith("tags/")) {
+      // Tag overview page: seed from all content nodes carrying this tag.
+      // The tag page is in the data map but has no outgoing content links.
+      const tagName = slug.substring("tags/".length)
+      const taggedNodes = [...data.entries()]
+        .filter(([_, details]) => details.tags?.includes(tagName))
+        .map(([id]) => id)
+      if (taggedNodes.length > 0) {
+        initialSeeds = taggedNodes
+        depth = 0
+        initialZoom = 1
+      }
+    } else if (!data.has(slug)) {
+      // Hidden page (e.g. perspective): seed from the page's outgoing wikilinks.
+      const allData = await fetchData
+      const hiddenEntry = Object.entries<ContentDetails>(allData)
+        .find(([k]) => simplifySlug(k as FullSlug) === slug)
+      if (hiddenEntry) {
+        const pageLinks = (hiddenEntry[1].links ?? []).filter((l) => data.has(l))
+        if (pageLinks.length > 0) {
+          initialSeeds = pageLinks
+          depth = 0
+          initialZoom = 1
+        }
       }
     }
   }
@@ -216,6 +230,8 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     .force("center", forceCenter().strength(centerForce))
     .force("link", forceLink(graphData.links).distance(linkDistance))
     .force("collide", forceCollide<NodeData>((n) => nodeRadius(n)).iterations(3))
+    .force("x", forceX(0).strength(0.05))   // gentle gravity — keeps disconnected nodes centred
+    .force("y", forceY(0).strength(0.05))
 
   const radius = (Math.min(width, height) / 2) * 0.8
   if (enableRadial) simulation.force("radial", forceRadial(radius).strength(0.2))

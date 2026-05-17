@@ -29,8 +29,8 @@ OMERO is the client-server image data management platform produced by the [[OME]
 - Links to BioImage Archive support public deposition of managed datasets.
 
 ## Connections
-- Produced by: [[OME]]
-- Stores: [[OME File Formats]] (native format)
+- operatedBy: [[OME]]
+- relatedTo: [[OME File Formats]] (native format)
 - Metadata alignment: [[REMBI]]
 
 ## Resources

@@ -27,8 +27,8 @@ The Allen Institute co-founded [[NWB]] with [[INCF]].
 - MindScope Neuropixels datasets cover large-scale electrophysiology.
 
 ## Connections
-- Co-founded: [[NWB]]
-- Data archived on: [[DANDI Archive]]
+- relatedTo: [[NWB]]
+- registeredIn: [[DANDI Archive]]
 
 ## Resources
 - https://alleninstitute.org/division/brain-science/

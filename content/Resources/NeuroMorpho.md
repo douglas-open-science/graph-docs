@@ -21,7 +21,7 @@ NeuroMorpho.Org is a centrally curated repository of digitally reconstructed neu
 
 ## Connections
 - Primary format: [[SWC]]
-- Part of: [[NIF]]
+- isPartOf: [[NIF]]
 
 ## Resources
 - https://neuromorpho.org

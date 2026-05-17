@@ -31,9 +31,10 @@ Full custom layout. Key decisions:
 
 - **`HIDDEN_TAGS`** (`MOC`): tags that exist in frontmatter for Obsidian/Dataview use but should not appear as clickable pills on the published site. Applied via `TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) })`. Note: `type/MOC` is intentionally *not* in this set — it is shown as a tag pill on MOC pages so visitors can navigate to the `type/MOC` tag index.
 - **Explorer `filterFn`**: hides the `tags` index page and `CONTRIBUTE` from the sidebar. The CONTRIBUTE link is in the footer instead.
+- **Explorer `sortFn`**: enforces directory order Actors → Standards → Resources → Governance → Perspectives, matching the graph legend and index tables. Two constraints apply when writing this function. First, it is serialised with `.toString()` and evaluated client-side, so the `order` array must be inlined inside the function body — any outer-scope `const` is `undefined` at runtime. Second, the correct `FileTrieNode` properties are `displayName` (not `name`) and `isFolder` (not `!file`); using the wrong properties silently returns `undefined` from every comparison, which throws at the `localeCompare` fallback. The fallback sort (folders before files, then alphabetical) mirrors the upstream default.
 - **Graph `removeTags`**: retained for reference but is a no-op while `showTags: false`. The list (`icm/uses`, `icm/participates`, `MOC`, `type/MOC`, `type/perspective`) documents which tag nodes would be excluded if tags were re-enabled.
 - **Graph `showTags`**: set to `false` in both `localGraph` and `globalGraph`. Tag nodes were distorting the graph by creating artificial clustering hubs (similar to the problem previously identified with MOC and perspective nodes). With tags hidden, the graph shows only direct content-node relationships.
-- **`GraphOnContentPages`**: the Graph component is suppressed on pages where `frontmatter.type === "MOC"` and on all `tags/` pages. With `showTags: false`, tag overview pages have no graph content (tag slugs are absent from the data map), so the component is hidden there to avoid rendering an empty canvas. The previous specific exclusion of `tags/type/MOC` and the `icm/*` tag-page exemption in `graph.inline.ts` are both superseded by this broader rule.
+- **`GraphOnContentPages`**: the Graph component is suppressed only on pages where `frontmatter.type === "MOC"`. Tag overview pages now show a graph seeded from all nodes carrying that tag; perspective pages seed from their outgoing wikilinks. Both are handled in `graph.inline.ts`. The previous suppression of all `tags/` pages has been removed.
 - **`TagListOnContentPages`**: the TagList component is wrapped with `ConditionalRender` and suppressed on all pages where `frontmatter.type === "MOC"`. MOC pages are structural index documents whose tag list adds no navigation value.
 - **Darkmode placement**: `Component.Darkmode()` sits at the bottom of the left column, after the Explorer. On desktop it appears below the file tree. On mobile (with the flex-wrap layout in `custom.scss`) it appears to the right of the Search bar on the second row beneath the logo.
 - **Mobile sidebar layout**: `Component.MobileOnly(Component.Spacer())` has been removed. The mobile layout is now controlled by CSS in `custom.scss`: the left sidebar wraps, the logo takes the full first row, and Search with Darkmode share the row below.
@@ -49,6 +50,8 @@ The intended extension point for all project-specific CSS. Upstream Quartz leave
 - `flex: 1 1 auto` on `.search` (mobile only) lets the search bar expand to fill the remaining width on the second row.
 - `max-width: none` on `.search` (all screen sizes, outside the media query) overrides the `14rem` cap in `search.scss`. That cap is appropriate in other contexts but clips the search bar in the sidebar on both desktop (where the sidebar is 320px wide) and mobile, leaving a visible gap to the right of the logo.
 - `flex-shrink: 0` on `.darkmode` keeps the toggle icon at its natural size to the right of the search bar.
+
+**Mobile right-panel layout.** On narrow screens the right-sidebar widgets (graph, tag list, backlinks) sit in a flex row by default and squeeze together horizontally. A `@media (max-width: 800px)` rule on `.sidebar.right` sets `flex-direction: column` and `width: 100%` on its children to stack them vertically instead.
 
 **Upgrade note:** if upstream Quartz changes the mobile breakpoint value in `variables.scss` from `800px`, update the `max-width` media query in `custom.scss` to match.
 
@@ -145,7 +148,7 @@ The field passes through into `static/contentIndex.json` automatically (it is no
 **File:** `quartz/components/scripts/graph.inline.ts`  
 **Upstream file, modified**
 
-Six modifications have been made to this file.
+Eight modifications have been made to this file.
 
 **1. `hideInGraph` filter:** nodes with `hideInGraph: true` are filtered from the `data` map before graph construction, so they never appear in the graph or generate edges.
 
@@ -176,6 +179,15 @@ const restingAlpha = Math.max((currentZoomScale - 1) / 3.75, 0)
 
 At `initialZoom: 0.9` and `opacityScale: 1` this resolves to `0`, so labels fade out cleanly on pointerleave. If the user has zoomed in before hovering, `restingAlpha` is correctly non-zero and labels return to whatever the zoom level warrants.
 
+**7. Tag page and perspective page graph seeding:** When navigating to a `tags/` overview page or a `hideInGraph: true` page (e.g. a perspective), the normal BFS from the current slug produces either an isolated tag-page node or an empty canvas. A conditional block before the neighbourhood BFS handles both:
+
+- **Tag overview pages** (`slug.startsWith("tags/")`): the tag name is extracted from the slug and all content nodes whose `tags` array includes that string are used as BFS seeds. Depth is forced to `0` (show only the tagged nodes themselves) and `initialZoom` to `1`.
+- **Hidden pages** (`!data.has(slug)`): the page's outgoing wikilinks are looked up in the unfiltered `fetchData`, filtered to links that exist in the data map, and used as seeds. Depth and `initialZoom` are set the same way.
+
+Edges between the seed nodes are visible in both cases. The page itself does not appear as a node.
+
+**8. Gravity forces for disconnected nodes:** `forceX(0)` and `forceY(0)` are added to the simulation with `strength(0.05)`. These apply a spring-like pull toward `(0, 0)` on every tick. For connected nodes the link force dominates; for disconnected nodes (no visible edges) this prevents them from drifting to the canvas edge under repulsion alone. Increase the strength if disconnected nodes still drift; decrease it if the graph feels too compressed.
+
 **6. Hero graph container:** The `nav` event listener now also scans for `.hero-graph-container` elements and renders the full graph (depth: -1) into them using the same `renderGraph()` path as the local sidebar graph. Cleanup is registered in `localGraphCleanups` so the PixiJS application is destroyed on SPA navigation. The hero graph is configured via a `data-cfg` attribute on the div, exactly like `graph-container` and `global-graph-container`. See `content/index.md` for the div and `custom.scss` for its sizing CSS.
 
 The hero graph in `content/index.md` is wrapped in a `.hero-graph-outer` div that contains a `.global-graph-icon` button and is followed by a `.global-graph-outer` / `.global-graph-container` pair. Clicking the button calls the existing `renderGlobalGraph()` handler, which finds the `.global-graph-outer` by class name and renders the full graph into the overlay modal. No script changes were needed: because `index.md` is a MOC page, the `Graph` component is suppressed there, so the content-area `global-graph-outer` is the only one on that page and is unambiguously picked up by `getElementsByClassName`. CSS for `.hero-graph-outer` and the standalone `.global-graph-outer` is in `custom.scss`.
@@ -189,7 +201,7 @@ The right-panel expand button (`global-graph-icon` in `Graph.tsx`) passes an `ex
 | `content/index.md` | Root MOC |
 | `content/Actors/_Actors.md` | Actors sub-MOC |
 | `content/Standards/_Standards.md` | Standards sub-MOC |
-| `content/Platforms/_Platforms.md` | Platforms sub-MOC |
+| `content/Resources/_Resources.md` | Resources sub-MOC (formerly `_Platforms.md`) |
 | `content/Governance/_Governance.md` | Governance sub-MOC |
 | `content/Perspectives/_Perspectives.md` | Perspectives sub-MOC |
 
@@ -204,7 +216,8 @@ Any new MOC or structural index page added to the vault should also receive `hid
 When rebasing onto a newer Quartz version:
 
 1. **`contentIndex.tsx`** — check whether `ContentDetails` or the emit loop changed. Re-apply the `hideInGraph` field and the frontmatter read.
-2. **`graph.inline.ts`** — check whether the `data` map construction, the tag-link loop, or `renderLabels()` changed. Re-apply: the `hideInGraph` filter; the `nodeColorMap` constant and `resolvedNodeColors` resolution; the `initialZoom` transform block; the `n.active` condition and `restingAlpha` formula in `renderLabels()`; and the `.hero-graph-container` scan in the `nav` listener.
-3. **`FolderMocSlug`** — verify that `simplifySlug()`, `AliasRedirects`, and the `data-slug` attribute on the body element still behave as expected. The transformer is self-contained so re-applying it is low risk.
-4. Custom components in `quartz/components/` are additive and do not touch upstream files. They should survive upgrades without changes.
-5. Delete `quartz/plugins/transformers/folderMocSlug - Copy.ts` if it is still present.
+2. **`graph.inline.ts`** — check whether the `data` map construction, the tag-link loop, or `renderLabels()` changed. Re-apply: the `hideInGraph` filter; the `nodeColorMap` constant and `resolvedNodeColors` resolution; the `initialZoom` transform block; the `n.active` condition and `restingAlpha` formula in `renderLabels()`; the hero graph container scan; the tag/perspective page seeding block; and the `forceX`/`forceY` gravity forces.
+3. **`quartz.layout.ts`** — re-apply the Explorer `sortFn` with the `order` array inlined inside the function body (not in an outer variable). Verify that `FileTrieNode` still exposes `displayName` and `isFolder` as the correct comparison properties.
+4. **`FolderMocSlug`** — verify that `simplifySlug()`, `AliasRedirects`, and the `data-slug` attribute on the body element still behave as expected. The transformer is self-contained so re-applying it is low risk.
+5. Custom components in `quartz/components/` are additive and do not touch upstream files. They should survive upgrades without changes.
+6. Delete `quartz/plugins/transformers/folderMocSlug - Copy.ts` if it is still present.

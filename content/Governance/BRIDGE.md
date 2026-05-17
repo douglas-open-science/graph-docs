@@ -23,8 +23,8 @@ BRIDGE is a Wellcome Trust-funded initiative building responsible and sustainabl
 BRIDGE organises regional workshops to ensure the IDGF is built on diverse governance realities rather than Global North defaults. The first regional activity was a workshop in Lagos, Nigeria in December 2023. Subsequent activities include a Latin America workshop at IDOR Rio de Janeiro in June 2024, a second Africa Regional Workshop in Marrakesh, Morocco in April 2025, and a second Global Workshop in Johannesburg, South Africa in December 2025. An ambassador programme brings in legal, technology, ethics, and lived-experience experts from Kenya, Nigeria, South Africa, and beyond to embed diverse perspectives in the governance framework. The project is in active collaboration with the African Brain Data Network.
 
 ## Connections
-- Member of: [[INCF]] (Neuroscience Community)
-- Partners with: [[ABDN]]
+- isPartOf: [[INCF]] (Neuroscience Community)
+- relatedTo: [[ABDN]]
 
 ## Resources
 - https://bridge.incf.org

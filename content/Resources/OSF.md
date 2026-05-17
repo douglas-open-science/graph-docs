@@ -30,7 +30,7 @@ Widely used in psychology and increasingly in neuroscience and clinical research
 - SHARE is a metadata aggregator for open scholarship outputs.
 
 ## Connections
-- Produced by: Center for Open Science
+- operatedBy: Center for Open Science
 
 ## Resources
 - https://osf.io

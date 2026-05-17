@@ -39,7 +39,7 @@ DINUM / Etalab
 ```
 
 ## Connections
-- Manages: [[Recherche Data Gouv]], [[Health Data Hub]] (within its ecosystem)
+- produces: [[Recherche Data Gouv]], [[Health Data Hub]] (within its ecosystem)
 
 ## Resources
 - https://www.data.gouv.fr

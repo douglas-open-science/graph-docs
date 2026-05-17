@@ -36,7 +36,7 @@ Beyond Alzheimer's, Synapse hosts:
 - PsychENCODE is a multi-omics atlas of the human brain across psychiatric disorders and developmental stages.
 
 ## Connections
-- Operated by: Sage Bionetworks
+- operatedBy: Sage Bionetworks
 
 ## Resources
 - https://www.synapse.org (Synapse platform)

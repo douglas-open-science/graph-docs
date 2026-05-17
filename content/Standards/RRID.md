@@ -30,7 +30,7 @@ Each resource type is managed by a dedicated authority database:
 | Core facilities | `RRID:SCR_` | SciCrunch Registry / CoreMarketplace |
 
 ## Connections
-- Produced by: [[NIF]] (Neuroscience Information Framework / SciCrunch)
+- operatedBy: [[NIF]] (Neuroscience Information Framework / SciCrunch)
 
 ## Resources
 - https://www.rrids.org (RRID initiative)

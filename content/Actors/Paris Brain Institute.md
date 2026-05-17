@@ -47,11 +47,11 @@ ICM operates 12 core [technological platforms](https://parisbraininstitute.org/p
 - [[iCRIN]] is the translational clinical research programme, organised around 13 disease-area themes and backed operationally by [[CIC Neurosciences]].
 
 ## Connections
-- Governed by: [[Sorbonne Universite]], [[CNRS Open Science]], [[Inserm Open Science]], [[AP-HP]]
-- Part of: [[NeurATRIS]], [[EBRAINS]]
+- governedBy: [[Sorbonne Universite]], [[CNRS Open Science]], [[Inserm Open Science]], [[AP-HP]]
+- isPartOf: [[NeurATRIS]], [[EBRAINS]]
 - French infrastructure: [[France Life Imaging]], [[France BioImaging]], [[IFB]]
-- Alliance: [[CURE-ND]]
-- Participates in: [[EEG101]]
+- relatedTo: [[CURE-ND]]
+- isPartOf: [[EEG101]]
 - Clinical research: [[CIC Neurosciences]], [[iCRIN]], [[ECRIN]]
 
 ## Resources

@@ -22,7 +22,7 @@ Science Europe publishes policy frameworks and practical tools for research orga
 
 ## Connections
 - Founded: [[cOAlition S]]
-- Partners with: [[EOSC]], [[OpenAIRE]], [[RDA]], [[CoARA]]
+- relatedTo: [[EOSC]], [[OpenAIRE]], [[RDA]], [[CoARA]]
 
 ## Resources
 - https://scienceeurope.org

@@ -25,8 +25,8 @@ Zenodo is domain-agnostic and discipline-neutral, making it particularly useful 
 Zenodo sits at the intersection of French and European open science mandates. It is operated by [[OpenAIRE]], which monitors Horizon Europe compliance and harvests Zenodo metadata. French funders ([[ANR Open Science Policy]]) and institutional policies ([[CNRS Open Science]], [[Inserm Open Science]]) recommend Zenodo for data and software deposits where no disciplinary repository is appropriate. Within the [[EOSC]] service catalogue, Zenodo is one of the core recommended repositories for cross-domain research outputs. For domain-specific data, Recherche Data Gouv is the preferred French alternative, but Zenodo remains the default for international and multidisciplinary contexts.
 
 ## Connections
-- Operated by: CERN / [[OpenAIRE]]
-- Part of: [[EOSC]] (recommended repository)
+- operatedBy: CERN / [[OpenAIRE]]
+- isPartOf: [[EOSC]] (recommended repository)
 
 ## Resources
 - https://zenodo.org

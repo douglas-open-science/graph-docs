@@ -23,7 +23,7 @@ The Open Brain Consent is a community-developed initiative providing model infor
 The general "ultimate consent" permits sharing of de-identified data as broadly as possible, with no time limit or geographic restriction on reuse. The GDPR edition adds language addressing specific regulatory requirements: explicit identification of the data controller, legal basis for processing under Article 6(1)(a) and Article 9(2)(a), the right of withdrawal, and storage and access conditions consistent with Article 89 research safeguards. Both variants are designed to be adapted to local institutional requirements while retaining the consent language necessary for open sharing compliance.
 
 ## Connections
-- Endorsed by: [[INCF]]
+- endorsedBy: [[INCF]]
 - GDPR edition aligned with: [[GDPR]]
 
 ## Resources

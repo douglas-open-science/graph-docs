@@ -41,7 +41,7 @@ CoSO's principal output is the Second National Plan for Open Science (2021–202
 CoSO includes representatives from MESR (Ministry, secretariat), CNRS, Inserm, IRD, INRAE, INRIA, CEA, IFREMER (major research organisations), ANR (national research agency), France Universités (CPU, university network), CDEFI (engineering school network), RENATER (national research network), [[IFB]], and CCSD (HAL operator).
 
 ## Connections
-- Implements: [[Ouvrir la Science]]
+- implements: [[Ouvrir la Science]]
 
 ## Resources
 - https://www.ouvrirlascience.fr/le-comite-pour-la-science-ouverte/

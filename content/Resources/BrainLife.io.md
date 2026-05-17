@@ -20,8 +20,8 @@ tags:
 BrainLife is an open cloud computing platform for FAIR and reproducible neuroimaging analysis. Built on [[BIDS]]-organised data with containerised Apps and automatic provenance tracking, it enables reproducible analysis pipelines that can be directly applied to data imported from [[OpenNeuro]] and [[DANDI Archive]].
 
 ## Connections
-- Requires: [[BIDS]]
-- Imports from: [[OpenNeuro]], [[DANDI Archive]]
+- requires: [[BIDS]]
+- extends: [[OpenNeuro]], [[DANDI Archive]]
 
 ## Resources
 - https://brainlife.io

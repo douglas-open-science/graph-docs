@@ -26,7 +26,7 @@ Software Heritage is integrated with [[HAL]], France's national open access arch
 
 ## Connections
 - Founded by: Inria / UNESCO
-- Integrated with: [[HAL]] (French national software archive pathway)
+- relatedTo: [[HAL]] (French national software archive pathway)
 
 ## Resources
 - https://www.softwareheritage.org
