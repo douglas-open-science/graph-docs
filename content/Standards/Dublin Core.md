@@ -10,7 +10,7 @@ founded: 1995
 parent_org: Dublin Core Metadata Initiative
 verified: true
 tags:
-  - type/standard
+  - type/datamodel
   - domain/multimodal
 
 ---

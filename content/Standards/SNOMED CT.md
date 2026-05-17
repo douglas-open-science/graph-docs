@@ -9,7 +9,7 @@ founded: 1999
 parent_org: SNOMED International
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 verified: true

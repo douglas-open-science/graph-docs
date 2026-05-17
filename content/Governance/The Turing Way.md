@@ -10,7 +10,7 @@ parent_org: Alan Turing Institute (original host)
 verified: true
 last_reviewed: 2026-05-13
 tags:
-  - type/framework
+  - type/programme
   - domain/reproducibility
 
 ---

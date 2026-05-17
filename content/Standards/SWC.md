@@ -7,7 +7,7 @@ status: active
 founded: 1998
 parent_org: INCF (specification)
 tags:
-  - type/standard
+  - type/fileformat
   - domain/bioimaging
   - domain/computational
 

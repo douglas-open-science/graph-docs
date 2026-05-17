@@ -8,7 +8,7 @@ founded: 2021
 parent_org: UNESCO
 verified: true
 tags:
-  - type/policy
+  - type/principles
   - domain/multimodal
 
 ---

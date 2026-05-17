@@ -9,7 +9,7 @@ founded: 2001
 parent_org: US National Library of Medicine (NLM)
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 

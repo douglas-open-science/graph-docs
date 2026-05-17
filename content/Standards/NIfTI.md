@@ -12,7 +12,7 @@ founded: 2004
 parent_org: NIfTI Data Format Working Group (NIH / NIMH)
 tags:
   - icm/uses
-  - type/standard
+  - type/fileformat
   - domain/neuroimaging
 icon:
 verified: true

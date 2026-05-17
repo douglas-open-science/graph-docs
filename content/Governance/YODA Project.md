@@ -9,7 +9,7 @@ founded: 2013
 parent_org: Yale University
 verified: true
 tags:
-  - type/initiative
+  - type/programme
   - domain/clinical
 
 ---

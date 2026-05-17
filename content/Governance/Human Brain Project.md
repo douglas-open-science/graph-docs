@@ -8,7 +8,7 @@ founded: 2013
 parent_org: EU FET Flagship / Horizon 2020
 tags:
   - icm/participates
-  - type/initiative
+  - type/programme
   - domain/multimodal
 
 ---

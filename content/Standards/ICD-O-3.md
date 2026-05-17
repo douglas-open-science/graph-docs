@@ -9,7 +9,7 @@ status: active
 founded: 2000
 parent_org: WHO / IARC (International Agency for Research on Cancer)
 tags:
-  - type/terminology
+  - type/ontology
   - domain/clinical
 
 ---

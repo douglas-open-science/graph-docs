@@ -8,7 +8,7 @@ founded: 2007
 parent_org: OBO Foundry
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/multimodal
 
 ---

@@ -6,7 +6,7 @@ status: active
 founded: 2022
 parent_org: "European Science Foundation"
 tags:
-  - type/initiative
+  - type/principles
   - domain/reproducibility
 verified: true
 publish: true

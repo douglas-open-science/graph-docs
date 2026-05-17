@@ -8,7 +8,7 @@ status: active
 founded: 2016
 verified: true
 tags:
-  - type/framework
+  - type/principles
   - domain/multimodal
 
 ---

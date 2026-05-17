@@ -12,7 +12,7 @@ founded: 2005
 parent_org: OME Consortium
 tags:
   - icm/uses
-  - type/standard
+  - type/fileformat
   - domain/bioimaging
 verified: true
 ---

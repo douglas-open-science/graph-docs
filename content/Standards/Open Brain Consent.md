@@ -8,7 +8,7 @@ founded: 2012
 parent_org: Community initiative
 verified: false
 tags:
-  - type/standard
+  - type/protocol
   - domain/neuroimaging
   - domain/electrophysiology
 

@@ -9,7 +9,7 @@ founded: 2009
 parent_org: EU Member States / European Commission
 verified: true
 tags:
-  - type/initiative
+  - type/programme
   - domain/clinical
   - domain/multimodal
 

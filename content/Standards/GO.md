@@ -9,7 +9,7 @@ founded: 1998
 parent_org: Gene Ontology Consortium
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/genomics
 
 ---

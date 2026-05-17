@@ -4,7 +4,7 @@ The graph is built as an Obsidian vault, published on the web, and openly availa
 
 The vault is intentionally open and decentralised. Any institute, lab, or individual is welcome to use it, adapt it, or contribute to it. Contributions, corrections, and suggestions are welcome via an issue or pull request in the repository, or by email.
 
-For geographic context and to add nodes from your country, see the [[_Landscapes]] directory. Each regional page describes the relevant ecosystem and invites contributions.
+For geographic context and to add nodes from your region, see the [[_Perspectives]] directory. Each regional page describes the relevant ecosystem and invites contributions.
 
 The sections below define how to create, edit, and verify nodes so the graph stays accurate, useful, and maintainable by both humans and automated queries.
 
@@ -13,6 +13,7 @@ The sections below define how to create, edit, and verify nodes so the graph sta
 ## Contents
 - [Inclusion Criteria](#inclusion-criteria)
 - [Directory Assignment](#directory-assignment)
+- [Type System](#type-system)
 - [Node Template](#node-template)
 - [Frontmatter Field Reference](#frontmatter-field-reference)
 - [Naming Conventions](#naming-conventions)
@@ -25,7 +26,7 @@ The sections below define how to create, edit, and verify nodes so the graph sta
 ---
 
 ## Inclusion Criteria
-Before creating a node, verify that the entity clears the tests below. The vault maps the open neuroscience ecosystem: the standards, platforms, infrastructure, governance bodies, and policies that shape how neuroscience data is produced, shared, reused, and governed. An entity that does not contribute to that ecosystem does not belong here, regardless of how prominent it is in the field.
+Before creating a node, verify that the entity clears the tests below. The vault maps the open neuroscience ecosystem: the standards, resources, governance bodies, and research actors that shape how neuroscience data is produced, shared, reused, and governed. An entity that does not contribute to that ecosystem does not belong here, regardless of how prominent it is in the field.
 
 ### Test 1: domain scope
 The entity must plausibly carry at least one `domain/` tag from the controlled vocabulary. Those tags define what "neuroscience" means for this vault:
@@ -47,15 +48,16 @@ If the entity maps only to `multimodal` — because it is entirely domain-agnost
 If the entity cannot be tagged with any of these domain tags, it is outside scope.
 
 ### Test 2: type-appropriate function
-The function bar differs by node type. Use the `type/` tag the entity would carry to find the relevant bar:
+The function bar differs by node type. Use the primary `type/` tag the entity would carry to find the relevant bar:
 
 | Type | Bar for inclusion |
 |---|---|
-| `standard` · `terminology` · `framework` | Actively used in neuroscience data workflows: deposited to, exchanged with, or annotated by platforms or pipelines already in the vault |
-| `platform` · `repository` · `infrastructure` · `facility` | Holds, processes, or provides access to neuroscience data in at least one vault domain; or provides shared infrastructure that vault-domain nodes directly depend on |
-| `policy` | A mandate or policy framework that directly governs how neuroscience data is produced, shared, or accessed by vault-relevant actors |
-| `consortium` · `initiative` · `working-group` | Primary or substantial activity is governing, standardising, or building open infrastructure in at least one vault domain — not merely participating in or endorsing something that does |
-| `institute` · `biobank` | Operates specific open data infrastructure (repositories, core facilities, open datasets) in a vault domain — not solely conducting research or holding membership in broader networks |
+| `fileformat` · `ontology` · `datamodel` · `protocol` | Actively used in neuroscience data workflows: deposited to, exchanged with, or annotated by platforms or pipelines already in the vault |
+| `repository` · `tool` | Holds, processes, or provides access to neuroscience data in at least one vault domain; or provides shared tooling that vault-domain nodes directly depend on |
+| `facility` | Provides direct physical or compute services to neuroscience researchers; operates in at least one vault domain; is not merely a member of a coordinating network already in the vault |
+| `policy` · `principles` · `network` · `working-group` | Primary or substantial activity is governing, standardising, or coordinating open infrastructure in at least one vault domain — not merely participating in or endorsing something that does |
+| `institute` · `biobank` | Operates specific open data infrastructure (repositories, core facilities, open datasets) in a vault domain — not solely conducting research or holding network membership |
+| `consortium` · `programme` | Primary or substantial activity is conducting, funding, or coordinating research that produces open data or standards in at least one vault domain |
 | `perspective` | Not a discrete entity. Created when there is already enough vault content in a region or thematic area to warrant a navigational entry point. Requires at least two or three existing vault nodes in scope before creating. |
 
 ### Test 3: edge generation
@@ -75,29 +77,114 @@ Example: adding a university because it leads a COST Action working group commit
 If the entity were removed from the vault, would any existing node have a dangling wikilink? If yes, the node is generating value. If no, the entity can be represented as plain text elsewhere, and a standalone node may not be warranted.
 
 ### Domain-agnostic entities
-An entity tagged only with `domain/multimodal` requires additional justification: it must be infrastructure or a standard that vault-domain nodes demonstrably depend on. Zenodo qualifies because vault-domain platforms recommend it for deposit. Dublin Core qualifies because vault repositories use it as a base metadata layer. A general university with an open access policy does not qualify, because that policy does not make any vault-domain node depend on it.
+An entity tagged only with `domain/multimodal` requires additional justification: it must be a resource or standard that vault-domain nodes demonstrably depend on. Zenodo qualifies because vault-domain platforms recommend it for deposit. Dublin Core qualifies because vault repositories use it as a base metadata layer. A general university with an open access policy does not qualify, because that policy does not make any vault-domain node depend on it.
 
 The distinction is between **compliance** (adopting the field-wide norm) and **infrastructure** (building or governing something vault-domain nodes depend on).
 
 ---
 
 ## Directory Assignment
-When creating a new node, place it in the directory that best matches its primary function:
+When creating a new node, place it in the directory that best matches its primary nature:
 
-| Directory | Primary function | Examples |
+| Directory | Primary nature | Examples |
 |---|---|---|
-| **Actors** | Entities whose primary activity is conducting or funding research: they produce data, run studies, employ researchers, or host core facilities. | Research institutes, cohort projects, biobanks, core facilities, research alliances of institutes |
-| **Standards** | Specifications, terminologies, ontologies, metadata schemas, and file formats. | BIDS, NWB, SNOMED CT, OMOP CDM, VCF |
-| **Platforms** | Repositories, data portals, clinical data capture systems, and analysis environments. | OpenNeuro, EGA, REDCap, EBRAINS, OPIDoR |
-| **Governance** | Entities whose primary activity is governing, standardising, regulating, or providing shared infrastructure for research: they set rules, issue mandates, operate shared services, or run working groups. | Policy bodies, ERICs, national research infrastructures, standards consortia, working groups, legal frameworks, shared infrastructure initiatives |
-| **Perspective** | Nodes that represent a geographic or thematic lens on the graph rather than a discrete entity. Used to make scope and coverage explicit and filterable. | Geographic: France, Europe, North America, Germany. Domain: Neuroimaging Data, Electrophysiology, Health Data and Interoperability, Reproducibility and Provenance |
+| **Actors** | Entities with institutional identity: staff, governance, budget, physical or organisational presence. Includes research-performing organisations, research collaborations, funded programmes, biobanks, and facilities. | Research institutes, cohort consortia, biobanks, funded programmes, core facility networks |
+| **Standards** | Formal specifications: file format encodings, controlled vocabularies, data models, and research protocols. The specification itself, not the organisation that produced it. | BIDS, NWB, SNOMED CT, OMOP CDM, VCF, HPO |
+| **Resources** | Digital systems: data repositories, software tools, and analysis environments. No institutional identity — the node represents the system, not the organisation operating it. | OpenNeuro, EGA, REDCap, LORIS, DataLad |
+| **Governance** | Entities whose primary activity is governing, coordinating, or setting norms: policy and legal instruments, coordinating networks, community standards bodies, and working groups. | GDPR, EOSC, BIDS Steering Group, FAIR Principles, cOAlition S |
+| **Perspectives** | Navigational lenses on the graph. Geographic or thematic overviews that are not discrete entities. | France, Europe, Neuroimaging Data, Reproducibility and Provenance |
 
-**Borderline cases:** when an entity both conducts research and governs infrastructure (e.g. EMBL), place it where its primary role in this vault is. This is usually determined by whether it appears primarily as a data producer or as an infrastructure/standards operator.
+### Key boundary rules
 
-**Edge cases:**
-- FAIR Principles: `type: framework` but lives in `Governance` (governance scope)
-- OMERO: `type: platform`, lives in `Platforms` (not `Actors`)
-- VIVLI: `type: platform`, lives in `Platforms` (not `Governance`)
+**Actors vs Resources:** A facility with staff, governance, and institutional identity belongs in Actors even if its primary function is service provision (CENIR, iGENSEQ, France BioImaging). A digital system or data archive belongs in Resources even if it is operated by an institution (OpenNeuro, Health Data Hub Datalab, LORIS). The test: does the vault node represent an organisation or a system?
+
+**Actors vs Governance:** Actors conduct or fund research; governance entities set rules or coordinate research. ENIGMA produces neuroimaging meta-analyses → Actors. EOSC federates European research infrastructure → Governance. A coordinating network whose primary output is coordination infrastructure rather than research findings belongs in Governance.
+
+**Standards vs Resources:** Standards define what data is or how it should be described; resources are where data lives or how it is managed. BIDS defines how neuroimaging datasets are organised → Standards. OpenNeuro holds and provides access to those datasets → Resources.
+
+**Borderline cases:** When an entity has a clear primary role and a secondary one, use the primary role to assign the directory. Capture the secondary role via a secondary `type/` tag (see [Type System](#type-system)). ELIXIR's primary role is coordinating European bioinformatics infrastructure → Governance (type/network). Its operation of EGA and ENA databases is the secondary role (type/facility).
+
+---
+
+## Type System
+Every content node carries at least one `type/` tag from the controlled vocabulary below. Types are organised by directory. A node may carry at most two `type/` tags: a **primary type** that determines its directory placement and graph colour, and an optional **secondary type** that captures a genuine dual function. Only add a secondary type when the node substantively operates in both roles — not as context or association.
+
+### Actors
+
+**`type/institute`** — A research-performing organisation with staff, governance, and institutional identity. Includes universities (in their neuroscience research capacity), dedicated neuroscience institutes, hospital groups as research actors, and national research organisations. The defining characteristic is that the organisation itself conducts research.
+*Examples: Allen Institute for Brain Science, Paris Brain Institute, MNI, Donders Institute, DZNE, CEA.*
+
+**`type/consortium`** — A multi-institution research collaboration whose primary output is research data, findings, or knowledge produced jointly. The consortium itself does the research; member institutions are contributors rather than merely co-governed bodies.
+*Examples: IBL, ENIGMA Consortium, ADNI, BICAN, IBRO.*
+
+**`type/programme`** — A time-limited or goal-oriented funded activity that organises research or infrastructure development around a defined objective. Typically has a funding period, deliverables, and a sunset date or renewal cycle.
+*Examples: NIH BRAIN Initiative, Brain/MINDS, Human Brain Project, JPND, CURE-ND.*
+
+**`type/biobank`** — A biological or clinical population collection that provides researchers with access to biological samples, associated clinical data, or both. The defining characteristic is large-scale collection from human participants for research reuse.
+*Examples: UK Biobank.*
+
+**`type/facility`** — A physical or compute service provider with institutional identity, from a single-institution core technology platform to a national network of facilities. Researchers access it directly to obtain imaging time, sequencing services, computational resources, or other technical capabilities. Distinguished from a digital tool (Resources) by having staff, equipment, and physical or organisational presence.
+*Examples: CENIR, iGENSEQ, France BioImaging, IFB, France Life Imaging, France Génomique, NeurATRIS, Huma-Num, ARDC.*
+
+### Standards
+
+**`type/fileformat`** — A specification defining how data is **encoded** at the file level: the byte structure, text syntax, or binary layout of a file on disk. The primary question is: does this define what the bits in a file look like?
+*Examples: FASTQ, VCF, NIfTI, EDF, DICOM, SAM-BAM-CRAM, OME-TIFF, BrainVision, CIFTI, SWC.*
+
+**`type/ontology`** — A controlled vocabulary, coding system, or formal taxonomy used to **annotate** entities: to describe what something is, what it does, or what anatomical structure it belongs to. Ontology terms are assigned to data or entities; they describe rather than structure.
+*Examples: HPO, UBERON, SNOMED CT, ICD-10, Cell Ontology, GO, MONDO, ORDO, MeSH, ChEBI, LOINC, RxNorm, HED, Cognitive Atlas.*
+
+**`type/datamodel`** — A specification defining how data is **organised or related**: the logical structure of a dataset, database, or collection, independent of file encoding. The primary question is: does this define the schema, folder structure, or relational model that data conforms to?
+
+The distinction from `type/fileformat` is functional, not technical: BIDS defines how neuroimaging files are named and organised into folder structures → datamodel. NIfTI defines the binary encoding of an imaging volume → fileformat. BIDS and NWB are commonly called "formats" but are datamodels because they specify organisational structure, not file encoding. AnnData (h5ad) is similarly a data model for single-cell expression data implemented as HDF5.
+*Examples: BIDS, NWB, AnnData, OMOP CDM, DCAT, Dublin Core, NIDM, openMINDS, openEHR, REMBI, Phenopackets, VRS, HL7 FHIR, CDISC.*
+
+**`type/protocol`** — A formal procedure standard for research conduct, data collection, or reporting. Specifies how something should be done rather than how data should be encoded or structured.
+*Examples: Open Brain Consent.*
+
+### Resources
+
+**`type/repository`** — A digital archive where research outputs are deposited by contributors and retrieved by users. The defining characteristic is data deposit: researchers submit files or datasets to a persistent, citable store.
+*Examples: OpenNeuro, EGA, DANDI Archive, Zenodo, NCBI GEO, EBRAINS data layer, BioImage Archive, EVA, ENA, dbGaP.*
+
+**`type/tool`** — A software system, analysis environment, digital service, or web application that researchers use to manage, process, discover, or access data, but that does not primarily function as a data archive. Includes data management systems, clinical data capture platforms, computational platforms, discovery portals, and registration systems.
+*Examples: LORIS, REDCap, DataLad, OMERO, OSF, ClinicalTrials.gov, Health Data Hub, re3data, FAIRsharing, Brain-CODE, OPIDoR, XNAT.*
+
+### Governance
+
+**`type/policy`** — A legal instrument, institutional mandate, or funder requirement with enforcement or compliance conditions. Researchers or institutions are obligated to comply; non-compliance has defined consequences.
+*Examples: GDPR, EHDS, cOAlition S, ANR Open Science Policy, NIH Open Science Policy, Code de la Santé Publique.*
+
+**`type/principles`** — A voluntary normative framework, declaration, or set of principles that informs policy without itself carrying enforcement. These are documents or frameworks that governance bodies and policies cite and build upon.
+*Examples: FAIR Principles, DORA, CoARA, UNESCO Open Science Recommendation.*
+
+**`type/network`** — A coordinating or federating body whose primary output is coordination infrastructure: it connects institutions, services, or national nodes into a coherent network, sets access frameworks, or operates shared services on behalf of its members. Distinguished from a consortium (which produces research) and a working group (which produces specifications).
+*Examples: EOSC, INBS, ELIXIR, BBMRI-ERIC, ECRIN, EATRIS, F-CRIN, IBiSA, Science Europe, GFRN, HDR UK, OpenAIRE, CONP.*
+
+**`type/working-group`** — A community governance or standards development body whose primary output is specifications, norms, or governance frameworks. It convenes experts to develop, endorse, or maintain formal standards or community practices.
+*Examples: BIDS Steering Group, NWB Working Group, GA4GH, OBO Foundry, INCF, OHDSI, RDA, COAR, OME, QUAREP-LiMi, RTmfm, IHE.*
+
+### Structural
+
+**`type/perspective`** — Not a discrete entity. A navigational lens on the graph representing a geographic region or thematic domain. Used to make the scope and coverage of the vault explicit and filterable. See inclusion criteria Test 2 for conditions on creating a perspective node.
+
+### Double-typing rule
+A node may carry a primary and a secondary `type/` tag when it genuinely operates in two distinct roles. The primary tag determines directory placement and graph colour. The secondary tag enables filtering for both roles.
+
+Apply the secondary tag only when:
+- The secondary function is substantive and independently verifiable (not merely contextual)
+- The secondary type would pass Test 2 independently
+- A researcher using the node in its secondary capacity would benefit from finding it via that tag
+
+| Node | Primary | Secondary | Rationale |
+|---|---|---|---|
+| ELIXIR | `type/network` | `type/facility` | Coordinates national nodes (primary); also operates EGA, EVA, ENA, IDR directly |
+| NWB | `type/datamodel` | `type/fileformat` | Defines organisational structure for neurophysiology (primary); serialised as HDF5 |
+| OHDSI | `type/working-group` | `type/datamodel` | Stewards OMOP CDM governance (primary); maintains the data model specification |
+| EBRAINS | `type/repository` | `type/tool` | Data archive with deposit and DOI (primary); also provides atlas viewer and HPC |
+| IFB | `type/facility` | `type/network` | Provides national compute and FAIR services (primary); federates 20+ bioinformatics platforms |
+
+Do not add a secondary type to express that a node is "associated with" or "operates in the context of" a second type. Association is not dual function.
 
 ---
 
@@ -117,7 +204,8 @@ parent_org: ""          # plain text only — no [[wikilinks]] in YAML
                         #     - Org A
                         #     - Org B
 tags:
-  - type/               # required — see controlled vocabulary
+  - type/               # required — primary type; see controlled vocabulary
+  - type/               # optional — secondary type only if dual function is genuine
   - domain/             # required — see controlled vocabulary
 verified: false
 last_reviewed:          # ISO date YYYY-MM-DD; set alongside verified: true
@@ -137,7 +225,7 @@ publish: false
 <!-- e.g. "## Scope", "## Services", "## Infrastructure"
      Write as continuous prose. If listing named sub-units,
      use complete sentences with the name bolded:
-     - **SubUnit** does X and Y. -->
+     **SubUnit** does X and Y. -->
 
 ## Connections
 <!-- Label:value format. Every line must include a [[wikilink]]
@@ -158,37 +246,58 @@ publish: false
 ### Fields
 
 | Field | Required | Values / Notes |
-| --- | --- | --- |
+|---|---|---|
 | `name` | ✅ required | Full official name |
 | `aliases` | recommended | Acronym, alternate names; used by Obsidian for link resolution |
 | `description` | optional | Plain text, ~150 characters. Populates the `<meta name="description">` tag and social sharing previews. If omitted, Quartz auto-generates a description from the first paragraph of content. |
 | `website` | ✅ required | Primary URL |
 | `status` | recommended | `active` / `legacy` / `proposed` |
 | `founded` | recommended | Year as integer (e.g. `2014`) |
-| `parent_org` | optional | Plain text only, no `[[wikilinks]]` in YAML. For multiple organisations, use a YAML list (`- Org A` / `- Org B` under the field). |
+| `parent_org` | optional | Plain text only, no `[[wikilinks]]` in YAML. For multiple organisations, use a YAML list. |
 | `tags` | ✅ required | Classification via prefixed tags. See controlled vocabulary below. Add `icm/uses` or `icm/participates` only if confirmed. |
 | `verified` | optional | Set to `true` only after an active fact-check pass against primary sources. Remove or set `false` after any substantive factual edit until re-verified. |
 | `last_reviewed` | optional | ISO date (`YYYY-MM-DD`). Set alongside `verified: true`. Enables Dataview queries to surface nodes not reviewed within the past year. |
 
 ### Tags: controlled vocabulary
 
-Classification is expressed entirely through prefixed tags. Every content node should carry at least one tag from each prefix.
+Every content node carries at least one tag from each prefix.
 
-| Tag prefix | Controlled values |
-| --- | --- |
-| `type/` | `standard` · `terminology` · `framework` · `platform` · `repository` · `infrastructure` · `facility` · `institute` · `consortium` · `initiative` · `working-group` · `policy` · `biobank` · `perspective` |
-| `domain/` | `neuroimaging` · `electrophysiology` · `clinical` · `genomics` · `multimodal` · `bioimaging` · `behavior` · `health` · `reproducibility` |
+**`type/` — entity type (see [Type System](#type-system) for full definitions)**
 
-**Rule for `domain/health` vs `domain/clinical`:** use `health` for administrative/EHR/public health data; use `clinical` for research trials and clinical research infrastructure.
+| Directory | Types |
+|---|---|
+| Actors | `type/institute` · `type/consortium` · `type/programme` · `type/biobank` · `type/facility` |
+| Standards | `type/fileformat` · `type/ontology` · `type/datamodel` · `type/protocol` |
+| Resources | `type/repository` · `type/tool` |
+| Governance | `type/policy` · `type/principles` · `type/network` · `type/working-group` |
+| Structural | `type/perspective` |
 
-**Rule for `domain/multimodal`:** use `multimodal` when an entity genuinely covers three or more specific data modalities, or when it is entirely domain-agnostic (e.g. a general-purpose repository like Zenodo). Do not combine `multimodal` with specific domain tags. `multimodal` already implies breadth. For entities covering exactly one or two specific domains, list those domains explicitly instead.
+A node may carry a primary and a secondary `type/` tag. The primary tag determines directory and graph colour. See the [double-typing rule](#double-typing-rule) for conditions.
+
+**`domain/` — research domain**
+
+| Tag | Covers |
+|---|---|
+| `neuroimaging` | MRI, PET, fMRI, and related brain imaging |
+| `electrophysiology` | EEG, MEG, iEEG, LFP, spike recordings |
+| `bioimaging` | Microscopy and cellular imaging |
+| `behavior` | Behavioural and cognitive data |
+| `genomics` | Genomics and single-cell data in brain research |
+| `clinical` | Clinical research trials and infrastructure |
+| `health` | Health data systems relevant to neuroscience |
+| `reproducibility` | Open science, provenance, and rigour infrastructure |
+| `multimodal` | Domain-agnostic or three-or-more-domain entities |
+
+**Rule for `domain/health` vs `domain/clinical`:** use `health` for administrative, EHR, and public health data systems; use `clinical` for clinical research trials and research infrastructure.
+
+**Rule for `domain/multimodal`:** use `multimodal` when an entity genuinely covers three or more specific data modalities, or when it is entirely domain-agnostic. Do not combine `multimodal` with specific domain tags. For entities covering exactly one or two specific domains, list those domains explicitly instead.
 
 **Rule for `domain/reproducibility`:** use `reproducibility` for entities whose primary purpose is improving the rigour, transparency, provenance, or re-executability of scientific results, regardless of data modality.
 
 Two additional tags encode ICM's relationship to a node:
 
 | Tag | Meaning |
-| --- | --- |
+|---|---|
 | `icm/uses` | ICM operationally uses this standard, platform, or tool |
 | `icm/participates` | ICM is an active member or participant in this body |
 
@@ -215,7 +324,7 @@ Governance claims are among the most error-prone in the vault. The distinction b
 - **`Endorsed by`** means the body has formally recognised the standard as meeting its criteria, but does not control it. INCF endorses BIDS, NWB, HED, NIDM, and NeuroML. It does not govern any of them.
 - **`parent_org`** in frontmatter should reflect the primary developing or hosting organisation, not endorsing bodies. Do not list INCF as `parent_org` for BIDS, NWB, or HED.
 
-The INCF mistake (assuming INCF governs BIDS and NWB because it endorsed them and hosted early working groups) is a canonical example of this error. When in doubt, search the entity's own governance page before writing a governance claim.
+The INCF mistake — assuming INCF governs BIDS and NWB because it endorsed them and hosted early working groups — is a canonical example of this error. When in doubt, search the entity's own governance page before writing a governance claim.
 
 ### Epistemic vocabulary for regulatory and technical claims
 Use the following terms precisely. This is the most frequent source of errors in the vault.
@@ -228,33 +337,21 @@ Use the following terms precisely. This is the most frequent source of errors in
 | **used by** | Deployed in practice, confirmed by the organisation's own documentation | HDH using OMOP CDM; AP-HP deploying FHIR R4 |
 | **aligned with** | Consistent with or supportive of a standard, without formal adoption | EHDS being aligned with FAIR Principles |
 
-**Default to the weakest accurate term.** If you are not certain whether a relationship is mandatory or merely recommended, write "used by" or "aligned with" until you can verify the stronger claim. Never write "mandated" on the basis of secondary sources or general knowledge. Read the primary text.
+**Default to the weakest accurate term.** If you are not certain whether a relationship is mandatory or merely recommended, write "used by" or "aligned with" until you can verify the stronger claim. Never write "mandated" on the basis of secondary sources or general knowledge.
 
 ### Verification and the `verified` flag
-Set `verified: true` only after an active fact-check pass against primary sources: reading the actual legislation, the organisation's own documentation, or the standard specification. The `## Resources` section should reflect the primary sources consulted: if a URL was important enough to verify a claim, it belongs in Resources. Remove the flag (or set `false`) after any edit that changes a substantive claim, until that edit is itself verified.
-
-A Dataview query to surface all unverified nodes:
-
-```dataview
-TABLE type, scope FROM "" WHERE !verified OR verified = false
-```
+Set `verified: true` only after an active fact-check pass against primary sources. The `## Resources` section should reflect the primary sources consulted. Remove the flag (or set `false`) after any edit that changes a substantive claim, until that edit is itself verified.
 
 ### Staleness conventions for figures
-Quantitative claims (population counts, network sizes, concept counts) go out of date silently. When writing a figure that could change, append an approximate date: `"over 500 data sources as of 2024"`, not `"500+ data sources"`. This makes staleness visible. For figures that are structurally stable (e.g. the number of FAIR principles), no date is needed.
+When writing a figure that could change, append an approximate date: "over 500 data sources as of 2024", not "500+ data sources". For figures that are structurally stable (e.g. the number of FAIR principles), no date is needed.
 
 ### Naming individuals
-The vault's focus is on entities (organisations, standards, platforms, and infrastructure) and not on individuals.
-
-**Individuals must not appear in node body text**, including historical founders. Attribute founding, creation, or authorship to the institution or initiative rather than to the individual. Credit individuals for their academic work via DOI citation in `## Resources` only.
-
-**Current leadership, directors, and role-holders** must not appear in node body text. These facts go stale as people change roles, retire, or move institutions, and the vault has no mechanism to track or update them reliably. Remove them when encountered.
-
-**Academic credit** for individuals who authored a published work belongs in `## Resources` via a DOI citation, not in node prose. A reference to "Wilkinson et al. 2016" in Resources credits the authors precisely and durably without embedding names in prose that may lose context over time.
+**Individuals must not appear in node body text**, including historical founders. Attribute founding, creation, or authorship to the institution or initiative. Credit individuals for academic work via DOI citation in `## Resources` only. **Current leadership** must not appear in node body text — these facts go stale as people change roles.
 
 ---
 
 ## Link Discipline
-Wikilinks create edges in the graph. Every edge is a claim that two nodes have a direct relationship. The graph is only useful if that claim is true. An over-connected graph where every thematic neighbour is linked is no more informative than no graph at all.
+Wikilinks create edges in the graph. Every edge is a claim that two nodes have a direct relationship. The graph is only useful if that claim is true.
 
 ### The test for a wikilink
 Before adding a `[[wikilink]]` anywhere in a node, ask: **does this node have a direct relationship with the target, independent of any intermediary?** Direct means one of the following:
@@ -277,17 +374,15 @@ If a proposed link does not fit any of these labels, it is not a direct relation
 ### Directionality and the contextual user antipattern
 Links are added from the node that depends on or is governed by the target, not from the target node to all the nodes that use it. A standard does not depend on its users. Its users depend on it.
 
-This means: if OpenNeuro requires BIDS, add `[[BIDS]]` to the OpenNeuro Connections section. Do not add `[[OpenNeuro]]` to the BIDS Connections section on that basis alone. The edge exists in the graph via backlinks without needing to be written in both directions.
+If OpenNeuro requires BIDS, add `[[BIDS]]` to the OpenNeuro Connections section. Do not add `[[OpenNeuro]]` to the BIDS Connections section on that basis alone. The edge exists in the graph via backlinks without needing to be written in both directions.
 
-The most common failure mode is the **contextual user antipattern**: a Connections section that lists the institutions, projects, or workflows that use the node. Any line of the form `Used by: [[X]]`, `Adopted by: [[X]]`, `Deployed at: [[X]]`, or `Members: [[X]], [[Y]]` almost always fails this test. Remove it. The relationship is correctly expressed from the dependent node's Connections section, not from this one.
+The most common failure mode is the **contextual user antipattern**: a Connections section that lists the institutions, projects, or workflows that use the node. Any line of the form `Used by: [[X]]`, `Adopted by: [[X]]`, `Deployed at: [[X]]`, or `Members: [[X]], [[Y]]` almost always fails this test.
 
 ### What to do instead of linking
-If a relationship is real but indirect (two nodes share a domain, both connect to a common third node, or one is used in workflows that involve the other), write it in plain text without a wikilink, or omit it entirely. A node should be fully intelligible without following any links.
-
-Comparisons and analogies (`similar to [[AnnData]]`, `the European counterpart of [[France BioImaging]]`) are not direct relationships. Write them in plain text or rewrite the sentence to be self-sufficient.
+If a relationship is real but indirect, write it in plain text without a wikilink, or omit it entirely. Comparisons and analogies (`similar to [[AnnData]]`) are not direct relationships and must not be wikilinks.
 
 ### Wikilinks in body prose
-Wikilinks in the Overview and descriptive sections are permitted only when the target is a direct dependency or governance relationship intrinsic to explaining the node. For example, "[[BIDS]] is the organising standard" in the OpenNeuro overview, or "governed by [[INCF]]" in the BIDS overview. A link in body prose that could be removed without making the sentence less accurate is a weak link and should be removed.
+Wikilinks in the Overview and descriptive sections are permitted only when the target is a direct dependency or governance relationship intrinsic to explaining the node. A link in body prose that could be removed without making the sentence less accurate is a weak link and should be removed.
 
 ---
 
@@ -297,110 +392,104 @@ Wikilinks in the Overview and descriptive sections are permitted only when the t
 ### Style
 
 **URLs in body text**
-- [ ] No bare URLs in prose body text or Connections sections (search for `https://` outside of the `## Resources` section)
-- [ ] URLs in body text must be formatted as markdown links with descriptive text: `[descriptive text](https://example.com)` — using the URL itself as link text is not sufficient
+- [ ] No bare URLs in prose body text or Connections sections
+- [ ] URLs in body text formatted as markdown links with descriptive text: `[descriptive text](https://example.com)`
 - [ ] Exception: `## Resources` section uses bare URLs — always permitted
 
 **Em-dashes**
-- [ ] No `—` anywhere in prose body text (search literally for `—`)
-- [ ] Exception: title lines using the abbreviation-primary format `# ABBREV — Full Name` are permitted
-- [ ] Exception: Connections section label:value lines are permitted
-- [ ] Resources section parentheticals use commas, not em-dashes: `(description, more detail)` not `(description — more detail)`
-- [ ] If `—` appears anywhere else: replace with a comma, colon, or new sentence
+- [ ] No `—` anywhere in prose body text
+- [ ] Exception: title lines using abbreviation-primary format `# ABBREV — Full Name`
+- [ ] Exception: Connections section label:value lines
+- [ ] If `—` appears elsewhere: replace with a comma, colon, or new sentence
 
 **Heading spacing**
-- [ ] No blank line between a section heading and its first line of content. A blank line between a `##` and a `###` heading is acceptable; a blank line between a heading and a paragraph or list is not.
+- [ ] No blank line between a section heading and its first line of content
 
 **Bold + em-dash bullet pattern**
-- [ ] No `**Term** — explanation` anywhere in the text (search for `**` followed by `—`)
+- [ ] No `**Term** — explanation` anywhere in the text
 - [ ] If found: rewrite as a complete prose sentence
 
 **Sentence structure**
-- [ ] No sentence uses semicolons to join independent clauses. Split into separate sentences instead.
-- [ ] No em-dash used as a parenthetical or list introducer in prose (search for ` — ` with spaces)
+- [ ] No sentence uses semicolons to join independent clauses
+- [ ] No em-dash used as a parenthetical in prose
 - [ ] Sentences are short and direct: one idea per sentence
-- [ ] No sentence chains three or more items with semicolons
 
 **Bold mid-sentence**
-- [ ] Bold used only on first-mention of a proper name or acronym, not on every occurrence of tool or programme names throughout the text
+- [ ] Bold used only on first-mention of a proper name or acronym
 
 ### Structure
 
 **Overview**
-- [ ] Overview is a single prose paragraph (no blank line splitting it into two)
-- [ ] Overview contains no bullet lists. It must always be prose.
+- [ ] Overview is a single prose paragraph (no blank line splitting it)
+- [ ] Overview contains no bullet lists
 - [ ] Overview is 3–6 sentences covering: what, who, founding context, core purpose, and relevance to open neuroscience
 
 **Bullet lists**
-- [ ] Bullet lists are used only for genuinely discrete items where a list aids readability more than prose would. Ask: would converting this to prose produce a run-on sentence that is harder to scan? If yes, keep the list.
-- [ ] Every bullet item is a complete sentence. No fragments, `**Term** — explanation` pairs, `**Term**: explanation` pairs, or `Term: explanation` pairs are permitted. The term must be grammatically integrated: write `**Fabrica** is the DOI registration service`, not `**Fabrica**: the DOI registration service`.
-- [ ] Do not convert a readable list of diverse items to prose just to avoid bullets. Readability takes precedence.
-- [ ] Exception: Connections section uses label:value bullets. These are always permitted.
-- [ ] Exception: Resources section uses URL bullets. These are always permitted.
+- [ ] Every bullet item is a complete sentence
+- [ ] No `**Term** — explanation`, `**Term**: explanation`, or `Term: explanation` fragments
+- [ ] Exception: Connections and Resources sections
 
 ### Accuracy
 
-**Epistemic confidence** *(see [Accuracy and Verification](#accuracy-and-verification) for full definitions)*
-- [ ] Every specific claim (a format name, submission requirement, count, date, governance relationship) traces back to a primary source consulted for this node
+**Epistemic confidence**
+- [ ] Every specific claim traces back to a primary source consulted for this node
 - [ ] Claims not yet verified use hedged language: "typically", "commonly", "in many cases"
 - [ ] No claim asserts specifics on the basis of memory, inference, or plausibility alone
-- [ ] If uncertain whether a claim is accurate, omit it or flag it with a `_to be confirmed_` note rather than stating it confidently
 
-**Governance claims** *(most error-prone area)*
-- [ ] `Governed by` is used only when verified from the governing body's own documentation, not inferred from endorsement or historical association.
-- [ ] Regulatory and governance claims use precise vocabulary: `mandated` / `designated` / `recommended` / `used by` / `aligned with`
-- [ ] No claim uses "mandated" on the basis of secondary sources. The primary legislative text must have been read.
-- [ ] No claim has been copied from another vault node without independent verification
+**Governance claims**
+- [ ] `Governed by` used only when verified from the governing body's own documentation
+- [ ] Regulatory claims use precise vocabulary: `mandated` / `designated` / `recommended` / `used by` / `aligned with`
+- [ ] No claim uses "mandated" on the basis of secondary sources
 
 **Quantitative figures**
-- [ ] All quantitative figures include an approximate date: "over 500 data sources as of 2024" not "500+ data sources"
-- [ ] Exception: structurally stable figures (e.g. the number of FAIR principles) do not need a date
+- [ ] All quantitative figures include an approximate date
 
 **Individuals**
-- [ ] No individuals named in body text, including founders and funders
-- [ ] Academic credit expressed via DOI citation in Resources, not in node prose
+- [ ] No individuals named in body text
+- [ ] Academic credit expressed via DOI citation in Resources only
 
 ### Links
 
-- [ ] Every `[[wikilink]]` in the node represents a direct relationship fitting one of the types in the [Link Discipline](#link-discipline) table
-- [ ] No link exists solely because the two nodes share a domain, appear in the same workflows, or are associated through a common third node
-- [ ] No comparison or analogy is expressed as a wikilink (`similar to [[X]]`, `the European counterpart of [[Y]]`). Rewrite in plain text or remove.
-- [ ] Every line in the Connections section uses a relationship label from the controlled vocabulary and contains a wikilink. Unlabelled or unlinked lines must be removed.
-- [ ] If a proposed link does not fit any label in the taxonomy: convert to plain text or remove
+- [ ] Every `[[wikilink]]` represents a direct relationship fitting a label in the Link Discipline table
+- [ ] No link exists solely because the two nodes share a domain or are associated through a common third node
+- [ ] No comparison or analogy expressed as a wikilink
+- [ ] Every Connections line uses a relationship label and contains a wikilink
 
 ### Perspective
 
-- [ ] No sentence in the body of a non-ICM node describes the entity in terms of its relevance to ICM or the Paris Brain Institute
-- [ ] ICM connections are expressed only via `icm/uses` / `icm/participates` tags or a specific Connections line, not in prose.
-- [ ] If ICM-centric language is found: remove the sentence entirely, or move the connection to frontmatter tags
-- [ ] ICM-related entities in Connections lines of non-ICM nodes must pass the link discipline test. `Partner: [[Paris Brain Institute]]` is not valid unless it is a named direct dependency, not contextual usage.
+- [ ] No sentence in a non-ICM node describes the entity in terms of its relevance to ICM or the Paris Brain Institute
+- [ ] ICM connections expressed only via `icm/uses` / `icm/participates` tags or a specific Connections line, not in prose
+
+### Type and directory
+
+- [ ] Primary `type/` tag matches the node's directory (see [Directory Assignment](#directory-assignment))
+- [ ] Secondary `type/` tag (if present) reflects a genuine and substantive dual function, not contextual association
+- [ ] No more than two `type/` tags per node
 
 ### Software tools
 
-- [ ] No software tool (library, converter, pipeline, viewer) is bolded, wikilinked, or listed in `sources`
-- [ ] Tool names appearing in plain text as contextual illustration are acceptable: `"converted via dcm2niix"`
-- [ ] If a tool is given the same weight as a vault entity, either remove it or create a node for it in `Platforms`
+- [ ] No software tool (library, converter, pipeline, viewer) is bolded, wikilinked, or listed in `sources` unless it has its own vault node in Resources
+- [ ] Tool names in plain text as contextual illustration are acceptable: `"converted via dcm2niix"`
 
 ---
 
 ## Publishing Checklist
 Before publishing a new node:
 
-- [ ] Node count in `content/index.md` updated (Navigating by directory table + summary sentence in the network section)
+- [ ] Node count in `content/index.md` updated
 - [ ] Frontmatter is complete and valid YAML (no wikilinks in YAML values)
-- [ ] Title follows the naming convention (abbreviation-primary or name-primary)
+- [ ] Title follows the naming convention
 - [ ] Overview is written in prose, not bullet points
-- [ ] Descriptive sections use prose sentences, not `**Term** — explanation` or `**Term**: explanation` bullets
 - [ ] `## Connections` section includes wikilinks to related vault nodes
 - [ ] All cross-references use `[[wikilinks]]` to existing vault nodes
 - [ ] `icm/uses` or `icm/participates` tag added only if substantiated
 - [ ] Node added to the relevant section of `_<Directory>.md`
-- [ ] Abbreviations, acronyms, and significant aliases added to `Glossary.md` in alphabetical order
-- [ ] Relevant thematic and geographic Perspectives reviewed; node added as inline text where it adds value to a reader navigating that perspective
-- [ ] All quantitative figures include an approximate date (e.g. "as of 2024")
-- [ ] `verified: true` set after fact-check pass; Resources section contains the primary URLs consulted
-- [ ] No software tools appear as bolded terms, wikilinks, or `sources` entries. Tool names in plain prose are acceptable.
-- [ ] Every specific claim has been verified against a primary source. No specifics are asserted on the basis of memory or inference alone.
+- [ ] Abbreviations and significant aliases added to `Glossary.md`
+- [ ] Relevant Perspectives reviewed; node added as inline text where it adds value
+- [ ] All quantitative figures include an approximate date
+- [ ] `verified: true` set after fact-check pass; Resources section contains primary URLs consulted
+- [ ] No software tools appear as bolded terms or wikilinks unless they have a vault node
+- [ ] Every specific claim has been verified against a primary source
 
 ---
 
@@ -416,7 +505,7 @@ status: active
 founded: 2016
 parent_org: "INCF"
 tags:
-  - type/standard
+  - type/datamodel
   - domain/neuroimaging
   - domain/electrophysiology
   - icm/uses

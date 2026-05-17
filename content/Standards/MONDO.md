@@ -9,7 +9,7 @@ founded: 2018
 parent_org: Monarch Initiative (EMBL-EBI, Jackson Laboratory, Oregon Health and Science University)
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/genomics
 verified: true

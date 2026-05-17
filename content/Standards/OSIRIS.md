@@ -8,7 +8,7 @@ founded: 2015
 parent_org: INCa (Institut National du Cancer)
 tags:
   - icm/uses
-  - type/standard
+  - type/datamodel
   - domain/clinical
   - domain/genomics
 verified: true

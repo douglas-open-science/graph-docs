@@ -8,7 +8,7 @@ founded: 2021
 parent_org: EMBL-EBI / BioImage Archive community
 verified: true
 tags:
-  - type/standard
+  - type/datamodel
   - domain/bioimaging
 
 ---

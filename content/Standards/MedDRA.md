@@ -8,7 +8,7 @@ founded: 1994
 parent_org: International Council for Harmonisation of Technical Requirements (ICH)
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
 verified: true
 ---

@@ -8,7 +8,7 @@ founded: 2004
 parent_org: EMBL-EBI
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/genomics
   - domain/clinical
 

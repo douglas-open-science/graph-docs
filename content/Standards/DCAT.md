@@ -10,7 +10,7 @@ parent_org: W3C (World Wide Web Consortium)
 icon:
 verified: true
 tags:
-  - type/standard
+  - type/datamodel
   - domain/multimodal
 
 ---

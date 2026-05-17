@@ -9,7 +9,7 @@ founded: 1999
 parent_org: openEHR Foundation
 verified: true
 tags:
-  - type/standard
+  - type/datamodel
   - domain/clinical
   - domain/health
 

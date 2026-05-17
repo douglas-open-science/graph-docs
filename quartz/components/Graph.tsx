@@ -99,6 +99,12 @@ export default ((opts?: Partial<GraphOptions>) => {
             </svg>
           </button>
         </div>
+        <div class="graph-legend">
+          <span><span class="node-dot" style="background:var(--color-node-standard)"></span>Standards</span>
+          <span><span class="node-dot" style="background:var(--color-node-platform)"></span>Platforms</span>
+          <span><span class="node-dot" style="background:var(--color-node-governance)"></span>Governance</span>
+          <span><span class="node-dot" style="background:var(--color-node-actor)"></span>Actors</span>
+        </div>
         <div class="global-graph-outer">
           <div class="global-graph-container" data-cfg={JSON.stringify(expandedGraph)}></div>
         </div>

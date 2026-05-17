@@ -4,7 +4,7 @@ aliases: [ORAD]
 website: "https://www.health-data-hub.fr"
 status: proposed
 tags:
-  - type/infrastructure
+  - type/network
   - domain/health
 verified: false
 publish: true

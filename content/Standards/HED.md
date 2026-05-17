@@ -8,7 +8,7 @@ founded: 2010
 parent_org: HED Working Group
 verified: true
 tags:
-  - type/standard
+  - type/ontology
   - domain/multimodal
 
 ---

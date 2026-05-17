@@ -8,7 +8,7 @@ founded: 2011
 parent_org: CNRS / Investissements d'Avenir PIA
 tags:
   - icm/participates
-  - type/infrastructure
+  - type/network
   - domain/multimodal
 verified: true
 ---

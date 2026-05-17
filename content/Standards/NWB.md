@@ -9,7 +9,8 @@ founded: 2015
 parent_org: NWB Working Group / NIH BRAIN Initiative
 verified: true
 tags:
-  - type/standard
+  - type/datamodel
+  - type/fileformat
   - domain/electrophysiology
   - domain/behavior
 

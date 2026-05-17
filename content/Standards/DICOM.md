@@ -8,7 +8,7 @@ founded: 1983
 parent_org: NEMA / DICOM Standards Committee
 tags:
   - icm/uses
-  - type/standard
+  - type/fileformat
   - domain/neuroimaging
   - domain/clinical
 icon:

@@ -8,7 +8,8 @@ founded: 2018
 parent_org: Australian Government NCRIS
 verified: true
 tags:
-  - type/infrastructure
+  - type/network
+  - type/facility
   - domain/multimodal
 
 ---

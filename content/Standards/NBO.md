@@ -8,7 +8,7 @@ founded: 2009
 parent_org: OBO Foundry / NBO Consortium
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/behavior
   - domain/clinical
 

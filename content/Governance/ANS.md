@@ -8,7 +8,8 @@ status: active
 founded: 2019
 parent_org: French Ministry of Health (Direction Générale de l'Offre de Soins)
 tags:
-  - type/infrastructure
+  - type/network
+  - type/working-group
   - domain/clinical
   - domain/health
 

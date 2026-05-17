@@ -8,7 +8,7 @@ founded: 2013
 parent_org: ESFRI
 tags:
   - icm/participates
-  - type/infrastructure
+  - type/network
   - domain/clinical
   - domain/multimodal
 verified: true

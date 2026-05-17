@@ -9,7 +9,7 @@ founded: 2023
 parent_org: NWO (Netherlands Research Council)
 verified: true
 tags:
-  - type/initiative
+  - type/programme
   - domain/multimodal
 
 ---

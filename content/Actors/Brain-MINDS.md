@@ -8,7 +8,7 @@ status: active
 founded: 2014
 parent_org: AMED
 tags:
-  - type/initiative
+  - type/programme
   - domain/multimodal
 
 ---

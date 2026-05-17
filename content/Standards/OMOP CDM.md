@@ -9,7 +9,7 @@ founded: 2009
 parent_org: OHDSI
 tags:
   - icm/uses
-  - type/standard
+  - type/datamodel
   - domain/clinical
   - domain/health
 verified: true

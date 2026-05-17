@@ -7,7 +7,7 @@ status: active
 founded: 2012
 verified: true
 tags:
-  - type/initiative
+  - type/programme
   - domain/clinical
 
 ---

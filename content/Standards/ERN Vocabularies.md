@@ -10,7 +10,7 @@ founded: 2017
 parent_org: European Commission / DG SANTE
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 

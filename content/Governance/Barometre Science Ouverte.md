@@ -9,7 +9,7 @@ founded: 2019
 parent_org: Ministère de l'Enseignement Supérieur et de la Recherche (MESR)
 verified: true
 tags:
-  - type/platform
+  - type/tool
   - domain/multimodal
 
 ---

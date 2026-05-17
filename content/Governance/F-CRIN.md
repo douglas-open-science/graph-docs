@@ -10,7 +10,7 @@ verified: false
 sources:
   - https://www.f-crin.fr
 tags:
-  - type/infrastructure
+  - type/network
   - domain/clinical
 
 ---

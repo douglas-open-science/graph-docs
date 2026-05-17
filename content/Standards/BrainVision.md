@@ -12,7 +12,7 @@ founded: 1996
 parent_org: Brain Products GmbH
 tags:
   - icm/uses
-  - type/standard
+  - type/fileformat
   - domain/electrophysiology
 
 ---

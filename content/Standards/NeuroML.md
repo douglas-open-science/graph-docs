@@ -9,7 +9,7 @@ founded: 2001
 parent_org: NeuroML Editorial Board / Scientific Committee
 verified: true
 tags:
-  - type/standard
+  - type/fileformat
   - domain/computational
 
 ---

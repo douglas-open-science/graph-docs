@@ -8,7 +8,7 @@ founded: 2008
 parent_org: The Jackson Laboratory / Monarch Initiative
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/genomics
   - domain/clinical
 

@@ -10,7 +10,7 @@ founded: 2003
 parent_org: National Cancer Institute (NCI) / US National Institutes of Health
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/genomics
 

@@ -8,7 +8,7 @@ status: active
 founded: 2013
 parent_org: National Institutes of Health (NIH)
 tags:
-  - type/initiative
+  - type/programme
   - domain/multimodal
 
 ---

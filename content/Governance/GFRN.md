@@ -9,7 +9,7 @@ founded: 2019
 parent_org: Independent / University of Bristol (founding secretariat)
 verified: true
 tags:
-  - type/initiative
+  - type/programme
   - domain/reproducibility
   - domain/multimodal
 

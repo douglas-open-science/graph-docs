@@ -8,7 +8,7 @@ founded: 2015
 parent_org: NIH
 verified: true
 tags:
-  - type/initiative
+  - type/programme
   - domain/neuroimaging
   - domain/reproducibility
 

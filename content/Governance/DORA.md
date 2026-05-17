@@ -6,7 +6,7 @@ status: active
 founded: 2012
 parent_org: "American Society for Cell Biology"
 tags:
-  - type/framework
+  - type/principles
   - domain/reproducibility
 verified: true
 publish: true

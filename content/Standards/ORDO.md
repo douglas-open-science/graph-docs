@@ -10,7 +10,7 @@ founded: 2012
 parent_org: Orphanet (INSERM / European Commission)
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/genomics
 verified: true

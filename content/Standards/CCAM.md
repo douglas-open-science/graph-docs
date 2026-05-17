@@ -8,7 +8,7 @@ founded: 2005
 parent_org: ATIH / Assurance Maladie (French Ministry of Health)
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 

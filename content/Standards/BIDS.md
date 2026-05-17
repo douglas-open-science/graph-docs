@@ -8,7 +8,7 @@ founded: 2016
 parent_org: BIDS Steering Group
 tags:
   - icm/uses
-  - type/standard
+  - type/datamodel
   - domain/multimodal
 verified: true
 icon: https://bids.neuroimaging.io/assets/img/bids-logo.png

@@ -9,7 +9,7 @@ founded: 1960
 parent_org: National Library of Medicine (NLM) / NIH
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/multimodal
 
 ---

@@ -8,7 +8,7 @@ founded: 2013
 parent_org: NIH / NHGRI (National Human Genome Research Institute)
 verified: true
 tags:
-  - type/initiative
+  - type/programme
   - domain/genomics
   - domain/clinical
 

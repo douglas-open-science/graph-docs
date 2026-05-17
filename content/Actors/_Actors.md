@@ -2,7 +2,7 @@
 hidefolderlist: true
 type: MOC
 hideInGraph: true
-description: "Research institutes, consortia, biobanks, and core facilities in open neuroscience. Includes NIH BRAIN Initiative, MNI, Paris Brain Institute, and UK DRI."
+description: "Research institutes, consortia, biobanks, programmes, and research facilities in open neuroscience. Includes Paris Brain Institute, Allen Institute, IBL, UK Biobank, IFB, and France BioImaging."
 tags:
   - MOC
   - type/MOC
@@ -10,32 +10,59 @@ tags:
 ---
 # Actors
 
-This index covers entities whose primary activity is conducting or funding research: research institutes, cohort projects, biobanks, funding bodies, and core facilities. Entities whose primary role is governing, standardising, or providing shared infrastructure belong in [[_Governance|Governance]]. 
+This index covers entities with institutional identity: research institutes, multi-institution research collaborations, funded programmes, biobanks, and research facilities. Entities whose primary role is governing, coordinating, or setting norms belong in [[_Governance|Governance]]. Digital systems and data archives belong in [[_Resources|Resources]].
 
 ## Global and Training Organisations
 - [[IBRO]] (International Brain Research Organization) is the global association of neuroscience societies, founded in 1961, supporting research and training worldwide through grants, fellowships, and capacity-building programmes, with an explicit equity and Global South mandate.
 
-## Neuroscience Institutes
+## Research Institutes
 - [[Allen Institute for Brain Science]] co-founded [[NWB]] and produces open-access brain atlases and large-scale electrophysiology datasets archived on [[DANDI Archive]].
+- [[AP-HP]] (Assistance Publique — Hôpitaux de Paris) operates [[EDS AP-HP]] and partners with [[Health Data Hub]] on national health data access.
+- [[CEA]] (Commissariat à l'Énergie Atomique et aux Énergies Alternatives) is a French national research organisation with major neuroscience and neuroimaging activity, operating NeuroSpin and contributing to [[CATI]].
 - [[Donders Institute]] (Radboud University) is a European open-data pioneer with a mandatory data sharing policy and the home of the FieldTrip MEG/EEG analysis toolbox.
 - [[DZNE]] (German Centre for Neurodegenerative Diseases) is a Helmholtz Association institute, an active contributor to [[EBRAINS]], and a participant in [[JPND]].
-- [[The Florey]] (Melbourne) participates in ENIGMA-Epilepsy and operates within the [[ARDC]] ecosystem.
-- [[Mission Lucidity]] is a Belgian neurotechnology research consortium (imec, KU Leuven, VIB, UZ Leuven) focused on decoding neurodegenerative diseases.
+- [[Institut Curie]] is a French comprehensive cancer research centre with major activity in molecular and cellular biology and a participant in French genomics infrastructure.
+- [[Institut de Myologie]] is a French neuromuscular disease research and clinical institute, partner of [[Paris Brain Institute]] and [[AP-HP]].
+- [[Institut Pasteur]] is the French biomedical research institute with activity in neuroscience, genomics, and infectious disease, hosting [[DDBJ]]-aligned sequence resources.
 - [[MNI]] (Montreal Neurological Institute-Hospital, The Neuro) is the founding institution of open neuroscience in Canada, home to [[LORIS]], [[TOSI]], [[C-BIG]], and a founding node of [[CONP]].
 - [[Mount Sinai Neuroscience]] (Friedman Brain Institute) is the lead site for the CommonMind Consortium and PsychENCODE and a major contributor to [[Synapse AMP-AD]].
 - [[Ontario Brain Institute]] operates the FAIR neuroinformatics platform [[Brain-CODE]] and is a founding sponsor of [[CONP]].
 - [[Paris Brain Institute]] is a French non-profit neuroscience institute at Pitié-Salpêtrière, combining fundamental research, clinical neurology, and translational science across five scientific axes and ten shared core platforms.
 - [[RIKEN CBS]] (RIKEN Center for Brain Science) is a dedicated Japanese neuroscience institute, lead institution for [[Brain-MINDS]], and operator of the Brain/MINDS data portal.
+- [[Sorbonne Universite]] is a French research university hosting [[Paris Brain Institute]] and contributing to French health data and open science infrastructure.
+- [[The Florey]] (Melbourne) participates in ENIGMA-Epilepsy and operates within the [[ARDC]] ecosystem.
 - [[TOSI]] (Tanenbaum Open Science Institute) is the open science institute at [[MNI]], the first in the world to adopt open science as a core institutional value, operating [[C-BIG]] and coordinating the Canadian Open Science Alliance.
 - [[UK DRI]] (UK Dementia Research Institute) is a multi-site UK research institute funded by MRC, Alzheimer's Society, and Alzheimer's Research UK, with a formal FAIR-aligned data sharing policy.
 - [[Vrije Universiteit Amsterdam]] operates a formal university-wide Open Science Programme since 2022, committing to exclusive open access and FAIR-aligned research data management across all faculties.
 
 ## Consortia and Cohort Projects
-- [[ADNI]] (Alzheimer's Disease Neuroimaging Initiative) is a multisite open clinical neuroimaging cohort covering the full Alzheimer's disease spectrum, with data accessible via LONI IDA and [[LORIS]].
+- [[ADNI]] (Alzheimer's Disease Neuroimaging Initiative) is a multisite open clinical neuroimaging cohort covering the full Alzheimer's disease spectrum, with data accessible via [[LONI IDA]].
 - [[BICAN]] (BRAIN Initiative Cell Atlas Network) is an NIH-funded programme building a comprehensive multi-resolution mammalian brain cell atlas, with data deposited in [[NeMO Archive]] and [[CELLxGENE]].
 - [[Brain-MINDS]] is the Japan AMED-funded brain mapping programme producing an open marmoset atlas, with its SRPBS human fMRI dataset available on [[OpenNeuro]].
 - [[ENIGMA Consortium]] conducts federated neuroimaging meta-analysis across more than 45 working groups covering neurological and psychiatric diseases.
 - [[Human Connectome Project]] produced a landmark open MRI dataset and developed the [[CIFTI]] surface-volume format.
 - [[IBL]] (International Brain Laboratory) operates a fully open data and code model, with its Brain Wide Map dataset archived on [[DANDI Archive]] in [[NWB]] format.
+- [[iCRIN]] is the ICM programme for infrastructure and clinical research in neurosciences, coordinating clinical trial capacity across ICM hospital departments.
+- [[Mission Lucidity]] is a Belgian neurotechnology research consortium (imec, KU Leuven, VIB, UZ Leuven) focused on decoding neurodegenerative diseases.
 - [[NIH BRAIN Initiative]] is the primary US funder of open neuroscience data infrastructure, including [[DANDI Archive]] and the [[NWB]] data sharing mandate.
 - [[UK Biobank]] provides data from 500,000 participants including brain MRI for 50,000+, genomics, and linked NHS records, accessible via the Research Analysis Platform.
+
+## Research Facilities and Platform Networks
+Physical and compute service providers with institutional identity, from single-institution core platforms to national facility networks. See also [[_Governance|Governance]] for the coordinating networks ([[INBS]], [[ELIXIR]], [[Euro-BioImaging]]) that federate these facilities.
+
+### National platform networks
+- [[France BioImaging]] is the French national cellular imaging infrastructure and the French node of [[Euro-BioImaging]].
+- [[France Génomique]] is the French national genomics sequencing infrastructure, federating major sequencing platforms under the [[INBS]] umbrella.
+- [[France Life Imaging]] is the French national in vivo imaging infrastructure, with [[CATI]] as its neuroimaging data management node.
+- [[Huma-Num]] is the French national digital humanities infrastructure, operating DARIAH and CLARIN French nodes and providing tools such as Nakala and Isidore for humanities and social sciences researchers.
+- [[IBiSA]] is the GIS that labels and funds technological platforms and biological resource centres in biology, health, and agronomy.
+- [[IFB]] (Institut Français de Bioinformatique) is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR), providing compute, FAIR tools, and training.
+- [[NeurATRIS]] is the French national translational neuroscience infrastructure and the French node of [[EATRIS]], providing direct translational research services.
+
+### Core technology platforms
+- [[Banque ADN et Cellules]] is the ICM biological resources centre for nervous system samples, providing DNA, RNA, cell lines, and biological fluids to researchers.
+- [[CATI]] (Centre d'Acquisition et de Traitement des Images) is the neuroimaging data management node of [[France Life Imaging]], providing multisite MRI quality control and data management.
+- [[CENIR]] (Centre de Neuroimagerie de Recherche) is the ICM-APHP shared MRI/PET/EEG facility providing human neuroimaging for research studies.
+- [[CIC Neurosciences]] is the INSERM-APHP Clinical Investigation Centre for Neurosciences at Pitié-Salpêtrière.
+- [[DAC]] (Data Analysis Core) is the ICM bioinformatics and biostatistics core platform providing analysis support across ICM research teams.
+- [[iGENSEQ]] is the ICM next-generation sequencing platform providing high-throughput sequencing services for neuroscience research projects.

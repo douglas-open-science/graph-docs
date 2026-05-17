@@ -10,7 +10,7 @@ founded: 1992
 parent_org: EDF+ community (Bob Kemp / Josip Värri; no formal governance body)
 tags:
   - icm/uses
-  - type/standard
+  - type/fileformat
   - domain/electrophysiology
   - domain/clinical
 verified: true

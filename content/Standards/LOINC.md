@@ -8,7 +8,7 @@ founded: 1994
 parent_org: Regenstrief Institute
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 verified: true

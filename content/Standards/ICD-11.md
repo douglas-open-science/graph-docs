@@ -8,7 +8,7 @@ founded: 2022
 parent_org: World Health Organization (WHO)
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 

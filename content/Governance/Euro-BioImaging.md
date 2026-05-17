@@ -9,7 +9,8 @@ founded: 2019
 parent_org: ESFRI / European Commission
 tags:
   - icm/participates
-  - type/infrastructure
+  - type/network
+  - type/facility
   - domain/bioimaging
 
 ---

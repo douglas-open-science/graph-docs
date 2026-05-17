@@ -9,7 +9,7 @@ founded: 2013
 parent_org: ESFRI / EU Member States
 tags:
   - icm/participates
-  - type/infrastructure
+  - type/network
   - domain/clinical
   - domain/genomics
 verified: true

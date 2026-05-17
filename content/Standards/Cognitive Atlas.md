@@ -8,7 +8,7 @@ founded: 2011
 parent_org: Poldrack Lab / Stanford University
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/neuroimaging
   - domain/behavior
 

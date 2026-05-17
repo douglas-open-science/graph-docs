@@ -9,7 +9,7 @@ parent_org: University of Texas at Austin (lead), hosted by INCF
 verified: true
 last_reviewed: 2026-05-13
 tags:
-  - type/initiative
+  - type/programme
   - domain/reproducibility
 
 ---

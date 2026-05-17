@@ -2,15 +2,15 @@
 hidefolderlist: true
 type: MOC
 hideInGraph: true
-description: "Open science policies, national and European research infrastructures, and governance frameworks, including EOSC, ELIXIR, FAIR Principles, and GDPR."
+description: "Open science policies, coordinating networks, and governance frameworks, including EOSC, ELIXIR, FAIR Principles, and GDPR."
 tags:
   - MOC
   - type/MOC
 
 ---
-# Governance, Infrastructure and Frameworks
+# Governance and Coordination
 
-This index covers entities whose primary activity is governing, standardising, regulating, or providing shared infrastructure for research: policy bodies, national and European research infrastructures, legal frameworks, standards consortia, shared infrastructure initiatives, and working groups. Entities whose primary role is conducting or funding research belong in [[_Actors|Actors]].
+This index covers entities whose primary activity is governing, standardising, regulating, or coordinating research: policy bodies, legal frameworks, coordinating networks, standards consortia, and working groups. Entities whose primary role is conducting or funding research, or providing direct services to researchers, belong in [[_Actors|Actors]] or [[_Resources|Resources]].
 
 ## Open science policy
 Policy mandates, monitoring, and open science frameworks at all scopes — French national, European, and international.
@@ -33,34 +33,26 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[UNESCO Open Science Recommendation]] is the 2021 global framework providing internationally agreed principles and definitions for open science policy.
 
 ## Research infrastructures
-National and European research infrastructure networks, ERICs, data commons, and shared computing environments.
+National and European research infrastructure networks, ERICs, data commons, and shared computing environments. French national facility networks ([[France BioImaging]], [[France Génomique]], [[France Life Imaging]], [[IFB]], [[NeurATRIS]], [[Huma-Num]]) and [[IBiSA]] are listed under [[_Actors|Actors]].
 
 - [[ARDC]] (Australian Research Data Commons) is Australia's national FAIR and RDM infrastructure and an active [[RDA]] partner.
 - [[BBMRI-ERIC]] is the European biobanking infrastructure, providing a federated catalogue of biobanks and an access negotiation platform.
 - [[CONP]] (Canadian Open Neuroscience Platform) provides a federated [[BIDS]] data portal using [[DataLad]] for version control and reproducibility.
 - [[EATRIS]] is the European translational medicine infrastructure focused on biomarker development and clinical trial support.
 - [[ECRIN]] supports multinational academic clinical trials through national partner networks.
-- [[F-CRIN]] (French Clinical Research Infrastructure Network) is the French national partner of [[ECRIN]], federating the CIC network and DRCIs across French university hospital groups.
-- [[ELIXIR]] is the European life science data infrastructure with 23 national nodes. The French node is [[IFB]].
+- [[ELIXIR]] is the European life science data infrastructure with 23 national nodes. The French node is [[IFB]] (listed in [[_Actors|Actors]]).
 - [[EMBL]] (European Molecular Biology Laboratory) is an intergovernmental organisation whose EMBL-EBI branch operates [[EGA]], [[EVA]], [[IDR]], [[ENA]], and [[BioImage Archive]], and serves as the hub of [[ELIXIR]].
 - [[EOSC]] provides federated open science services and infrastructure for EU-funded research.
 - [[ESFRI]] is the EU advisory body that produced the ESFRI Roadmap and developed the ERIC legal framework underpinning [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], and [[Euro-BioImaging]].
-- [[Euro-BioImaging]] is the European bioimaging infrastructure. The French national node is [[France BioImaging]].
-- [[France BioImaging]] is the French national cellular imaging infrastructure and the French node of [[Euro-BioImaging]].
-- [[France Génomique]] is the French national genomics sequencing infrastructure, federating major sequencing platforms under the [[INBS]] umbrella.
-- [[France Life Imaging]] is the French national in vivo imaging infrastructure, with [[CATI]] as its neuroimaging data management node.
-- [[Huma-Num]] is the French national digital humanities and social sciences infrastructure, operating DARIAH and CLARIN French nodes.
-- [[IBiSA]] is the GIS that labels and funds technological platforms and biological resource centres in biology, health, and agronomy.
-- [[IFB]] (Institut Français de Bioinformatique) is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR).
+- [[Euro-BioImaging]] is the European bioimaging infrastructure. The French national node is [[France BioImaging]] (listed in [[_Actors|Actors]]).
+- [[F-CRIN]] (French Clinical Research Infrastructure Network) is the French national partner of [[ECRIN]], federating the CIC network and DRCIs across French university hospital groups.
 - [[INBS]] is the umbrella coordinating all French national biology and health infrastructures, including [[France BioImaging]], [[France Life Imaging]], [[IFB]], and the BIOBANQUES biobank network.
-- [[MUDIS4LS]] is an [[IFB]]-coordinated project building FAIR digital infrastructure for French life sciences.
-- [[NeurATRIS]] is the French national translational neuroscience infrastructure and the French node of [[EATRIS]].
+- [[OpenAIRE]] is the EU open science infrastructure that operates [[Zenodo]], harvests 900+ repositories, and monitors Horizon Europe open-access compliance.
 
 ## Health data and regulation
 Legal frameworks, regulatory authorities, health IT standardisation, and health data access governance.
 
 - [[ANS]] (Agence du Numérique en Santé) is the French health IT standardisation agency. It manages the French [[SNOMED CT]] national release and publishes French [[HL7 FHIR]] implementation guides.
-- [[AP-HP]] (Assistance Publique Hôpitaux de Paris) operates the [[EDS AP-HP]] clinical data warehouse based on [[OMOP CDM]].
 - [[CNIL]] is the French independent data protection authority, issuing authorisations and reference methodologies for health and genomic research data.
 - [[Code de la Sante Publique]] is the French public health law governing health data access, biobanking, and clinical research authorisations.
 - [[EHDS]] (European Health Data Space Regulation) mandates [[HL7 FHIR]] for EHR exchange and has been in force since March 2025.
@@ -93,6 +85,7 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 - [[Human Brain Project]] was the EU Horizon Flagship initiative (2013–2023) that created [[EBRAINS]], the Julich Brain Atlas, and [[openMINDS]].
 - [[IRDIRC]] (International Rare Diseases Research Consortium) is the international consortium of funders and research organisations coordinating global rare disease research and data sharing standards.
 - [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration.
+- [[MUDIS4LS]] is an [[IFB]]-coordinated funded project building FAIR digital infrastructure for French life sciences.
 - [[TransCelerate]] is a pharmaceutical industry consortium promoting [[CDISC]] standards and clinical trial data sharing.
 - [[YODA Project]] (Yale Open Data Access) is an independent third-party platform for clinical trial data sharing.
 

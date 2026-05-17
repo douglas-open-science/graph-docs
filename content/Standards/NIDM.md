@@ -10,7 +10,7 @@ founded: 2013
 parent_org: ReproNim
 verified: true
 tags:
-  - type/standard
+  - type/datamodel
   - domain/neuroimaging
   - domain/reproducibility
 

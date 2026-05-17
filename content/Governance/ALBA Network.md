@@ -7,7 +7,7 @@ status: active
 founded: 2019
 parent_org: "Federation of European Neuroscience Societies"
 tags:
-  - type/initiative
+  - type/programme
   - domain/multimodal
 verified: true
 last_reviewed: 2026-05-13

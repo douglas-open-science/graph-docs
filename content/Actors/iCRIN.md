@@ -8,7 +8,7 @@ founded: 2019
 parent_org: Paris Brain Institute / AP-HP
 tags:
   - icm/participates
-  - type/initiative
+  - type/programme
   - domain/clinical
   - domain/multimodal
 

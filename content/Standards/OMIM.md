@@ -8,7 +8,7 @@ founded: 1966
 parent_org: Johns Hopkins University / McKusick-Nathans Institute of Genetic Medicine
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/genomics
   - domain/clinical
 

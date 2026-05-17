@@ -75,6 +75,27 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ## Completed
 
+### 2026-05-17
+
+- **Taxonomy overhaul — design**: full audit of all vault nodes across all directories. Identified structural tensions: `type/infrastructure` covering both coordination bodies and operational service providers; `type/platform` and `type/repository` overlap; `type/standard` and `type/terminology` too coarse; Governance directory acting as a catch-all. Resolved through an extended design conversation covering directory boundaries, type definitions, the fileformat/datamodel distinction (encoding vs organisational structure), the principles/policy distinction (voluntary normative frameworks vs enforceable mandates), and the decision to allow dual type tags (primary + secondary).
+- **Taxonomy overhaul — final type set**: 16 types across 4 directories. Actors: `type/institute`, `type/consortium`, `type/programme`, `type/biobank`, `type/facility`. Standards: `type/fileformat`, `type/ontology`, `type/datamodel`, `type/protocol`. Resources (renamed from Platforms): `type/repository`, `type/tool`. Governance: `type/policy`, `type/principles`, `type/network`, `type/working-group`. Structural: `type/perspective`.
+- **CONTRIBUTING.md**: complete rewrite reflecting new taxonomy, directory definitions, type system section with full definitions and double-typing rule, updated inclusion criteria bars, updated worked example (BIDS → `type/datamodel`).
+- **Phase 3 — bulk renames**: scripts written and run for two clean renames: `type/terminology` → `type/ontology` (24 nodes), `type/initiative` → `type/programme` (21 nodes).
+- **Phase 4 — classification decisions**: complete per-node decisions for all ambiguous types: `type/standard` (31) split into fileformat/datamodel/protocol/tool; `type/platform` (37) split into repository/tool; `type/infrastructure` (25) split into network/facility/programme/institute with directory moves; `type/framework` (6) split into principles/working-group/programme/datamodel/tool. CoARA and UNESCO identified as needing programme→principles correction post Phase-3.
+- **Phase 5 scripts written**: `phase5_types.sh` (all type tag changes, 5 sections) and `phase5_moves.sh` (Platforms→Resources rename + 11 individual file moves) written to vault root. Not yet run.
+
+**Remaining before taxonomy overhaul is complete:**
+- [x] Run `phase5_types.sh`
+- [x] Run `phase5_moves.sh`
+- [x] Rewrite `_Actors.md` subMOC
+- [x] Rewrite `_Governance.md` subMOC
+- [x] Rewrite `_Resources.md` subMOC
+- [x] Update `_Standards.md` subMOC
+- [x] Update `index.md` type table and Directories table
+- [x] Update `nodeColorMap` in `graph.inline.ts`
+- [x] Phase 8 verification — no old type names remaining
+- [x] Stragglers fixed: HED (`type/standard` → `type/ontology`), Baromètre Science Ouverte (`type/platform` → `type/tool`)
+
 ### 2026-05-16
 
 - **Perspectives — _Perspectives.md rewrite**: fragment bullets replaced with complete one-sentence descriptions for all 20 geographical and domain entries. First-person language removed; broken parallel grammar in intro fixed; warm contribution invitation restored using third-person phrasing. Domain bullet descriptions simplified to remove dense parenthetical node lists; each entry now describes scope rather than enumerating nodes.

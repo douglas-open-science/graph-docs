@@ -2,13 +2,13 @@
 hidefolderlist: true
 type: MOC
 hideInGraph: true
-description: "Data format standards, metadata frameworks, terminologies, and ontologies for neuroscience, including BIDS, NWB, DICOM, HL7 FHIR, OMOP CDM, and SNOMED CT."
+description: "Data format standards, data models, and ontologies for neuroscience, including BIDS, NWB, DICOM, HL7 FHIR, OMOP CDM, and SNOMED CT."
 tags:
   - MOC
   - type/MOC
 
 ---
-# Standards, Terminologies and Ontologies
+# Standards, Data Models and Ontologies
 
 This index covers all data format standards, metadata frameworks, terminologies, and ontologies in the graph.
 
@@ -48,7 +48,6 @@ File formats and annotation standards for electrophysiology, EEG, and computatio
 - [[BrainVision]] is the Brain Products three-file EEG format (.vhdr/.vmrk/.eeg), one of the formats accepted by [[BIDS]].
 - [[EDF]] (European Data Format) is a widely used format for clinical EEG, iEEG, and polysomnography.
 - [[HED]] (Hierarchical Event Descriptors) provides structured event annotation integrated into [[BIDS]] and [[NWB]].
-- [[Neo]] is an open Python object model and I/O library for electrophysiology data.
 - [[NeuroML]] is a simulator-independent XML format for describing computational neuron and network models, endorsed by [[INCF]].
 - [[NWB]] (Neurodata Without Borders) is a community standard for electrophysiology and calcium imaging data.
 - [[SPARC SDS]] is the SPARC Data Structure, the NIH SPARC programme standard for peripheral nervous system data.
@@ -62,7 +61,6 @@ Sequencing file formats, variant standards, and single-cell data formats coverin
 - [[GO]] (Gene Ontology) covers biological process, molecular function, and cellular component and is used in transcriptomics workflows.
 - [[Phenopackets]] is the [[GA4GH]] standard (ISO/TS 5435) linking clinical phenotypes via [[HPO]] to genomic data, supporting both [[VCF]] and [[VRS]] as variant formats.
 - [[SAM-BAM-CRAM]] are the standard aligned sequencing read formats that form the pipeline backbone between [[FASTQ]] and [[VCF]].
-- [[Seurat]] is the R-ecosystem counterpart to [[AnnData]], providing the standard data object for single-cell RNA-seq analysis in R.
 - [[VCF]] (Variant Call Format) is the standard format for genomic variant data, with open-access variants deposited in [[EVA]] (Europe) or [[dbSNP]] (US).
 - [[VRS]] (Variant Representation Specification) is the [[GA4GH]] standard for computationally precise, globally unique variant identifiers that complement [[VCF]] notation across genome builds.
 
@@ -99,7 +97,6 @@ Controlled vocabularies for drugs, chemicals, and adverse events used in pharmac
 Ontologies and reference resources for classifying diseases, annotating phenotypes, and curating the clinical significance of genomic variants.
 
 - [[ADO]] (Alzheimer's Disease Ontology) covers biomarkers, staging, and genetics relevant to Alzheimer's cohort data annotation.
-- [[ClinVar]] is the NCBI database of clinical variant interpretations and pathogenicity classifications, curated by [[ClinGen]] expert panels.
 - [[ERN Vocabularies]] are the ERN-RND and ERN-EpiCARE patient registry terminologies, combining [[ORDO]], [[HPO]], and [[OMOP CDM]].
 - [[HPO]] (Human Phenotype Ontology) provides over 18,000 phenotypic abnormality terms (as of 2024) and is the primary vocabulary for rare disease genomics.
 - [[MONDO]] (Monarch Disease Ontology) harmonises [[ICD-10]], [[OMIM]], and [[ORDO]] into a single disease hierarchy.

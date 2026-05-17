@@ -8,7 +8,7 @@ founded: 2004
 parent_org: ESFRI / EU Member States
 verified: true
 tags:
-  - type/infrastructure
+  - type/network
   - domain/clinical
 
 ---

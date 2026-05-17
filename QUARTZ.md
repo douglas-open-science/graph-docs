@@ -140,18 +140,20 @@ hideInGraph: file.data.frontmatter?.hideInGraph === true,
 
 The field passes through into `static/contentIndex.json` automatically (it is not stripped by the `simplifiedIndex` pass, which only removes `description` and `date`). The graph renderer reads this field client-side.
 
-### `graph.inline.ts` — `hideInGraph` filter, tag-page exemption, initial zoom
+### `graph.inline.ts` — modifications
 
 **File:** `quartz/components/scripts/graph.inline.ts`  
 **Upstream file, modified**
 
-Three modifications have been made to this file.
+Six modifications have been made to this file.
 
 **1. `hideInGraph` filter:** nodes with `hideInGraph: true` are filtered from the `data` map before graph construction, so they never appear in the graph or generate edges.
 
 **2. Tag-page exemption:** ~~removed~~. Previously, when building tag links for each node, if the current page was a tag overview page (e.g. `tags/icm/uses`) its own tag was exempted from the `removeTags` filter so the graph would not be empty. This exemption became dead code once `showTags: false` was set globally in `quartz.layout.ts`, and has been removed. The `if (showTags)` block itself is retained unchanged from upstream.
 
-**3. Initial zoom:** `D3Config` now accepts an optional `initialZoom` field (default `1`). When set, the zoom transform is applied immediately after the zoom behavior is attached, centred on the canvas midpoint:
+**3. Node colour by entity type:** a module-level `nodeColorMap` constant maps `type/` tags to CSS variable names. On each call to `renderGraph`, the CSS variable values are resolved fresh via `getComputedStyle` (so theme changes propagate on re-render) into a `resolvedNodeColors` lookup table. The `color()` function iterates the node's tags and returns the first match, falling back to `--gray` for unmatched nodes. The current node always returns `--secondary`. The previous visited-node colouring (`--tertiary` for nodes in `localStorage`) has been removed. Two files control the output: `nodeColorMap` in `graph.inline.ts` (which type/ tags map to which category) and the `--color-node-*` CSS variables in `custom.scss` (the actual colour values, with separate `:root` and `[saved-theme="dark"]` blocks). To remap types, edit `nodeColorMap`; to adjust colours, edit `custom.scss`.
+
+**4. Initial zoom:** `D3Config` now accepts an optional `initialZoom` field (default `1`). When set, the zoom transform is applied immediately after the zoom behavior is attached, centred on the canvas midpoint:
 
 ```ts
 const tx = (width / 2) * (1 - initialZoom)
@@ -161,7 +163,7 @@ canvasSelection.call(zoomBehavior.transform, zoomIdentity.translate(tx, ty).scal
 
 The local graph uses `initialZoom: 1.3`, equivalent to approximately two scroll-wheel ticks up from the default (`2^0.2 ≈ 1.15` per tick). The global graph uses the default of `1`. Adjust `initialZoom` in `graphConfig` in `quartz.layout.ts` to tune.
 
-**4. Label hover — neighbour labels and correct resting opacity:** Two related fixes to `renderLabels()`.
+**5. Label hover — neighbour labels and correct resting opacity:** Two related fixes to `renderLabels()`.
 
 First, the condition that determines which labels become visible on hover was changed from `hoveredNodeId === nodeId` (exact hovered node only) to `n.active` (hovered node plus all direct neighbours). `n.active` is already set for both by `updateHoverInfo()`, so no data-structure change was needed.
 
@@ -174,7 +176,7 @@ const restingAlpha = Math.max((currentZoomScale - 1) / 3.75, 0)
 
 At `initialZoom: 0.9` and `opacityScale: 1` this resolves to `0`, so labels fade out cleanly on pointerleave. If the user has zoomed in before hovering, `restingAlpha` is correctly non-zero and labels return to whatever the zoom level warrants.
 
-**5. Hero graph container:** The `nav` event listener now also scans for `.hero-graph-container` elements and renders the full graph (depth: -1) into them using the same `renderGraph()` path as the local sidebar graph. Cleanup is registered in `localGraphCleanups` so the PixiJS application is destroyed on SPA navigation. The hero graph is configured via a `data-cfg` attribute on the div, exactly like `graph-container` and `global-graph-container`. See `content/index.md` for the div and `custom.scss` for its sizing CSS.
+**6. Hero graph container:** The `nav` event listener now also scans for `.hero-graph-container` elements and renders the full graph (depth: -1) into them using the same `renderGraph()` path as the local sidebar graph. Cleanup is registered in `localGraphCleanups` so the PixiJS application is destroyed on SPA navigation. The hero graph is configured via a `data-cfg` attribute on the div, exactly like `graph-container` and `global-graph-container`. See `content/index.md` for the div and `custom.scss` for its sizing CSS.
 
 The hero graph in `content/index.md` is wrapped in a `.hero-graph-outer` div that contains a `.global-graph-icon` button and is followed by a `.global-graph-outer` / `.global-graph-container` pair. Clicking the button calls the existing `renderGlobalGraph()` handler, which finds the `.global-graph-outer` by class name and renders the full graph into the overlay modal. No script changes were needed: because `index.md` is a MOC page, the `Graph` component is suppressed there, so the content-area `global-graph-outer` is the only one on that page and is unambiguously picked up by `getElementsByClassName`. CSS for `.hero-graph-outer` and the standalone `.global-graph-outer` is in `custom.scss`.
 
@@ -202,7 +204,7 @@ Any new MOC or structural index page added to the vault should also receive `hid
 When rebasing onto a newer Quartz version:
 
 1. **`contentIndex.tsx`** — check whether `ContentDetails` or the emit loop changed. Re-apply the `hideInGraph` field and the frontmatter read.
-2. **`graph.inline.ts`** — check whether the `data` map construction, the tag-link loop, or `renderLabels()` changed. Re-apply: the `hideInGraph` filter; the `currentTagSlug` exemption in the `removeTags` filter; the `initialZoom` transform block; the `n.active` condition and `restingAlpha` formula in `renderLabels()`; and the `.hero-graph-container` scan in the `nav` listener.
+2. **`graph.inline.ts`** — check whether the `data` map construction, the tag-link loop, or `renderLabels()` changed. Re-apply: the `hideInGraph` filter; the `nodeColorMap` constant and `resolvedNodeColors` resolution; the `initialZoom` transform block; the `n.active` condition and `restingAlpha` formula in `renderLabels()`; and the `.hero-graph-container` scan in the `nav` listener.
 3. **`FolderMocSlug`** — verify that `simplifySlug()`, `AliasRedirects`, and the `data-slug` attribute on the body element still behave as expected. The transformer is self-contained so re-applying it is low risk.
 4. Custom components in `quartz/components/` are additive and do not touch upstream files. They should survive upgrades without changes.
 5. Delete `quartz/plugins/transformers/folderMocSlug - Copy.ts` if it is still present.

@@ -12,7 +12,7 @@ founded: 2009
 parent_org: GA4GH / hts-specs community
 tags:
   - icm/uses
-  - type/standard
+  - type/fileformat
   - domain/genomics
 verified: true
 ---

@@ -8,7 +8,7 @@ founded: 2014
 parent_org: NIF / SciCrunch (UCSD)
 tags:
   - icm/uses
-  - type/standard
+  - type/datamodel
   - domain/multimodal
 verified: true
 ---

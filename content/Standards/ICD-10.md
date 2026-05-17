@@ -10,7 +10,7 @@ founded: 1994
 parent_org: World Health Organization (WHO)
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 

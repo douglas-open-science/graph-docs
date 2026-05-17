@@ -68,6 +68,32 @@ type TweenNode = {
   stop: () => void
 }
 
+// Node colour map: maps each type/ tag to a CSS variable defined in custom.scss.
+// The first matching tag on a node wins; nodes with no matching tag fall back to
+// --gray. Edit this table when the type taxonomy changes. Edit the CSS variable
+// values in custom.scss to adjust the colours for each category.
+const nodeColorMap: Record<string, string> = {
+  // Standards — blue
+  "type/fileformat":    "--color-node-standard",
+  "type/ontology":      "--color-node-standard",
+  "type/datamodel":     "--color-node-standard",
+  "type/protocol":      "--color-node-standard",
+  // Resources — green
+  "type/repository":    "--color-node-platform",
+  "type/tool":          "--color-node-platform",
+  // Governance — amber
+  "type/policy":        "--color-node-governance",
+  "type/principles":    "--color-node-governance",
+  "type/network":       "--color-node-governance",
+  "type/working-group": "--color-node-governance",
+  // Actors — purple
+  "type/institute":     "--color-node-actor",
+  "type/consortium":    "--color-node-actor",
+  "type/programme":     "--color-node-actor",
+  "type/biobank":       "--color-node-actor",
+  "type/facility":      "--color-node-actor",
+}
+
 async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   const slug = simplifySlug(fullSlug)
   const visited = getVisited()
@@ -87,7 +113,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     showTags,
     focusOnHover,
     enableRadial,
-    initialZoom = 1,
+    initialZoom = 1.3,
   } = JSON.parse(graph.dataset["cfg"]!) as D3Config
 
   const data: Map<SimpleSlug, ContentDetails> = new Map(
@@ -122,8 +148,28 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     }
   }
 
+  // For pages hidden from the graph (e.g. perspective pages), the slug is absent
+  // from the data map, so the BFS would produce an empty canvas. Instead, seed from
+  // the page's outgoing wikilinks so the graph shows the entities it references.
+  // Also reduce initialZoom: with many seed nodes the layout is wider, and the
+  // default 1.3 shows a zoomed-in slice rather than the full subgraph.
+  let initialSeeds: SimpleSlug[] = [slug]
+  if (depth >= 0 && !data.has(slug)) {
+    const allData = await fetchData
+    const hiddenEntry = Object.entries<ContentDetails>(allData)
+      .find(([k]) => simplifySlug(k as FullSlug) === slug)
+    if (hiddenEntry) {
+      const pageLinks = (hiddenEntry[1].links ?? []).filter((l) => data.has(l))
+      if (pageLinks.length > 0) {
+        initialSeeds = pageLinks
+        depth = 0        // show only the mentioned nodes, not their neighbours
+        initialZoom = 1.3
+      }
+    }
+  }
+
   const neighbourhood = new Set<SimpleSlug>()
-  const wl: (SimpleSlug | "__SENTINEL")[] = [slug, "__SENTINEL"]
+  const wl: (SimpleSlug | "__SENTINEL")[] = [...initialSeeds, "__SENTINEL"]
   if (depth >= 0) {
     while (depth >= 0 && wl.length > 0) {
       // compute neighbours
@@ -193,16 +239,23 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     {} as Record<(typeof cssVars)[number], string>,
   )
 
+  // Resolve node colour CSS variable values each render so theme changes are
+  // reflected when the graph re-renders on themechange.
+  const nodeStyle = getComputedStyle(document.documentElement)
+  const resolvedNodeColors: Record<string, string> = {}
+  for (const [tag, cssVar] of Object.entries(nodeColorMap)) {
+    const val = nodeStyle.getPropertyValue(cssVar).trim()
+    if (val) resolvedNodeColors[tag] = val
+  }
+
   // calculate color
   const color = (d: NodeData) => {
-    const isCurrent = d.id === slug
-    if (isCurrent) {
-      return computedStyleMap["--secondary"]
-    } else if (visited.has(d.id) || d.id.startsWith("tags/")) {
-      return computedStyleMap["--tertiary"]
-    } else {
-      return computedStyleMap["--gray"]
+    if (d.id === slug) return computedStyleMap["--secondary"]
+    for (const tag of d.tags) {
+      const c = resolvedNodeColors[tag]
+      if (c) return c
     }
+    return computedStyleMap["--gray"]
   }
 
   function nodeRadius(d: NodeData) {

@@ -8,7 +8,7 @@ founded: 1997
 parent_org: Clinical Data Interchange Standards Consortium
 tags:
   - icm/uses
-  - type/initiative
+  - type/programme
   - domain/clinical
 verified: true
 ---

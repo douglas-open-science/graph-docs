@@ -9,7 +9,7 @@ founded: 2021
 parent_org: IFB / ANR Equipex+ PIA3
 tags:
   - icm/participates
-  - type/infrastructure
+  - type/programme
   - domain/multimodal
 verified: true
 ---

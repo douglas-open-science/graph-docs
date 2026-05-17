@@ -10,7 +10,7 @@ founded: 2004
 parent_org: Wellcome Sanger Institute (Cock et al. 2010; informal community standard)
 tags:
   - icm/uses
-  - type/standard
+  - type/fileformat
   - domain/genomics
 verified: true
 ---

@@ -10,7 +10,7 @@ founded: 1976
 parent_org: WHO Collaborating Centre for Drug Statistics Methodology (Norwegian Institute of Public Health)
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 

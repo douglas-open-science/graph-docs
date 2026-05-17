@@ -8,7 +8,7 @@ founded: 2002
 parent_org: European Commission / EU Member States
 verified: true
 tags:
-  - type/framework
+  - type/working-group
   - domain/multimodal
 
 ---

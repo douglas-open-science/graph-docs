@@ -8,7 +8,7 @@ founded: 2020
 parent_org: EBRAINS / Human Brain Project
 verified: true
 tags:
-  - type/framework
+  - type/datamodel
   - domain/multimodal
 
 ---

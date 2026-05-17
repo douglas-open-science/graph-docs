@@ -8,7 +8,7 @@ status: active
 founded: 2019
 parent_org: GA4GH
 tags:
-  - type/standard
+  - type/datamodel
   - domain/genomics
   - domain/clinical
 

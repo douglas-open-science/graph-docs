@@ -8,7 +8,7 @@ founded: 2018
 parent_org: European Commission
 verified: true
 tags:
-  - type/infrastructure
+  - type/network
   - domain/multimodal
 
 ---

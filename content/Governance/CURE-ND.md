@@ -8,7 +8,7 @@ founded: 2020
 parent_org: DZNE / Paris Brain Institute / Mission Lucidity / UK DRI
 tags:
   - icm/participates
-  - type/initiative
+  - type/programme
   - domain/clinical
   - domain/multimodal
 verified: true

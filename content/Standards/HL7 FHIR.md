@@ -11,7 +11,7 @@ founded: 2014
 parent_org: HL7 International
 verified: true
 tags:
-  - type/standard
+  - type/datamodel
   - domain/clinical
   - domain/health
 

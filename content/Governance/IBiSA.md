@@ -9,7 +9,7 @@ founded: 2007
 parent_org: CNRS / INSERM / INRAE / CEA / INRIA / INCa / France Universités / MESR
 tags:
   - icm/participates
-  - type/infrastructure
+  - type/network
   - domain/multimodal
 verified: true
 ---

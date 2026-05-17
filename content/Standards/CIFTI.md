@@ -11,7 +11,7 @@ status: active
 founded: 2013
 parent_org: Human Connectome Project / WU-Minn HCP Consortium
 tags:
-  - type/standard
+  - type/fileformat
   - domain/neuroimaging
 verified: true
 ---

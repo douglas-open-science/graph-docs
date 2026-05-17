@@ -13,7 +13,7 @@ tags:
 
 ---
 # Open Neuroscience Graph
-Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. Are you lost? This is why this site is here! It covers the data standards, platforms, repositories, infrastructures, policies, and governance bodies that shape the field today. Whether you are a researcher, data steward or developer, this site can help you understand and navigate the ecosystem.
+Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, repositories and tools, coordinating networks, policies, and research actors that shape the field today. Whether you are a researcher, data steward or developer, this site can help you understand and navigate the ecosystem.
 
 ## Open neuroscience as an interconnected network
 Each entity is rendered as a node in the open science network. The connections between nodes reflect real relationships: a platform implements a standard, an infrastructure endorses a policy, and a repository uses a file format. The graph currently covers 235 entity nodes across four directories, 20 Perspectives and an exhaustive [[glossary]].
@@ -29,39 +29,47 @@ Each entity is rendered as a node in the open science network. The connections b
 <div class="global-graph-outer">
 <div class="global-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.5,"centerForce":0.2,"linkDistance":30,"fontSize":0.6,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.9,"removeTags":[]}'></div>
 </div>
+<div class="graph-legend">
+<span><span class="node-dot" style="background:var(--color-node-standard)"></span>Standards</span>
+<span><span class="node-dot" style="background:var(--color-node-platform)"></span>Resources</span>
+<span><span class="node-dot" style="background:var(--color-node-governance)"></span>Governance</span>
+<span><span class="node-dot" style="background:var(--color-node-actor)"></span>Actors</span>
+</div>
 
 ## Directories
 Nodes are organised across directories, each with a curated summary.
 
-| Directory                       | Description                                                                |
-| ------------------------------- | -------------------------------------------------------------------------- |
-| [[_Actors\|Actors]]             | Research institutes, consortia, initiatives, biobanks and core facilities. |
-| [[_Standards\|Standards]]       | Data format standards, terminologies, ontologies, and metadata frameworks  |
-| [[_Platforms\|Platforms]]       | Repositories, data platforms, and clinical data capture systems            |
-| [[_Governance\|Governance]]     | (Inter-)national infrastructures, policies, working groups, and frameworks |
-| [[_Perspectives\|Perspectives]] | Overviews by geography and research or data domain.                        |
+| Directory | Description |
+| --------- | ----------- |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[_Actors\|Actors]] | Research institutes, consortia, programmes, biobanks, and research facilities. |
+| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[_Standards\|Standards]] | Data format standards, ontologies, data models, and research protocols. |
+| <span class="node-dot" style="background:var(--color-node-platform)"></span>[[_Resources\|Resources]] | Digital repositories and software tools for managing, sharing, and accessing research data. |
+| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[_Governance\|Governance]] | Coordinating networks, policies, principles, and working groups. |
+| [[_Perspectives\|Perspectives]] | Overviews by geography and research or data domain. |
 
 ## Tags
 Each node is tagged with the type of entity (`#type/`), and its research domain or topic (`domain/`). Clicking any tag opens an index of all tagged nodes. 
 
 ### Entity type
 
-| Value                                             | Description                                                                 |
-| ------------------------------------------------- | --------------------------------------------------------------------------- |
-| [[tags/type/standard\|type/standard]]             | Data format standard or protocol specification                              |
-| [[tags/type/terminology\|type/terminology]]       | Controlled vocabulary or coding system                                      |
-| [[tags/type/framework\|type/framework]]           | Policy methodology or conceptual framework for open science practice        |
-| [[tags/type/platform\|type/platform]]             | Data platform, analysis environment, or clinical data capture system        |
-| [[tags/type/repository\|type/repository]]         | Dedicated data archive or submission portal                                 |
-| [[tags/type/infrastructure\|type/infrastructure]] | Shared research infrastructure (minimally on national scale)                |
-| [[tags/type/facility\|type/facility]]             | Institutional core technology platform or resource centre                   |
-| [[tags/type/institute\|type/institute]]           | Research institute, hospital group, or research organisation                |
-| [[tags/type/consortium\|type/consortium]]         | Multi-institution research programme or federated collaboration             |
-| [[tags/type/initiative\|type/initiative]]         | Time-limited funded programme or project                                    |
-| [[tags/type/working-group\|type/working-group]]   | Expert sub-body operating within a standards organisation or infrastructure |
-| [[tags/type/policy\|type/policy]]                 | Open science mandate, legal framework, or regulatory instrument             |
-| [[tags/type/biobank\|type/biobank]]               | Biospecimen or cohort collection providing data access to researchers       |
-| [[tags/type/perspective\|type/perspective]]       | Curated thematic or geographic overview (Perspectives directory only)       |
+| Value | Description |
+| ----- | ----------- |
+| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[tags/type/fileformat\|type/fileformat]] | File-level encoding specification |
+| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[tags/type/ontology\|type/ontology]] | Controlled vocabulary for annotation |
+| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[tags/type/datamodel\|type/datamodel]] | Organisational or relational data structure |
+| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[tags/type/protocol\|type/protocol]] | Research or reporting procedure standard |
+| <span class="node-dot" style="background:var(--color-node-platform)"></span>[[tags/type/repository\|type/repository]] | Digital archive for depositing and retrieving research outputs |
+| <span class="node-dot" style="background:var(--color-node-platform)"></span>[[tags/type/tool\|type/tool]] | Software system or digital service for data management or analysis |
+| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/policy\|type/policy]] | Legal or institutional mandate with enforcement conditions |
+| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/principles\|type/principles]] | Voluntary normative framework that informs policy |
+| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/network\|type/network]] | Coordinating or federating body connecting institutions or services |
+| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/working-group\|type/working-group]] | Community body that develops specifications or governance norms |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/institute\|type/institute]] | Research-performing organisation |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/consortium\|type/consortium]] | Multi-institution research collaboration |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/programme\|type/programme]] | Time-limited or goal-oriented funded activity |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/biobank\|type/biobank]] | Biological or clinical population collection |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/facility\|type/facility]] | Physical or compute service provider with institutional identity |
+| [[tags/type/perspective\|type/perspective]] | Navigational overview — not a discrete entity |
 
 ### Entity domain
 
