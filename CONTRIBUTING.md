@@ -19,6 +19,7 @@ The sections below define how to create, edit, and verify nodes so the graph sta
 - [Naming Conventions](#naming-conventions)
 - [Accuracy and Verification](#accuracy-and-verification)
 - [Link Discipline](#link-discipline)
+  - [Vocabulary design and interoperability](#vocabulary-design-and-interoperability)
 - [Pre-Edit Gate](#pre-edit-gate)
 - [Publishing Checklist](#publishing-checklist)
 - [Worked Example](#worked-example)
@@ -356,57 +357,48 @@ Wikilinks create edges in the graph. Every edge is a claim that two nodes have a
 ### The test for a wikilink
 Before adding a `[[wikilink]]` anywhere in a node, ask: **does this node have a direct relationship with the target, independent of any intermediary?** If yes, express it using a predicate from the controlled vocabulary below. If no predicate fits, the relationship is either indirect (write it as plain text without a wikilink) or too weak to include at all.
 
+### Vocabulary design and interoperability
+
+The vault maps a network of typed relationships. Each connection is expressed using a *predicate*, which is a formal term that specifies what kind of relationship exists between two nodes. This matters for two reasons. First, it makes the graph legible: `accepts: [[BIDS]]` says something more precise than just `[[BIDS]]`. Second, it enables interoperability: when the predicate names align with those used by external registries and knowledge graphs, the vault's edges can be matched or exported to those systems without translation.
+
+No single existing vocabulary covers all the relationship types the vault requires. The graph spans technical data-flow (a repository accepting a file format), structural organisation (a national node being part of a European network), and governance (a working group governing a specification, a policy recommending a repository). Each family of relationships is well-described by a different established system. The predicate vocabulary is therefore a composite drawn from three sources, supplemented by custom terms for governance relationships that have no established equivalent.
+
+[[FAIRsharing]] defines relationship types between databases, standards, and policies, which are precisely the entities this vault primarily maps. Its predicates describe how repositories and tools use, accept, or output standards, and how policies relate to them. These predicates are adopted verbatim: `implements`, `accepts`, `outputs`, `extends`, `relatedTo`. FAIRsharing also defines `recommends` from the policy to the resource; this vault uses its inverse, `recommendedBy`, written in the resource pointing at the recommending policy, for consistency with the uniform directionality rule described below.
+
+Schema.org and [[Dublin Core]] provide the structural vocabulary widely used across the web and in scientific metadata. `isPartOf` (schema.org) describes structural membership and hierarchy. `fundedBy` (schema.org) describes funding relationships. `requires` (Dublin Core) describes hard technical dependency. These terms are also used in [Bioschemas](https://bioschemas.org) profiles, which extend schema.org for life sciences resources, so they carry interoperability into that layer as well.
+
+Custom governance predicates cover the governance layer of the open science ecosystem, which no existing vocabulary addresses adequately. The relationships between governance bodies and the standards or infrastructure they oversee require their own terms: `governedBy`, `endorsedBy`, `nationalNodeOf`, `operatedBy`, `producedBy`, `registeredIn`.
+
+The practical meaning of interoperability: a node carrying `accepts: [[BIDS]]` uses the same predicate that FAIRsharing uses for the same relationship in its own registry. A node with `isPartOf: [[ELIXIR]]` uses the same schema.org property that a web page annotated with [Bioschemas](https://bioschemas.org) markup would use. The vault is not directly connected to these systems today, but its edges are expressed in a shared language that makes future export, alignment, or cross-referencing tractable without a translation layer.
+
+The full predicate inventory with sources, categories, and directionality is in [Predicate vocabulary](#predicate-vocabulary) below.
+
 ### Predicate vocabulary
-Every Connections line uses one predicate from this vocabulary. Predicates are **camelCase** for multi-word terms and **lowercase** for single-word terms. FAIRsharing and schema.org predicates are intentionally aligned with those systems to support future interoperability and export.
+Every Connections line uses one predicate from this vocabulary. Predicates are camelCase for multi-word terms and lowercase for single-word terms.
 
 Format: `- predicate: [[Target Node]]`
 
-**Technical and data-flow**
+Every predicate is directional. The subject is always the more specific or dependent node, pointing toward the authority, standard, or context it belongs to. A specification writes `governedBy:` pointing at its governing body. A repository writes `endorsedBy:` pointing at the body that endorsed it. A standard writes `producedBy:` pointing at the body that created it. A resource writes `recommendedBy:` pointing at the policy that recommends it. A facility writes `isPartOf:` pointing at the network it belongs to. A tool writes `accepts:` pointing at the standards it accepts. In all cases, the target node does not write a reverse link. This keeps authority and parent nodes from accumulating lists of everything they govern, endorse, produce, or recommend.
 
-| Predicate | Source | Meaning and direction |
-|---|---|---|
-| `implements` | FAIRsharing | This resource uses the target standard internally. Use when `accepts` or `outputs` are not more precise. *Direction: implementing resource → standard.* |
-| `accepts` | FAIRsharing | This repository or tool accepts data deposited or submitted in the target format or following the target standard. *Direction: resource → standard.* |
-| `outputs` | FAIRsharing | This repository or tool delivers or exports data in the target format. *Direction: resource → standard.* |
-| `requires` | DCTerms | This resource has a hard technical dependency on the target; it cannot function without it. *Direction: dependent resource → dependency.* |
-| `extends` | FAIRsharing | This resource extends, derives from, or is a constrained profile of the target. *Direction: extension → base.* |
+The most common error is writing the predicate from the wrong node. Writing `governs: [[BIDS]]` or `produces: [[BIDS]]` in the BIDS Steering Group node, `recommends: [[Zenodo]]` in the cOAlition S node, or `members: [[IFB]]` in the ELIXIR node all have the direction wrong. The correct lines are `governedBy: [[BIDS Steering Group]]` and `producedBy: [[BIDS Steering Group]]` in BIDS, `recommendedBy: [[cOAlition S]]` in Zenodo, and `isPartOf: [[ELIXIR]]` in IFB. Backlinks in Obsidian and the published site make reverse relationships visible automatically.
 
-**Structural and organisational**
-
-| Predicate | Source | Meaning and direction |
-|---|---|---|
-| `isPartOf` | schema.org | This entity is a structural member, sub-unit, or named component of the target. Covers network membership, institutional hierarchy, and formal consortia. *Direction: member → parent.* |
-| `fundedBy` | schema.org | The target organisation or programme is a primary funder of this entity. *Direction: funded entity → funder.* |
-| `operatedBy` | custom | The target institution directly operates this digital resource. Use when the operator is distinct from the governing or funding body. *Direction: resource → operator.* |
-| `produces` | custom | This actor creates or maintains the target standard, resource, or tool. *Direction: producer → product.* |
-| `registeredIn` | custom | This entity's trials, datasets, or persistent identifiers are formally registered in the target registry or system. *Direction: registered entity → registry.* |
-
-**Governance**
-
-| Predicate | Source | Meaning and direction |
-|---|---|---|
-| `governedBy` | custom | The target body sets the rules, owns the specification, and controls the development process. **Requires verification** from the governing body's own documentation — see [Accuracy and Verification](#accuracy-and-verification). *Direction: governed resource → governing body.* |
-| `endorsedBy` | custom | The target body has formally recognised this resource as meeting defined criteria, but does not control its development. The endorsing body cannot block or mandate changes. *Direction: endorsed resource → endorsing body.* |
-| `nationalNodeOf` | custom | This entity is the formally designated national representative of the target infrastructure or network. Use for ELIXIR national nodes, Euro-BioImaging national nodes, ECRIN national partners, and analogous structures. *Direction: national node → parent network.* |
-| `recommends` | FAIRsharing | This policy or governance body recommends the target standard or repository. Written from the recommending entity's perspective. *Direction: policy/governance body → recommended resource.* |
-
-**Generic fallback**
-
-| Predicate | Source | Meaning |
-|---|---|---|
-| `relatedTo` | FAIRsharing | A direct relationship exists but no more specific predicate applies. Use sparingly; when in doubt, omit rather than weaken the graph with an uninformative edge. |
-
-### Directionality
-Each predicate has a defined direction: add the Connections line to the node whose perspective is the subject.
-
-**Correct examples:**
-- `OpenNeuro.md` → `accepts: [[BIDS]]` (OpenNeuro accepts BIDS; written in OpenNeuro, not BIDS)
-- `IFB.md` → `nationalNodeOf: [[ELIXIR]]` (IFB is ELIXIR's French node; written in IFB, not ELIXIR)
-- `BIDS.md` → `endorsedBy: [[INCF]]` (BIDS is endorsed by INCF; written in BIDS, not INCF)
-- `cOAlition S.md` → `recommends: [[Zenodo]]` (cOAlition S recommends Zenodo; written in cOAlition S)
-
-**The contextual user antipattern — avoid:**
-The most common failure is reverse-direction links. Any line of the form `usedBy: [[X]]`, `adoptedBy: [[X]]`, `deployedAt: [[X]]`, or `members: [[X]], [[Y]]` almost always violates directionality. Backlinks in Obsidian and Quartz surface reverse relationships automatically — you do not need to write them.
+| Predicate | Source | Category | Meaning and direction |
+|---|---|---|---|
+| `implements` | FAIRsharing | Technical | Resource uses the target standard internally. Use when `accepts` or `outputs` are not more precise. *Resource → standard.* |
+| `accepts` | FAIRsharing | Technical | Repository or tool accepts data deposited or submitted in the target format or standard. *Resource → standard.* |
+| `outputs` | FAIRsharing | Technical | Repository or tool delivers or exports data in the target format. *Resource → standard.* |
+| `recommendedBy` | FAIRsharing | Technical | This resource is recommended by the target policy or governance body. Inverse of FAIRsharing's own `recommends` predicate, expressed from the resource's perspective for directional consistency. *Resource → recommending policy.* |
+| `extends` | FAIRsharing | Technical | Resource extends, derives from, or is a constrained profile of the target. *Extension → base.* |
+| `isPartOf` | schema.org | Structural | Entity is a structural member, sub-unit, or named component of the target. Covers network membership, institutional hierarchy, and consortia. *Member → parent.* |
+| `fundedBy` | schema.org | Structural | Target organisation or programme is a primary funder of this entity. *Funded entity → funder.* |
+| `requires` | Dublin Core | Technical | Hard technical dependency: this resource cannot function without the target. *Dependent resource → dependency.* |
+| `governedBy` | custom | Governance | Target body sets the rules, owns the specification, and controls the development process. Requires verification from the governing body's own documentation; see [Accuracy and Verification](#accuracy-and-verification). *Governed resource → governing body.* |
+| `endorsedBy` | custom | Governance | Target body formally recognises this resource without controlling its development. *Resource → endorsing body.* |
+| `nationalNodeOf` | custom | Governance | Entity is the formally designated national representative of the target network. *National node → parent network.* |
+| `operatedBy` | custom | Structural | Target institution directly operates this digital resource, distinct from the governing or funding body. *Resource → operator.* |
+| `producedBy` | custom | Structural | The target actor created or maintains this standard, resource, or tool. *Standard/resource → producer.* |
+| `registeredIn` | custom | Structural | Entity's trials, datasets, or identifiers are formally registered in the target system. *Registered entity → registry.* |
+| `relatedTo` | FAIRsharing | Fallback | Direct relationship exists but no more specific predicate applies. Use sparingly; when in doubt, omit the link rather than weakening the graph with an uninformative edge. |
 
 ### Wikilinks in body prose
 Wikilinks in the Overview and descriptive sections are permitted only when the target is a direct dependency or governance relationship intrinsic to explaining the node. A link in body prose that could be removed without making the sentence less accurate is a weak link and should be removed.

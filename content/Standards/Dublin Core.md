@@ -3,6 +3,8 @@ name: Dublin Core Metadata Initiative
 aliases:
   - Dublin Core
   - DCMI
+  - DCTerms
+  - Dublin Core Terms
   - DC
 website: https://dublincore.org
 status: active

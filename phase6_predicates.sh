@@ -62,14 +62,21 @@ find "$C" -name "*.md" -exec sed -i \
   -e 's/^- Designated by: /- endorsedBy: /g' \
   -e 's/^- Recognized by: /- endorsedBy: /g' \
   -e 's/^- Recognized resource: /- endorsedBy: /g' \
-  -e 's/^- Recommended by: /- endorsedBy: /g' \
   -e 's/^- Mandated by: /- endorsedBy: /g' \
   {} +
 
-# recommends: this policy/governance body recommends the target (from recommender's perspective)
-echo "--- recommends ---"
+# recommendedBy: passive form — this resource is recommended by the target policy
+echo "--- recommendedBy ---"
 find "$C" -name "*.md" -exec sed -i \
-  -e 's/^- Endorses: /- recommends: /g' \
+  -e 's/^- Recommended by: /- recommendedBy: /g' \
+  {} +
+
+# Endorses: was the active form written from the recommending body's perspective.
+# This is a reverse-direction line — the target node should carry recommendedBy: instead.
+# REMOVE here and add to TODO for follow-up.
+echo "--- Removing reverse-direction endorsement lines ---"
+find "$C" -name "*.md" -exec sed -i \
+  -e '/^- Endorses: \[\[/d' \
   {} +
 
 # ─── TECHNICAL / DATA-FLOW ────────────────────────────────────────────────────
@@ -125,7 +132,6 @@ find "$C" -name "*.md" -exec sed -i \
   -e 's/^- Operated by: /- operatedBy: /g' \
   -e 's/^- Hosted at: /- operatedBy: /g' \
   -e 's/^- Also hosted at: /- operatedBy: /g' \
-  -e 's/^- Produced by: /- operatedBy: /g' \
   -e 's/^- Maintained by: /- operatedBy: /g' \
   -e 's/^- Created by: /- operatedBy: /g' \
   -e 's/^- Developed at: /- operatedBy: /g' \
@@ -133,19 +139,30 @@ find "$C" -name "*.md" -exec sed -i \
   -e 's/^- Secretariat: /- operatedBy: /g' \
   {} +
 
-# ─── PRODUCTION / OUTPUT ──────────────────────────────────────────────────────
-# produces: this actor creates or maintains the target standard, resource, or tool
-echo "--- produces ---"
+# ─── PRODUCED BY ─────────────────────────────────────────────────────────────
+# producedBy: the target actor created or maintains this standard/resource.
+# "Produced by:" is the passive form — write in the product node, correct direction.
+echo "--- producedBy ---"
 find "$C" -name "*.md" -exec sed -i \
-  -e 's/^- Produces: /- produces: /g' \
-  -e 's/^- Operates: /- produces: /g' \
-  -e 's/^- Governs: /- produces: /g' \
-  -e 's/^- Develops: /- produces: /g' \
-  -e 's/^- Maintains: /- produces: /g' \
-  -e 's/^- Leads: /- produces: /g' \
-  -e 's/^- Manages: /- produces: /g' \
-  -e 's/^- Oversees: /- produces: /g' \
-  -e 's/^- Operates national node: /- produces: /g' \
+  -e 's/^- Produced by: /- producedBy: /g' \
+  {} +
+
+# ─── PRODUCTION / OUTPUT ──────────────────────────────────────────────────────
+# The active forms below (Produces:, Governs:, etc.) are reverse-direction lines:
+# they were written in the producer/governing body pointing at the product.
+# REMOVE them here. The product node should carry producedBy: [[this body]] instead.
+# Flag in TODO for manual follow-up to add producedBy: to the target nodes.
+echo "--- Removing reverse-direction production lines ---"
+find "$C" -name "*.md" -exec sed -i \
+  -e '/^- Produces: \[\[/d' \
+  -e '/^- Operates: \[\[/d' \
+  -e '/^- Governs: \[\[/d' \
+  -e '/^- Develops: \[\[/d' \
+  -e '/^- Maintains: \[\[/d' \
+  -e '/^- Leads: \[\[/d' \
+  -e '/^- Manages: \[\[/d' \
+  -e '/^- Oversees: \[\[/d' \
+  -e '/^- Operates national node: \[\[/d' \
   {} +
 
 # ─── REGISTRATION ─────────────────────────────────────────────────────────────

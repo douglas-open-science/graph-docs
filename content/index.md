@@ -16,7 +16,7 @@ tags:
 Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, repositories and tools, coordinating networks, policies, and research actors that shape the field today. Whether you are a researcher, data steward or developer, this site can help you understand and navigate the ecosystem.
 
 ## Open neuroscience as an interconnected network
-Each entity is a node in the open science network, and each connection represents a typed, verified relationship — a repository accepts data in a standard format, a working group governs a specification, a policy recommends a repository. Relationship types are drawn from a controlled predicate vocabulary combining terms from FAIRsharing, schema.org, and DCTerms, supplemented by governance-specific predicates, to support interoperability with open science registries and knowledge graphs. The graph currently covers 235 entity nodes across four directories, 20 Perspectives and an exhaustive [[glossary]].
+Each entity is a node in the open science network, and each connection represents a typed, verified relationship: a repository accepts data in a standard format, a working group governs a specification, or a repository is recommended by a policy. Relationship types are drawn from a controlled predicate vocabulary combining terms from [[FAIRsharing]], schema.org, and [[Dublin Core]], supplemented by governance-specific predicates, to support interoperability with open science registries and knowledge graphs. The design rationale and full predicate inventory are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md). The graph currently covers 235 entity nodes across four directories, 20 Perspectives and a [[glossary]].
 
 <div class="hero-graph-outer">
 <div class="hero-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.5,"centerForce":0.2,"linkDistance":30,"fontSize":0.6,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.9,"removeTags":[]}'></div>
@@ -69,7 +69,7 @@ Each node is tagged with the type of entity (`#type/`), and its research domain 
 | <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/principles\|type/principles]] | Voluntary normative framework that informs policy |
 | <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/network\|type/network]] | Coordinating or federating body connecting institutions or services |
 | <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/working-group\|type/working-group]] | Community body that develops specifications or governance norms |
-| [[tags/type/perspective\|type/perspective]] | Navigational overview — not a discrete entity |
+| [[tags/type/perspective\|type/perspective]] | Navigational overview, not a discrete entity |
 
 ### Entity domain
 
