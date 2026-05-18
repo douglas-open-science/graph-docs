@@ -33,7 +33,7 @@ One prose paragraph of 3-6 sentences. Cover: what the entity is, who runs it, it
 Write descriptive sections as continuous prose. Do not use the **Term** — explanation bullet pattern. If a list is the clearest form, write each item as a complete sentence. Em-dashes are not used as definition separators.
 
 ## Connections
-- Part of / governed by: [[Parent Node]]
+- governedBy: [[Parent Node]]
 - French context: [[Node]], [[Node]]
 - European context: [[Node]], [[Node]]
 - International context: [[Node]], [[Node]]

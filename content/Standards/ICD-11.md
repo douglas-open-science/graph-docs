@@ -8,7 +8,7 @@ founded: 2022
 parent_org: World Health Organization (WHO)
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 
@@ -23,7 +23,7 @@ ICD-11 is the WHO's updated disease classification, officially endorsed in 2019 
 Chapter 8 (Diseases of the nervous system) is substantially expanded and restructured with better specificity for Parkinson's disease and parkinsonisms, Alzheimer's disease stages, rare neurodegenerative diseases, epilepsy aligned with ILAE classification, and neuromuscular diseases. Chapter 6 (Mental, behavioural, or neurodevelopmental disorders) has a revised taxonomy aligned with DSM-5 and current neuroscience evidence. Structurally, ICD-11 is digital-first with each concept carrying a stable URI linked to SNOMED CT, supports postcoordination to combine codes for complex conditions, and provides an official cross-map between ICD-11 and SNOMED CT.
 
 ## Connections
-- Successor to: [[ICD-10]]
+- extends: [[ICD-10]]
 - Official mapping: [[SNOMED CT]] (WHO-maintained cross-map)
 - Harmonised by: [[MONDO]]
 - Source vocabulary in: [[OMOP CDM]]

@@ -9,7 +9,7 @@ founded: 2013
 parent_org: ESFRI / EU Member States
 tags:
   - icm/participates
-  - type/infrastructure
+  - type/network
   - domain/clinical
   - domain/genomics
 verified: true
@@ -35,8 +35,10 @@ BBMRI-ERIC promotes standardised metadata and data models across its network. **
 BBMRI-ERIC is part of the ESFRI Health and Food Research Infrastructure cluster together with [[ELIXIR]], [[EATRIS]], [[ECRIN]], and [[Euro-BioImaging]]. These five ERICs collaborate on integrated life science research infrastructure for translational medicine.
 
 ## Connections
-- [[ESFRI]] cluster: [[ELIXIR]], [[EATRIS]], [[ECRIN]], [[Euro-BioImaging]]
-- Access governance: [[GA4GH]] (DUO for consent term machine-reading)
+- isPartOf: [[ESFRI]]
+- relatedTo: [[GA4GH]]
+- relatedTo: [[IRDIRC]]
+- relatedTo: [[BNDMR]]
 
 ## Resources
 - https://www.bbmri-eric.eu

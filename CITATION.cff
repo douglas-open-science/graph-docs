@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or refer to this knowledge base, please cite it as below."
+type: dataset
+title: "Open Neuroscience Graph"
+abstract: "A map of the open science ecosystem for neuroscience."
+authors:
+  - name: "Open Neuroscience Graph Contributors"
+url: "https://openneuroscience.org"
+repository-code: "https://gitlab.com/icm-institute/dac/opensciencegraph"
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2024-05-20
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20181900
+    description: "Concept DOI for the Open Neuroscience Graph"
+  - type: swh
+    value: swh:1:rev:5c2132d375da2233e60b5345dd6da92bab807af9
+    description: "Software Heritage revision identifier"
+  - type: other
+    value: biotools:open_neuroscience_graph
+    description: "bio.tools registry identifier"

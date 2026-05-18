@@ -9,6 +9,8 @@ import {
   forceLink,
   forceCollide,
   forceRadial,
+  forceX,
+  forceY,
   zoomIdentity,
   select,
   drag,
@@ -68,6 +70,32 @@ type TweenNode = {
   stop: () => void
 }
 
+// Node colour map: maps each type/ tag to a CSS variable defined in custom.scss.
+// The first matching tag on a node wins; nodes with no matching tag fall back to
+// --gray. Edit this table when the type taxonomy changes. Edit the CSS variable
+// values in custom.scss to adjust the colours for each category.
+const nodeColorMap: Record<string, string> = {
+  // Standards — blue
+  "type/fileformat":    "--color-node-standard",
+  "type/ontology":      "--color-node-standard",
+  "type/datamodel":     "--color-node-standard",
+  "type/protocol":      "--color-node-standard",
+  // Resources — green
+  "type/repository":    "--color-node-platform",
+  "type/tool":          "--color-node-platform",
+  // Governance — amber
+  "type/policy":        "--color-node-governance",
+  "type/principles":    "--color-node-governance",
+  "type/network":       "--color-node-governance",
+  "type/working-group": "--color-node-governance",
+  // Actors — purple
+  "type/institute":     "--color-node-actor",
+  "type/consortium":    "--color-node-actor",
+  "type/programme":     "--color-node-actor",
+  "type/biobank":       "--color-node-actor",
+  "type/facility":      "--color-node-actor",
+}
+
 async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   const slug = simplifySlug(fullSlug)
   const visited = getVisited()
@@ -87,13 +115,13 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     showTags,
     focusOnHover,
     enableRadial,
+    initialZoom = 1.3,
   } = JSON.parse(graph.dataset["cfg"]!) as D3Config
 
   const data: Map<SimpleSlug, ContentDetails> = new Map(
-    Object.entries<ContentDetails>(await fetchData).map(([k, v]) => [
-      simplifySlug(k as FullSlug),
-      v,
-    ]),
+    Object.entries<ContentDetails>(await fetchData)
+      .filter(([_, v]) => !v.hideInGraph)
+      .map(([k, v]) => [simplifySlug(k as FullSlug), v]),
   )
   const links: SimpleLinkData[] = []
   const tags: SimpleSlug[] = []
@@ -122,8 +150,40 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     }
   }
 
+  // Tag overview pages, perspective pages, and other hidden pages need special
+  // seeding so the graph shows something useful rather than an empty canvas.
+  let initialSeeds: SimpleSlug[] = [slug]
+  if (depth >= 0) {
+    if (slug.startsWith("tags/")) {
+      // Tag overview page: seed from all content nodes carrying this tag.
+      // The tag page is in the data map but has no outgoing content links.
+      const tagName = slug.substring("tags/".length)
+      const taggedNodes = [...data.entries()]
+        .filter(([_, details]) => details.tags?.includes(tagName))
+        .map(([id]) => id)
+      if (taggedNodes.length > 0) {
+        initialSeeds = taggedNodes
+        depth = 0
+        initialZoom = 1
+      }
+    } else if (!data.has(slug)) {
+      // Hidden page (e.g. perspective): seed from the page's outgoing wikilinks.
+      const allData = await fetchData
+      const hiddenEntry = Object.entries<ContentDetails>(allData)
+        .find(([k]) => simplifySlug(k as FullSlug) === slug)
+      if (hiddenEntry) {
+        const pageLinks = (hiddenEntry[1].links ?? []).filter((l) => data.has(l))
+        if (pageLinks.length > 0) {
+          initialSeeds = pageLinks
+          depth = 0
+          initialZoom = 1
+        }
+      }
+    }
+  }
+
   const neighbourhood = new Set<SimpleSlug>()
-  const wl: (SimpleSlug | "__SENTINEL")[] = [slug, "__SENTINEL"]
+  const wl: (SimpleSlug | "__SENTINEL")[] = [...initialSeeds, "__SENTINEL"]
   if (depth >= 0) {
     while (depth >= 0 && wl.length > 0) {
       // compute neighbours
@@ -170,6 +230,8 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     .force("center", forceCenter().strength(centerForce))
     .force("link", forceLink(graphData.links).distance(linkDistance))
     .force("collide", forceCollide<NodeData>((n) => nodeRadius(n)).iterations(3))
+    .force("x", forceX(0).strength(0.05))   // gentle gravity — keeps disconnected nodes centred
+    .force("y", forceY(0).strength(0.05))
 
   const radius = (Math.min(width, height) / 2) * 0.8
   if (enableRadial) simulation.force("radial", forceRadial(radius).strength(0.2))
@@ -193,16 +255,23 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     {} as Record<(typeof cssVars)[number], string>,
   )
 
+  // Resolve node colour CSS variable values each render so theme changes are
+  // reflected when the graph re-renders on themechange.
+  const nodeStyle = getComputedStyle(document.documentElement)
+  const resolvedNodeColors: Record<string, string> = {}
+  for (const [tag, cssVar] of Object.entries(nodeColorMap)) {
+    const val = nodeStyle.getPropertyValue(cssVar).trim()
+    if (val) resolvedNodeColors[tag] = val
+  }
+
   // calculate color
   const color = (d: NodeData) => {
-    const isCurrent = d.id === slug
-    if (isCurrent) {
-      return computedStyleMap["--secondary"]
-    } else if (visited.has(d.id) || d.id.startsWith("tags/")) {
-      return computedStyleMap["--tertiary"]
-    } else {
-      return computedStyleMap["--gray"]
+    if (d.id === slug) return computedStyleMap["--secondary"]
+    for (const tag of d.tags) {
+      const c = resolvedNodeColors[tag]
+      if (c) return c
     }
+    return computedStyleMap["--gray"]
   }
 
   function nodeRadius(d: NodeData) {
@@ -281,10 +350,16 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
 
     const defaultScale = 1 / scale
     const activeScale = defaultScale * 1.1
-    for (const n of nodeRenderData) {
-      const nodeId = n.simulationData.id
+    // Mirror the zoom-handler formula so labels return to zoom-based opacity on
+    // pointerleave. Tweening to n.label.alpha would freeze labels at 1 after hover.
+    const currentZoomScale = currentTransform.k * opacityScale
+    const restingAlpha = Math.max((currentZoomScale - 1) / 3.75, 0)
 
-      if (hoveredNodeId === nodeId) {
+    for (const n of nodeRenderData) {
+      // Show labels for the hovered node AND all direct neighbours.
+      // n.active is set to true for both by updateHoverInfo().
+      // Upstream only showed the exact hovered node (hoveredNodeId === nodeId).
+      if (n.active) {
         tweenGroup.add(
           new Tweened<Text>(n.label).to(
             {
@@ -298,7 +373,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
         tweenGroup.add(
           new Tweened<Text>(n.label).to(
             {
-              alpha: n.label.alpha,
+              alpha: restingAlpha,
               scale: { x: defaultScale, y: defaultScale },
             },
             100,
@@ -497,30 +572,43 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   }
 
   if (enableZoom) {
-    select<HTMLCanvasElement, NodeData>(app.canvas).call(
-      zoom<HTMLCanvasElement, NodeData>()
-        .extent([
-          [0, 0],
-          [width, height],
-        ])
-        .scaleExtent([0.25, 4])
-        .on("zoom", ({ transform }) => {
-          currentTransform = transform
-          stage.scale.set(transform.k, transform.k)
-          stage.position.set(transform.x, transform.y)
+    const zoomBehavior = zoom<HTMLCanvasElement, NodeData>()
+      .extent([
+        [0, 0],
+        [width, height],
+      ])
+      .scaleExtent([0.25, 4])
+      .on("zoom", ({ transform }) => {
+        currentTransform = transform
+        stage.scale.set(transform.k, transform.k)
+        stage.position.set(transform.x, transform.y)
 
-          // zoom adjusts opacity of labels too
-          const scale = transform.k * opacityScale
-          let scaleOpacity = Math.max((scale - 1) / 3.75, 0)
-          const activeNodes = nodeRenderData.filter((n) => n.active).flatMap((n) => n.label)
+        // zoom adjusts opacity of labels too
+        const scale = transform.k * opacityScale
+        let scaleOpacity = Math.max((scale - 1) / 3.75, 0)
+        const activeNodes = nodeRenderData.filter((n) => n.active).flatMap((n) => n.label)
 
-          for (const label of labelsContainer.children) {
-            if (!activeNodes.includes(label)) {
-              label.alpha = scaleOpacity
-            }
+        for (const label of labelsContainer.children) {
+          if (!activeNodes.includes(label)) {
+            label.alpha = scaleOpacity
           }
-        }),
-    )
+        }
+      })
+
+    const canvasSelection = select<HTMLCanvasElement, NodeData>(app.canvas)
+    canvasSelection.call(zoomBehavior)
+
+    // Apply initial zoom centred on the canvas midpoint.
+    // tx = (width/2)(1 - k) and ty = (height/2)(1 - k) ensure the centre
+    // pixel maps to itself after scaling.
+    if (initialZoom !== 1) {
+      const tx = (width / 2) * (1 - initialZoom)
+      const ty = (height / 2) * (1 - initialZoom)
+      canvasSelection.call(
+        zoomBehavior.transform,
+        zoomIdentity.translate(tx, ty).scale(initialZoom),
+      )
+    }
   }
 
   let stopAnimation = false
@@ -581,6 +669,12 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     cleanupLocalGraphs()
     const localGraphContainers = document.getElementsByClassName("graph-container")
     for (const container of localGraphContainers) {
+      localGraphCleanups.push(await renderGraph(container as HTMLElement, slug))
+    }
+    const heroGraphContainers = document.getElementsByClassName("hero-graph-container")
+    // Hero graph: full-vault graph embedded directly in content (e.g. index.md).
+    // Uses the same renderGraph() path as the local graph; cleanup is shared.
+    for (const container of heroGraphContainers) {
       localGraphCleanups.push(await renderGraph(container as HTMLElement, slug))
     }
   }

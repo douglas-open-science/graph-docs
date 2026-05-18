@@ -19,6 +19,7 @@ export interface D3Config {
   showTags: boolean
   focusOnHover?: boolean
   enableRadial?: boolean
+  initialZoom?: number
 }
 
 interface GraphOptions {
@@ -40,7 +41,7 @@ const defaultOptions: GraphOptions = {
     showTags: true,
     removeTags: [],
     focusOnHover: false,
-    enableRadial: false,
+    enableRadial: true,
   },
   globalGraph: {
     drag: true,
@@ -63,6 +64,9 @@ export default ((opts?: Partial<GraphOptions>) => {
   const Graph: QuartzComponent = ({ displayClass, cfg }: QuartzComponentProps) => {
     const localGraph = { ...defaultOptions.localGraph, ...opts?.localGraph }
     const globalGraph = { ...defaultOptions.globalGraph, ...opts?.globalGraph }
+    // Expanded modal config: same neighbourhood as the sidebar (depth 1) but zoomed
+    // in to make use of the larger 80 vh canvas. Depth is intentionally unchanged.
+    const expandedGraph = { ...localGraph, initialZoom: 5 }
     return (
       <div class={classNames(displayClass, "graph")}>
         <h3>{i18n(cfg.locale).components.graph.title}</h3>
@@ -95,8 +99,14 @@ export default ((opts?: Partial<GraphOptions>) => {
             </svg>
           </button>
         </div>
+        <div class="graph-legend">
+          <span><span class="node-dot" style="background:var(--color-node-actor)"></span>Actors</span>
+          <span><span class="node-dot" style="background:var(--color-node-standard)"></span>Standards</span>
+          <span><span class="node-dot" style="background:var(--color-node-platform)"></span>Resources</span>
+          <span><span class="node-dot" style="background:var(--color-node-governance)"></span>Governance</span>
+        </div>
         <div class="global-graph-outer">
-          <div class="global-graph-container" data-cfg={JSON.stringify(globalGraph)}></div>
+          <div class="global-graph-container" data-cfg={JSON.stringify(expandedGraph)}></div>
         </div>
       </div>
     )

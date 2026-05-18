@@ -10,7 +10,7 @@ import { FolderMocSlug } from "./quartz/plugins/transformers/folderMocSlug"
 const config: QuartzConfig = {
   configuration: {
     pageTitle: "Open Neuroscience",
-    pageTitleSuffix: "A Knowledge Graph to help navigate the Open Science ecosystem",
+    pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
@@ -18,7 +18,7 @@ const config: QuartzConfig = {
     },
     locale: "en-US",
     baseUrl: "openneuroscience.org",
-    ignorePatterns: ["private", "_templates", ".obsidian", "README.md", "LICENSE.md", "CONTRIBUTE.md", "TODO.md", "DASHBOARD.md"],
+    ignorePatterns: ["private", "_templates", ".obsidian", "README.md", "LICENSE.md", "CONTRIBUTE.md", "TODO.md", "DATAVIEW.md", "DASHBOARD.md", "QUARTZ.md", "publish-notice.md", "publish.js"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",

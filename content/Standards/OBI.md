@@ -8,7 +8,7 @@ founded: 2007
 parent_org: OBO Foundry
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/multimodal
 
 ---
@@ -26,8 +26,8 @@ OBI is an OBO Foundry ontology covering the full lifecycle of biomedical experim
 - `OBI:0000299` — datum (a piece of data)
 
 ## Connections
-- Part of: [[OBO Foundry]]
-- Integrates with: [[BIDS]] (study-level protocol metadata extensions)
+- isPartOf: [[OBO Foundry]]
+- relatedTo: [[BIDS]] (study-level protocol metadata extensions)
 
 ## Resources
 - https://obi-ontology.org

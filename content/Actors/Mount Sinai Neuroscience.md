@@ -32,12 +32,12 @@ Mount Sinai researchers participate in [[ENIGMA Consortium]] working groups, inc
 
 ### Center for Disease Neurogenomics
 Large-scale multi-ethnic genomic studies using population biobanks:
-- Cohorts: [[UK Biobank]] (imaging and genetics)
+- relatedTo: [[UK Biobank]] (imaging and genetics)
 - BioMe (Mount Sinai's own biobank, ~60,000 participants)
 
 ## Connections
 - Open data platform: [[Synapse AMP-AD]]
-- Consortia: [[ENIGMA Consortium]]
+- relatedTo: [[ENIGMA Consortium]]
 
 ## Resources
 - https://icahn.mssm.edu/research/friedman

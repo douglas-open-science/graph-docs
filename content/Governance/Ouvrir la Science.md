@@ -28,7 +28,6 @@ The Second National Plan for Open Science (2021–2024) expanded the original 20
 The National Fund for Open Science (FNSO) was created alongside the Second PNSO to provide dedicated funding for open science infrastructure and practices, including support for diamond open access journals, open software, and open science training.
 
 ## Connections
-- Implemented by: [[CoSO]], [[ANR Open Science Policy]], [[CNRS Open Science]], [[Inserm Open Science]]
 - European alignment: [[EOSC]], [[OpenAIRE]], [[UNESCO Open Science Recommendation]]
 
 ## Resources

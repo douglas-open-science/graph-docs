@@ -8,7 +8,7 @@ founded: 2019
 parent_org: Paris Brain Institute / AP-HP
 tags:
   - icm/participates
-  - type/initiative
+  - type/programme
   - domain/clinical
   - domain/multimodal
 
@@ -44,11 +44,11 @@ iCRIN integrates several [[Paris Brain Institute|ICM]] infrastructures:
 - [[REDCap]] is used for clinical data capture for iCRIN observational studies and trial databases.
 
 ## Connections
-- Hosted at: [[Paris Brain Institute]]
+- operatedBy: [[Paris Brain Institute]]
 - Clinical partner: [[AP-HP]]
 - Operational backbone: [[CIC Neurosciences]]
-- Imaging: [[CENIR]]
-- Biobanking: [[Banque ADN et Cellules]]
+- relatedTo: [[CENIR]]
+- relatedTo: [[Banque ADN et Cellules]]
 - Data management: [[DAC]], [[REDCap]]
 - Translational infrastructure: [[NeurATRIS]]
 

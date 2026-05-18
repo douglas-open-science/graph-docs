@@ -1,9 +1,12 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
+import ConditionalRender from "./quartz/components/ConditionalRender"
 import LogoTitle from "./quartz/components/LogoTitle"
+import SchemaOrg from "./quartz/components/SchemaOrg"
 
-// Tags that are structural/internal and should not appear in the public tag list
-const HIDDEN_TAGS = new Set(["MOC", "type/MOC"])
+// Tags that are structural/internal and should not appear in the public tag list.
+// type/MOC is intentionally NOT in this set so it renders as a tag pill on MOC pages.
+const HIDDEN_TAGS = new Set(["MOC"])
 
 // Explorer config: filter out admin/structural nodes that don't belong in the public sidebar
 const explorerConfig = {
@@ -11,13 +14,28 @@ const explorerConfig = {
     "tags",        // Quartz tag index
     "CONTRIBUTE",  // linked from footer instead
   ].includes(node.slugSegment),
+  // Sort top-level directories in the same order as the graph legend and index tables.
+  // IMPORTANT: the order array must be inlined inside the function body.
+  // Explorer serialises sortFn with .toString() and evaluates it client-side;
+  // any outer-scope variable (e.g. a const above) is undefined at runtime.
+  // Node properties: use displayName (not name) and isFolder (not !file).
+  sortFn: (a: any, b: any) => {
+    const order = ["Actors", "Standards", "Resources", "Governance", "Perspectives"]
+    const aIdx = order.indexOf(a.displayName)
+    const bIdx = order.indexOf(b.displayName)
+    if (aIdx !== -1 && bIdx !== -1) return aIdx - bIdx       // both known dirs: use list position
+    if (aIdx !== -1) return -1                                // only a is a known dir: a first
+    if (bIdx !== -1) return 1                                 // only b is a known dir: b first
+    if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1 // folders before files
+    return a.displayName.localeCompare(b.displayName, undefined, { numeric: true, sensitivity: "base" })
+  },
 }
 
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [],
+  afterBody: [SchemaOrg()],
   footer: Component.Footer({
     copyright: "Stephen Whitmarsh, Paris Brain Institute",
     licenseUrl: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md",
@@ -30,6 +48,26 @@ export const sharedPageComponents: SharedLayout = {
 }
 
 
+// Graph shown on all content pages except MOC pages. Tag overview pages show a
+// graph seeded from all nodes carrying that tag; perspective pages seed from their
+// outgoing wikilinks. Both behaviours are implemented in graph.inline.ts.
+// removeTags is retained for reference but is a no-op while showTags is false.
+const graphConfig = {
+  localGraph: { showTags: false, removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"], initialZoom: 1.3 },
+  globalGraph: { showTags: false, removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"] },
+}
+const GraphOnContentPages = ConditionalRender({
+  component: Component.Graph(graphConfig),
+  // Hide on MOC pages only. Tag and perspective pages are handled in graph.inline.ts.
+  condition: (props) =>
+    props.fileData.frontmatter?.type !== "MOC",
+})
+
+const TagListOnContentPages = ConditionalRender({
+  component: Component.TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) }),
+  condition: (props) => props.fileData.frontmatter?.type !== "MOC",
+})
+
 // components for pages that display a single page (e.g. a single note)
 
 export const defaultContentPageLayout: PageLayout = {
@@ -41,18 +79,13 @@ export const defaultContentPageLayout: PageLayout = {
   ],
   left: [
     LogoTitle(),
-    Component.MobileOnly(Component.Spacer()),
     Component.Search(),
-    Component.Darkmode(),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
+    Component.Darkmode(),
   ],
   right: [
-    Component.Graph({
-      // Hide ICM-specific and structural tag nodes from the graph; tags are kept in frontmatter
-      localGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
-      globalGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
-    }),
-    Component.TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) }),
+    GraphOnContentPages,
+    TagListOnContentPages,
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],
@@ -64,18 +97,13 @@ export const defaultListPageLayout: PageLayout = {
   beforeBody: [Component.Breadcrumbs()],
   left: [
     LogoTitle(),
-    Component.MobileOnly(Component.Spacer()),
     Component.Search(),
-    Component.Darkmode(),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
+    Component.Darkmode(),
   ],
   right: [
-    Component.Graph({
-      // Hide ICM-specific and structural tag nodes from the graph; tags are kept in frontmatter
-      localGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
-      globalGraph: { removeTags: ["icm/uses", "icm/participates", "MOC"] },
-    }),
-    Component.TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) }),
+    GraphOnContentPages,
+    TagListOnContentPages,
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],

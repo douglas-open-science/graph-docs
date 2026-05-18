@@ -8,7 +8,7 @@ founded: 2013
 parent_org: ESFRI
 tags:
   - icm/participates
-  - type/infrastructure
+  - type/network
   - domain/clinical
   - domain/multimodal
 verified: true
@@ -20,8 +20,7 @@ verified: true
 EATRIS is a European Research Infrastructure Consortium (ERIC) for translational medicine, providing researchers and companies with access to expertise and technologies for moving discoveries from bench to bedside. Established as an ERIC in November 2013 and hosted in the Netherlands, EATRIS comprises over 175 top-tier academic centres across 15 European countries as of 2024. It organises its services into five technology platforms: advanced therapy medicinal products (gene therapy, cell therapy), biomarkers, imaging and tracing, small molecules, and vaccines. [[NeurATRIS]] is the French national node of EATRIS, specialising in neuroscience and coordinated by the [[CEA]].
 
 ## Connections
-- [[ESFRI]] cluster: [[ELIXIR]], [[BBMRI-ERIC]], [[ECRIN]], [[Euro-BioImaging]]
-- French node: [[NeurATRIS]] (coordinated by [[CEA]])
+- isPartOf: [[ESFRI]]
 
 ## Resources
 - https://eatris.eu

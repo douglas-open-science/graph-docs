@@ -8,7 +8,7 @@ founded: 2011
 parent_org: CNRS / Investissements d'Avenir PIA
 tags:
   - icm/participates
-  - type/infrastructure
+  - type/network
   - domain/multimodal
 verified: true
 ---
@@ -27,7 +27,12 @@ INBS is the structural backbone linking French national biology/health platforms
 across all member infrastructures.
 
 ## Connections
-- Member infrastructures: [[France BioImaging]], [[France Life Imaging]], [[IFB]], [[France Génomique]], [[NeurATRIS]], [[IBiSA]]
+- relatedTo: [[France BioImaging]]
+- relatedTo: [[France Life Imaging]]
+- relatedTo: [[IFB]]
+- relatedTo: [[France Génomique]]
+- relatedTo: [[NeurATRIS]]
+- relatedTo: [[IBiSA]]
 
 ## Resources
 - https://www.insb.cnrs.fr/fr/infrastructures-nationales

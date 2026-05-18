@@ -1,4 +1,5 @@
 ---
+hideInGraph: true
 tags:
   - type/perspective
   - domain/multimodal
@@ -7,4 +8,14 @@ tags:
 
 # Reproducibility and Provenance
 
-[[GFRN]] coordinates national reproducibility networks including the [[Ouvrir la Science]]-aligned French network (RFRR), advocating for open and rigorous research practices across disciplines. [[OSF]] provides the pre-registration and registered reports infrastructure through which researchers commit study designs and analysis plans before data collection, reducing publication bias. The technical infrastructure for computational reproducibility centres on [[ReproNim]], which develops [[NIDM]] as its primary provenance standard, built formally on [[PROV-O]], and integrates [[DataLad]] for distributed dataset versioning and re-executable analysis workflows. [[BrainLife.io]] implements this stack in a cloud environment, applying automatic provenance tracking to neuroimaging pipelines run against [[BIDS]]-organised data from [[OpenNeuro]] and [[DANDI Archive]]. Together, [[PROV-O]], [[NIDM]], and [[DataLad]] constitute the provenance layer that makes computational workflows machine-readable and re-executable independent of local infrastructure.
+## Advocacy and frameworks
+
+[[GFRN]] coordinates national reproducibility networks, including the French Reproducibility Network (RFRR), advocating for open and rigorous research practices across disciplines. [[The Turing Way]] is a community-led open handbook covering reproducible research, project design, collaboration, and research ethics, serving as a cross-cutting methodological reference across the open science ecosystem.
+
+## Pre-registration and protocols
+
+[[OSF]] provides the infrastructure for pre-registration and registered reports, through which researchers commit study designs and analysis plans before data collection begins. Registered Reports, adopted by over 300 journals as of 2022, extends this model further: peer review and provisional acceptance occur before data collection, making acceptance conditional on study design quality rather than outcome. [[arXiv]], founded in 1991, established the preprint model for immediate open sharing of scientific work prior to peer review. This practice is now central to open science and has been adopted across biology and medicine through [[bioRxiv]] and [[medRxiv]]. The quantitative biology section of arXiv (q-bio.NC) is a widely used preprint venue for theoretical and computational neuroscience. [[Protocols.io]] provides a platform for sharing versioned, citable step-by-step research protocols, addressing the methods reporting gap that contributes to irreproducibility in published research.
+
+## Computational provenance
+
+Computational reproducibility infrastructure centres on [[ReproNim]], which develops [[NIDM]] as a [[PROV-O]]-based provenance standard and integrates [[DataLad]] for distributed dataset versioning and re-executable workflows. [[BrainLife.io]] implements this stack in a cloud environment, applying automatic provenance tracking to neuroimaging pipelines run against [[BIDS]]-organised data. Together, [[PROV-O]], [[NIDM]], and [[DataLad]] constitute the provenance layer that makes computational workflows machine-readable and re-executable independent of local infrastructure.

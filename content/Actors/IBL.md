@@ -30,7 +30,7 @@ The International Brain Laboratory is a global consortium of approximately 20 ex
 - The IBL conducted a reproducibility study that replicated a single experiment across 9 labs to quantify inter-lab variability.
 
 ## Connections
-- Data archived on: [[DANDI Archive]]
+- registeredIn: [[DANDI Archive]]
 
 ## Resources
 - https://www.internationalbrainlab.com

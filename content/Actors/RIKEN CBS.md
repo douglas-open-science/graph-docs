@@ -32,7 +32,7 @@ RIKEN's institutional data policy, formally titled the Basic Policy on Managemen
 In 2023, RIKEN CBS was selected as a Core Centre for the AMED Neuroscience Integration Programme (FY2023), led by Director Ryuichiro Kageyama. This programme uses a CBS-developed repository system to share data with participating Japanese neuroscience institutions, with a focus on integrated brain data platforms and computational brain modelling for Brain/MINDS 2.0.
 
 ## Connections
-- Leads: [[Brain-MINDS|Brain/MINDS]] programme
+- produces: [[Brain-MINDS|Brain/MINDS]] programme
 - Parent organisation: RIKEN
 
 ## Resources

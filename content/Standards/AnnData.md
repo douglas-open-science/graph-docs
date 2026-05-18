@@ -10,7 +10,8 @@ founded: 2017
 parent_org: Theislab / Helmholtz Munich / Broad Institute
 verified: true
 tags:
-  - type/standard
+  - type/datamodel
+  - type/fileformat
   - domain/genomics
 
 ---
@@ -21,7 +22,7 @@ AnnData (Annotated Data) is a data format and Python object for single-cell geno
 
 ## Connections
 - Annotations use: [[Cell Ontology]] (cell types), [[UBERON]] (anatomy)
-- Upstream source: [[SAM-BAM-CRAM]] (count matrices from alignment and quantification)
+- extends: [[SAM-BAM-CRAM]] (count matrices from alignment and quantification)
 
 ## Resources
 - https://anndata.readthedocs.io

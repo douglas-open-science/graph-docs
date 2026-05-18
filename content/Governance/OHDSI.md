@@ -45,8 +45,9 @@ OHDSI coordinates multi-database **network studies** — analytical studies that
 OHDSI maintains an open **Phenotype Library** of validated ATLAS cohort definitions for hundreds of clinical conditions, enabling researchers to reuse rigorously validated phenotype algorithms for disease cohorts.
 
 ## Connections
-- Maintains: [[OMOP CDM]]
-- Vocabularies (via Athena): [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[MedDRA]], [[RxNorm]], [[CCAM]], [[HPO]], [[MONDO]]
+- implements: [[SNOMED CT]]
+- implements: [[LOINC]]
+- implements: [[ICD-10]]
 
 ## Resources
 - https://ohdsi.org

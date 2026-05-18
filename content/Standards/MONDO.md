@@ -9,7 +9,7 @@ founded: 2018
 parent_org: Monarch Initiative (EMBL-EBI, Jackson Laboratory, Oregon Health and Science University)
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/genomics
 verified: true
@@ -31,7 +31,7 @@ MONDO is an integrated cross-species disease ontology that harmonises major dise
 
 ## Connections
 - Integrates: [[ICD-10]], [[ICD-11]], [[ORDO]], [[HPO]]
-- Part of: [[OBO Foundry]]
+- isPartOf: [[OBO Foundry]]
 
 ## Resources
 - https://monarchinitiative.org/disease

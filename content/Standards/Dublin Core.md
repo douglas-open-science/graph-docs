@@ -3,6 +3,8 @@ name: Dublin Core Metadata Initiative
 aliases:
   - Dublin Core
   - DCMI
+  - DCTerms
+  - Dublin Core Terms
   - DC
 website: https://dublincore.org
 status: active
@@ -10,7 +12,7 @@ founded: 1995
 parent_org: Dublin Core Metadata Initiative
 verified: true
 tags:
-  - type/standard
+  - type/datamodel
   - domain/multimodal
 
 ---
@@ -34,7 +36,6 @@ Dublin Core is a metadata standard providing 15 basic elements (title, creator, 
 | `dc:rights` | License | "CC BY 4.0" |
 
 ## Connections
-- Extended by: [[DCAT]] (adds dataset-specific concepts)
 
 ## Resources
 - https://dublincore.org

@@ -8,7 +8,8 @@ founded: 2018
 parent_org: UKRI / DHSC / Wellcome Trust / BHF / Cancer Research UK / ESRC / EPSRC (9 funders total)
 verified: true
 tags:
-  - type/infrastructure
+  - type/network
+  - type/tool
   - domain/multimodal
 
 ---
@@ -41,10 +42,11 @@ HDR UK implements FAIR principles across its programmes:
 - International alignment is maintained with [[EOSC]], [[GA4GH]], and [[RDA]].
 
 ## Connections
-- Key datasets: [[UK Biobank]]
-- Data model: [[OMOP CDM]]
-- Access governance: [[GA4GH]]
-- International: [[EOSC]], [[RDA]]
+- relatedTo: [[UK Biobank]]
+- implements: [[OMOP CDM]]
+- relatedTo: [[GA4GH]]
+- relatedTo: [[EOSC]]
+- relatedTo: [[RDA]]
 
 ## Resources
 - https://www.hdruk.ac.uk

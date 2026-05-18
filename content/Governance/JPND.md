@@ -9,7 +9,7 @@ founded: 2009
 parent_org: EU Member States / European Commission
 verified: true
 tags:
-  - type/initiative
+  - type/programme
   - domain/clinical
   - domain/multimodal
 
@@ -33,8 +33,8 @@ JPND has established an Ethics Board addressing open data and responsible conduc
 JPND is also a member of the EBRA (European Brain Research Area) project, which coordinated European and global brain initiatives including HBP/EBRAINS, ERA-Net NEURON, and [[ENIGMA Consortium]].
 
 ## Connections
-- Part of: [[EOSC]] (alignment)
-- Infrastructure: [[EBRAINS]]
+- isPartOf: [[EOSC]] (alignment)
+- relatedTo: [[EBRAINS]]
 
 ## Resources
 - https://neurodegenerationresearch.eu

@@ -8,7 +8,7 @@ founded: 2009
 parent_org: OBO Foundry / NBO Consortium
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/behavior
   - domain/clinical
 
@@ -30,8 +30,8 @@ NBO covers the following domains (examples of terms given for each):
 These terms are used to annotate behavioural data from preclinical phenotyping platforms, to standardise assessment descriptions across multisite clinical cohort studies, and to enable cross-species comparison by bridging human clinical terms with model organism phenotype descriptions.
 
 ## Connections
-- Part of: [[OBO Foundry]]
-- Aligns with: [[HPO]] (human phenotype abnormalities), [[UBERON]] (anatomical localisation)
+- isPartOf: [[OBO Foundry]]
+- relatedTo: [[HPO]] (human phenotype abnormalities), [[UBERON]] (anatomical localisation)
 
 ## Resources
 - https://obofoundry.org/ontology/nbo.html

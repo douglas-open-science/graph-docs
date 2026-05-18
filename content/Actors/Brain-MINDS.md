@@ -8,7 +8,7 @@ status: active
 founded: 2014
 parent_org: AMED
 tags:
-  - type/initiative
+  - type/programme
   - domain/multimodal
 
 ---
@@ -27,7 +27,7 @@ Phase 1 focused on the marmoset brain atlas at molecular, cellular, circuit, and
 Phase 2 extends toward human brain imaging at population scale, with multi-site neuroimaging studies across Japanese research institutes. It includes psychiatric disorder datasets covering schizophrenia, depression, ASD, and OCD as part of the SRPBS Multi-Disorder Neuroimaging Dataset, deposited on [[OpenNeuro]].
 
 ## Connections
-- Deposits in: [[OpenNeuro]] (SRPBS dataset)
+- registeredIn: [[OpenNeuro]] (SRPBS dataset)
 
 ## Resources
 - https://brainminds.jp/en/ (programme overview)

@@ -32,10 +32,9 @@ RTmfm and [[France BioImaging]] are complementary: France BioImaging is an ESFRI
 
 ## Connections
 - Parent organisation: CNRS (MITI)
-- Working groups: [[GT-GeDeM]]
+- relatedTo: [[GT-GeDeM]]
 - Closely aligned with: [[France BioImaging]], [[Euro-BioImaging]]
 - International counterpart: [[QUAREP-LiMi]]
 
 ## Resources
-
 - https://rtmfm.cnrs.fr

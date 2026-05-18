@@ -1,4 +1,5 @@
 ---
+hideInGraph: true
 tags:
   - type/perspective
 
@@ -22,7 +23,7 @@ The Max Planck Society operates several neuroscience institutes relevant to open
 
 ## National Data Infrastructure
 
-Germany's ELIXIR node is de.NBI (German Network for Bioinformatics Infrastructure), which provides bioinformatics compute services, training, and data management support aligned with [[FAIR Principles]], serving as the German node within the [[ELIXIR]] federation. Germany is also a member of [[BBMRI-ERIC]] through the German Biobank Node (GBN), which federates German biobank collections for cross-network discoverability.
+Germany's ELIXIR node is de.NBI (German Network for Bioinformatics Infrastructure), which provides bioinformatics compute services, training, and data management support aligned with [[FAIR Principles]], serving as the German node within the [[ELIXIR]] federation. [[G-Node]] (German Neuroinformatics Node), hosted at LMU Munich, is the German national node of INCF and the national neuroinformatics repository for electrophysiology, neurophysiology, and neuroimaging data, with ten-year preservation and GDPR compliance. Germany is also a member of [[BBMRI-ERIC]] through the German Biobank Node (GBN), which federates German biobank collections for cross-network discoverability.
 
 ## International Engagement
 

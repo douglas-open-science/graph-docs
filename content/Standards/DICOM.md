@@ -8,7 +8,7 @@ founded: 1983
 parent_org: NEMA / DICOM Standards Committee
 tags:
   - icm/uses
-  - type/standard
+  - type/fileformat
   - domain/neuroimaging
   - domain/clinical
 icon:
@@ -65,8 +65,8 @@ Key tools include dcm2niix (the primary DICOM-to-NIfTI converter), heudiconv (a 
 DICOM SR allows machine-readable, coded clinical findings to be embedded directly in the DICOM object alongside images. Used for radiology reports with coded measurements, AI/CAD findings (lesion measurements, segmentation results), and [[HL7 FHIR]] DiagnosticReport which can link to DICOM SR objects via WADO-RS.
 
 ## Connections
-- Converted to: [[NIfTI]] (standard research image format)
-- Compatible with: [[HL7 FHIR]] (ImagingStudy and DiagnosticReport resources via WADO-RS)
+- relatedTo: [[NIfTI]] (standard research image format)
+- relatedTo: [[HL7 FHIR]] (ImagingStudy and DiagnosticReport resources via WADO-RS)
 
 ## Resources
 - https://www.dicomstandard.org

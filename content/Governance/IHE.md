@@ -40,12 +40,11 @@ IHE Europe coordinates national deployment activities across the continent. IHE 
 The [[EHDS]] regulation (EU 2025/327) mandates [[HL7 FHIR]] for EHR exchange but does not specify which IHE profiles to use. The European Commission's eHealth Network and [[ANS]] are actively working with IHE Europe to identify the required profile set, making IHE the de facto implementation specification layer for EHDS technical compliance.
 
 ## Connections
-- Builds on: [[HL7 FHIR]], [[DICOM]], [[SNOMED CT]], [[LOINC]]
-- Designated by: [[EHDS]] (EHDS technical compliance layer)
+- extends: [[HL7 FHIR]], [[DICOM]], [[SNOMED CT]], [[LOINC]]
+- endorsedBy: [[EHDS]] (EHDS technical compliance layer)
 - National node: IHE France (coordinated via [[ANS]])
 
 ## Resources
-
 - https://www.ihe.net
 - https://www.ihe-europe.net
 - IHE Technical Frameworks: https://www.ihe.net/resources/technical_frameworks/

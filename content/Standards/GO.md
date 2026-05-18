@@ -9,7 +9,7 @@ founded: 1998
 parent_org: Gene Ontology Consortium
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/genomics
 
 ---
@@ -25,8 +25,8 @@ The Gene Ontology is a controlled vocabulary for describing gene product attribu
 - **Cellular Component (CC)** covers the locations where a gene product is active (e.g. synapse, mitochondrion, nucleus).
 
 ## Connections
-- Cross-references: [[ChEBI]] (chemical entity identifiers in molecular function and process terms)
-- Part of: [[OBO Foundry]]
+- relatedTo: [[ChEBI]] (chemical entity identifiers in molecular function and process terms)
+- isPartOf: [[OBO Foundry]]
 
 ## Resources
 - https://geneontology.org

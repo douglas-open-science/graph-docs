@@ -8,7 +8,7 @@ founded: 2004
 parent_org: EMBL-EBI
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/genomics
   - domain/clinical
 
@@ -23,7 +23,7 @@ ChEBI (Chemical Entities of Biological Interest) is a freely available dictionar
 ChEBI covers drugs and pharmacological agents including CNS drugs, contrast agents, and PET tracers. It covers neurotransmitters and neuromodulators such as dopamine, serotonin, GABA, and glutamate. It also covers metabolites, natural products, and environmental chemicals relevant to neurological disease research.
 
 ## Connections
-- Part of: [[OBO Foundry]]
+- isPartOf: [[OBO Foundry]]
 
 ## Resources
 - https://www.ebi.ac.uk/chebi/

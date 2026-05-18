@@ -10,7 +10,7 @@ founded: 2012
 parent_org: Orphanet (INSERM / European Commission)
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/genomics
 verified: true
@@ -38,8 +38,8 @@ Orphanet is coordinated by INSERM and funded by the European Commission. Europea
 | ORPHA:306695 | CARASIL |
 
 ## Connections
-- Part of: [[MONDO]] (ORDO integrated as MONDO sub-hierarchy)
-- Part of: [[OBO Foundry]]
+- isPartOf: [[MONDO]] (ORDO integrated as MONDO sub-hierarchy)
+- isPartOf: [[OBO Foundry]]
 
 ## Resources
 - https://www.orpha.net

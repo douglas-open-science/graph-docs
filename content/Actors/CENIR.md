@@ -36,10 +36,10 @@ For multisite cohort studies, CENIR data is processed through [[CATI]] pipelines
 For individual research projects outside the CATI framework, data management is handled directly by the research teams.
 
 ## Connections
-- Hosted at: [[Paris Brain Institute]]
+- operatedBy: [[Paris Brain Institute]]
 - Data management: [[CATI]] (multisite cohort data)
-- Part of: [[France Life Imaging]]
-- Labelled by: [[IBiSA]]
+- isPartOf: [[France Life Imaging]]
+- endorsedBy: [[IBiSA]]
 - External access: [[NeurATRIS]]
 
 ## Resources

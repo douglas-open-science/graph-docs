@@ -1,4 +1,5 @@
 ---
+hideInGraph: true
 tags:
   - type/perspective
 
@@ -10,7 +11,7 @@ The UK's open neuroscience ecosystem is shaped by some of the earliest and most 
 
 ## Open Science Policy
 
-UK Research and Innovation (UKRI) implemented one of the most comprehensive national open access policies in the world, effective from April 2022, requiring immediate open access under a Creative Commons licence for all peer-reviewed research articles arising from UKRI funding. UKRI joined [[cOAlition S]] and its policy is fully Plan S compliant. The Wellcome Trust, one of the world's largest independent research funders, established an open access mandate as early as 2005 and strengthened it to immediate open access with no embargo in 2020, making it one of the global drivers of the Plan S framework. The UK Reproducibility Network (UKRN), the founding and largest member of [[GFRN]], coordinates reproducibility and open science practice across UK universities through institutional leads and a programme of training and advocacy.
+UK Research and Innovation (UKRI) implemented one of the most comprehensive national open access policies in the world, effective from April 2022, requiring immediate open access under a Creative Commons licence for all peer-reviewed research articles arising from UKRI funding. UKRI joined [[cOAlition S]] and its policy is fully Plan S compliant. The Wellcome Trust, one of the world's largest independent research funders, established an open access mandate as early as 2005 and strengthened it to immediate open access with no embargo in 2020, making it one of the global drivers of the Plan S framework. The UK Reproducibility Network (UKRN), the founding and largest member of [[GFRN]], coordinates reproducibility and open science practice across UK universities through institutional leads and a programme of training and advocacy. [[The Turing Way]], originally developed at the Alan Turing Institute, is the UK's most widely used open handbook for reproducible, ethical, and collaborative data science, with over 350 chapters and a global contributor community as of 2024.
 
 ## Health Data Infrastructure
 

@@ -8,7 +8,7 @@ founded: 2015
 parent_org: INCa (Institut National du Cancer)
 tags:
   - icm/uses
-  - type/standard
+  - type/datamodel
   - domain/clinical
   - domain/genomics
 verified: true
@@ -30,9 +30,9 @@ The OSIRIS event-based data model organises data around Treatment Plan Episodes 
 - A proof-of-concept was demonstrated on a 300-patient cohort across multiple French cancer centres.
 
 ## Connections
-- Funded by: INCa (Institut National du Cancer)
-- Implements: [[HL7 FHIR]] (FHIR R4 Implementation Guide)
-- Uses: [[ICD-10]], [[ICD-O-3]] (tumour morphology), [[MedDRA]], [[RxNorm]], [[ATC]], [[VCF]], [[OMOP CDM]]
+- fundedBy: INCa (Institut National du Cancer)
+- implements: [[HL7 FHIR]] (FHIR R4 Implementation Guide)
+- implements: [[ICD-10]], [[ICD-O-3]] (tumour morphology), [[MedDRA]], [[RxNorm]], [[ATC]], [[VCF]], [[OMOP CDM]]
 
 ## Resources
 - FHIR IG: https://ig-osiris.cancer.fr/ig/osiris/

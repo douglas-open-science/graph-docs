@@ -9,7 +9,7 @@ founded: 2021
 parent_org: IFB / ANR Equipex+ PIA3
 tags:
   - icm/participates
-  - type/infrastructure
+  - type/programme
   - domain/multimodal
 verified: true
 ---
@@ -36,8 +36,8 @@ Builds on and extends the NNCR: mutualized HPC and cloud resources across IFB's 
 Five case studies demonstrate the framework across different communities: IS1 covers multi-omics and imaging integration (most relevant to neuroscience); IS2 covers marine ecology (EMBRC France); IS3 addresses health data interfacing with the [[Health Data Hub]] ecosystem; IS4 covers microbial research; and IS5 covers agriculture.
 
 ## Connections
-- Coordinated by: [[IFB]]
-- Part of: [[INBS]] ecosystem
+- operatedBy: [[IFB]]
+- isPartOf: [[INBS]] ecosystem
 - Data-producing partners: [[France BioImaging]], [[France Life Imaging]]
 - DMP tooling: [[OPIDoR]]
 

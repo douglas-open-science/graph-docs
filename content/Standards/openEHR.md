@@ -9,7 +9,7 @@ founded: 1999
 parent_org: openEHR Foundation
 verified: true
 tags:
-  - type/standard
+  - type/datamodel
   - domain/clinical
   - domain/health
 
@@ -24,7 +24,7 @@ openEHR is an open specification for electronic health records that separates cl
 An archetype is a reusable clinical concept definition (e.g. Blood Pressure, Neurological Examination Finding) in a formal, queryable format. A template combines archetypes for a specific use case (e.g. ICU admission form, epilepsy clinic note). AQL (Archetype Query Language) is a SQL-like query language for openEHR data. The CKM (Clinical Knowledge Manager) is the international archetype library at https://ckm.openehr.org.
 
 ## Connections
-- Maps to: [[HL7 FHIR]] (bidirectional mapping), [[SNOMED CT]] (archetype term bindings), [[OMOP CDM]] (ETL pathway)
+- relatedTo: [[HL7 FHIR]] (bidirectional mapping), [[SNOMED CT]] (archetype term bindings), [[OMOP CDM]] (ETL pathway)
 
 ## Resources
 - https://openehr.org

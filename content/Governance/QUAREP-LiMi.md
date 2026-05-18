@@ -27,7 +27,7 @@ Key areas include instrument QC, metadata standards, image quality metrics, fluo
 - Community resources are hosted at forum.image.sc, an open discussion platform.
 
 ## Connections
-- Collaborates with: [[OME]], [[Euro-BioImaging]]
+- relatedTo: [[OME]], [[Euro-BioImaging]]
 - French counterpart: [[GT-GeDeM]]
 
 ## Resources

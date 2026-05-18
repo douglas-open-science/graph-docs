@@ -8,7 +8,8 @@ status: active
 founded: 2019
 parent_org: French Ministry of Health (Direction Générale de l'Offre de Soins)
 tags:
-  - type/infrastructure
+  - type/network
+  - type/working-group
   - domain/clinical
   - domain/health
 
@@ -37,9 +38,9 @@ ANS operates France's national patient health portal (Mon Espace Santé) and coo
 ANS is the national contact point for the MyHealth@EU primary use infrastructure under [[EHDS]], operating the Sesali service that enables French healthcare professionals to consult a European patient's medical summary. France has not yet formally designated an HDAB for the secondary use pillar of the EHDS as of 2025; the Délégation au numérique en santé (DNS) is coordinating national preparations, with ANS and [[Health Data Hub]] both likely to play roles.
 
 ## Connections
-- Manages: French [[SNOMED CT]] NRC
+- produces: French [[SNOMED CT]] NRC
 - Publishes: French [[HL7 FHIR]] IGs (CI-SIS profiles)
-- Designated by: [[EHDS]] (national digital health contact point, MyHealth@EU)
+- endorsedBy: [[EHDS]] (national digital health contact point, MyHealth@EU)
 
 ## Resources
 - https://esante.gouv.fr

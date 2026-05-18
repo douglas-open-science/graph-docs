@@ -8,7 +8,7 @@ founded: 2008
 parent_org: The Jackson Laboratory / Monarch Initiative
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/genomics
   - domain/clinical
 
@@ -26,9 +26,9 @@ The Human Phenotype Ontology is a controlled vocabulary for describing human dis
 - Releases are monthly with stable versioned term identifiers in the format HP:XXXXXXX.
 
 ## Connections
-- Integrated into: [[Phenopackets]] (primary phenotype vocabulary)
-- Maps to: [[SNOMED CT]], [[OMOP CDM]] (concept mapping)
-- Part of: [[OBO Foundry]]
+- isPartOf: [[Phenopackets]] (primary phenotype vocabulary)
+- relatedTo: [[SNOMED CT]], [[OMOP CDM]] (concept mapping)
+- isPartOf: [[OBO Foundry]]
 
 ## Resources
 - https://hpo.jax.org

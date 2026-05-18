@@ -31,10 +31,10 @@ TOSI is the open science institute at The Neuro (Montreal Neurological Institute
 Institutes that have adopted TOSI-approved Open Science Principles include Hotchkiss Brain Institute (University of Calgary, 2020), Douglas Research Centre at McGill (2021), Djavad Mowafaghian Centre for Brain Health at UBC (2023), CAMH Toronto (2023), Western Institute for Neuroscience (2024), CRIUGM Montreal (2024), Simon Fraser University (2024), Sagol School of Neuroscience (2025, first international partner), and Baycrest Academy for Research and Education (2025).
 
 ## Connections
-- Part of: [[MNI]]
-- Operates: [[C-BIG]]
-- Operates: [[LORIS]]
-- Partners: [[CONP]]
+- isPartOf: [[MNI]]
+- produces: [[C-BIG]]
+- produces: [[LORIS]]
+- relatedTo: [[CONP]]
 
 ## Resources
 - https://www.mcgill.ca/neuro/open-science

@@ -9,7 +9,7 @@ founded: 2019
 parent_org: Independent / University of Bristol (founding secretariat)
 verified: true
 tags:
-  - type/initiative
+  - type/programme
   - domain/reproducibility
   - domain/multimodal
 
@@ -30,7 +30,7 @@ The [French Reproducibility Network](https://www.recherche-reproductible.fr) pro
 ReproducibiliTea journal clubs are grassroots open science discussion groups at universities worldwide, run by local chapters through the [[ReproducibiliTea]] initiative. Open research communities provide local networks at individual institutions. Trainer training programmes train the trainers in reproducibility methods. Policy advocacy involves engagement with funders and publishers on open science.
 
 ## Connections
-- French member: [[Ouvrir la Science]] (policy alignment)
+- relatedTo: [[Ouvrir la Science]]
 
 ## Resources
 - https://www.reproducibilitynetwork.com (GFRN)

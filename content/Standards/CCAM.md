@@ -8,7 +8,7 @@ founded: 2005
 parent_org: ATIH / Assurance Maladie (French Ministry of Health)
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 
@@ -32,8 +32,8 @@ CCAM is the French national classification of medical procedures, used for billi
 | EALB001 | Nerve conduction study |
 
 ## Connections
-- Maps to: [[SNOMED CT]] (cross-map for procedure semantics)
-- Coded in: [[HL7 FHIR]] (Procedure resource in French deployments)
+- relatedTo: [[SNOMED CT]] (cross-map for procedure semantics)
+- implements: [[HL7 FHIR]] (Procedure resource in French deployments)
 
 ## Resources
 - https://www.atih.sante.fr/les-nomenclatures-de-facturation/ccam

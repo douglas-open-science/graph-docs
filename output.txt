@@ -1,0 +1,275 @@
+     39 Part of
+     12 Integrates with
+     12 Endorsed by
+     11 Implements
+     10 Governed by
+      9 Partners with
+      9 Maps to
+      8 Uses
+      6 Operated by
+      6 Hosted at
+      5 Produced by
+      5 Data model
+      5 Built on
+      4 Requires
+      4 Operates
+      4 Interoperates with
+      4 French node
+      4 Cross-references
+      4 Compatible with
+      4 Alliance
+      4 Access governance
+      3 Translational infrastructure
+      3 Source vocabulary in
+      3 Required by
+      3 Produces
+      3 Partners
+      3 Member of
+      3 Labelled by
+      3 Integrated with
+      3 Integrated into
+      3 Governs
+      3 European context
+      3 DOI registration
+      3 Designated by
+      3 Coordinated by
+      3 Coded in
+      3 Builds on
+      3 Author identification
+      3 Aligns with
+      3 Aligned with
+      2 Working groups
+      2 Vocabularies
+      2 Versioning backend
+      2 Used with
+      2 Umbrella
+      2 Standards
+      2 Registry
+      2 Primary format
+      2 Preceded by
+      2 Preceded
+      2 Participates in
+      2 Open access policy
+      2 Metadata standard
+      2 Infrastructure
+      2 Indexes
+      2 Implemented by
+      2 Funded by
+      2 French infrastructure
+      2 French implementation
+      2 French coordination
+      2 Extends
+      2 Event annotation
+      2 European parent
+      2 European node
+      2 Endorses
+      2 Develops
+      2 Data management
+      2 Data archived on
+      2 Curated counterpart
+      2 Converts to
+      2 Controlled-access counterpart
+      2 Controlled-access complement
+      2 Controlled vocabularies
+      2 Complementary registry
+      2 Clinical partner
+      2 Annotations use
+      2 Analyses data from
+      2 Accepted by
+      1 Vocabularies (via Athena)
+      1 Versioning
+      1 Variant format
+      1 Uses vocabulary
+      1 Uses atlas from
+      1 Used for compliance verification with
+      1 Upstream source
+      1 Upstream platforms
+      1 Upstream format
+      1 Upstream biobank
+      1 Trial registry
+      1 Translational programme
+      1 Technical partner
+      1 Supported by
+      1 Successor to
+      1 Submits to
+      1 Stores
+      1 Standards adopted by
+      1 Sister platform
+      1 Signatory
+      1 Sectoral implementation
+      1 Secretariat
+      1 Research data framework
+      1 Required metadata
+      1 Required annotation
+      1 Relevant to compliance with
+      1 Related working group
+      1 Regulatory standards
+      1 Regulatory oversight
+      1 Regulatory framework
+      1 Regulatory authorisation
+      1 Registered in
+      1 Recommended by
+      1 Recognized resource
+      1 Recognized by
+      1 Receives clinical variant accessions from
+      1 QC collaboration
+      1 Provenance standard
+      1 Produced
+      1 Primary data archive
+      1 Primary access platform for
+      1 Policy context
+      1 Platform interoperability
+      1 Phenotype coding
+      1 Phenotype annotation
+      1 Partner
+      1 Part of / governed by
+      1 Parent programme
+      1 Parent network
+      1 Parallel life sciences DMP tool
+      1 Own platform
+      1 Oversees
+      1 Operational backbone
+      1 Operates national node
+      1 Open-access counterpart
+      1 Open variant archive
+      1 Open science network
+      1 Open data platform
+      1 Official mapping
+      1 National open access mandate
+      1 National open access framework
+      1 National infrastructure
+      1 Metadata standards
+      1 Metadata schema aligns with
+      1 Metadata alignment
+      1 Member ontologies
+      1 Member infrastructures
+      1 Maturity model
+      1 Mandated by
+      1 Manages
+      1 Maintains
+      1 Maintained by
+      1 Life sciences node
+      1 Legislative basis
+      1 Legislates
+      1 Legal resources
+      1 Leads
+      1 Labels platforms within
+      1 Key datasets
+      1 Interoperable with
+      1 Interoperability work
+      1 International framework
+      1 International counterpart
+      1 International context
+      1 International
+      1 Integrates
+      1 Integrated
+      1 Institution identifiers
+      1 INSDC partners
+      1 Indexes resources from
+      1 Indexed by
+      1 Imports from
+      1 Imaging
+      1 Image repository built on
+      1 Identifier infrastructure
+      1 ICM platform member
+      1 Humanities node
+      1 Hub
+      1 Hosts node
+      1 Hosts
+      1 Health data
+      1 Headquarters
+      1 Harmonised by
+      1 Governing body
+      1 German node of
+      1 GDPR edition aligned with
+      1 Gateway to
+      1 Gateway for EEG/MEG
+      1 Funding framework
+      1 French supervisory authority
+      1 French research framework
+      1 French partner of
+      1 French network
+      1 French member
+      1 French counterpart
+      1 French context
+      1 French content maintained by
+      1 Founding node of
+      1 Founding node
+      1 Founding members
+      1 Founded
+      1 Federation
+      1 External access
+      1 Extended by
+      1 Expert curation by
+      1 European network
+      1 European integration
+      1 European infrastructure
+      1 European implementation
+      1 European framework
+      1 European alignment
+      1 European
+      1 ERIC legal framework underpins
+      1 Downstream platform
+      1 Downstream formats
+      1 Downstream format
+      1 DOI minting
+      1 DMP tools
+      1 DMP tooling
+      1 DMP integration
+      1 Disease coding
+      1 Disciplinary node
+      1 Developed at
+      1 Developed
+      1 Designated supervisory authority under
+      1 Deposits in
+      1 Deposits data on
+      1 Data-producing partners
+      1 Data warehouse
+      1 Data sharing mandate
+      1 Data protection framework
+      1 Data protection authority
+      1 Data portal
+      1 Data format
+      1 Data deposit (open)
+      1 Data deposit (controlled access)
+      1 Data deposit
+      1 Data capture
+      1 Data archives
+      1 Creator identifiers
+      1 Created by
+      1 Created
+      1 Core member
+      1 Core databases
+      1 Coordination with
+      1 Coordinates with
+      1 Coordinates
+      1 Converted to
+      1 Converted from
+      1 Contributes to
+      1 Consortia
+      1 Complements
+      1 Complemented by
+      1 Complement
+      1 Companion format
+      1 Community
+      1 Collaborates with
+      1 Co-leads with
+      1 Cohorts
+      1 Co-founded with
+      1 Co-founded
+      1 Coded values use
+      1 Closely aligned with
+      1 Clinical research
+      1 Clinical cross-reference
+      1 Cell type vocabulary
+      1 CATI within FLI
+      1 Canadian federation
+      1 Bioinformatics partner
+      1 Bioinformatics collaboration
+      1 Biobanking
+      1 Biobank networks
+      1 Atlas annotation
+      1 Archived at
+      1 Anatomy vocabulary
+      1 Also hosted at
+      1 Aggregated by

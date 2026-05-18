@@ -12,7 +12,7 @@ founded: 2005
 parent_org: OME Consortium
 tags:
   - icm/uses
-  - type/standard
+  - type/fileformat
   - domain/bioimaging
 verified: true
 ---
@@ -40,8 +40,8 @@ The next-generation format, designed for cloud storage, streaming access, and ve
 - It is increasingly adopted by [[Euro-BioImaging]] nodes and the BioImage Archive.
 
 ## Connections
-- Governed by: [[OME]]
-- Endorsed by: [[Euro-BioImaging]], [[ELIXIR]]
+- governedBy: [[OME]]
+- endorsedBy: [[Euro-BioImaging]], [[ELIXIR]]
 - Metadata standards: [[REMBI]]
 
 ## Resources

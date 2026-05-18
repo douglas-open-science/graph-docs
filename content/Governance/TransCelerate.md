@@ -7,7 +7,7 @@ status: active
 founded: 2012
 verified: true
 tags:
-  - type/initiative
+  - type/programme
   - domain/clinical
 
 ---
@@ -35,8 +35,8 @@ TransCelerate has an active programme on digital pathology standards for clinica
 TransCelerate provides guidance on remote patient monitoring, telemedicine visits, and home nursing in clinical trials, developed in response to post-pandemic acceleration of decentralised trial models.
 
 ## Connections
-- Builds on: [[CDISC]], [[DICOM]], [[OME File Formats]]
-- Registry: [[ClinicalTrials.gov]]
+- extends: [[CDISC]], [[DICOM]], [[OME File Formats]]
+- relatedTo: [[ClinicalTrials.gov]]
 
 ## Resources
 - https://www.transceleratebiopharmainc.com

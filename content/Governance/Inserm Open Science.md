@@ -35,8 +35,8 @@ Inserm is the French national biomedical research institute. Its open science po
 - DMP templates on [[OPIDoR]] (https://dmp.opidor.fr) are Inserm-specific templates aligned with [[ANR Open Science Policy]] requirements.
 
 ## Connections
-- Implements: [[Ouvrir la Science]]
-- Part of: [[CoSO]]
+- implements: [[Ouvrir la Science]]
+- isPartOf: [[CoSO]]
 
 ## Resources
 - https://www.inserm.fr/nos-recherches/science-ouverte/ (Inserm public open science page)

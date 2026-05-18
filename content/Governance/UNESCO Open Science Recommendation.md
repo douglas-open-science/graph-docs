@@ -8,7 +8,7 @@ founded: 2021
 parent_org: UNESCO
 verified: true
 tags:
-  - type/policy
+  - type/principles
   - domain/multimodal
 
 ---
@@ -49,7 +49,7 @@ The Recommendation defines open science as an inclusive construct combining vari
 UNESCO monitors implementation through biennial reports from member states. The Global Open Science Conference is a regular ministerial-level meeting UNESCO convenes on open science implementation. France reports implementation via [[CoSO]] and the [[Barometre Science Ouverte]].
 
 ## Connections
-- Aligns with: [[Ouvrir la Science]], [[EC Open Science Policy]]
+- relatedTo: [[Ouvrir la Science]], [[EC Open Science Policy]]
 
 ## Resources
 - https://www.unesco.org/en/open-science

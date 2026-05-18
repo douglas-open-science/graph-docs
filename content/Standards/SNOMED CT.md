@@ -9,7 +9,7 @@ founded: 1999
 parent_org: SNOMED International
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 verified: true
@@ -24,8 +24,8 @@ SNOMED CT is a comprehensive clinical healthcare terminology maintained by SNOME
 SNOMED CT uses a description logic model in which concepts are formally defined by typed relationships to other concepts. Each concept has a unique numeric SCTID, human-readable descriptions (Fully Specified Name, Preferred Term, Synonyms), and IS-A and attribute relationships that define its meaning and position in the hierarchy.
 
 ## Connections
-- Designated by: [[EHDS]] (referenced clinical terminology for EHR content)
-- Maps to: [[ICD-10]], [[ICD-11]] (official WHO cross-maps maintained by SNOMED International)
+- endorsedBy: [[EHDS]] (referenced clinical terminology for EHR content)
+- relatedTo: [[ICD-10]], [[ICD-11]] (official WHO cross-maps maintained by SNOMED International)
 - French coordination: [[ANS]] (National Release Centre France)
 
 ## Resources

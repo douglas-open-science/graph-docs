@@ -19,9 +19,9 @@ verified: true
 CNRS is a major French research organisation. Its open science policy mandates DMPs, open access via HAL-CNRS, and FAIR data via [[Recherche Data Gouv]]. CNRS operates the French national RDA node and hosts the French INCF node at NeuroPSI.
 
 ## Connections
-- Implements: [[Ouvrir la Science]]
-- Part of: [[CoSO]]
-- Operates national node: [[RDA]]
+- implements: [[Ouvrir la Science]]
+- isPartOf: [[CoSO]]
+- produces: [[RDA]]
 - Hosts node: [[INCF]]
 
 ## Resources

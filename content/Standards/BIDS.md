@@ -8,7 +8,7 @@ founded: 2016
 parent_org: BIDS Steering Group
 tags:
   - icm/uses
-  - type/standard
+  - type/datamodel
   - domain/multimodal
 verified: true
 icon: https://bids.neuroimaging.io/assets/img/bids-logo.png
@@ -35,10 +35,12 @@ BIDS Apps is an ecosystem of containerised (Docker/Singularity) data analysis pi
 BIDS distinguishes two dataset layers. **Raw BIDS** is unprocessed data as acquired in the standard structure. **BIDS Derivatives** are processed outputs stored under `derivatives/` with provenance metadata recording which pipeline, version, and parameters were used.
 
 ## Connections
-- Governed by: [[BIDS Steering Group]]
-- Endorsed by: [[INCF]]
-- Requires: [[NIfTI]] (mandatory MRI/PET image format within BIDS)
-- Compatible with: [[HED]] (event annotation), [[EDF]] (accepted EEG/iEEG format), [[BrainVision]] (accepted EEG format)
+- governedBy: [[BIDS Steering Group]]
+- endorsedBy: [[INCF]]
+- requires: [[NIfTI]]
+- accepts: [[HED]]
+- accepts: [[EDF]]
+- accepts: [[BrainVision]]
 
 ## Resources
 - https://bids.neuroimaging.io

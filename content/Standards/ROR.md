@@ -8,7 +8,7 @@ founded: 2019
 parent_org:
 tags:
   - icm/uses
-  - type/standard
+  - type/datamodel
   - domain/multimodal
 verified: true
 ---

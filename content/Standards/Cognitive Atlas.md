@@ -8,7 +8,7 @@ founded: 2011
 parent_org: Poldrack Lab / Stanford University
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/neuroimaging
   - domain/behavior
 
@@ -23,7 +23,7 @@ The Cognitive Atlas is a collaborative ontology of cognitive processes and psych
 The ontology has two main branches. Cognitive concepts are mental processes with formal definitions and hierarchical relationships. Tasks are specific experimental paradigms linked to the concepts they measure.
 
 ## Connections
-- Used with: [[BIDS]] (task field references Cognitive Atlas identifiers)
+- relatedTo: [[BIDS]] (task field references Cognitive Atlas identifiers)
 
 ## Resources
 - https://www.cognitiveatlas.org

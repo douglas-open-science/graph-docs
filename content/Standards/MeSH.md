@@ -9,7 +9,7 @@ founded: 1960
 parent_org: National Library of Medicine (NLM) / NIH
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/multimodal
 
 ---
@@ -34,7 +34,7 @@ MeSH, [[ICD-10]], [[SNOMED CT]], and [[MONDO]] serve different purposes but over
 | [[HPO]] | Phenotype description | Very high; symptom-level |
 
 ## Connections
-- Maps to: [[SNOMED CT]], [[ICD-10]], [[MONDO]], [[HPO]]
+- relatedTo: [[SNOMED CT]], [[ICD-10]], [[MONDO]], [[HPO]]
 
 ## Resources
 - https://www.nlm.nih.gov/mesh/ (MeSH homepage)

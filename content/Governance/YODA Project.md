@@ -9,7 +9,7 @@ founded: 2013
 parent_org: Yale University
 verified: true
 tags:
-  - type/initiative
+  - type/programme
   - domain/clinical
 
 ---
@@ -33,7 +33,7 @@ YODA's data-sharing model gives YODA independent jurisdiction: data partners con
 YODA has had direct influence on US and international data sharing policy. It informed the NIH Data Sharing Policy strengthening (enacted 2023), which now requires all NIH-funded investigators to share data. It provided proof-of-concept that large-scale clinical trial data sharing is feasible without disrupting pharmaceutical operations, changing industry attitudes toward data sharing. Co-founders Ross and Krumholz subsequently co-founded medRxiv (see [[Preprint Servers]]), extending their open science mission to preprints.
 
 ## Connections
-- Coordination with: [[VIVLI]] (complementary clinical trial data sharing platform)
+- relatedTo: [[VIVLI]] (complementary clinical trial data sharing platform)
 - Partner: [[TransCelerate]]
 
 ## Resources

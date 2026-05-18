@@ -1,4 +1,5 @@
 ---
+hideInGraph: true
 tags:
   - type/perspective
 
@@ -10,7 +11,7 @@ European open neuroscience is shaped by a dense layer of interoperable research 
 
 ## Open Science Policy
 
-The [[EC Open Science Policy]] drives open science across Horizon Europe-funded research, with open access to publications and FAIR research data as mandatory requirements since 2021. The [[EOSC]] (European Open Science Cloud) provides the federated technical infrastructure for research data sharing across all European disciplines. [[cOAlition S]] coordinates open access mandates across European funders, requiring immediate open access under the Plan S framework. The [[EHDS]] (European Health Data Space) is the EU regulatory framework for primary and secondary use of health data, designating [[HL7 FHIR]] for EHR exchange and recommending [[OMOP CDM]] for secondary use. The [[UNESCO Open Science Recommendation]] provides the global normative framework to which European policy aligns.
+The [[EC Open Science Policy]] drives open science across Horizon Europe-funded research, with open access to publications and FAIR research data as mandatory requirements since 2021. The [[EOSC]] (European Open Science Cloud) provides the federated technical infrastructure for research data sharing across all European disciplines. [[cOAlition S]] coordinates open access mandates across European funders, requiring immediate open access under the Plan S framework. [[Science Europe]], the Brussels-based association of major European research funding and performing organisations, founded cOAlition S and coordinates its secretariat; it also publishes the Practical Guide to the International Alignment of Research Data Management, the model DMP framework used by ANR and other European funders. The [[EHDS]] (European Health Data Space) is the EU regulatory framework for primary and secondary use of health data, designating [[HL7 FHIR]] for EHR exchange and recommending [[OMOP CDM]] for secondary use. The [[UNESCO Open Science Recommendation]] provides the global normative framework to which European policy aligns.
 
 ## Research Infrastructures (ERICs)
 
@@ -23,7 +24,7 @@ The core of European life sciences infrastructure is coordinated through the [[E
 
 ## Data Platforms
 
-[[EMBL]]-EBI operates several core European data archives: [[EGA]] for controlled-access human genomics, [[ENA]] for open-access sequence data, [[EVA]] for open-access variant data, [[IDR]] for reference bioimaging datasets, and [[BioImage Archive]] for broad-intake biological image data. Separately, [[OpenAIRE]] aggregates open access publications and datasets across the continent and operates [[Zenodo]], the general-purpose open research repository. [[EBRAINS]] is the open neuroscience platform created by the [[Human Brain Project]], hosting brain atlases, computational models, and neuroimaging and neurophysiology datasets.
+[[EMBL]]-EBI operates several core European data archives: [[EGA]] for controlled-access human genomics, [[ENA]] for open-access sequence data, [[EVA]] for open-access variant data, [[IDR]] for reference bioimaging datasets, [[BioImage Archive]] for broad-intake biological image data, and [[EMPIAR]] for raw electron microscopy image data. Separately, [[OpenAIRE]] aggregates open access publications and datasets across the continent and operates [[Zenodo]], the general-purpose open research repository. [[EBRAINS]] is the open neuroscience platform created by the [[Human Brain Project]], hosting brain atlases, computational models, and neuroimaging and neurophysiology datasets. [[Public-nEUro]] is a GDPR-compliant European repository for human brain imaging data in [[BIDS]] format, funded by the Novo Nordisk Foundation and hosted at the University of Copenhagen.
 
 ## Clinical Research
 
@@ -31,5 +32,5 @@ The core of European life sciences infrastructure is coordinated through the [[E
 
 ## Pan-European Alliances
 
-[[CURE-ND]] links [[Paris Brain Institute]], [[DZNE]], [[Mission Lucidity]], and [[UK DRI]] for joint neurodegenerative disease research. [[JPND]] coordinates EU Member States for transnational neurodegenerative disease research funding.
+[[CURE-ND]] links [[Paris Brain Institute]], [[DZNE]], [[Mission Lucidity]], and [[UK DRI]] for joint neurodegenerative disease research. [[JPND]] coordinates EU Member States for transnational neurodegenerative disease research funding. [[EEG101]] (COST Action CA24148) is a COST-funded European network launched in 2025 to standardise EEG methodology and build open-science infrastructure for EEG research across Europe and beyond.
 

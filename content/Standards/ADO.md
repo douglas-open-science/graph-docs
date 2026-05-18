@@ -8,7 +8,7 @@ founded: 2016
 parent_org: University of Michigan / BioPortal community
 verified: true
 tags:
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/genomics
 
@@ -28,7 +28,7 @@ ADO covers the following domains (examples given for each):
 - Cognitive assessments including MMSE, MoCA, and CDR, alignable with [[LOINC]] clinical scales.
 
 ## Connections
-- Cross-references: [[HPO]] (phenotype terms), [[OMIM]] (genetic risk factors), [[LOINC]] (biomarker codes)
+- relatedTo: [[HPO]] (phenotype terms), [[OMIM]] (genetic risk factors), [[LOINC]] (biomarker codes)
 
 ## Resources
 - https://bioportal.bioontology.org/ontologies/ADO

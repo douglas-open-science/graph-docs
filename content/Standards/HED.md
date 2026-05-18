@@ -8,7 +8,7 @@ founded: 2010
 parent_org: HED Working Group
 verified: true
 tags:
-  - type/standard
+  - type/ontology
   - domain/multimodal
 
 ---
@@ -19,8 +19,8 @@ tags:
 HED (Hierarchical Event Descriptors) is a structured annotation system for describing experimental events in neuroscience data. It provides a hierarchical, machine-readable vocabulary allowing researchers to annotate what happened during a recording in a standardised way that supports automated analysis and cross-dataset comparison. HED is integrated into [[BIDS]] event files and endorsed by [[INCF]]. A clinical extension called SCORE covers seizure and clinical EEG event annotation.
 
 ## Connections
-- Endorsed by: [[INCF]]
-- Integrated with: [[BIDS]], [[NWB]]
+- endorsedBy: [[INCF]]
+- relatedTo: [[BIDS]], [[NWB]]
 
 ## Resources
 - https://www.hedtags.org

@@ -8,7 +8,7 @@ founded: 1994
 parent_org: Regenstrief Institute
 tags:
   - icm/uses
-  - type/terminology
+  - type/ontology
   - domain/clinical
   - domain/health
 verified: true
@@ -35,7 +35,7 @@ LOINC codes cover CSF and blood biomarkers used in neurodegeneration research, i
 
 ## Connections
 - Source vocabulary in: [[OMOP CDM]]
-- Coded in: [[HL7 FHIR]] (Observation and DiagnosticReport resources)
+- implements: [[HL7 FHIR]] (Observation and DiagnosticReport resources)
 
 ## Resources
 - https://loinc.org

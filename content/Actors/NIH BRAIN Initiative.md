@@ -8,7 +8,7 @@ status: active
 founded: 2013
 parent_org: National Institutes of Health (NIH)
 tags:
-  - type/initiative
+  - type/programme
   - domain/multimodal
 
 ---
@@ -31,7 +31,7 @@ The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) Initia
 - [[NWB]] is the mandated format for neurophysiology data submissions.
 
 ## Connections
-- Implements: [[NIH Open Science Policy]]
+- implements: [[NIH Open Science Policy]]
 
 ## Resources
 - https://braininitiative.nih.gov

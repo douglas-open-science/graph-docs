@@ -9,7 +9,7 @@ founded: 2009
 parent_org: OHDSI
 tags:
   - icm/uses
-  - type/standard
+  - type/datamodel
   - domain/clinical
   - domain/health
 verified: true
@@ -41,9 +41,12 @@ The OMOP CDM organises clinical data into domain tables. Each domain maps source
 | **Specimen** | SPECIMEN | Biological samples |
 
 ## Connections
-- Maintained by: [[OHDSI]]
-- Recommended by: [[EHDS]] (OMOP CDM recommended for secondary use across EU Member States)
-- Vocabularies: [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]], [[CCAM]], [[RxNorm]], [[MeSH]], [[HPO]], [[MONDO]], [[ORDO]]
+- operatedBy: [[OHDSI]]
+- endorsedBy: [[EHDS]]
+- implements: [[SNOMED CT]]
+- implements: [[LOINC]]
+- implements: [[ICD-10]]
+- implements: [[RxNorm]]
 
 ## Resources
 - https://hl7vulcan.org/projects/fhir-to-omop/ (HL7 Vulcan FHIR-to-OMOP project)

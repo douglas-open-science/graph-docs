@@ -32,7 +32,7 @@ The Florey leads the Australian Epilepsy Project, a $30M national research platf
 The Florey and AEP operate within Australia's national research data infrastructure, coordinated by [[ARDC]] (Australian Research Data Commons), Australia's FAIR data national infrastructure.
 
 ## Connections
-- Open science network: [[ENIGMA Consortium]]
+- relatedTo: [[ENIGMA Consortium]]
 - National infrastructure: [[ARDC]]
 
 ## Resources

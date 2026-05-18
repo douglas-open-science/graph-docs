@@ -8,7 +8,7 @@ status: active
 founded: 2019
 parent_org: GA4GH (Genomic Knowledge Standards Work Stream)
 tags:
-  - type/standard
+  - type/datamodel
   - domain/genomics
 
 ---
@@ -22,7 +22,7 @@ VRS is a computational standard for the precise, unambiguous representation of g
 VRS defines a set of variation classes including alleles (precise sequence substitutions), haplotypes (co-occurring alleles), and copy number variants. Each object's identity is entirely determined by its content, so the same variant described independently in two different systems produces the same identifier.
 
 ## Connections
-- Governed by: [[GA4GH]] (GKS Work Stream)
+- governedBy: [[GA4GH]] (GKS Work Stream)
 
 ## Resources
 - https://vrs.ga4gh.org (specification)
