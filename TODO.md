@@ -48,6 +48,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 ### Content — verification pending
 
 ### To validate
+- https://europepmc.org/
 - https://biii.eu/
 - https://bio.tools/
 - https://irdirc.org/
