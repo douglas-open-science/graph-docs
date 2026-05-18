@@ -38,7 +38,7 @@ The Banque ADN et Cellules is [[Paris Brain Institute]]'s biological resource ce
 
 ## Connections
 - operatedBy: [[Paris Brain Institute]]
-- Regulatory framework: [[Code de la Sante Publique]]
+- relatedTo: [[Code de la Sante Publique]]
 - relatedTo: [[BBMRI-ERIC]]
 - endorsedBy: [[IBiSA]]
 - relatedTo: [[iGENSEQ]]

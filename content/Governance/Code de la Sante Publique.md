@@ -41,7 +41,7 @@ The CSP creates the legal constraints within which French open science infrastru
 
 ## Connections
 - produces: [[Health Data Hub]], [[AP-HP]] (EDS data access)
-- Legal resources: [[OPIDoR]] JurisDoR
+- relatedTo: [[OPIDoR]] JurisDoR
 - relatedTo: [[EHDS]]
 
 ## Resources

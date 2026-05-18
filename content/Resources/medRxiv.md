@@ -29,7 +29,7 @@ medRxiv is a Plan S compliant open access deposit route under [[cOAlition S]]'s 
 - relatedTo: [[bioRxiv]]
 - implements: [[ORCID]]
 - implements: [[DataCite]]
-- Open access policy: [[cOAlition S]] (compliant deposit route)
+- recommendedBy: [[cOAlition S]]
 
 ## Resources
 - https://www.medrxiv.org

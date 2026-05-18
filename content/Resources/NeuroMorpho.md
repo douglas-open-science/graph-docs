@@ -20,7 +20,7 @@ tags:
 NeuroMorpho.Org is a centrally curated repository of digitally reconstructed neuron and glia morphologies, hosted at George Mason University and funded by the NIH. Launched in 2006, it is the primary open archive for neuronal morphology data, covering reconstructions from all animal species and brain regions. Submissions are moderated manually: curators verify the data, complete annotations, and index each reconstruction before publication. All morphologies are standardised in [[SWC]] format, enabling cross-study comparison and computational modelling. The repository passed 100,000 reconstructions in 2018 and has continued growing with agile releases since 2020. The repository is not recommended for identifiable human data.
 
 ## Connections
-- Primary format: [[SWC]]
+- implements: [[SWC]]
 - isPartOf: [[NIF]]
 
 ## Resources

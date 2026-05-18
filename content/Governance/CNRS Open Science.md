@@ -22,7 +22,6 @@ CNRS is a major French research organisation. Its open science policy mandates D
 - implements: [[Ouvrir la Science]]
 - isPartOf: [[CoSO]]
 - produces: [[RDA]]
-- Hosts node: [[INCF]]
 
 ## Resources
 - https://www.cnrs.fr/fr/cnrsinfo/la-science-ouverte-au-cnrs

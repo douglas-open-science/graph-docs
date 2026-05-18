@@ -45,12 +45,13 @@ iCRIN integrates several [[Paris Brain Institute|ICM]] infrastructures:
 
 ## Connections
 - operatedBy: [[Paris Brain Institute]]
-- Clinical partner: [[AP-HP]]
-- Operational backbone: [[CIC Neurosciences]]
+- relatedTo: [[AP-HP]]
+- relatedTo: [[CIC Neurosciences]]
 - relatedTo: [[CENIR]]
 - relatedTo: [[Banque ADN et Cellules]]
-- Data management: [[DAC]], [[REDCap]]
-- Translational infrastructure: [[NeurATRIS]]
+- relatedTo: [[DAC]]
+- implements: [[REDCap]]
+- relatedTo: [[NeurATRIS]]
 
 ## Resources
 - https://parisbraininstitute.org/clinical-research-infrastructures-icrin

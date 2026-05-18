@@ -24,7 +24,7 @@ The general "ultimate consent" permits sharing of de-identified data as broadly 
 
 ## Connections
 - endorsedBy: [[INCF]]
-- GDPR edition aligned with: [[GDPR]]
+- relatedTo: [[GDPR]]
 
 ## Resources
 - https://open-brain-consent.readthedocs.io

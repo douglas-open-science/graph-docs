@@ -24,7 +24,7 @@ RDMkit can be navigated by role (principal investigator, data steward, researche
 
 ## Connections
 - operatedBy: [[ELIXIR]]
-- French content maintained by: [[IFB]]
+- relatedTo: [[IFB]]
 
 ## Resources
 - https://rdmkit.elixir-europe.org

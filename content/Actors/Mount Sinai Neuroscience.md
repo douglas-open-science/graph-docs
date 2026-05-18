@@ -36,7 +36,7 @@ Large-scale multi-ethnic genomic studies using population biobanks:
 - BioMe (Mount Sinai's own biobank, ~60,000 participants)
 
 ## Connections
-- Open data platform: [[Synapse AMP-AD]]
+- relatedTo: [[Synapse AMP-AD]]
 - relatedTo: [[ENIGMA Consortium]]
 
 ## Resources

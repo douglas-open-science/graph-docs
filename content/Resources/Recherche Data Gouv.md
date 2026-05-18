@@ -36,7 +36,7 @@ Metadata is harvested by [[EOSC]] via DCAT-AP, making French research datasets d
 ## Connections
 - isPartOf: [[data.gouv.fr]] ecosystem
 - nationalNodeOf: [[IFB]] (ELIXIR-FR Disciplinary Competence Centre)
-- DMP integration: [[OPIDoR]]
+- relatedTo: [[OPIDoR]]
 - nationalNodeOf: [[Huma-Num]] (Nakala)
 
 ## Resources

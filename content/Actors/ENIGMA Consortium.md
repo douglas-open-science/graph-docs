@@ -27,7 +27,7 @@ ENIGMA conducts coordinated neuroimaging and genetics studies across 45+ working
 ## Connections
 - relatedTo: [[ADNI]]
 - relatedTo: [[UK Biobank]]
-- Uses atlas from: [[Human Connectome Project]]
+- relatedTo: [[Human Connectome Project]]
 
 ## Resources
 - https://enigma.ini.usc.edu

@@ -26,7 +26,8 @@ Institut Pasteur signed the Berlin Declaration on Open Access in 2004. In May 20
 The Institut Pasteur is a founding node of [[France BioImaging]] and hosts the BioImage Analysis (BIA) unit, which develops image analysis and computer vision tools for multidimensional biological microscopy. It also develops Icy, an open-source bioimage analysis platform widely used across [[France BioImaging]] nodes that interoperates with [[OMERO]].
 
 ## Connections
-- French network: [[France BioImaging]] (founding node), [[INBS]]
+- isPartOf: [[France BioImaging]]
+- isPartOf: [[INBS]]
 
 ## Resources
 - https://www.pasteur.fr

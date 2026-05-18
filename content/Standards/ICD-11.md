@@ -24,9 +24,9 @@ Chapter 8 (Diseases of the nervous system) is substantially expanded and restruc
 
 ## Connections
 - extends: [[ICD-10]]
-- Official mapping: [[SNOMED CT]] (WHO-maintained cross-map)
-- Harmonised by: [[MONDO]]
-- Source vocabulary in: [[OMOP CDM]]
+- relatedTo: [[SNOMED CT]]
+- relatedTo: [[MONDO]]
+- relatedTo: [[OMOP CDM]]
 
 ## Resources
 - https://icd.who.int/en (WHO ICD-11 browser)

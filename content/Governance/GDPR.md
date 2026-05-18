@@ -45,9 +45,8 @@ Article 37 requires organisations whose core activities involve large-scale proc
 In France, GDPR is given effect through the Loi Informatique et Libertés (loi n° 78-17 of 6 January 1978, as substantially amended by loi n° 2018-493 of 20 June 2018). [[CNIL]] is France's designated national supervisory authority under Article 51, responsible for authorising health and genomic research data processing and issuing reference methodologies that allow qualifying studies to proceed without individual authorisation. Sanctions under GDPR reach up to €20 million or 4% of global annual turnover for the most serious infringements, enforced nationally by the supervisory authority and coordinated across member states through the European Data Protection Board (EDPB).
 
 ## Connections
-- French supervisory authority: [[CNIL]]
-- Sectoral implementation: [[EHDS]] (European Health Data Space builds on GDPR for health data secondary use)
-- French research framework: [[Code de la Sante Publique]]
+- relatedTo: [[EHDS]]
+- relatedTo: [[Code de la Sante Publique]]
 
 ## Resources
 - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679 (Official Journal full text)

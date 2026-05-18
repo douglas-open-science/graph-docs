@@ -31,7 +31,6 @@ CURE-ND runs an annual workshop for Early Career Researchers from all four insti
 CURE-ND advocates jointly to European institutions and funders for long-term, coordinated investment in neurodegenerative disease research, calling for increased Horizon Europe budgets and a coherent European brain health strategy.
 
 ## Connections
-- Founding members: [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], [[UK DRI]]
 
 ## Resources
 - https://www.ukdri.ac.uk/partners/cure-nd

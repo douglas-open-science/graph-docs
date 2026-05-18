@@ -30,7 +30,7 @@ IDR runs on [[OME]]'s [[OMERO]] platform. It provides programmatic access via OM
 ## Connections
 - operatedBy: [[EMBL]] (EMBL-EBI) / University of Dundee [[OME]]
 - extends: [[OMERO]]
-- Metadata standard: [[REMBI]]
+- implements: [[REMBI]]
 - relatedTo: [[BioImage Archive]] (broader image submission)
 
 ## Resources

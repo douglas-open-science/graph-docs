@@ -56,7 +56,8 @@ The DAC is [[Paris Brain Institute|ICM]]'s primary interface with the French and
 - operatedBy: [[Paris Brain Institute]]
 - isPartOf: [[IFB]]
 - isPartOf: [[MUDIS4LS]]
-- Upstream platforms: [[iGENSEQ]], [[CENIR]]
+- relatedTo: [[iGENSEQ]]
+- relatedTo: [[CENIR]]
 
 ## Resources
 - https://dac.institutducerveau.org

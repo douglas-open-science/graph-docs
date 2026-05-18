@@ -23,7 +23,7 @@ NITRC is a free, NIH-funded web collaboratory for the neuroimaging community, la
 NITRC operates three complementary services. NITRC-R (Resource Registry) is the tool and software registry, where each tool has its own project page with documentation, downloads, bug tracking, and forums. NITRC-IR (Image Repository) is an [[XNAT]]-based image data sharing system for structural, diffusion, and resting-state MRI datasets. NITRC-CE (Computational Environment) is a cloud-based analysis environment on Amazon Web Services with popular neuroimaging tools pre-installed (FreeSurfer, FSL, SPM, AFNI, etc.).
 
 ## Connections
-- Image repository built on: [[XNAT]]
+- implements: [[XNAT]]
 
 ## Resources
 - https://www.nitrc.org

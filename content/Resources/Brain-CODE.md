@@ -56,7 +56,7 @@ Datasets are described using a customised DATS (Data Tags Suite) metadata model 
 ## Connections
 - operatedBy: [[Ontario Brain Institute]]
 - relatedTo: [[CONP]] (all data releases registered)
-- Platform interoperability: [[LORIS]], [[XNAT]]
+- relatedTo: [[LORIS]], [[XNAT]]
 
 ## Resources
 - https://www.braincode.ca (Brain-CODE portal)

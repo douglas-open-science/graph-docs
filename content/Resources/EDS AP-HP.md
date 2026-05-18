@@ -57,9 +57,10 @@ The Datalab is a secure private workspace for data analysis, providing up to 5 C
 
 ## Connections
 - operatedBy: [[AP-HP]]
-- Regulatory authorisation: [[CNIL]] (since January 2017)
-- implements: [[OMOP CDM]] (primary), [[HL7 FHIR]] (API layer)
-- Query tools: Cohort360 (open source), [[i2b2]]
+- endorsedBy: [[CNIL]]
+- implements: [[OMOP CDM]]
+- implements: [[HL7 FHIR]]
+- relatedTo: [[i2b2]]
 
 ## Resources
 - https://eds.aphp.fr

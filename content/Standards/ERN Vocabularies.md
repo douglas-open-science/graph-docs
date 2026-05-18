@@ -28,9 +28,11 @@ ERN-RND coordinates the RND-registry, a federated European patient registry for 
 ERN-EpiCARE coordinates the EpiCARE registry covering rare epilepsy syndromes. It uses [[ORDO]] for rare epilepsy syndrome coding, [[HPO]] for seizure type and phenotype description, ILAE (International League Against Epilepsy) seizure and syndrome classifications, and EEG and imaging data models aligned with [[BIDS]] (EEG-BIDS).
 
 ## Connections
-- Disease coding: [[ORDO]], [[ICD-10]], [[ICD-11]]
-- Phenotype coding: [[HPO]]
-- implements: [[OMOP CDM]] (ERN-RND registry)
+- implements: [[ORDO]]
+- implements: [[ICD-10]]
+- implements: [[ICD-11]]
+- implements: [[HPO]]
+- implements: [[OMOP CDM]]
 
 ## Resources
 - https://ern-rnd.eu (ERN-RND — Rare Neurological Diseases)

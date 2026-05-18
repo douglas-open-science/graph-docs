@@ -34,9 +34,9 @@ Write descriptive sections as continuous prose. Do not use the **Term** — expl
 
 ## Connections
 - governedBy: [[Parent Node]]
-- French context: [[Node]], [[Node]]
-- European context: [[Node]], [[Node]]
-- International context: [[Node]], [[Node]]
+- governedBy: [[Governing Body]]
+- isPartOf: [[Parent Network or Consortium]]
+- relatedTo: [[Related Node]]
 
 ## Resources
 - <Primary website URL>

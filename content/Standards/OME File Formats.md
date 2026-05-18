@@ -42,7 +42,7 @@ The next-generation format, designed for cloud storage, streaming access, and ve
 ## Connections
 - governedBy: [[OME]]
 - endorsedBy: [[Euro-BioImaging]], [[ELIXIR]]
-- Metadata standards: [[REMBI]]
+- implements: [[REMBI]]
 
 ## Resources
 - https://www.openmicroscopy.org/ome-files/ (OME-TIFF)

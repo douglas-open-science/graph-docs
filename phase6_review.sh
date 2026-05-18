@@ -10,7 +10,7 @@ C="/c/openneuroscience/content"
 OUT="/c/openneuroscience/REVIEW_PREDICATES.md"
 
 # Formal predicates — any label matching these is already correct and skipped
-FORMAL="implements|accepts|outputs|requires|extends|isPartOf|fundedBy|operatedBy|produces|registeredIn|governedBy|endorsedBy|nationalNodeOf|recommends|relatedTo"
+FORMAL="implements|accepts|outputs|requires|extends|isPartOf|fundedBy|operatedBy|producedBy|registeredIn|governedBy|endorsedBy|nationalNodeOf|recommendedBy|relatedTo"
 
 echo "Scanning for non-standard Connections labels..."
 

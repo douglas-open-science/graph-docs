@@ -41,7 +41,7 @@ The national training portal for research data management best practices, run by
 A legal resources centre for research data management operated within the [[Recherche Data Gouv]] ecosystem. Covers GDPR compliance for research data, intellectual property, consent frameworks, and data sharing agreements.
 
 ## Connections
-- Parallel life sciences DMP tool: [[IFB]] (DSW@IFB, separate Data Stewardship Wizard instance)
+- relatedTo: [[IFB]] (DSW@IFB, separate Data Stewardship Wizard instance)
 
 ## Resources
 - https://opidor.fr

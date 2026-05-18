@@ -34,8 +34,8 @@ LOINC codes cover CSF and blood biomarkers used in neurodegeneration research, i
 | 72106-1 | MMSE total score |
 
 ## Connections
-- Source vocabulary in: [[OMOP CDM]]
-- implements: [[HL7 FHIR]] (Observation and DiagnosticReport resources)
+- relatedTo: [[OMOP CDM]]
+- implements: [[HL7 FHIR]]
 
 ## Resources
 - https://loinc.org

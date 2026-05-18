@@ -27,7 +27,7 @@ BIA and [[IDR]] are complementary EMBL-EBI services operating at different level
 ## Connections
 - operatedBy: [[EMBL]] (EMBL-EBI)
 - relatedTo: [[IDR]] (reference datasets from published studies)
-- Metadata standard: [[REMBI]]
+- implements: [[REMBI]]
 
 ## Resources
 - https://www.ebi.ac.uk/bioimage-archive/

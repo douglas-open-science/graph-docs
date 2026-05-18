@@ -26,8 +26,8 @@ Submissions are moderated by volunteer subject-matter experts who check for scie
 All arXiv content is freely accessible without registration or cost. Authors choose a licence at submission from options including CC BY, CC BY-SA, CC BY-NC-SA, and CC0. arXiv integrates [[ORCID]] for author attribution and assigns DOIs via [[DataCite]].
 
 ## Connections
-- Preceded: [[bioRxiv]]
-- Preceded: [[medRxiv]]
+- relatedTo: [[bioRxiv]]
+- relatedTo: [[medRxiv]]
 - implements: [[ORCID]]
 - implements: [[DataCite]]
 

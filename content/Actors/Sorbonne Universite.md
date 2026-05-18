@@ -48,8 +48,8 @@ Sorbonne Université is one of [[Paris Brain Institute|ICM]]'s five founding and
 - Multiple joint CNRS/Inserm UMR units are hosted at Sorbonne Université campuses.
 
 ## Connections
-- Governing body: [[Paris Brain Institute]]
-- Signatory: [[DORA]], [[CoARA]]
+- endorsedBy: [[DORA]]
+- endorsedBy: [[CoARA]]
 
 ## Resources
 - https://www.sorbonne-universite.fr

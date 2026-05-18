@@ -27,7 +27,6 @@ The MNI hosts several interconnected open science infrastructure components. [[L
 
 ## Connections
 - produces: [[LORIS]]
-- Hosts: [[TOSI]]
 - nationalNodeOf: [[CONP]]
 
 ## Resources

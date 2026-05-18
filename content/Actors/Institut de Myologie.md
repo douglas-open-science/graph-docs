@@ -49,8 +49,8 @@ The NIC is the applied and clinical research infrastructure comprising:
 - French and European neuromuscular disease registries are aligned with [[ERN Vocabularies]] (ERN-NMD).
 
 ## Connections
-- Translational infrastructure: [[NeurATRIS]]
-- Clinical partner: [[AP-HP]]
+- relatedTo: [[NeurATRIS]]
+- relatedTo: [[AP-HP]]
 - Biobank: Myobank-AFM → [[BBMRI-ERIC]]
 
 ## Resources

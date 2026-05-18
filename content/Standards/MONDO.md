@@ -30,7 +30,10 @@ MONDO is an integrated cross-species disease ontology that harmonises major dise
 | Huntington's disease | MONDO:0007739 | ICD-10 G10, OMIM 143100, ORDO:399 |
 
 ## Connections
-- Integrates: [[ICD-10]], [[ICD-11]], [[ORDO]], [[HPO]]
+- relatedTo: [[ICD-10]]
+- relatedTo: [[ICD-11]]
+- relatedTo: [[ORDO]]
+- relatedTo: [[HPO]]
 - isPartOf: [[OBO Foundry]]
 
 ## Resources

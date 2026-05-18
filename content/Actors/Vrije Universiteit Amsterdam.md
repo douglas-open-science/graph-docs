@@ -31,8 +31,8 @@ The VU Open Science Programme is structured around five pillars:
 - **Infrastructure** develops and maintains FAIR-aligned research data management systems in collaboration with national and international partners, with the Network Research Data Support (NRDS) responsible for implementation and operation.
 
 ## Connections
-- Research data framework: [[FAIR Principles]]
-- National open access mandate: [[cOAlition S]] (via NWO)
+- relatedTo: [[FAIR Principles]]
+- recommendedBy: [[cOAlition S]]
 
 ## Resources
 - https://vu.nl/en/about-vu/more-about/vu-open-science-programme (Open Science Programme)

@@ -33,7 +33,7 @@ The Florey and AEP operate within Australia's national research data infrastruct
 
 ## Connections
 - relatedTo: [[ENIGMA Consortium]]
-- National infrastructure: [[ARDC]]
+- isPartOf: [[ARDC]]
 
 ## Resources
 - https://florey.edu.au

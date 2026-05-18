@@ -26,7 +26,7 @@ CATI is the French national neuroimaging data centre. Its headquarters are hoste
 - Training and support for neuroimaging teams across France.
 
 ## Connections
-- Headquarters: [[CEA]] NeuroSpin (Saclay)
+- operatedBy: [[CEA]]
 - operatedBy: [[Paris Brain Institute]]
 - isPartOf: [[France Life Imaging]]
 

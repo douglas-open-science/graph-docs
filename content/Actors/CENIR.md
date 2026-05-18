@@ -37,10 +37,10 @@ For individual research projects outside the CATI framework, data management is 
 
 ## Connections
 - operatedBy: [[Paris Brain Institute]]
-- Data management: [[CATI]] (multisite cohort data)
+- relatedTo: [[CATI]] (multisite cohort data)
 - isPartOf: [[France Life Imaging]]
 - endorsedBy: [[IBiSA]]
-- External access: [[NeurATRIS]]
+- relatedTo: [[NeurATRIS]]
 
 ## Resources
 - https://cenir.institutducerveau.org

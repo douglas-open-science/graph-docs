@@ -25,7 +25,6 @@ The HCP produced landmark open datasets of high-resolution structural and functi
 - Open-source preprocessing pipelines.
 
 ## Connections
-- Produced: [[CIFTI]]
 
 ## Resources
 - https://www.humanconnectome.org

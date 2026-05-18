@@ -33,8 +33,10 @@ BICAN spans several complementary projects:
 - Connectomics produces electron microscopy volumetric reconstructions at synaptic resolution.
 
 ## Connections
-- Parent programme: [[NIH BRAIN Initiative]]
-- Data archives: [[NeMO Archive]], [[DANDI Archive]], [[CELLxGENE]]
+- isPartOf: [[NIH BRAIN Initiative]]
+- registeredIn: [[NeMO Archive]]
+- registeredIn: [[DANDI Archive]]
+- registeredIn: [[CELLxGENE]]
 
 ## Resources
 - https://braininitiative.nih.gov/brain-programs/cell-atlas

@@ -34,7 +34,8 @@ CleanWEB is a French electronic clinical trial management platform developed by 
 CleanWEB supports [[CDISC]] CDASH/SDTM compliance with direct SAS export for regulatory submissions. [[HL7 FHIR]] integration is in development. Hosting options include HDS (Hébergement de Données de Santé) certified infrastructure and on-premise deployment, both GDPR-compliant.
 
 ## Connections
-- Regulatory standards: [[CDISC]] (CDASH/SDTM), [[MedDRA]] (adverse event coding)
+- implements: [[CDISC]]
+- implements: [[MedDRA]]
 
 ## Resources
 - https://tentelemed.com/clinical-research/

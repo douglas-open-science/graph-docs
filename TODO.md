@@ -28,13 +28,14 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [x] Add re3data?
 - [x] Add Dryad? https://fairsharing.org/10.25504/FAIRsharing.wkggtx — evaluate as `type/repository`, `domain/multimodal`; comparable to Zenodo and Figshare No: not directly relevant to neuroscience
 
-### Predicate vocabulary — Phase 6
+### Predicate vocabulary — Phase 6 ✓
 
-- [x] **Run `phase6_predicates.sh`** — completed. ~200 label occurrences bulk-replaced.
-- [x] **Audit remaining labels** — completed via systematic manual scan of all major nodes. Non-standard labels corrected across ~35 files: non-predicate category labels, trailing text on wikilinks, parenthetical comments, multi-target lines, reverse-direction `produces:` and `nationalNodeOf:` lines in authority nodes, and empty Connections from removed `recommends:` lines.
-- [ ] **Review all `relatedTo:` lines** — many can be refined to `accepts:`, `outputs:`, or `implements:` where the technical relationship is clear. Run `phase6_review.sh` to generate `REVIEW_PREDICATES.md` with file locations.
-- [ ] **Forward-direction completeness** — the script removed reverse-direction lines (`Required by:`, `Endorses:`, active production verbs). Each represents a relationship that should now appear in the other node. Most common cases: (a) Standards nodes with removed `Required by:` lines — depending nodes should carry `accepts:` or `requires:`. (b) Governance nodes with removed `Endorses:` lines — referenced resources should carry `recommendedBy: [[this node]]`. (c) Specifications that had `Produces:`/`Governs:` in their producing body — should carry `producedBy: [[this node]]`. Run `phase6_review.sh` after addressing `relatedTo:` lines.
-- [ ] **Manually review untouched single-occurrence labels** — run `phase6_review.sh` to generate `REVIEW_PREDICATES.md` with file path and line number for each remaining non-standard label.
+- [x] Run `phase6_predicates.sh`
+- [x] Audit remaining labels (full review of `REVIEW_PREDICATES.md`, ~70 files fixed)
+- [x] Run `phase7_predicates.sh` (single-target label batch replacements)
+- [x] Fix remaining 16 entries from final `REVIEW_PREDICATES.md` pass (false positives from stale FORMAL list fixed in `phase6_review.sh`; genuine remaining issues resolved)
+- [ ] **Review `relatedTo:` lines** — many can be refined to `accepts:`, `outputs:`, or `implements:`. Incremental; can be done during normal content editing.
+- [ ] **Forward-direction completeness** — removed reverse-direction lines need their inverse added to the other node. Key gaps: `Required by:` removals need `accepts:`/`requires:` in depending nodes; `Endorses:` removals need `recommendedBy:` in endorsed resources; `Produces:`/`Governs:` removals need `producedBy:` in specification nodes.
 
 ### Content — new nodes
 

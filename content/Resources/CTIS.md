@@ -46,9 +46,11 @@ CTIS data is structured around the EU CTR protocol template, which is aligned wi
 - [[MeSH]] for condition and intervention terminology
 
 ## Connections
-- operatedBy: EMA (European Medicines Agency)
-- relatedTo: [[ClinicalTrials.gov]] (US/ICMJE registry)
-- Controlled vocabularies: [[CDISC]], [[MedDRA]], [[ICD-10]], [[HL7 FHIR]] (API in development)
+- relatedTo: [[ClinicalTrials.gov]]
+- implements: [[CDISC]]
+- implements: [[MedDRA]]
+- implements: [[ICD-10]]
+- implements: [[HL7 FHIR]]
 
 ## Resources
 - https://euclinicaltrials.eu (CTIS public portal — trial search and results)

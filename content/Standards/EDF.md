@@ -26,7 +26,7 @@ EDF and EDF+ are used for long-term video-EEG monitoring for epilepsy diagnosis,
 
 ## Connections
 - relatedTo: [[NWB]] (for DANDI deposit)
-- Event annotation: [[HED]] (HED tags can annotate EDF+ annotation channel events in BIDS)
+- accepts: [[HED]] (HED tags can annotate EDF+ annotation channel events in BIDS)
 
 ## Resources
 - https://www.edfplus.info (EDF+ specification and tools)

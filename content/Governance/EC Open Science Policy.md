@@ -37,8 +37,9 @@ The EOSC EU Node is the European Commission's own contribution to the EOSC ecosy
 French open science policy ([[Ouvrir la Science]], [[ANR Open Science Policy]]) is explicitly aligned with EC open science requirements.
 
 ## Connections
-- implements: [[EOSC]], [[cOAlition S]]
-- Legislates: [[EHDS]]
+- implements: [[EOSC]]
+- implements: [[cOAlition S]]
+- relatedTo: [[EHDS]]
 
 ## Resources
 - https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/open-science_en

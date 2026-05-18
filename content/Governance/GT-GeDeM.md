@@ -27,9 +27,9 @@ GT-GeDeM works from the principle that correct and complete annotation of data a
 GT-GeDeM is one of several working groups within RTmfm. The WG-Quality Control / GT-3M covers metrology and QC and is connected to [[QUAREP-LiMi]]. GT-MAIIA addresses AI methods for image analysis. GT-Expansion covers expansion microscopy. GT-Transparisation covers tissue clearing. RTmfm partners with [[France BioImaging]] and GDR Imabio for the annual Assises des plateformes d'Imagerie gathering of French microscopy platform staff.
 
 ## Connections
-- Parent network: [[RTmfm]] / CNRS MITI
-- Related working group: [[QUAREP-LiMi]]
-- French infrastructure: [[France BioImaging]]
+- isPartOf: [[RTmfm]]
+- relatedTo: [[QUAREP-LiMi]]
+- relatedTo: [[France BioImaging]]
 
 ## Resources
 - https://rtmfm.cnrs.fr/gt/gt-gedem/

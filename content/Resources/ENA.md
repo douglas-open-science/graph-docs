@@ -36,7 +36,7 @@ In practice, a human genomics study will deposit raw FASTQ/CRAM files in [[EGA]]
 ## Connections
 - relatedTo: [[SRA]] (NCBI, US), [[DDBJ]] (Japan) (see https://www.insdc.org)
 - relatedTo: [[EGA]] (human sensitive data)
-- Open variant archive: [[EVA]] (short variants derived from ENA data)
+- relatedTo: [[EVA]] (short variants derived from ENA data)
 - isPartOf: [[ELIXIR]] (core data resource)
 
 ## Resources

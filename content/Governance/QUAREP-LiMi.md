@@ -28,7 +28,7 @@ Key areas include instrument QC, metadata standards, image quality metrics, fluo
 
 ## Connections
 - relatedTo: [[OME]], [[Euro-BioImaging]]
-- French counterpart: [[GT-GeDeM]]
+- relatedTo: [[GT-GeDeM]]
 
 ## Resources
 - https://quarep.org

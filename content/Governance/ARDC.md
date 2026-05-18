@@ -37,7 +37,7 @@ ARDC supports discipline-specific data commons. The Biological Psychiatry Data C
 ARDC actively engages with international open science initiatives. It is an [[RDA]] member and participant in RDA plenaries.
 
 ## Connections
-- International framework: [[RDA]]
+- relatedTo: [[RDA]]
 
 ## Resources
 - https://ardc.edu.au

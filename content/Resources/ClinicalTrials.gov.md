@@ -32,8 +32,14 @@ In the European context, ClinicalTrials.gov is complementary to the EU Clinical 
 ClinicalTrials.gov data is accessible via a structured API and uses controlled vocabularies for conditions ([[MeSH]] terms, [[ICD-10]]), interventions (drug names mapped to [[RxNorm]] and [[ChEBI]]), and outcomes (outcome measure terms aligned with [[LOINC]] and [[CDISC]]).
 
 ## Connections
-- Complements: [[CTIS]] (European registry)
-- Controlled vocabularies: [[MeSH]], [[ICD-10]], [[RxNorm]], [[ChEBI]], [[LOINC]], [[CDISC]], [[MedDRA]]
+- relatedTo: [[CTIS]]
+- implements: [[MeSH]]
+- implements: [[ICD-10]]
+- implements: [[RxNorm]]
+- implements: [[ChEBI]]
+- implements: [[LOINC]]
+- implements: [[CDISC]]
+- implements: [[MedDRA]]
 
 ## Resources
 - https://clinicaltrials.gov

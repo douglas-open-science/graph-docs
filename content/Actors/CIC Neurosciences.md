@@ -31,12 +31,14 @@ The CIC-1422 supports approximately 80 clinical studies per year, approximately 
 The CIC-1422 is under dual supervision by Inserm (scientific governance) and AP-HP (operational and financial). It is part of [[F-CRIN]], the French national partner of [[ECRIN]], with CIC-1422 as one of F-CRIN's neuroscience nodes.
 
 ## Connections
-- operatedBy: [[Paris Brain Institute]] (ICM building, 1st floor)
-- Co-governed by: Inserm / [[AP-HP]]
-- Translational infrastructure: [[NeurATRIS]]
-- Translational programme: [[iCRIN]]
-- European network: [[F-CRIN]], [[ECRIN]]
-- Data capture: [[REDCap]], [[CleanWEB]]
+- operatedBy: [[Paris Brain Institute]]
+- relatedTo: [[AP-HP]]
+- relatedTo: [[NeurATRIS]]
+- relatedTo: [[iCRIN]]
+- isPartOf: [[F-CRIN]]
+- isPartOf: [[ECRIN]]
+- implements: [[REDCap]]
+- implements: [[CleanWEB]]
 
 ## Resources
 - https://www.cic-neurosciences.com

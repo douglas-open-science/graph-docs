@@ -30,9 +30,9 @@ The Explorer provides interactive single-dataset visualisation (UMAP, gene expre
 All submissions must conform to the CELLxGENE schema, which mandates [[Cell Ontology]] for cell type annotations, [[UBERON]] for tissue/organ terms, NCBI Taxonomy for organism, and [[AnnData]] as the container format. Raw counts must be included alongside normalised matrices. Spatial transcriptomics datasets are accepted with coordinate metadata. These requirements make CELLxGENE one of the strictest curation environments in single-cell data sharing and the largest source of Cell Ontology-annotated data.
 
 ## Connections
-- Data format: [[AnnData]]
-- Cell type vocabulary: [[Cell Ontology]]
-- Anatomy vocabulary: [[UBERON]]
+- implements: [[AnnData]]
+- implements: [[Cell Ontology]]
+- implements: [[UBERON]]
 
 ## Resources
 - https://cellxgene.cziscience.com (portal)

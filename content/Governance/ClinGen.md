@@ -30,7 +30,7 @@ ClinGen operates expert panels covering hereditary neurological diseases, includ
 - fundedBy: NIH / NHGRI
 - registeredIn: [[ClinVar]]
 - implements: [[HPO]] (phenotype vocabulary), [[MONDO]] (disease ontology)
-- Variant format: [[VRS]] (ClinGen Allele Registry assigns VRS-compatible identifiers)
+- implements: [[VRS]] (ClinGen Allele Registry assigns VRS-compatible identifiers)
 
 ## Resources
 - https://clinicalgenome.org

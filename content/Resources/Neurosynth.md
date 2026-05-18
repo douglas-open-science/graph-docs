@@ -25,7 +25,7 @@ Neurosynth draws on [[Cognitive Atlas]] terms as its controlled vocabulary for c
 Neurosynth is widely used for topic-based brain decoding, functional parcellation, region-of-interest characterisation, and seed-region identification in connectivity analyses. Its database and tools are freely accessible, and all underlying data and code are open-source.
 
 ## Connections
-- Uses vocabulary: [[Cognitive Atlas]] (term-to-activation mapping)
+- implements: [[Cognitive Atlas]] (term-to-activation mapping)
 
 ## Resources
 - https://neurosynth.org (original platform)

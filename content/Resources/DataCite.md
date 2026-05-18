@@ -39,10 +39,13 @@ DataCite also operates Make Data Count, a project tracking dataset views and dow
 DataCite is a key infrastructure component of [[EOSC]], providing the persistent identifier layer that makes datasets findable and citable across the European open science cloud. DataCite participates actively in [[RDA]] working groups, particularly those dealing with data citation, persistent identifiers and the FAIR data maturity model. DataCite's metadata is harvested by [[OpenAIRE]] and exposed through the EOSC catalogue.
 
 ## Connections
-- Metadata schema aligns with: [[Dublin Core]], [[DCAT]]
-- relatedTo: [[EOSC]], [[OpenAIRE]], [[RDA]]
+- implements: [[Dublin Core]]
+- implements: [[DCAT]]
 - implements: [[ORCID]]
 - implements: [[ROR]]
+- relatedTo: [[EOSC]]
+- relatedTo: [[OpenAIRE]]
+- relatedTo: [[RDA]]
 
 ## Resources
 - https://datacite.org

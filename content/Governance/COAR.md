@@ -28,8 +28,7 @@ COAR maintains controlled vocabularies for resource types (article, dataset, sof
 
 ## Connections
 - relatedTo: [[OpenAIRE]], [[EOSC]], [[RDA]]
-- Standards adopted by: [[HAL]], [[Recherche Data Gouv]]
-- Relevant to compliance with: [[cOAlition S]]
+- relatedTo: [[cOAlition S]]
 - relatedTo: [[FAIR Principles]]
 
 ## Resources

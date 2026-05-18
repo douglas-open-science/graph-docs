@@ -37,9 +37,10 @@ Five case studies demonstrate the framework across different communities: IS1 co
 
 ## Connections
 - operatedBy: [[IFB]]
-- isPartOf: [[INBS]] ecosystem
-- Data-producing partners: [[France BioImaging]], [[France Life Imaging]]
-- DMP tooling: [[OPIDoR]]
+- isPartOf: [[INBS]]
+- relatedTo: [[France BioImaging]]
+- relatedTo: [[France Life Imaging]]
+- relatedTo: [[OPIDoR]]
 
 ## Resources
 - https://www.france-bioinformatique.fr/en/mudis4ls/

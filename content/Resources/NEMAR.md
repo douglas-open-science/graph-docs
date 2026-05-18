@@ -23,7 +23,7 @@ NEMAR adds value over plain [[OpenNeuro]] access through automated data quality 
 
 ## Connections
 - relatedTo: [[OpenNeuro]]
-- Versioning: [[DataLad]]
+- implements: [[DataLad]]
 
 ## Resources
 - https://nemar.org

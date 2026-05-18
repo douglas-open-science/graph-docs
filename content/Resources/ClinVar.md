@@ -26,7 +26,7 @@ ClinVar is a public repository of clinical interpretations of genomic variants, 
 
 ## Connections
 - operatedBy: NCBI / NIH
-- Expert curation by: [[ClinGen]]
+- relatedTo: [[ClinGen]]
 - relatedTo: [[dbSNP]], [[OMIM]], [[HPO]], [[MONDO]]
 - implements: [[VCF]], [[VRS]]
 

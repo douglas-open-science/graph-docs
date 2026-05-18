@@ -44,7 +44,7 @@ UK DRI researchers access the Dementias Platform UK (DPUK), an MRC-funded platfo
 
 ## Connections
 - relatedTo: [[CURE-ND]]
-- European framework: [[JPND]]
+- relatedTo: [[JPND]]
 - relatedTo: [[HDR UK]]
 
 ## Resources

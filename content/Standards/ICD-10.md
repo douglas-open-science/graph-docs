@@ -33,9 +33,12 @@ ICD-10 is the WHO standard classification of diseases, health conditions, and ca
 | G10–G13 | Hereditary and degenerative diseases of the nervous system |
 
 ## Connections
-- Source vocabulary in: [[OMOP CDM]]
-- implements: [[HL7 FHIR]] (Condition resource)
-- relatedTo: [[SNOMED CT]], [[MONDO]], [[ORDO]], [[ICD-11]]
+- relatedTo: [[OMOP CDM]]
+- implements: [[HL7 FHIR]]
+- relatedTo: [[SNOMED CT]]
+- relatedTo: [[MONDO]]
+- relatedTo: [[ORDO]]
+- relatedTo: [[ICD-11]]
 
 ## Resources
 - https://www.who.int/classifications/icd

@@ -24,7 +24,7 @@ The NCBI variant database ecosystem divides submissions by data type and sensiti
 
 ## Connections
 - relatedTo: [[EVA]] (EMBL-EBI, Europe)
-- Receives clinical variant accessions from: [[ClinVar]]
+- relatedTo: [[ClinVar]]
 - relatedTo: [[dbGaP]]
 
 ## Resources

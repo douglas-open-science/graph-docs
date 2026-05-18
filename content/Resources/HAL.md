@@ -31,7 +31,7 @@ HAL operates institutional portals for major French research organisations, each
 HAL is the publication layer of the French open science stack, sitting alongside Recherche Data Gouv (data), Software Heritage (code), and OPIDoR (DMPs).
 
 ## Connections
-- European integration: [[OpenAIRE]] (HAL metadata harvested for EU open access compliance)
+- relatedTo: [[OpenAIRE]] (HAL metadata harvested for EU open access compliance)
 - relatedTo: [[COAR]] (OAI-PMH harvesting, Next Generation Repositories protocols)
 
 ## Resources

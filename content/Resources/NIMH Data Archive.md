@@ -29,7 +29,7 @@ The flagship dataset is the Adolescent Brain Cognitive Development (ABCD) Study,
 
 ## Connections
 - fundedBy: [[NIH BRAIN Initiative]] (for brain development data mandates)
-- Data sharing mandate: [[NIH Open Science Policy]]
+- recommendedBy: [[NIH Open Science Policy]]
 
 ## Resources
 - https://nda.nih.gov

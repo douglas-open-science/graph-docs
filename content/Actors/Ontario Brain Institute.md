@@ -45,8 +45,7 @@ Established in 2023, the Centre for Analytics is powered by Brain-CODE and provi
 Brain-CODE was designed with Privacy-by-Design principles, including Privacy-Preserving Record Linkage (PPRL) for linking Brain-CODE records with external health administrative data.
 
 ## Connections
-- Own platform: [[Brain-CODE]]
-- Canadian federation: [[CONP]]
+- isPartOf: [[CONP]]
 
 ## Resources
 - https://braininstitute.ca

@@ -24,7 +24,7 @@ The first work programme ran from 2024 to 2025, covering funding instruments for
 
 ## Connections
 - isPartOf: NWO (Netherlands Research Council, not a vault node)
-- National open access framework: [[cOAlition S]]
+- recommendedBy: [[cOAlition S]]
 
 ## Resources
 - https://www.openscience.nl (main portal)

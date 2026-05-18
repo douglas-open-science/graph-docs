@@ -27,7 +27,8 @@ SDTM-to-OMOP conversion remains uncommon in practice. The working group's output
 
 ## Connections
 - isPartOf: [[OHDSI]]
-- Interoperability work: [[CDISC]] (SDTM) ↔ [[OMOP CDM]]
+- relatedTo: [[CDISC]]
+- relatedTo: [[OMOP CDM]]
 
 ## Resources
 - https://www.ohdsi.org/web/wiki/doku.php?id=projects:workgroups:clinicalstudy (CTWG wiki page)

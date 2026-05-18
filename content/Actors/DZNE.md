@@ -46,7 +46,9 @@ DZNE is an active participant in [[JPND]] (Joint Programme — Neurodegenerative
 
 ## Connections
 - relatedTo: [[CURE-ND]]
-- European infrastructure: [[EBRAINS]], [[EOSC]], [[BBMRI-ERIC]]
+- relatedTo: [[EBRAINS]]
+- relatedTo: [[EOSC]]
+- relatedTo: [[BBMRI-ERIC]]
 - fundedBy: [[JPND]]
 
 ## Resources

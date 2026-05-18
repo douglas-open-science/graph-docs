@@ -44,7 +44,7 @@ The FAIR Principles are 15 guiding principles for scientific data management and
 - **R1.3**: Data and metadata meet domain-relevant community standards
 
 ## Connections
-- Maturity model: [[RDA]] (FAIR Data Maturity Model, 2020)
+- relatedTo: [[RDA]] (FAIR Data Maturity Model, 2020)
 
 ## Resources
 - https://www.go-fair.org/fair-principles/

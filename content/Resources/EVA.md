@@ -27,7 +27,7 @@ EVA, dbSNP (NCBI), and [[ClinVar]] together form the international variant data 
 ## Connections
 - isPartOf: [[ELIXIR]] data services
 - International partners: dbSNP (NCBI), [[DDBJ]] (INSDC network)
-- Clinical cross-reference: [[ClinVar]]
+- relatedTo: [[ClinVar]]
 - relatedTo: [[EGA]]
 
 ## Resources
