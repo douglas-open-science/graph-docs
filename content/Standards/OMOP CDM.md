@@ -42,8 +42,11 @@ The OMOP CDM organises clinical data into domain tables. Each domain maps source
 
 ## Connections
 - operatedBy: [[OHDSI]]
-- endorsedBy: [[EHDS]] (OMOP CDM recommended for secondary use across EU Member States)
-- relatedTo: [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]], [[CCAM]], [[RxNorm]], [[MeSH]], [[HPO]], [[MONDO]], [[ORDO]]
+- endorsedBy: [[EHDS]]
+- implements: [[SNOMED CT]]
+- implements: [[LOINC]]
+- implements: [[ICD-10]]
+- implements: [[RxNorm]]
 
 ## Resources
 - https://hl7vulcan.org/projects/fhir-to-omop/ (HL7 Vulcan FHIR-to-OMOP project)

@@ -33,9 +33,10 @@ cOAlition S actively supports open access infrastructure over commercial platfor
 
 ## Connections
 - operatedBy: [[Science Europe]]
-- French implementation: [[ANR Open Science Policy]]
-- European implementation: [[EC Open Science Policy]], [[EOSC]]
-- Technical partner: [[OpenAIRE]]
+- relatedTo: [[ANR Open Science Policy]]
+- relatedTo: [[EC Open Science Policy]]
+- relatedTo: [[EOSC]]
+- relatedTo: [[OpenAIRE]]
 
 ## Resources
 - https://www.coalition-s.org

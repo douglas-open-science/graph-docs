@@ -17,8 +17,11 @@ tags:
 CONP is the Canadian infrastructure for open neuroscience data sharing, providing a federated portal aggregating datasets from Canadian and international sources. Datasets are organised in [[BIDS]] format and managed via [[DataLad]] for version control and reproducibility.
 
 ## Connections
-- Founding node: [[MNI]]
-- implements: [[BIDS]], [[DataLad]], [[LORIS]], [[OpenNeuro]]
+- operatedBy: [[MNI]]
+- implements: [[BIDS]]
+- implements: [[DataLad]]
+- relatedTo: [[LORIS]]
+- relatedTo: [[OpenNeuro]]
 
 ## Resources
 - https://conp.ca

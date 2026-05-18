@@ -25,10 +25,9 @@ FLI is organised into 10 regional hubs and one transverse hub, coordinated by a 
 The transverse hub, IAM (Information Analysis and Management), builds the hardware and software infrastructure for storing, managing, and processing large sets of clinical and preclinical imaging data. It is scientifically coordinated by INRIA (Rennes), with contributions from CNRS, CEA MIRCen, and INSERM.
 
 ## Connections
-- ICM platform member: [[CENIR]]
-- CATI within FLI: [[CATI]]
 - operatedBy: [[CEA]]
-- European: [[Euro-BioImaging]]
+- relatedTo: [[Euro-BioImaging]]
+- relatedTo: [[CENIR]]
 
 ## Resources
 - https://www.francelifeimaging.fr

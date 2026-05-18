@@ -43,7 +43,6 @@ OpenAIRE co-developed Scholix (Scholarly Link Exchange), the framework for linki
 All Horizon Europe projects are required to make publications immediately open access and deposit datasets in an EOSC-compatible repository. OpenAIRE's monitoring infrastructure verifies compliance.
 
 ## Connections
-- produces: [[Zenodo]]
 - isPartOf: [[EOSC]]
 
 ## Resources

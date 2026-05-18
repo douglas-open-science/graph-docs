@@ -33,9 +33,11 @@ NWB and [[BIDS]] serve complementary roles. BIDS organises datasets at the file 
 ## Connections
 - governedBy: [[NWB Working Group]]
 - endorsedBy: [[INCF]]
+- fundedBy: [[NIH BRAIN Initiative]]
 - relatedTo: [[Allen Institute for Brain Science]]
-- fundedBy: [[NIH BRAIN Initiative]] (original development)
-- relatedTo: [[DANDI Archive]] (mandatory format), [[BIDS]] (BEP032), [[HED]] (event annotation)
+- relatedTo: [[DANDI Archive]]
+- relatedTo: [[BIDS]]
+- accepts: [[HED]]
 
 ## Resources
 - https://www.nwb.org

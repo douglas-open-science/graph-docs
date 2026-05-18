@@ -24,9 +24,10 @@ France Génomique sits at the intersection of sequencing infrastructure and open
 
 ## Connections
 - isPartOf: [[INBS]]
-- Bioinformatics partner: [[IFB]]
-- Data deposit (open): [[ENA]], [[NCBI GEO]]
-- Data deposit (controlled access): [[EGA]]
+- relatedTo: [[IFB]]
+- relatedTo: [[ENA]]
+- relatedTo: [[NCBI GEO]]
+- relatedTo: [[EGA]]
 
 ## Resources
 - https://www.france-genomique.org

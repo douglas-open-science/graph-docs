@@ -24,7 +24,7 @@ France BioImaging provides open access to advanced microscopy platforms for Fren
 
 ## Connections
 - nationalNodeOf: [[Euro-BioImaging]]
-- Bioinformatics collaboration: [[IFB]]
+- relatedTo: [[IFB]]
 
 ## Resources
 - https://france-bioimaging.org

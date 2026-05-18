@@ -26,7 +26,9 @@ CDISC is the global standards body for clinical research data, developing and ma
 - **COSMOS** (Controlled Terminology) provides a shared controlled vocabulary for clinical concepts.
 
 ## Connections
-- relatedTo: [[OMOP CDM]] (SDTM↔OMOP mapping), [[HL7 FHIR]] (ResearchStudy alignment), [[SNOMED CT]] (controlled terminology)
+- relatedTo: [[OMOP CDM]]
+- relatedTo: [[HL7 FHIR]]
+- relatedTo: [[SNOMED CT]]
 
 ## Resources
 - https://www.cdisc.org

@@ -23,7 +23,9 @@ openMINDS is organised into domain-specific schema collections. The core collect
 
 ## Connections
 - operatedBy: [[EBRAINS]]
-- implements: [[UBERON]] (brain region annotation), [[BIDS]] (dataset organisation conventions), [[NWB]] (electrophysiology data format)
+- implements: [[UBERON]]
+- implements: [[BIDS]]
+- implements: [[NWB]]
 
 ## Resources
 - https://openminds.ebrains.eu

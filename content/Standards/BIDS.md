@@ -37,8 +37,10 @@ BIDS distinguishes two dataset layers. **Raw BIDS** is unprocessed data as acqui
 ## Connections
 - governedBy: [[BIDS Steering Group]]
 - endorsedBy: [[INCF]]
-- requires: [[NIfTI]] (mandatory MRI/PET image format within BIDS)
-- relatedTo: [[HED]] (event annotation), [[EDF]] (accepted EEG/iEEG format), [[BrainVision]] (accepted EEG format)
+- requires: [[NIfTI]]
+- accepts: [[HED]]
+- accepts: [[EDF]]
+- accepts: [[BrainVision]]
 
 ## Resources
 - https://bids.neuroimaging.io

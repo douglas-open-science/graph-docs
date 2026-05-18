@@ -44,7 +44,7 @@ NeurATRIS provides a one-stop access model for academic and industrial researche
 - iPSC derivation and neural differentiation are supported at multiple sites.
 
 ## Connections
-- European parent: [[EATRIS]]
+- nationalNodeOf: [[EATRIS]]
 - relatedTo: [[Institut de Myologie]]
 - isPartOf: [[INBS]]
 - operatedBy: [[CEA]]

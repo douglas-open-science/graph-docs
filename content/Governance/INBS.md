@@ -27,7 +27,12 @@ INBS is the structural backbone linking French national biology/health platforms
 across all member infrastructures.
 
 ## Connections
-- relatedTo: [[France BioImaging]], [[France Life Imaging]], [[IFB]], [[France Génomique]], [[NeurATRIS]], [[IBiSA]]
+- relatedTo: [[France BioImaging]]
+- relatedTo: [[France Life Imaging]]
+- relatedTo: [[IFB]]
+- relatedTo: [[France Génomique]]
+- relatedTo: [[NeurATRIS]]
+- relatedTo: [[IBiSA]]
 
 ## Resources
 - https://www.insb.cnrs.fr/fr/infrastructures-nationales

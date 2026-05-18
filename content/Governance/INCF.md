@@ -21,7 +21,7 @@ INCF (International Neuroinformatics Coordinating Facility) is the international
 INCF convenes working groups across neuroinformatics topics including brain atlases and spatial reference frameworks, electrophysiology data standards, metadata and ontologies, and reproducibility and FAIR data practices. Endorsement follows a multi-stage process: an initial vetting by the Secretariat, expert review against published criteria, an open community review period of at least 60 days, and a final decision by the Standards and Best Practices Committee. Endorsed standards are reviewed for re-endorsement every two years. Thirteen standards had been endorsed as of 2026, spanning neuroimaging, electrophysiology, computational neuroscience, neuromorphology, and data management. Governance of each endorsed standard remains with its own independent body.
 
 ## Connections
-- recommends: [[BIDS]], [[NWB]], [[HED]], [[NeuroML]], [[Neo]], [[SWC]], [[NIDM]], [[Open Brain Consent]]
+- operatedBy: [[Karolinska Institutet]]
 
 ## Resources
 - https://incf.org

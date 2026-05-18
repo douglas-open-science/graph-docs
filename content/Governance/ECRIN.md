@@ -36,8 +36,9 @@ ECRIN operates the ECRIN REDCap Network, a secure, GDPR-compliant instance of [[
 ECRIN is part of the ESFRI Health Research Infrastructure cluster with [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], and [[Euro-BioImaging]].
 
 ## Connections
-- [[ESFRI]] cluster: [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[Euro-BioImaging]]
-- relatedTo: [[ClinicalTrials.gov]], [[CTIS]]
+- isPartOf: [[ESFRI]]
+- relatedTo: [[ClinicalTrials.gov]]
+- relatedTo: [[CTIS]]
 
 ## Resources
 - https://ecrin.org

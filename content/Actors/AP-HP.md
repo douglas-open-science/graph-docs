@@ -23,9 +23,9 @@ AP-HP (Assistance Publique – Hôpitaux de Paris) is the largest hospital syste
 The EDS AP-HP (Entrepôt de Données de Santé) is the AP-HP health data warehouse, structured on [[OMOP CDM]] with [[HL7 FHIR]] interfaces and the Cohort360 query platform.
 
 ## Connections
-- Data warehouse: [[EDS AP-HP]]
-- implements: [[OMOP CDM]], [[HL7 FHIR]]
-- implements: [[BNDMR]]
+- implements: [[OMOP CDM]]
+- implements: [[HL7 FHIR]]
+- registeredIn: [[BNDMR]]
 
 ## Resources
 - https://www.aphp.fr

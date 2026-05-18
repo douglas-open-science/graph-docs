@@ -36,10 +36,10 @@ Neuromorphic Computing provides access to SpiNNaker (Manchester) and BrainScaleS
 Live Papers are interactive, reproducible scientific publications that embed data, code, and simulations directly in the paper so readers can re-execute analyses.
 
 ## Connections
-- operatedBy: [[Human Brain Project]]
-- isPartOf: [[EOSC]] (key service provider)
+- producedBy: [[Human Brain Project]]
+- isPartOf: [[EOSC]]
 - requires: [[openMINDS]]
-- Atlas annotation: [[UBERON]]
+- implements: [[UBERON]]
 
 ## Resources
 - https://ebrains.eu

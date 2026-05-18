@@ -54,7 +54,9 @@ REDCap is free to non-profit institutions that join the REDCap consortium (https
 REDCap exports to [[CDISC]] ODM (Operational Data Model) XML, complementing SDTM/ADaM pipelines. REDCap on FHIR enables bidirectional [[HL7 FHIR]] EHR data exchange. REDCap data can be mapped to [[OMOP CDM]] via ETL pipelines.
 
 ## Connections
-- relatedTo: [[CDISC]] (ODM XML export), [[HL7 FHIR]] (CDIS module), [[OMOP CDM]] (downstream ETL)
+- implements: [[CDISC]]
+- implements: [[HL7 FHIR]]
+- relatedTo: [[OMOP CDM]]
 
 ## Resources
 - https://www.project-redcap.org (REDCap consortium, software and documentation)

@@ -31,8 +31,7 @@ IBiSA runs annual competitive calls (appels d'offres Plateformes and CRB) to awa
 All platforms within the [[INBS]] ecosystem are typically IBiSA-labelled. IBiSA thus operates one level below the INBS tier: where INBS are the federated national infrastructures (e.g. [[France BioImaging]], [[France Life Imaging]], [[IFB]]), IBiSA is the body that individually labels and funds the constituent platforms that make up those infrastructures.
 
 ## Connections
-- isPartOf: [[INBS]]
-- Labels platforms within: [[France BioImaging]], [[France Life Imaging]], [[IFB]]
+- relatedTo: [[INBS]]
 
 ## Resources
 - https://www.ibisa.net

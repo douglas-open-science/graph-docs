@@ -45,11 +45,12 @@ Cross-node thematic communities focus on specific research areas. The **Human Da
 The ELIXIR Authentication and Authorisation Infrastructure (ELIXIR AAI) provides federated identity (researchers log in once using their institutional account via eduGAIN and access all ELIXIR services), group and permission management for controlled-access data (e.g. [[EGA]] access), and the basis for the European Genome-phenome Archive DAC access workflow.
 
 ## Connections
-- relatedTo: [[EMBL]]-EBI
-- nationalNodeOf: [[IFB]]
-- relatedTo: [[EGA]], [[EVA]], [[ENA]]
-- [[ESFRI]] cluster: [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], [[Euro-BioImaging]]
+- isPartOf: [[ESFRI]]
 - isPartOf: [[EOSC]]
+- relatedTo: [[EMBL]]
+- relatedTo: [[EGA]]
+- relatedTo: [[EVA]]
+- relatedTo: [[ENA]]
 
 ## Resources
 - https://elixir-europe.org

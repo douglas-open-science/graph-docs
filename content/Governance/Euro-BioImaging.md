@@ -27,9 +27,8 @@ Euro-BioImaging operates through a distributed Hub model. The Seat is in Turku, 
 Euro-BioImaging has a mandate to promote open access to imaging instrumentation and expertise. It provides image data services including FAIR data management, deposition support, and cloud-based image analysis, with strong collaboration with [[OME]] for data format standardisation (OME-TIFF, OME-Zarr) and OMERO deployment at nodes. It partners with the BioImage Archive (EMBL-EBI) for image data deposition, actively participates in [[EOSC]] and the Global BioImaging network, and works with [[QUAREP-LiMi]] for microscopy QC standards.
 
 ## Connections
-- nationalNodeOf: [[France BioImaging]]
+- isPartOf: [[ESFRI]]
 - isPartOf: [[EOSC]]
-- [[ESFRI]] cluster: [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]]
 - relatedTo: [[QUAREP-LiMi]]
 
 ## Resources

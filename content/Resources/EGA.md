@@ -35,8 +35,8 @@ EGA uses a two-tier access model. For data submission, researchers deposit data 
 The Federated EGA initiative extends the EGA model to national nodes, allowing countries to host sensitive genomic data locally while maintaining discoverability in the central EGA catalogue.
 
 ## Connections
-- isPartOf: [[ELIXIR]] data services
-- relatedTo: [[GA4GH]] (DUO for machine-readable consent terms)
+- isPartOf: [[ELIXIR]]
+- relatedTo: [[GA4GH]]
 
 ## Resources
 - https://ega-archive.org

@@ -28,8 +28,8 @@ Datasets can be accessed via direct web download, the [[DataLad]] CLI (lightweig
 
 ## Connections
 - requires: [[BIDS]]
+- registeredIn: [[DataCite]]
 - implements: [[DataLad]]
-- DOI minting: [[DataCite]]
 - relatedTo: [[NEMAR]]
 
 ## Resources

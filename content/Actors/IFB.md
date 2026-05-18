@@ -40,8 +40,8 @@ IFB is the operational life sciences bioinformatics node translating FAIR and op
 
 ## Connections
 - nationalNodeOf: [[ELIXIR]]
-- nationalNodeOf: [[Recherche Data Gouv]] (life sciences competence centre)
-- DMP tools: [[OPIDoR]]
+- nationalNodeOf: [[Recherche Data Gouv]]
+- relatedTo: [[OPIDoR]]
 - isPartOf: [[INBS]]
 
 ## Resources

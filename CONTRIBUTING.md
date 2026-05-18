@@ -12,11 +12,11 @@ The sections below define how to create, edit, and verify nodes so the graph sta
 
 ## Contents
 - [Inclusion Criteria](#inclusion-criteria)
-- [Directory Assignment](#directory-assignment)
 - [Type System](#type-system)
+- [Directory Assignment](#directory-assignment)
+- [Naming Conventions](#naming-conventions)
 - [Node Template](#node-template)
 - [Frontmatter Field Reference](#frontmatter-field-reference)
-- [Naming Conventions](#naming-conventions)
 - [Accuracy and Verification](#accuracy-and-verification)
 - [Link Discipline](#link-discipline)
   - [Vocabulary design and interoperability](#vocabulary-design-and-interoperability)
@@ -44,7 +44,7 @@ The entity must plausibly carry at least one `domain/` tag from the controlled v
 | `reproducibility` | Open science, provenance, and rigour infrastructure |
 | `multimodal` | Domain-agnostic or three-or-more-domain entities |
 
-If the entity maps only to `multimodal` — because it is entirely domain-agnostic — a stronger justification is required: see [Domain-agnostic entities](#domain-agnostic-entities) below.
+If the entity maps only to `multimodal` (because it is entirely domain-agnostic), a stronger justification is required: see [Domain-agnostic entities](#domain-agnostic-entities) below.
 
 If the entity cannot be tagged with any of these domain tags, it is outside scope.
 
@@ -56,8 +56,8 @@ The function bar differs by node type. Use the primary `type/` tag the entity wo
 | `fileformat` · `ontology` · `datamodel` · `protocol` | Actively used in neuroscience data workflows: deposited to, exchanged with, or annotated by platforms or pipelines already in the vault |
 | `repository` · `tool` | Holds, processes, or provides access to neuroscience data in at least one vault domain; or provides shared tooling that vault-domain nodes directly depend on |
 | `facility` | Provides direct physical or compute services to neuroscience researchers; operates in at least one vault domain; is not merely a member of a coordinating network already in the vault |
-| `policy` · `principles` · `network` · `working-group` | Primary or substantial activity is governing, standardising, or coordinating open infrastructure in at least one vault domain — not merely participating in or endorsing something that does |
-| `institute` · `biobank` | Operates specific open data infrastructure (repositories, core facilities, open datasets) in a vault domain — not solely conducting research or holding network membership |
+| `policy` · `principles` · `network` · `working-group` | Primary or substantial activity is governing, standardising, or coordinating open infrastructure in at least one vault domain, not merely participating in or endorsing something that does |
+| `institute` · `biobank` | Operates specific open data infrastructure (repositories, core facilities, open datasets) in a vault domain, not solely conducting research or holding network membership |
 | `consortium` · `programme` | Primary or substantial activity is conducting, funding, or coordinating research that produces open data or standards in at least one vault domain |
 | `perspective` | Not a discrete entity. Created when there is already enough vault content in a region or thematic area to warrant a navigational entry point. Requires at least two or three existing vault nodes in scope before creating. |
 
@@ -84,31 +84,8 @@ The distinction is between **compliance** (adopting the field-wide norm) and **i
 
 ---
 
-## Directory Assignment
-When creating a new node, place it in the directory that best matches its primary nature:
-
-| Directory | Primary nature | Examples |
-|---|---|---|
-| **Actors** | Entities with institutional identity: staff, governance, budget, physical or organisational presence. Includes research-performing organisations, research collaborations, funded programmes, biobanks, and facilities. | Research institutes, cohort consortia, biobanks, funded programmes, core facility networks |
-| **Standards** | Formal specifications: file format encodings, controlled vocabularies, data models, and research protocols. The specification itself, not the organisation that produced it. | BIDS, NWB, SNOMED CT, OMOP CDM, VCF, HPO |
-| **Resources** | Digital systems: data repositories, software tools, and analysis environments. No institutional identity — the node represents the system, not the organisation operating it. | OpenNeuro, EGA, REDCap, LORIS, DataLad |
-| **Governance** | Entities whose primary activity is governing, coordinating, or setting norms: policy and legal instruments, coordinating networks, community standards bodies, and working groups. | GDPR, EOSC, BIDS Steering Group, FAIR Principles, cOAlition S |
-| **Perspectives** | Navigational lenses on the graph. Geographic or thematic overviews that are not discrete entities. | France, Europe, Neuroimaging Data, Reproducibility and Provenance |
-
-### Key boundary rules
-
-**Actors vs Resources:** A facility with staff, governance, and institutional identity belongs in Actors even if its primary function is service provision (CENIR, iGENSEQ, France BioImaging). A digital system or data archive belongs in Resources even if it is operated by an institution (OpenNeuro, Health Data Hub Datalab, LORIS). The test: does the vault node represent an organisation or a system?
-
-**Actors vs Governance:** Actors conduct or fund research; governance entities set rules or coordinate research. ENIGMA produces neuroimaging meta-analyses → Actors. EOSC federates European research infrastructure → Governance. A coordinating network whose primary output is coordination infrastructure rather than research findings belongs in Governance.
-
-**Standards vs Resources:** Standards define what data is or how it should be described; resources are where data lives or how it is managed. BIDS defines how neuroimaging datasets are organised → Standards. OpenNeuro holds and provides access to those datasets → Resources.
-
-**Borderline cases:** When an entity has a clear primary role and a secondary one, use the primary role to assign the directory. Capture the secondary role via a secondary `type/` tag (see [Type System](#type-system)). ELIXIR's primary role is coordinating European bioinformatics infrastructure → Governance (type/network). Its operation of EGA and ENA databases is the secondary role (type/facility).
-
----
-
 ## Type System
-Every content node carries at least one `type/` tag from the controlled vocabulary below. Types are organised by directory. A node may carry at most two `type/` tags: a **primary type** that determines its directory placement and graph colour, and an optional **secondary type** that captures a genuine dual function. Only add a secondary type when the node substantively operates in both roles — not as context or association.
+Every content node carries at least one `type/` tag from the controlled vocabulary below. Types are organised by directory. A node may carry at most two `type/` tags: a **primary type** that determines its directory placement and graph colour, and an optional **secondary type** that captures a genuine dual function. Only add a secondary type when the node substantively operates in both roles, not as context or association.
 
 ### Actors
 
@@ -137,7 +114,7 @@ Every content node carries at least one `type/` tag from the controlled vocabula
 
 **`type/datamodel`** — A specification defining how data is **organised or related**: the logical structure of a dataset, database, or collection, independent of file encoding. The primary question is: does this define the schema, folder structure, or relational model that data conforms to?
 
-The distinction from `type/fileformat` is functional, not technical: BIDS defines how neuroimaging files are named and organised into folder structures → datamodel. NIfTI defines the binary encoding of an imaging volume → fileformat. BIDS and NWB are commonly called "formats" but are datamodels because they specify organisational structure, not file encoding. AnnData (h5ad) is similarly a data model for single-cell expression data implemented as HDF5.
+The distinction from `type/fileformat` is functional, not technical: BIDS defines how neuroimaging files are named and organised into folder structures, making it a datamodel. NIfTI defines the binary encoding of an imaging volume, making it a fileformat. BIDS and NWB are commonly called "formats" but are datamodels because they specify organisational structure, not file encoding. AnnData (h5ad) is similarly a data model for single-cell expression data implemented as HDF5.
 *Examples: BIDS, NWB, AnnData, OMOP CDM, DCAT, Dublin Core, NIDM, openMINDS, openEHR, REMBI, Phenopackets, VRS, HL7 FHIR, CDISC.*
 
 **`type/protocol`** — A formal procedure standard for research conduct, data collection, or reporting. Specifies how something should be done rather than how data should be encoded or structured.
@@ -179,13 +156,46 @@ Apply the secondary tag only when:
 
 | Node | Primary | Secondary | Rationale |
 |---|---|---|---|
-| ELIXIR | `type/network` | `type/facility` | Coordinates national nodes (primary); also operates EGA, EVA, ENA, IDR directly |
-| NWB | `type/datamodel` | `type/fileformat` | Defines organisational structure for neurophysiology (primary); serialised as HDF5 |
-| OHDSI | `type/working-group` | `type/datamodel` | Stewards OMOP CDM governance (primary); maintains the data model specification |
-| EBRAINS | `type/repository` | `type/tool` | Data archive with deposit and DOI (primary); also provides atlas viewer and HPC |
-| IFB | `type/facility` | `type/network` | Provides national compute and FAIR services (primary); federates 20+ bioinformatics platforms |
+| ELIXIR | `type/network` | `type/facility` | Coordinates national nodes as primary role and also operates EGA, EVA, ENA, IDR directly |
+| NWB | `type/datamodel` | `type/fileformat` | Defines organisational structure for neurophysiology as primary role, serialised as HDF5 |
+| OHDSI | `type/working-group` | `type/datamodel` | Stewards OMOP CDM governance as primary role and maintains the data model specification |
+| EBRAINS | `type/repository` | `type/tool` | Data archive with deposit and DOI as primary role, also providing atlas viewer and HPC |
+| IFB | `type/facility` | `type/network` | Provides national compute and FAIR services as primary role and federates 20+ bioinformatics platforms |
 
 Do not add a secondary type to express that a node is "associated with" or "operates in the context of" a second type. Association is not dual function.
+
+---
+
+## Directory Assignment
+When creating a new node, place it in the directory that best matches its primary nature:
+
+| Directory | Primary nature | Examples |
+|---|---|---|
+| **Actors** | Entities with institutional identity: staff, governance, budget, physical or organisational presence. Includes research-performing organisations, research collaborations, funded programmes, biobanks, and facilities. | Research institutes, cohort consortia, biobanks, funded programmes, core facility networks |
+| **Standards** | Formal specifications: file format encodings, controlled vocabularies, data models, and research protocols. The specification itself, not the organisation that produced it. | BIDS, NWB, SNOMED CT, OMOP CDM, VCF, HPO |
+| **Resources** | Digital systems: data repositories, software tools, and analysis environments. No institutional identity. The node represents the system, not the organisation operating it. | OpenNeuro, EGA, REDCap, LORIS, DataLad |
+| **Governance** | Entities whose primary activity is governing, coordinating, or setting norms: policy and legal instruments, coordinating networks, community standards bodies, and working groups. | GDPR, EOSC, BIDS Steering Group, FAIR Principles, cOAlition S |
+| **Perspectives** | Navigational lenses on the graph. Geographic or thematic overviews that are not discrete entities. | France, Europe, Neuroimaging Data, Reproducibility and Provenance |
+
+### Key boundary rules
+
+**Actors vs Resources:** A facility with staff, governance, and institutional identity belongs in Actors even if its primary function is service provision (CENIR, iGENSEQ, France BioImaging). A digital system or data archive belongs in Resources even if it is operated by an institution (OpenNeuro, Health Data Hub Datalab, LORIS). The test: does the vault node represent an organisation or a system?
+
+**Actors vs Governance:** Actors conduct or fund research; governance entities set rules or coordinate research. ENIGMA produces neuroimaging meta-analyses and belongs in Actors. EOSC federates European research infrastructure and belongs in Governance. A coordinating network whose primary output is coordination infrastructure rather than research findings belongs in Governance.
+
+**Standards vs Resources:** Standards define what data is or how it should be described; resources are where data lives or how it is managed. BIDS defines how neuroimaging datasets are organised and belongs in Standards. OpenNeuro holds and provides access to those datasets and belongs in Resources.
+
+**Borderline cases:** When an entity has a clear primary role and a secondary one, use the primary role to assign the directory. Capture the secondary role via a secondary `type/` tag (see [Type System](#type-system)). ELIXIR's primary role is coordinating European bioinformatics infrastructure, placing it in Governance as type/network. Its operation of EGA and ENA databases is the secondary role, captured as type/facility.
+
+---
+
+## Naming Conventions
+Node titles follow one of two patterns:
+
+- **Abbreviation-primary** is used for entities known by their abbreviation in practice. Title format: `# ABBREVIATION — Full Name`
+- **Name-primary** is used for entities known by their full name in practice. Title format: `# Full Name` or `# Full Name (ABBREV)`
+
+**The test:** what would a domain expert say in conversation?
 
 ---
 
@@ -306,16 +316,6 @@ Only add ICM tags when the connection is confirmed and substantive.
 
 ---
 
-## Naming Conventions
-Node titles follow one of two patterns:
-
-- **Abbreviation-primary** is used for entities known by their abbreviation in practice. Title format: `# ABBREVIATION — Full Name`
-- **Name-primary** is used for entities known by their full name in practice. Title format: `# Full Name` or `# Full Name (ABBREV)`
-
-**The test:** what would a domain expert say in conversation?
-
----
-
 ## Accuracy and Verification
 
 ### Governance claims require verification
@@ -325,18 +325,18 @@ Governance claims are among the most error-prone in the vault. The distinction b
 - **`endorsedBy`** means the body has formally recognised the standard as meeting its criteria, but does not control it. INCF endorses BIDS, NWB, HED, NIDM, and NeuroML. It does not govern any of them.
 - **`parent_org`** in frontmatter should reflect the primary developing or hosting organisation, not endorsing bodies. Do not list INCF as `parent_org` for BIDS, NWB, or HED.
 
-The INCF mistake — assuming INCF governs BIDS and NWB because it endorsed them and hosted early working groups — is a canonical example of this error. When in doubt, search the entity's own governance page before writing a governance claim.
+The INCF mistake (assuming INCF governs BIDS and NWB because it endorsed them and hosted early working groups) is a canonical example of this error. When in doubt, search the entity's own governance page before writing a governance claim.
 
 ### Epistemic vocabulary for regulatory and technical claims
-Use the following terms precisely. This is the most frequent source of errors in the vault.
+These terms govern how to describe relationships in **Overview and body prose sections**. They set the appropriate certainty level when a relationship cannot yet be expressed with the full confidence of a Connections predicate. When a relationship is confirmed well enough to express formally, use the corresponding predicate in the Connections section instead of, or in addition to, the prose description. See [Predicate vocabulary](#predicate-vocabulary).
 
-| Term | Meaning | When to use |
-|---|---|---|
-| **mandated** | Explicitly required by binding legislation or a regulation article | Only after reading the specific article that creates the legal obligation |
-| **designated** | Named as the reference or preferred standard by a regulation, without a hard legal requirement | EHDS designating FHIR as the EHR exchange format |
-| **recommended** | Endorsed by a working group, joint action, or non-binding guidance | TEHDAS recommending OMOP CDM for secondary use |
-| **used by** | Deployed in practice, confirmed by the organisation's own documentation | HDH using OMOP CDM; AP-HP deploying FHIR R4 |
-| **aligned with** | Consistent with or supportive of a standard, without formal adoption | EHDS being aligned with FAIR Principles |
+| Prose term | Certainty level | Corresponding predicate | Example |
+|---|---|---|---|
+| **mandated** | Legally required by binding legislation or a regulation article. Only use after reading the specific article. | No dedicated predicate. Describe in prose only. | GDPR mandating a lawful basis for processing |
+| **designated** | Named as the reference or preferred standard by a regulation, without a hard legal obligation. | `endorsedBy` | EHDS designating FHIR as the EHR exchange format |
+| **recommended** | Endorsed by a working group, joint action, or non-binding guidance. | `recommendedBy` | TEHDAS recommending OMOP CDM for secondary use |
+| **used by** | Deployed in practice, confirmed by the organisation's own documentation. | `implements`, `accepts`, or `outputs` depending on the nature of use | HDH using OMOP CDM; AP-HP deploying FHIR R4 |
+| **aligned with** | Compatible with or supportive of a standard, without formal adoption. | `relatedTo`, or omit the Connections line entirely if the relationship is weak. | EHDS being aligned with FAIR Principles |
 
 **Default to the weakest accurate term.** If you are not certain whether a relationship is mandatory or merely recommended, write "used by" or "aligned with" until you can verify the stronger claim. Never write "mandated" on the basis of secondary sources or general knowledge.
 
@@ -363,7 +363,7 @@ The vault maps a network of typed relationships. Each connection is expressed us
 
 No single existing vocabulary covers all the relationship types the vault requires. The graph spans technical data-flow (a repository accepting a file format), structural organisation (a national node being part of a European network), and governance (a working group governing a specification, a policy recommending a repository). Each family of relationships is well-described by a different established system. The predicate vocabulary is therefore a composite drawn from three sources, supplemented by custom terms for governance relationships that have no established equivalent.
 
-[[FAIRsharing]] defines relationship types between databases, standards, and policies, which are precisely the entities this vault primarily maps. Its predicates describe how repositories and tools use, accept, or output standards, and how policies relate to them. These predicates are adopted verbatim: `implements`, `accepts`, `outputs`, `extends`, `relatedTo`. FAIRsharing also defines `recommends` from the policy to the resource; this vault uses its inverse, `recommendedBy`, written in the resource pointing at the recommending policy, for consistency with the uniform directionality rule described below.
+[[FAIRsharing]] defines relationship types between databases, standards, and policies, which are precisely the entities this vault primarily maps. Its predicates describe how repositories and tools use, accept, or output standards, and how policies relate to them. These predicates are adopted verbatim: `implements`, `accepts`, `outputs`, `extends`, `relatedTo`. FAIRsharing also defines `recommends` from the policy to the resource. This vault uses its inverse, `recommendedBy`, written in the resource pointing at the recommending policy, for consistency with the uniform directionality rule described below.
 
 Schema.org and [[Dublin Core]] provide the structural vocabulary widely used across the web and in scientific metadata. `isPartOf` (schema.org) describes structural membership and hierarchy. `fundedBy` (schema.org) describes funding relationships. `requires` (Dublin Core) describes hard technical dependency. These terms are also used in [Bioschemas](https://bioschemas.org) profiles, which extend schema.org for life sciences resources, so they carry interoperability into that layer as well.
 
@@ -382,22 +382,22 @@ Every predicate is directional. The subject is always the more specific or depen
 
 The most common error is writing the predicate from the wrong node. Writing `governs: [[BIDS]]` or `produces: [[BIDS]]` in the BIDS Steering Group node, `recommends: [[Zenodo]]` in the cOAlition S node, or `members: [[IFB]]` in the ELIXIR node all have the direction wrong. The correct lines are `governedBy: [[BIDS Steering Group]]` and `producedBy: [[BIDS Steering Group]]` in BIDS, `recommendedBy: [[cOAlition S]]` in Zenodo, and `isPartOf: [[ELIXIR]]` in IFB. Backlinks in Obsidian and the published site make reverse relationships visible automatically.
 
-| Predicate | Source | Category | Meaning and direction |
+| Predicate | Source | Category | Meaning |
 |---|---|---|---|
-| `implements` | FAIRsharing | Technical | Resource uses the target standard internally. Use when `accepts` or `outputs` are not more precise. *Resource → standard.* |
-| `accepts` | FAIRsharing | Technical | Repository or tool accepts data deposited or submitted in the target format or standard. *Resource → standard.* |
-| `outputs` | FAIRsharing | Technical | Repository or tool delivers or exports data in the target format. *Resource → standard.* |
-| `recommendedBy` | FAIRsharing | Technical | This resource is recommended by the target policy or governance body. Inverse of FAIRsharing's own `recommends` predicate, expressed from the resource's perspective for directional consistency. *Resource → recommending policy.* |
-| `extends` | FAIRsharing | Technical | Resource extends, derives from, or is a constrained profile of the target. *Extension → base.* |
-| `isPartOf` | schema.org | Structural | Entity is a structural member, sub-unit, or named component of the target. Covers network membership, institutional hierarchy, and consortia. *Member → parent.* |
-| `fundedBy` | schema.org | Structural | Target organisation or programme is a primary funder of this entity. *Funded entity → funder.* |
-| `requires` | Dublin Core | Technical | Hard technical dependency: this resource cannot function without the target. *Dependent resource → dependency.* |
-| `governedBy` | custom | Governance | Target body sets the rules, owns the specification, and controls the development process. Requires verification from the governing body's own documentation; see [Accuracy and Verification](#accuracy-and-verification). *Governed resource → governing body.* |
-| `endorsedBy` | custom | Governance | Target body formally recognises this resource without controlling its development. *Resource → endorsing body.* |
-| `nationalNodeOf` | custom | Governance | Entity is the formally designated national representative of the target network. *National node → parent network.* |
-| `operatedBy` | custom | Structural | Target institution directly operates this digital resource, distinct from the governing or funding body. *Resource → operator.* |
-| `producedBy` | custom | Structural | The target actor created or maintains this standard, resource, or tool. *Standard/resource → producer.* |
-| `registeredIn` | custom | Structural | Entity's trials, datasets, or identifiers are formally registered in the target system. *Registered entity → registry.* |
+| `implements` | FAIRsharing | Technical | Resource uses the target standard internally. Use when `accepts` or `outputs` are not more precise. |
+| `accepts` | FAIRsharing | Technical | Repository or tool accepts data deposited or submitted in the target format or standard. |
+| `outputs` | FAIRsharing | Technical | Repository or tool delivers or exports data in the target format. |
+| `recommendedBy` | FAIRsharing | Technical | This resource is recommended by the target policy or governance body. Inverse of FAIRsharing's own `recommends` predicate, expressed from the resource's perspective for directional consistency. |
+| `extends` | FAIRsharing | Technical | Resource extends, derives from, or is a constrained profile of the target. |
+| `isPartOf` | schema.org | Structural | Entity is a structural member, sub-unit, or named component of the target. Covers network membership, institutional hierarchy, and consortia. |
+| `fundedBy` | schema.org | Structural | Target organisation or programme is a primary funder of this entity. |
+| `requires` | Dublin Core | Technical | Hard technical dependency: this resource cannot function without the target. |
+| `governedBy` | custom | Governance | Target body sets the rules, owns the specification, and controls the development process. Requires verification from the governing body's own documentation. See [Accuracy and Verification](#accuracy-and-verification). |
+| `endorsedBy` | custom | Governance | Target body formally recognises this resource without controlling its development. |
+| `nationalNodeOf` | custom | Governance | Entity is the formally designated national representative of the target network. |
+| `operatedBy` | custom | Structural | Target institution directly operates this digital resource, distinct from the governing or funding body. |
+| `producedBy` | custom | Structural | The target actor created or maintains this standard, resource, or tool. |
+| `registeredIn` | custom | Structural | Entity's trials, datasets, or identifiers are formally registered in the target system. |
 | `relatedTo` | FAIRsharing | Fallback | Direct relationship exists but no more specific predicate applies. Use sparingly; when in doubt, omit the link rather than weakening the graph with an uninformative edge. |
 
 ### Wikilinks in body prose

@@ -30,9 +30,8 @@ CEA's clinical and translational neuroimaging centre, also a [[NeurATRIS]] node,
 CEA's ultra-high-field MRI centre providing ultra-high-field human MRI (7T and 11.7T Iseult, with first in vivo human brain images published in Nature Methods in October 2024), methodological development in MRI physics, diffusion, spectroscopy, and functional imaging, and contributions to [[France Life Imaging]] infrastructure.
 
 ## Connections
-- Coordinates: [[NeurATRIS]]
 - isPartOf: [[France Life Imaging]]
-- European parent: [[EATRIS]]
+- relatedTo: [[EATRIS]]
 
 ## Resources
 - https://www.cea.fr

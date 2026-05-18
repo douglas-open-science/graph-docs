@@ -30,8 +30,8 @@ OMERO is the client-server image data management platform produced by the [[OME]
 
 ## Connections
 - operatedBy: [[OME]]
-- relatedTo: [[OME File Formats]] (native format)
-- Metadata alignment: [[REMBI]]
+- relatedTo: [[OME File Formats]]
+- implements: [[REMBI]]
 
 ## Resources
 - https://www.openmicroscopy.org/omero/

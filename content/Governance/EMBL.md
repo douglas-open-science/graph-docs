@@ -32,10 +32,11 @@ The European Molecular Biology Laboratory (EMBL) is a European intergovernmental
 EMBL-EBI operates the core European data infrastructure for life sciences, including repositories directly referenced in this vault. [[EGA]] is the European Genome-phenome Archive, handling controlled-access human genomics data. [[EVA]] is the European Variation Archive, providing open-access variant data. [[IDR]] is the Image Data Resource, a curated repository of reference microscopy and imaging datasets. [[ENA]] is the European Nucleotide Archive, the primary European repository for raw nucleotide sequence data, synchronising with NCBI SRA and [[DDBJ]] under a global partnership. [[BioImage Archive]] is the broad-intake repository for all biological image data accompanying publications. [BioStudies](https://www.ebi.ac.uk/biostudies/) links data from all EMBL-EBI repositories to their source publications. UniProt provides reference protein sequences and functional annotation. ChEMBL covers bioactive molecules and drug data. Ensembl is the genome browser and annotation resource for human, mouse, and other organisms. PDBe archives macromolecular structures.
 
 ## Connections
-- produces: [[EGA]], [[EVA]], [[IDR]], [[ENA]], [[BioImage Archive]]
-- isPartOf: [[ELIXIR]] (EMBL-EBI is the ELIXIR Hub)
-- Hosts: Bio-Hub of [[Euro-BioImaging]]
-- relatedTo: [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]]
+- isPartOf: [[ELIXIR]]
+- relatedTo: [[Euro-BioImaging]]
+- relatedTo: [[BBMRI-ERIC]]
+- relatedTo: [[EATRIS]]
+- relatedTo: [[ECRIN]]
 
 ## Resources
 - https://www.embl.org

@@ -35,10 +35,15 @@ FHIR has gone through several major versions. DSTU2 and STU3 are widely deployed
 FHIR and [[OMOP CDM]] serve complementary roles. FHIR is the operational and clinical data exchange standard enabling real-time API access, while OMOP CDM is the analytical standard for retrospective research using batch ETL from EHR systems. ETL pipelines convert FHIR resources to OMOP tables (OHDSI provides FHIR-to-OMOP mapping tools). The EHDS designates FHIR for primary use EHR exchange and aligns with OMOP CDM for secondary use data standardisation.
 
 ## Connections
-- endorsedBy: [[EHDS]] (designated standard for primary EHR data exchange across EU)
-- French coordination: [[ANS]] (national FHIR implementation guides and profiles)
-- relatedTo: [[OMOP CDM]] (ETL pathway under active development via OHDSI and the HL7 Vulcan Accelerator), [[openEHR]] (bidirectional mapping), [[DICOM]] (ImagingStudy resource), [[CDISC]] (ResearchStudy / clinical trial data)
-- Coded values use: [[SNOMED CT]], [[LOINC]], [[ICD-10]], [[ICD-11]], [[MedDRA]], [[RxNorm]]
+- endorsedBy: [[EHDS]]
+- relatedTo: [[ANS]]
+- relatedTo: [[OMOP CDM]]
+- relatedTo: [[openEHR]]
+- relatedTo: [[DICOM]]
+- relatedTo: [[CDISC]]
+- implements: [[SNOMED CT]]
+- implements: [[LOINC]]
+- implements: [[ICD-10]]
 
 ## Resources
 - https://hl7.org/fhir/ (FHIR R4 specification)
