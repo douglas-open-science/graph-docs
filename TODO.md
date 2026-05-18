@@ -40,12 +40,17 @@ See `DASHBOARD.md` for live Dataview queries surfacing unverified nodes, empty C
 ## Missing nodes
 
 ### To validate
-https://fairsharing.org
-https://biii.eu/
-orphanet
-https://bio.tools/
-https://irdirc.org/
-French National Database on Rare Diseases (BNDMR)
+- https://fairsharing.org
+- https://biii.eu/
+- orphanet
+- https://bio.tools/
+- https://irdirc.org/
+- French National Database on Rare Diseases (BNDMR)
+- Sorbonne University and its open science commitments and portals:
+https://www.sorbonne-universite.fr/en/research-1/research-strategy/commitments-open-science#:~:text=Sorbonne%20University%20is%20committed%20to,soon%20as%20they%20are%20published.
+- san francisco declaration on research assessment (dora)
+- Coalition for advancing research assessment (COARA) reform agreement approved in July 2022
+- ORAD et. https://sante.gouv.fr/systeme-de-sante/numerique-en-sante/espace-europeen-des-donnees-de-sante-eeds/article/ce-que-prevoit-le-reglement-eeds#:~:text=La%20d%C3%A9signation%20d'un%20Organisme,un%20environnement%20de%20traitement%20s%C3%A9curis%C3%A9.
 
 ### High priority
 - [x] **GDPR / RGPD** (`Governance/GDPR.md`) — node written. Connections added to CNIL.md and EHDS.md. Entry added to `_Governance.md`.
