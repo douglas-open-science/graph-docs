@@ -48,6 +48,15 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ### Content — verification pending
 
+### To validate
+- https://europepmc.org/
+- https://biii.eu/
+- https://bio.tools/
+- https://irdirc.org/
+- French National Database on Rare Diseases (BNDMR)
+- Sorbonne University and its open science commitments and portals:
+https://www.sorbonne-universite.fr/en/research-1/research-strategy/commitments-open-science#:~:text=Sorbonne%20University%20is%20committed%20to,soon%20as%20they%20are%20published.
+- ORAD et. https://sante.gouv.fr/systeme-de-sante/numerique-en-sante/espace-europeen-des-donnees-de-sante-eeds/article/ce-que-prevoit-le-reglement-eeds#:~:text=La%20d%C3%A9signation%20d'un%20Organisme,un%20environnement%20de%20traitement%20s%C3%A9curis%C3%A9.
 - [x] **BRIDGE** (`Governance/BRIDGE.md`) — verified 2026-05-13. Founded November 2023 (ZHAW project record). Three-year project 2023–2026 confirmed (The Transmitter). INCF relationship corrected to "Member of: INCF Neuroscience Community". Ambassador programme and Lagos 2023 workshop added. `verified: true`.
 - [x] **ABDN** (`Governance/ABDN.md`) — verified 2026-05-13. Founded 2021 confirmed (About Us page). Scale (300+, 20+ countries) confirmed. Eke institution corrected to De Montfort University. IBRO added as co-funder. BrainLife.io data deposit confirmed and added to Connections. BRIDGE/Wogu formal link confirmed. `verified: true`.
 - [ ] **arXiv** — verify current Plan S / cOAlition S compliance status. arXiv's own 2019 blog post described it as "nearly compliant" with mandatory requirements but not fully compliant. bioRxiv and medRxiv carry explicit `Open access policy: [[cOAlition S]]` Connections entries; add the same to arXiv only once formal compliance is confirmed from a primary source (arXiv blog or cOAlition S approved repository list).
