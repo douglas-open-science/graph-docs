@@ -65,8 +65,8 @@ Key tools include dcm2niix (the primary DICOM-to-NIfTI converter), heudiconv (a 
 DICOM SR allows machine-readable, coded clinical findings to be embedded directly in the DICOM object alongside images. Used for radiology reports with coded measurements, AI/CAD findings (lesion measurements, segmentation results), and [[HL7 FHIR]] DiagnosticReport which can link to DICOM SR objects via WADO-RS.
 
 ## Connections
-- relatedTo: [[NIfTI]] (standard research image format)
-- relatedTo: [[HL7 FHIR]] (ImagingStudy and DiagnosticReport resources via WADO-RS)
+- relatedTo: [[NIfTI]] (DICOM is converted to NIfTI for research use via dcm2niix or heudiconv)
+- relatedTo: [[HL7 FHIR]] (ImagingStudy and DiagnosticReport resources link FHIR records to DICOM via WADO-RS)
 
 ## Resources
 - https://www.dicomstandard.org

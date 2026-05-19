@@ -21,8 +21,8 @@ VCF is the standard format for storing genomic variant data, including single nu
 
 ## Connections
 - governedBy: [[GA4GH]] (hts-specs)
-- relatedTo: [[SAM-BAM-CRAM]] (aligned reads from which variants are called)
-- relatedTo: [[VRS]] (computationally precise variant identifiers)
+- relatedTo: [[SAM-BAM-CRAM]] (VCF files are produced by calling variants from SAM/BAM/CRAM alignment files)
+- relatedTo: [[VRS]] (VRS provides globally unique content-addressed variant identifiers that resolve VCF cross-referencing ambiguities)
 
 ## Resources
 - https://samtools.github.io/hts-specs/VCFv4.4.pdf (VCF 4.4 specification)

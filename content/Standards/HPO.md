@@ -27,7 +27,8 @@ The Human Phenotype Ontology is a controlled vocabulary for describing human dis
 
 ## Connections
 - isPartOf: [[Phenopackets]] (primary phenotype vocabulary)
-- relatedTo: [[SNOMED CT]], [[OMOP CDM]] (concept mapping)
+- relatedTo: [[SNOMED CT]] (HPO and SNOMED CT cross-mapped for clinical phenotype coding)
+- relatedTo: [[OMOP CDM]] (HPO terms used in OMOP CDM for phenotype-genotype associations)
 - isPartOf: [[OBO Foundry]]
 
 ## Resources

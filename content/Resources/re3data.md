@@ -23,13 +23,13 @@ re3data is a global registry of research data repositories covering all academic
 Repository descriptions in re3data are based on the re3data Metadata Schema, currently at version 4.0 (released 2023). The schema covers the general scope of a repository, its content types, data access conditions, persistent identifier systems, supported licences, and compliance with technical and metadata standards. The schema describes repositories as containers, which distinguishes it from DCAT (the W3C Data Catalog Vocabulary), which describes datasets. The two are complementary: the W3C DCAT specification references re3data content types as a compatible typing vocabulary.
 
 ## Connections
-- relatedTo: [[FAIRsharing]]
-- relatedTo: [[Recherche Data Gouv]]
+- relatedTo: [[FAIRsharing]] (re3data and FAIRsharing complement each other; FAIRsharing links standards and policies to repositories registered in re3data)
+- relatedTo: [[Recherche Data Gouv]] (Recherche Data Gouv is listed in re3data as a certified French multidisciplinary research data repository)
 - isPartOf: [[EOSC]]
 - isPartOf: [[OpenAIRE]]
 - implements: [[DataCite]]
 - implements: [[ORCID]]
-- relatedTo: [[RDA]]
+- relatedTo: [[RDA]] (re3data collaborates with RDA working groups on repository certification and metadata standards)
 
 ## Resources
 - https://www.re3data.org

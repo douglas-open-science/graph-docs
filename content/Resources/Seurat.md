@@ -20,7 +20,7 @@ Seurat is an R package and data object for single-cell genomics, developed and m
 
 ## Connections
 - extends: [[SAM-BAM-CRAM]]
-- relatedTo: [[AnnData]]
+- relatedTo: [[AnnData]] (Seurat and AnnData are the primary single-cell data objects in R and Python; h5ad is the common exchange format between the two ecosystems)
 - implements: [[Cell Ontology]]
 - implements: [[UBERON]]
 

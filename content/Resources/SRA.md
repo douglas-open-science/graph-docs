@@ -24,8 +24,9 @@ The Sequence Read Archive (SRA) is a publicly accessible repository of high-thro
 SRA operates two tiers. The open-access tier is freely downloadable by anyone. The controlled-access tier stores sensitive human genomic data: sequence files are held in a restricted SRA partition, while [[dbGaP]] manages the associated metadata, consent records, and data access committee approvals. Once a researcher receives approval through dbGaP, they use a dbGaP access token to retrieve the sequence files from SRA's controlled-access storage. Open-access SRA data is freely downloadable via the SRA Toolkit, a command-line tool for converting SRA files to FASTQ or SAM format.
 
 ## Connections
-- isPartOf: INSDC (with [[ENA]] and [[DDBJ]])
-- relatedTo: [[dbGaP]] (human sensitive data)
+- relatedTo: [[ENA]] (INSDC partner; nucleotide sequence data synchronised globally between SRA, ENA, and DDBJ)
+- relatedTo: [[DDBJ]] (INSDC partner; nucleotide sequence data synchronised globally)
+- relatedTo: [[dbGaP]] (dbGaP manages access approvals for SRA's controlled-access sensitive human genomic data)
 
 ## Resources
 - https://www.ncbi.nlm.nih.gov/sra (SRA home)

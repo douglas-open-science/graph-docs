@@ -46,7 +46,7 @@ CTIS data is structured around the EU CTR protocol template, which is aligned wi
 - [[MeSH]] for condition and intervention terminology
 
 ## Connections
-- relatedTo: [[ClinicalTrials.gov]]
+- relatedTo: [[ClinicalTrials.gov]] (ClinicalTrials.gov is the US equivalent registry; academic European trials typically register in both)
 - implements: [[CDISC]]
 - implements: [[MedDRA]]
 - implements: [[ICD-10]]

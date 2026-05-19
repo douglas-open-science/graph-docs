@@ -60,7 +60,7 @@ The Datalab is a secure private workspace for data analysis, providing up to 5 C
 - endorsedBy: [[CNIL]]
 - implements: [[OMOP CDM]]
 - implements: [[HL7 FHIR]]
-- relatedTo: [[i2b2]]
+- relatedTo: [[i2b2]] (EDS exposes data through an i2b2 interface enabling federated queries with the broader i2b2/SHRINE network)
 
 ## Resources
 - https://eds.aphp.fr

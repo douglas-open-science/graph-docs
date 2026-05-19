@@ -33,10 +33,10 @@ cOAlition S actively supports open access infrastructure over commercial platfor
 
 ## Connections
 - operatedBy: [[Science Europe]]
-- relatedTo: [[ANR Open Science Policy]]
-- relatedTo: [[EC Open Science Policy]]
-- relatedTo: [[EOSC]]
-- relatedTo: [[OpenAIRE]]
+- relatedTo: [[ANR Open Science Policy]] (ANR is a cOAlition S member funder; Plan S is embedded in ANR open science requirements)
+- relatedTo: [[EC Open Science Policy]] (European Commission and ERC are cOAlition S founding members)
+- relatedTo: [[EOSC]] (Plan S supports EOSC-compatible repositories as compliant deposit destinations)
+- relatedTo: [[OpenAIRE]] (key technical implementation partner for Plan S compliance monitoring)
 
 ## Resources
 - https://www.coalition-s.org

@@ -21,10 +21,10 @@ Science Europe is the Brussels-based association of major public research fundin
 Science Europe publishes policy frameworks and practical tools for research organisations. Its Practical Guide to the International Alignment of Research Data Management provides a model DMP structure widely adopted by European funders, and is a standard reference for DMP policy development. Position papers on EOSC sustainability, research assessment reform, and open access policy are produced regularly and inform EU legislative processes.
 
 ## Connections
-- relatedTo: [[EOSC]]
-- relatedTo: [[OpenAIRE]]
-- relatedTo: [[RDA]]
-- relatedTo: [[CoARA]]
+- relatedTo: [[EOSC]] (Science Europe co-governs EOSC and advocates for its long-term sustainability)
+- relatedTo: [[OpenAIRE]] (partnership for open access infrastructure and compliance monitoring)
+- relatedTo: [[RDA]] (collaboration on research data management standards and policy)
+- relatedTo: [[CoARA]] (Science Europe co-initiated CoARA for research assessment reform)
 
 ## Resources
 - https://scienceeurope.org

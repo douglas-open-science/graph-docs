@@ -20,10 +20,11 @@ tags:
 The GA4GH Phenopacket Schema is a community standard for the computable exchange of clinical and phenotypic data linked to genomic information. It captures a patient's phenotypic features using [[HPO]] terms, diagnoses, biosample data, genomic variants via [[VCF]] or [[VRS]], medical actions, and pedigree information in a single structured package. It supports rare disease, complex disease, and cancer use cases, and is interoperable with [[HL7 FHIR]] via a published implementation guide.
 
 ## Connections
-- governedBy: [[GA4GH]] (Clinical and Phenotypic Data Capture Work Stream)
-- ISO standard: ISO/TS 5435 (2022)
-- implements: [[HPO]], [[VCF]], [[VRS]]
-- implements: [[HL7 FHIR]] (published FHIR implementation guide)
+- governedBy: [[GA4GH]]
+- implements: [[HPO]]
+- implements: [[VCF]]
+- implements: [[VRS]]
+- implements: [[HL7 FHIR]]
 
 ## Resources
 - https://www.ga4gh.org/product/phenopackets/

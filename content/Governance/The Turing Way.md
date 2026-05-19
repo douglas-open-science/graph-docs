@@ -27,7 +27,7 @@ The handbook comprises over 350 chapters contributed by nearly 500 individuals a
 The Turing Way is domain-agnostic but has strong neuroscience roots. Its founder is trained in neuroimaging, and the handbook routinely references BIDS, DataLad, and the FAIR Principles as exemplars of good practice. It serves as a cross-cutting methodological resource across the open neuroscience ecosystem, particularly on reproducibility, data management, and research software engineering.
 
 ## Connections
-- relatedTo: [[FAIR Principles]]
+- relatedTo: [[FAIR Principles]] (The Turing Way promotes FAIR as a core reproducibility practice and uses BIDS, DataLad, and FAIR as recurring exemplars throughout the handbook)
 - registeredIn: [[Zenodo]]
 
 ## Resources

@@ -47,10 +47,10 @@ The ELIXIR Authentication and Authorisation Infrastructure (ELIXIR AAI) provides
 ## Connections
 - isPartOf: [[ESFRI]]
 - isPartOf: [[EOSC]]
-- relatedTo: [[EMBL]]
-- relatedTo: [[EGA]]
-- relatedTo: [[EVA]]
-- relatedTo: [[ENA]]
+- relatedTo: [[EMBL]] (EMBL-EBI hosts the ELIXIR Hub and operates core ELIXIR data resources)
+- relatedTo: [[EGA]] (EMBL-EBI operates EGA as an ELIXIR core data resource for controlled-access human genomics)
+- relatedTo: [[EVA]] (EMBL-EBI operates EVA as an ELIXIR core open-access variation archive)
+- relatedTo: [[ENA]] (EMBL-EBI operates ENA as an ELIXIR core nucleotide sequence repository)
 
 ## Resources
 - https://elixir-europe.org

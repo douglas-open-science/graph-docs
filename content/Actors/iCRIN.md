@@ -45,13 +45,13 @@ iCRIN integrates several [[Paris Brain Institute|ICM]] infrastructures:
 
 ## Connections
 - operatedBy: [[Paris Brain Institute]]
-- relatedTo: [[AP-HP]]
-- relatedTo: [[CIC Neurosciences]]
-- relatedTo: [[CENIR]]
-- relatedTo: [[Banque ADN et Cellules]]
-- relatedTo: [[DAC]]
+- relatedTo: [[AP-HP]] (iCRIN bridges Paris Brain Institute research with AP-HP DMU Neurosciences clinical services at Pitié-Salpêtrière)
+- relatedTo: [[CIC Neurosciences]] (CIC-1422 is the operational backbone for iCRIN trial conduct and regulatory infrastructure)
+- relatedTo: [[CENIR]] (CENIR provides neuroimaging endpoints for iCRIN studies)
+- relatedTo: [[Banque ADN et Cellules]] (handles biobanking of iCRIN cohort biological samples)
+- relatedTo: [[DAC]] (DAC provides bioinformatics and statistical analysis of iCRIN cohort data)
 - implements: [[REDCap]]
-- relatedTo: [[NeurATRIS]]
+- relatedTo: [[NeurATRIS]] (iCRIN connects to NeurATRIS for access to translational neuroscience trial infrastructure)
 
 ## Resources
 - https://parisbraininstitute.org/clinical-research-infrastructures-icrin

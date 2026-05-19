@@ -30,9 +30,14 @@ The OSIRIS event-based data model organises data around Treatment Plan Episodes 
 - A proof-of-concept was demonstrated on a 300-patient cohort across multiple French cancer centres.
 
 ## Connections
-- fundedBy: INCa (Institut National du Cancer)
-- implements: [[HL7 FHIR]] (FHIR R4 Implementation Guide)
-- implements: [[ICD-10]], [[ICD-O-3]] (tumour morphology), [[MedDRA]], [[RxNorm]], [[ATC]], [[VCF]], [[OMOP CDM]]
+- implements: [[HL7 FHIR]]
+- implements: [[ICD-10]]
+- implements: [[ICD-O-3]]
+- implements: [[MedDRA]]
+- implements: [[RxNorm]]
+- implements: [[ATC]]
+- implements: [[VCF]]
+- implements: [[OMOP CDM]]
 
 ## Resources
 - FHIR IG: https://ig-osiris.cancer.fr/ig/osiris/

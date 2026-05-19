@@ -28,10 +28,11 @@ IDR runs on [[OME]]'s [[OMERO]] platform. It provides programmatic access via OM
 [[BioImage Archive]] and IDR are complementary EMBL-EBI services that serve different purposes within the open bioimaging ecosystem. IDR is a curated repository of reference datasets from published studies, built on OMERO and providing rich metadata, programmatic access, and tools for remote reanalysis. [[BioImage Archive]] is a broader submission repository for all biological image data submitted to meet open access mandates.
 
 ## Connections
-- operatedBy: [[EMBL]] (EMBL-EBI) / University of Dundee [[OME]]
+- operatedBy: [[EMBL]]
+- operatedBy: [[OME]]
 - extends: [[OMERO]]
 - implements: [[REMBI]]
-- relatedTo: [[BioImage Archive]] (broader image submission)
+- relatedTo: [[BioImage Archive]] (BioImage Archive handles broad intake while IDR provides deep curation of reference datasets)
 
 ## Resources
 - https://idr.openmicroscopy.org

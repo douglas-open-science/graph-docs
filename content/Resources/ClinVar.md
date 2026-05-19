@@ -25,10 +25,13 @@ ClinVar is a public repository of clinical interpretations of genomic variants, 
 - Disease associations are coded using [[OMIM]] MIM numbers, MedGen identifiers, [[MONDO]], and [[HPO]] terms.
 
 ## Connections
-- operatedBy: NCBI / NIH
-- relatedTo: [[ClinGen]]
-- relatedTo: [[dbSNP]], [[OMIM]], [[HPO]], [[MONDO]]
-- implements: [[VCF]], [[VRS]]
+- relatedTo: [[ClinGen]] (ClinGen expert panels provide the highest-tier curated variant classifications)
+- relatedTo: [[dbSNP]] (cross-referenced for variant identifiers)
+- relatedTo: [[OMIM]] (disease associations coded using OMIM MIM numbers)
+- relatedTo: [[HPO]] (phenotype terms used for variant-disease associations)
+- relatedTo: [[MONDO]] (disease ontology used for variant-disease associations)
+- implements: [[VCF]]
+- implements: [[VRS]]
 
 ## Resources
 - https://www.ncbi.nlm.nih.gov/clinvar/

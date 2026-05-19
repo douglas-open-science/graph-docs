@@ -25,8 +25,7 @@ When a piece of software is archived in Software Heritage, it receives a SWHID (
 Software Heritage is integrated with [[HAL]], France's national open access archive. Researchers depositing software via HAL automatically have their source code archived in Software Heritage and receive a persistent SWHID alongside their HAL identifier. This pathway implements the software citation pillar of [[Ouvrir la Science]], which encourages French publicly funded researchers to archive and cite research software as a first-class research output.
 
 ## Connections
-- Founded by: Inria / UNESCO
-- relatedTo: [[HAL]] (French national software archive pathway)
+- relatedTo: [[HAL]] (French national open access archive; HAL deposits automatically archived in Software Heritage)
 
 ## Resources
 - https://www.softwareheritage.org

@@ -39,13 +39,13 @@ The EHDS Board coordinates implementation across Member States, with two represe
 [[HL7 FHIR]] is the designated standard for EHR data exchange under the EHDS, with a European EHR exchange format to be defined through implementing acts. [[OMOP CDM]] is recommended by the TEHDAS joint action for secondary use data standardisation and is the de facto common data model being adopted across Member States for HealthData@EU, though it is not explicitly named in the Regulation text. [[SNOMED CT]] is a referenced clinical terminology for EHR content. The secondary use infrastructure is aligned with the [[FAIR Principles]].
 
 ## Connections
-- relatedTo: [[GDPR]]
-- relatedTo: [[Health Data Hub]]
-- relatedTo: [[ORAD]]
-- relatedTo: [[SNDS]]
-- relatedTo: [[HL7 FHIR]]
-- relatedTo: [[OMOP CDM]]
-- relatedTo: [[SNOMED CT]]
+- relatedTo: [[GDPR]] (EHDS builds on GDPR for health data processing; EHDS special category rules supplement GDPR Article 9)
+- relatedTo: [[Health Data Hub]] (primary candidate for France's national Health Data Access Body under EHDS)
+- relatedTo: [[ORAD]] (French designation for the national health data access body EHDS requires each Member State to establish)
+- relatedTo: [[SNDS]] (key French health data asset in scope for EHDS secondary use framework)
+- relatedTo: [[HL7 FHIR]] (designated standard for EHR data exchange under EHDS primary use pillar)
+- relatedTo: [[OMOP CDM]] (TEHDAS joint action recommended OMOP CDM for HealthData@EU secondary use harmonisation)
+- relatedTo: [[SNOMED CT]] (referenced clinical terminology for EHDS EHR content)
 
 ## Resources
 - https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en

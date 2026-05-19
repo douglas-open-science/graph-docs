@@ -34,9 +34,10 @@ ENA and [[EGA]] are complementary archives operated by [[EMBL]]-EBI serving dist
 In practice, a human genomics study will deposit raw FASTQ/CRAM files in [[EGA]] (controlled access), while the non-sensitive processed outputs (normalised expression matrices, variant summaries) may go to [[NCBI GEO]] or [[EVA]].
 
 ## Connections
-- relatedTo: [[SRA]] (NCBI, US), [[DDBJ]] (Japan) (see https://www.insdc.org)
-- relatedTo: [[EGA]] (human sensitive data)
-- relatedTo: [[EVA]] (short variants derived from ENA data)
+- relatedTo: [[SRA]] (INSDC partner; nucleotide data synchronised globally between ENA, SRA, and DDBJ)
+- relatedTo: [[DDBJ]] (INSDC partner; nucleotide data synchronised globally)
+- relatedTo: [[EGA]] (controlled-access counterpart for sensitive human genomic data)
+- relatedTo: [[EVA]] (short variant data derived from sequences deposited in ENA)
 - isPartOf: [[ELIXIR]] (core data resource)
 
 ## Resources

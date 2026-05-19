@@ -56,7 +56,7 @@ REDCap exports to [[CDISC]] ODM (Operational Data Model) XML, complementing SDTM
 ## Connections
 - implements: [[CDISC]]
 - implements: [[HL7 FHIR]]
-- relatedTo: [[OMOP CDM]]
+- relatedTo: [[OMOP CDM]] (REDCap data can be mapped to OMOP CDM via ETL pipelines for secondary use analytics)
 
 ## Resources
 - https://www.project-redcap.org (REDCap consortium, software and documentation)

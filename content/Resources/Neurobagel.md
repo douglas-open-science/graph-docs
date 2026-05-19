@@ -37,7 +37,8 @@ As documented in the [public nodes guide](https://neurobagel.org/user_guide/publ
 Nipoppy is a Python package that extends [[BIDS]] for managing neuroimaging pipeline tracking and curation. It standardises the management and monitoring of neuroimaging data processing workflows, producing Neurobagel-ready metadata as output. The Neurobagel+Nipoppy stack provides a complete pipeline from raw data curation to federated discovery.
 
 ## Connections
-- extends: [[BIDS]], [[NIDM]]
+- extends: [[BIDS]]
+- extends: [[NIDM]]
 - implements: [[DataLad]]
 
 ## Resources

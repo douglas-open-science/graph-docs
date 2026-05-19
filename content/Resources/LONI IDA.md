@@ -24,8 +24,8 @@ The LONI Image and Data Archive (IDA) is a secure neuroimaging data repository o
 Beyond ADNI, the IDA hosts studies including PPMI (Parkinson's Progression Markers Initiative), ABIDE (Autism Brain Imaging Data Exchange), ADHD-200, OpenPain, and a number of smaller investigator-initiated neuroimaging cohorts. Each study maintains its own data use agreement terms, and access is managed through a unified registration and application process on the IDA portal.
 
 ## Connections
-- relatedTo: [[ADNI]]
-- relatedTo: [[BIDS]]
+- relatedTo: [[ADNI]] (ADNI is the primary flagship dataset hosted and distributed through LONI IDA)
+- relatedTo: [[BIDS]] (LONI IDA distributes BIDS-formatted neuroimaging datasets from supported studies)
 
 ## Resources
 - https://ida.loni.usc.edu

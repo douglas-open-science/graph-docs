@@ -34,7 +34,7 @@ YODA has had direct influence on US and international data sharing policy. It in
 
 ## Connections
 - relatedTo: [[VIVLI]] (complementary clinical trial data sharing platform)
-- relatedTo: [[TransCelerate]]
+- relatedTo: [[TransCelerate]] (pharma industry data sharing initiative with aligned goals for clinical trial data access)
 
 ## Resources
 - https://yoda.yale.edu

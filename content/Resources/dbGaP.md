@@ -29,9 +29,10 @@ Notable neurological and psychiatric datasets hosted in dbGaP include the ADSP (
 dbGaP is the NIH primary controlled-access repository. NCBI GEO hosts open-access gene expression data while dbGaP handles the controlled-access counterpart. EGA is the European equivalent for controlled-access genomics. Raw sequencing reads from dbGaP studies are linked to NCBI SRA and synchronised with [[ENA]] and [[DDBJ]] via the INSDC framework.
 
 ## Connections
-- relatedTo: [[GA4GH]] (Beacon, DRS)
+- relatedTo: [[GA4GH]] (implements GA4GH Beacon and Data Repository Service for discovery and controlled access)
 - implements: [[HPO]]
-- isPartOf: INSDC data sharing ecosystem (with [[DDBJ]], [[ENA]])
+- relatedTo: [[ENA]] (INSDC partner; data synchronised globally between dbGaP, ENA, and DDBJ)
+- relatedTo: [[DDBJ]] (INSDC partner; data synchronised globally)
 
 ## Resources
 - https://dbgap.ncbi.nlm.nih.gov

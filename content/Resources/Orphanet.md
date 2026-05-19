@@ -20,7 +20,7 @@ Orphanet is a European rare disease reference portal managed by INSERM and funde
 
 ## Connections
 - governedBy: [[INSERM]]
-- relatedTo: [[BNDMR]]
+- relatedTo: [[BNDMR]] (BNDMR uses Orphanet ORPHAcodes as the standard disease coding system for the French national rare disease registry)
 - endorsedBy: [[IRDIRC]]
 
 ## Resources

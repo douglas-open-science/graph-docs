@@ -19,7 +19,7 @@ FAIRsharing is a curated registry of data standards, databases and repositories,
 
 ## Connections
 - isPartOf: [[ELIXIR]]
-- relatedTo: [[RDMkit]]
+- relatedTo: [[RDMkit]] (FAIRsharing is integrated into RDMkit for standards and repository guidance)
 
 ## Resources
 - https://fairsharing.org

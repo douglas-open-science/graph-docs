@@ -28,7 +28,9 @@ The Second National Plan for Open Science (2021–2024) expanded the original 20
 The National Fund for Open Science (FNSO) was created alongside the Second PNSO to provide dedicated funding for open science infrastructure and practices, including support for diamond open access journals, open software, and open science training.
 
 ## Connections
-- relatedTo: [[EOSC]], [[OpenAIRE]], [[UNESCO Open Science Recommendation]]
+- relatedTo: [[EOSC]] (Ouvrir la Science aligns French open science with the EOSC policy framework)
+- relatedTo: [[OpenAIRE]] (OpenAIRE provides open access compliance monitoring relevant to French mandates)
+- relatedTo: [[UNESCO Open Science Recommendation]] (Ouvrir la Science aligns with UNESCO global open science norms)
 
 ## Resources
 - https://www.ouvrirlascience.fr

@@ -25,9 +25,9 @@ SNOMED CT uses a description logic model in which concepts are formally defined 
 
 ## Connections
 - endorsedBy: [[EHDS]]
-- relatedTo: [[ICD-10]]
-- relatedTo: [[ICD-11]]
-- relatedTo: [[ANS]]
+- relatedTo: [[ICD-10]] (official WHO cross-map between ICD-10 and SNOMED CT maintained by SNOMED International)
+- relatedTo: [[ICD-11]] (SNOMED International maintains the SNOMED CT to ICD-11 cross-map)
+- relatedTo: [[ANS]] (ANS is the French National Release Centre responsible for SNOMED CT in France)
 
 ## Resources
 - https://www.snomed.org

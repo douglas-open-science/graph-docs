@@ -39,7 +39,7 @@ French open science policy ([[Ouvrir la Science]], [[ANR Open Science Policy]]) 
 ## Connections
 - implements: [[EOSC]]
 - implements: [[cOAlition S]]
-- relatedTo: [[EHDS]]
+- relatedTo: [[EHDS]] (EC Open Science Policy provides the regulatory framework underpinning EHDS health data rules)
 
 ## Resources
 - https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/open-science_en

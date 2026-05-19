@@ -20,7 +20,8 @@ HED (Hierarchical Event Descriptors) is a structured annotation system for descr
 
 ## Connections
 - endorsedBy: [[INCF]]
-- relatedTo: [[BIDS]], [[NWB]]
+- relatedTo: [[BIDS]] (HED event annotations integrated into BIDS event files)
+- relatedTo: [[NWB]] (HED annotations supported for NWB event data)
 
 ## Resources
 - https://www.hedtags.org

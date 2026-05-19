@@ -21,7 +21,7 @@ Open Neuroscience (open-neuroscience.com) is a community-led, user-driven databa
 The database covers open-source hardware designs, software tools, analysis pipelines, data repositories, and educational resources. Categories include electrophysiology, calcium imaging, behaviour, microscopy, simulation, and data management. Resources from major infrastructure nodes such as [[INCF]] products are explicitly curated and listed, making it a practical entry point for discovering open neuroscience tools across domains.
 
 ## Connections
-- relatedTo: [[INCF]]
+- relatedTo: [[INCF]] (Open Neuroscience explicitly curates and lists INCF-associated open tools in its database)
 
 ## Resources
 - https://open-neuroscience.com

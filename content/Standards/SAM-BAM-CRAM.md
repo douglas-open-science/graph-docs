@@ -24,7 +24,8 @@ SAM (Sequence Alignment Map), BAM (Binary Alignment Map), and CRAM are the stand
 ## Connections
 - governedBy: [[GA4GH]] (hts-specs)
 - extends: [[FASTQ]] (raw reads from sequencer)
-- relatedTo: [[VCF]] (variant calling), [[AnnData]] (single-cell quantification)
+- relatedTo: [[VCF]] (VCF files are produced downstream from variant calling on SAM/BAM/CRAM alignments)
+- relatedTo: [[AnnData]] (SAM/BAM/CRAM alignments are quantified to produce count matrices stored in AnnData format)
 
 ## Resources
 - https://samtools.github.io/hts-specs/ (SAM/BAM/CRAM specification)

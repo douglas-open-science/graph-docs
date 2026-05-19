@@ -30,7 +30,7 @@ OMERO is the client-server image data management platform produced by the [[OME]
 
 ## Connections
 - operatedBy: [[OME]]
-- relatedTo: [[OME File Formats]]
+- relatedTo: [[OME File Formats]] (OMERO natively manages OME-TIFF and OME-Zarr files; Bio-Formats converts proprietary formats to OME on import)
 - implements: [[REMBI]]
 
 ## Resources

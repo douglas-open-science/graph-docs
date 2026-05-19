@@ -26,7 +26,7 @@ medRxiv is a Plan S compliant open access deposit route under [[cOAlition S]]'s 
 
 ## Connections
 - extends: [[arXiv]]
-- relatedTo: [[bioRxiv]]
+- relatedTo: [[bioRxiv]] (medRxiv runs on the same infrastructure as bioRxiv and extends the preprint model to clinical medicine)
 - implements: [[ORCID]]
 - implements: [[DataCite]]
 - recommendedBy: [[cOAlition S]]

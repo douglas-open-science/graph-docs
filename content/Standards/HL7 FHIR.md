@@ -36,11 +36,11 @@ FHIR and [[OMOP CDM]] serve complementary roles. FHIR is the operational and cli
 
 ## Connections
 - endorsedBy: [[EHDS]]
-- relatedTo: [[ANS]]
-- relatedTo: [[OMOP CDM]]
-- relatedTo: [[openEHR]]
-- relatedTo: [[DICOM]]
-- relatedTo: [[CDISC]]
+- relatedTo: [[ANS]] (ANS governs French FHIR implementation guides and national interoperability profiles)
+- relatedTo: [[OMOP CDM]] (FHIR is the operational exchange standard; OMOP CDM is the analytical standard; ETL pipelines convert between the two)
+- relatedTo: [[openEHR]] (bidirectional mapping work for clinical data interoperability)
+- relatedTo: [[DICOM]] (ImagingStudy resource links FHIR records to DICOM imaging studies via WADO-RS)
+- relatedTo: [[CDISC]] (ResearchStudy resource alignment for clinical trial data exchange)
 - implements: [[SNOMED CT]]
 - implements: [[LOINC]]
 - implements: [[ICD-10]]

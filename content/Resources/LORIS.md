@@ -35,8 +35,9 @@ ADNI (Alzheimer's Disease Neuroimaging Initiative) is one of LORIS's earliest la
 
 ## Connections
 - operatedBy: [[MNI]]
-- relatedTo: [[XNAT]], [[Neurobagel]]
-- relatedTo: [[CONP]]
+- relatedTo: [[XNAT]] (LORIS interfaces with XNAT for imaging data exchange)
+- relatedTo: [[Neurobagel]] (LORIS interfaces with Neurobagel for federated cohort search)
+- relatedTo: [[CONP]] (LORIS is one of the primary backend platforms for CONP datasets)
 
 ## Resources
 - https://loris.ca

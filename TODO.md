@@ -16,6 +16,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 ---
 
 ## Open
+- [ ] Revisit OSF, and consider a separate node for Center for Open Science
 - [x] icm/uses and icm/participates overview pages don't show nodes in graph
 - [x] In narrow / phone display, the search and dark toggle shouldn't jump to a right panel, but stay under logo.
 - [x] Consider moving the dday/night toggle somewhere less annoying between widgets.

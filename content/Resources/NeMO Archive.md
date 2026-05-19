@@ -35,7 +35,8 @@ NeMO is the primary repository for [[BICAN]] data. The Human Brain Cell Atlas pr
 - Data transfer is supported via REST API and AWS S3.
 
 ## Connections
-- isPartOf: [[NIH BRAIN Initiative]] / [[BICAN]]
+- isPartOf: [[NIH BRAIN Initiative]]
+- relatedTo: [[BICAN]] (primary archive for BICAN multi-omic single-cell brain atlas datasets)
 
 ## Resources
 - https://nemoarchive.org

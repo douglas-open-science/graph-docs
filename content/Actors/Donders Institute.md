@@ -33,8 +33,7 @@ The Donders Institute at Radboud University (Nijmegen, Netherlands) is a neurosc
 - [FieldTrip](https://www.fieldtriptoolbox.org) is an open-source MEG/EEG/iEEG analysis toolbox developed at Donders with native [[BIDS]] support and active contributions to [[BIDS]] extension proposals for electrophysiology.
 
 ## Connections
-- isPartOf: [[EBRAINS]]
-- isPartOf: [[EOSC]]
+- relatedTo: [[EBRAINS]] (major data contributor; deposits open datasets and contributes to EBRAINS service development)
 
 ## Resources
 - https://www.ru.nl/en/donders-institute

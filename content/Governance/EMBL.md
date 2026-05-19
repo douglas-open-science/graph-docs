@@ -33,10 +33,10 @@ EMBL-EBI operates the core European data infrastructure for life sciences, inclu
 
 ## Connections
 - isPartOf: [[ELIXIR]]
-- relatedTo: [[Euro-BioImaging]]
-- relatedTo: [[BBMRI-ERIC]]
-- relatedTo: [[EATRIS]]
-- relatedTo: [[ECRIN]]
+- relatedTo: [[Euro-BioImaging]] (EMBL Heidelberg hosts the Euro-BioImaging Bio-Hub for bioimaging data)
+- relatedTo: [[BBMRI-ERIC]] (EMBL-EBI collaborates on biobanking data standards and infrastructure)
+- relatedTo: [[EATRIS]] (EMBL contributes to translational research data infrastructure)
+- relatedTo: [[ECRIN]] (EMBL-EBI contributes to clinical research data interoperability)
 
 ## Resources
 - https://www.embl.org

@@ -28,7 +28,7 @@ The NDA covers neuroimaging, genomics, clinical assessments, cognitive measures,
 The flagship dataset is the Adolescent Brain Cognitive Development (ABCD) Study, a longitudinal multisite study of brain development in approximately 10,000 children recruited at ages 9 to 10 across 21 US sites. Other major hosted studies include the Human Connectome Project Development (HCP-D), the Healthy Brain and Cognitive Development (HBCD) study, and numerous NIMH-funded R01 and clinical trial datasets.
 
 ## Connections
-- fundedBy: [[NIH BRAIN Initiative]] (for brain development data mandates)
+- fundedBy: [[NIH BRAIN Initiative]]
 - recommendedBy: [[NIH Open Science Policy]]
 
 ## Resources

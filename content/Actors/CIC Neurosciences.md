@@ -32,9 +32,9 @@ The CIC-1422 is under dual supervision by Inserm (scientific governance) and AP-
 
 ## Connections
 - operatedBy: [[Paris Brain Institute]]
-- relatedTo: [[AP-HP]]
-- relatedTo: [[NeurATRIS]]
-- relatedTo: [[iCRIN]]
+- relatedTo: [[AP-HP]] (co-governing partner of CIC-1422; patients recruited from AP-HP neurology services at Pitié-Salpêtrière)
+- relatedTo: [[NeurATRIS]] (CIC-1422 supports NeurATRIS Phase I/II trial endpoints for neurological biotherapies)
+- relatedTo: [[iCRIN]] (iCRIN uses CIC-1422 as its operational backbone for trial conduct and regulatory support)
 - isPartOf: [[F-CRIN]]
 - isPartOf: [[ECRIN]]
 - implements: [[REDCap]]

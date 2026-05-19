@@ -27,8 +27,9 @@ Key areas include instrument QC, metadata standards, image quality metrics, fluo
 - Community resources are hosted at forum.image.sc, an open discussion platform.
 
 ## Connections
-- relatedTo: [[OME]], [[Euro-BioImaging]]
-- relatedTo: [[GT-GeDeM]]
+- relatedTo: [[OME]] (QUAREP-LiMi develops QC standards compatible with OME metadata frameworks and tool ecosystem)
+- relatedTo: [[Euro-BioImaging]] (Euro-BioImaging nodes participate in QUAREP-LiMi instrument QC standardisation)
+- relatedTo: [[GT-GeDeM]] (GT-GeDeM is the French community counterpart implementing QUAREP-LiMi guidelines)
 
 ## Resources
 - https://quarep.org

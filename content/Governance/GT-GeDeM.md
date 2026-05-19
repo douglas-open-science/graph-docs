@@ -28,8 +28,8 @@ GT-GeDeM is one of several working groups within RTmfm. The WG-Quality Control /
 
 ## Connections
 - isPartOf: [[RTmfm]]
-- relatedTo: [[QUAREP-LiMi]]
-- relatedTo: [[France BioImaging]]
+- relatedTo: [[QUAREP-LiMi]] (GT-GeDeM is the French community counterpart implementing QUAREP-LiMi microscopy QC guidelines in French platforms)
+- relatedTo: [[France BioImaging]] (GT-GeDeM partners with France BioImaging for imaging platform data management standards and training)
 
 ## Resources
 - https://rtmfm.cnrs.fr/gt/gt-gedem/
