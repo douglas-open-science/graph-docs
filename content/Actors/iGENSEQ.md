@@ -38,7 +38,7 @@ iGENSEQ is [[Paris Brain Institute]]'s next-generation sequencing (NGS) platform
 - operatedBy: [[Paris Brain Institute]]
 - endorsedBy: [[IBiSA]]
 - isPartOf: [[France Génomique]]
-- relatedTo: [[Banque ADN et Cellules]]
+- relatedTo: [[Banque ADN et Cellules]] (primary downstream user of banked DNA and RNA for sequencing)
 - registeredIn: [[NCBI GEO]]
 
 ## Resources

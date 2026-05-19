@@ -34,8 +34,8 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [x] Audit remaining labels (full review of `REVIEW_PREDICATES.md`, ~70 files fixed)
 - [x] Run `phase7_predicates.sh` (single-target label batch replacements)
 - [x] Fix remaining 16 entries from final `REVIEW_PREDICATES.md` pass (false positives from stale FORMAL list fixed in `phase6_review.sh`; genuine remaining issues resolved)
-- [ ] **Review `relatedTo:` lines** — many can be refined to `accepts:`, `outputs:`, or `implements:`. Incremental; can be done during normal content editing.
-- [ ] **Forward-direction completeness** — removed reverse-direction lines need their inverse added to the other node. Key gaps: `Required by:` removals need `accepts:`/`requires:` in depending nodes; `Endorses:` removals need `recommendedBy:` in endorsed resources; `Produces:`/`Governs:` removals need `producedBy:` in specification nodes.
+- [ ] **Review `relatedTo:` lines** — parenthetical annotations are now encouraged on `relatedTo:` lines to specify the nature of the relationship (rule added to CONTRIBUTING.md). Restore context to stripped lines where useful. Incremental; best done during normal content editing.
+- [ ] **Forward-direction completeness** — `produces:` occurrences resolved: genuine relationships inverted to `producedBy:` in target nodes; incorrect claims (CNIL, CNRS Open Science, Code de la Santé Publique, data.gouv.fr) replaced with `relatedTo:`. Remaining gap: `Required by:` removals need `accepts:`/`requires:` in depending nodes.
 
 ### Content — new nodes
 |                                       |               |                                                                                                                                                                                                                                        |                                                                                                                                                                                                                                    |

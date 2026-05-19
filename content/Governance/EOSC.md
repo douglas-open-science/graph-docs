@@ -21,8 +21,8 @@ EOSC (European Open Science Cloud) is the EU's federated infrastructure for rese
 ## Connections
 - implements: [[EC Open Science Policy]]
 - implements: [[FAIR Principles]]
-- relatedTo: [[RDA]]
-- relatedTo: [[ESFRI]]
+- relatedTo: [[RDA]] (research data alliance; mutual open science policy alignment)
+- relatedTo: [[ESFRI]] (EOSC integrates and funds ESFRI research infrastructures)
 
 ## Resources
 - https://eosc.eu

@@ -18,7 +18,6 @@ tags:
 The BIDS Steering Group is the independent community governance body for the [[BIDS]] specification, established in October 2019. It oversees the BEP (BIDS Extension Proposal) process, ratifies accepted proposals, maintains the specification, and sets the strategic direction for BIDS development.
 
 ## Connections
-- produces: [[BIDS]]
 
 ## Resources
 - https://bids.neuroimaging.io/governance

@@ -398,7 +398,7 @@ The most common error is writing the predicate from the wrong node. Writing `gov
 | `operatedBy` | custom | Structural | Target institution directly operates this digital resource, distinct from the governing or funding body. |
 | `producedBy` | custom | Structural | The target actor created or maintains this standard, resource, or tool. |
 | `registeredIn` | custom | Structural | Entity's trials, datasets, or identifiers are formally registered in the target system. |
-| `relatedTo` | FAIRsharing | Fallback | Direct relationship exists but no more specific predicate applies. Use sparingly; when in doubt, omit the link rather than weakening the graph with an uninformative edge. |
+| `relatedTo` | FAIRsharing | Fallback | A direct relationship exists but no more specific predicate applies. Use sparingly; when in doubt, omit the link rather than weakening the graph with an uninformative edge. A brief parenthetical annotation is encouraged to specify the nature of the relationship, since the predicate itself does not. For example: `relatedTo: [[GA4GH]] (DUO consent ontology)`. Parentheticals are not needed on any other predicate, where the relationship type is already carried by the predicate name. |
 
 ### Wikilinks in body prose
 Wikilinks in the Overview and descriptive sections are permitted only when the target is a direct dependency or governance relationship intrinsic to explaining the node. A link in body prose that could be removed without making the sentence less accurate is a weak link and should be removed.

@@ -38,7 +38,8 @@ Orphanet is coordinated by INSERM and funded by the European Commission. Europea
 | ORPHA:306695 | CARASIL |
 
 ## Connections
-- isPartOf: [[MONDO]] (ORDO integrated as MONDO sub-hierarchy)
+- producedBy: [[Orphanet]]
+- isPartOf: [[MONDO]]
 - isPartOf: [[OBO Foundry]]
 
 ## Resources

@@ -40,8 +40,8 @@ Informed consent requirements for data and sample collection, right to object to
 The CSP creates the legal constraints within which French open science infrastructure operates: [[Health Data Hub]] data access is governed by CSP Articles L. 1460-1 ff.; [[OPIDoR]] JurisDoR legal resource centre interprets CSP requirements for research data management; [[EHDS]] secondary use rights (from 2029) will modify and complement existing CSP provisions under EU primacy.
 
 ## Connections
-- produces: [[Health Data Hub]], [[AP-HP]] (EDS data access)
-- relatedTo: [[OPIDoR]] JurisDoR
+- relatedTo: [[Health Data Hub]] (provides legal basis for its operations)
+- relatedTo: [[OPIDoR]] (JurisDoR legal resource centre interprets CSP requirements)
 - relatedTo: [[EHDS]]
 
 ## Resources

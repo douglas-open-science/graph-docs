@@ -25,9 +25,9 @@ ENIGMA conducts coordinated neuroimaging and genetics studies across 45+ working
 - ENIGMA maintains harmonised MRI acquisition protocols and standardised processing pipelines for use across contributing sites.
 
 ## Connections
-- relatedTo: [[ADNI]]
-- relatedTo: [[UK Biobank]]
-- relatedTo: [[Human Connectome Project]]
+- relatedTo: [[ADNI]] (ADNI data used across multiple ENIGMA working groups)
+- relatedTo: [[UK Biobank]] (large-scale imaging-genetics resource used in ENIGMA analyses)
+- relatedTo: [[Human Connectome Project]] (HCP atlas used for ENIGMA surface-based analyses)
 
 ## Resources
 - https://enigma.ini.usc.edu

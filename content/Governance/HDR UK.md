@@ -42,11 +42,11 @@ HDR UK implements FAIR principles across its programmes:
 - International alignment is maintained with [[EOSC]], [[GA4GH]], and [[RDA]].
 
 ## Connections
-- relatedTo: [[UK Biobank]]
+- relatedTo: [[UK Biobank]] (key infrastructure in the HDR UK Health Data Research Alliance)
 - implements: [[OMOP CDM]]
-- relatedTo: [[GA4GH]]
-- relatedTo: [[EOSC]]
-- relatedTo: [[RDA]]
+- relatedTo: [[GA4GH]] (GA4GH data access standards used for Trusted Research Environment governance)
+- relatedTo: [[EOSC]] (international alignment for FAIR health data infrastructure)
+- relatedTo: [[RDA]] (research data alliance; metadata and access standards alignment)
 
 ## Resources
 - https://www.hdruk.ac.uk

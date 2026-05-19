@@ -40,7 +40,7 @@ For individual research projects outside the CATI framework, data management is 
 - relatedTo: [[CATI]] (multisite cohort data)
 - isPartOf: [[France Life Imaging]]
 - endorsedBy: [[IBiSA]]
-- relatedTo: [[NeurATRIS]]
+- relatedTo: [[NeurATRIS]] (provides external user access to CENIR equipment for translational studies)
 
 ## Resources
 - https://cenir.institutducerveau.org

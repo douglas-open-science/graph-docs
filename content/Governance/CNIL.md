@@ -40,9 +40,10 @@ CNIL is France's designated supervisory authority under GDPR and participates in
 CNIL works in close coordination with [[ANS]] on health IT standardisation and data security requirements. The [[Code de la Sante Publique]] provides the legislative framework within which CNIL operates for health research, defining the categories of research that require ethics committee approval (CPP or CESREES) alongside CNIL clearance.
 
 ## Connections
-- relatedTo: [[GDPR]]
-- produces: [[Health Data Hub]], [[SNDS]]
-- relatedTo: [[ANS]], [[Health Data Hub]]
+- relatedTo: [[GDPR]] (national supervisory authority)
+- relatedTo: [[Health Data Hub]] (authorises and audits health data processing)
+- relatedTo: [[SNDS]] (grants research access authorisations)
+- relatedTo: [[ANS]] (health IT standardisation coordination)
 - relatedTo: [[Code de la Sante Publique]]
 
 ## Resources

@@ -32,8 +32,7 @@ Institutes that have adopted TOSI-approved Open Science Principles include Hotch
 
 ## Connections
 - isPartOf: [[MNI]]
-- produces: [[C-BIG]]
-- produces: [[LORIS]]
+- implements: [[LORIS]]
 - relatedTo: [[CONP]]
 
 ## Resources

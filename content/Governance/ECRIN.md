@@ -37,8 +37,8 @@ ECRIN is part of the ESFRI Health Research Infrastructure cluster with [[ELIXIR]
 
 ## Connections
 - isPartOf: [[ESFRI]]
-- relatedTo: [[ClinicalTrials.gov]]
-- relatedTo: [[CTIS]]
+- relatedTo: [[ClinicalTrials.gov]] (registration of ECRIN-supported multinational clinical trials)
+- relatedTo: [[CTIS]] (EU clinical trials portal; ECRIN provides training and submission support)
 
 ## Resources
 - https://ecrin.org

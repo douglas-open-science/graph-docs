@@ -27,7 +27,6 @@ RRIDs are assigned across six resource categories:
 - Service platforms and core facilities (e.g. imaging facilities, sequencing centres, biobanks) carry identifiers in the format RRID:SCR_xxxxxx, enabling citation of the specific facility or service used in a study.
 
 ## Connections
-- produces: [[RRID]] system
 
 ## Resources
 - https://neuinfo.org

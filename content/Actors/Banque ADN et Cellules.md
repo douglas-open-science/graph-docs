@@ -38,10 +38,10 @@ The Banque ADN et Cellules is [[Paris Brain Institute]]'s biological resource ce
 
 ## Connections
 - operatedBy: [[Paris Brain Institute]]
-- relatedTo: [[Code de la Sante Publique]]
-- relatedTo: [[BBMRI-ERIC]]
+- relatedTo: [[Code de la Sante Publique]] (regulatory framework for French biobank authorisation and sample governance)
+- relatedTo: [[BBMRI-ERIC]] (European biobank network; ICM biobank is a contributing node)
 - endorsedBy: [[IBiSA]]
-- relatedTo: [[iGENSEQ]]
+- relatedTo: [[iGENSEQ]] (ICM sequencing platform for genomic analyses on banked samples)
 
 ## Resources
 - https://banqueadn.institutducerveau.org

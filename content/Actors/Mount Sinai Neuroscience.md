@@ -31,13 +31,12 @@ Mount Sinai serves as a lead site in the NIMH-funded PsychENCODE Consortium, a 1
 Mount Sinai researchers participate in [[ENIGMA Consortium]] working groups, including ENIGMA-Psychosis, contributing neuroimaging and genetics data to large-scale federated meta-analyses.
 
 ### Center for Disease Neurogenomics
-Large-scale multi-ethnic genomic studies using population biobanks:
-- relatedTo: [[UK Biobank]] (imaging and genetics)
+Large-scale multi-ethnic genomic studies using population biobanks including [[UK Biobank]] for imaging and genetics data.
 - BioMe (Mount Sinai's own biobank, ~60,000 participants)
 
 ## Connections
-- relatedTo: [[Synapse AMP-AD]]
-- relatedTo: [[ENIGMA Consortium]]
+- relatedTo: [[Synapse AMP-AD]] (primary archive for CommonMind and PsychENCODE multiomics datasets)
+- relatedTo: [[ENIGMA Consortium]] (contributes neuroimaging and genetics data to working groups)
 
 ## Resources
 - https://icahn.mssm.edu/research/friedman

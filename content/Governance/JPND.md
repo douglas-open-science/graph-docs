@@ -33,8 +33,8 @@ JPND has established an Ethics Board addressing open data and responsible conduc
 JPND is also a member of the EBRA (European Brain Research Area) project, which coordinated European and global brain initiatives including HBP/EBRAINS, ERA-Net NEURON, and [[ENIGMA Consortium]].
 
 ## Connections
-- isPartOf: [[EOSC]] (alignment)
-- relatedTo: [[EBRAINS]]
+- relatedTo: [[EOSC]] (JPND data sharing aligns with EOSC open science infrastructure)
+- relatedTo: [[EBRAINS]] (key infrastructure partner for neuroimaging data sharing in JPND-funded projects)
 
 ## Resources
 - https://neurodegenerationresearch.eu

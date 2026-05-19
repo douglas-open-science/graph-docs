@@ -36,9 +36,9 @@ BBMRI-ERIC is part of the ESFRI Health and Food Research Infrastructure cluster 
 
 ## Connections
 - isPartOf: [[ESFRI]]
-- relatedTo: [[GA4GH]]
-- relatedTo: [[IRDIRC]]
-- relatedTo: [[BNDMR]]
+- relatedTo: [[GA4GH]] (DUO consent ontology used in BBMRI Negotiator access platform)
+- relatedTo: [[IRDIRC]] (rare disease research community alignment)
+- relatedTo: [[BNDMR]] (French rare disease registry; BBMRI-ERIC.fr interoperability)
 
 ## Resources
 - https://www.bbmri-eric.eu

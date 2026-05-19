@@ -28,8 +28,10 @@ PICT-IBiSA (Plateforme d'Imagerie Cellulaire et Tissulaire) provides 40+ microsc
 - BioImageIT is an open-source framework for integration of image data management with analysis, developed in collaboration with France BioImaging and Inria.
 
 ## Connections
-- nationalNodeOf: [[France BioImaging]], [[Euro-BioImaging]]
-- relatedTo: [[QUAREP-LiMi]], [[GT-GeDeM]]
+- nationalNodeOf: [[France BioImaging]]
+- nationalNodeOf: [[Euro-BioImaging]]
+- relatedTo: [[QUAREP-LiMi]] (participates in QC and metadata working groups for microscopy)
+- relatedTo: [[GT-GeDeM]] (bioimaging data management working group)
 
 ## Resources
 - https://www.institut-curie.org

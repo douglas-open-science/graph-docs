@@ -27,7 +27,9 @@ Phase 1 focused on the marmoset brain atlas at molecular, cellular, circuit, and
 Phase 2 extends toward human brain imaging at population scale, with multi-site neuroimaging studies across Japanese research institutes. It includes psychiatric disorder datasets covering schizophrenia, depression, ASD, and OCD as part of the SRPBS Multi-Disorder Neuroimaging Dataset, deposited on [[OpenNeuro]].
 
 ## Connections
-- registeredIn: [[OpenNeuro]] (SRPBS dataset)
+- producedBy: [[RIKEN CBS]]
+- fundedBy: [[AMED]]
+- registeredIn: [[OpenNeuro]]
 
 ## Resources
 - https://brainminds.jp/en/ (programme overview)

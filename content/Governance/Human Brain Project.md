@@ -46,9 +46,9 @@ The HBP established FAIR data sharing practices in neuroscience at a European sc
 - **2023**: HBP project concluded; EBRAINS continues as independent ERIC candidate
 
 ## Connections
-- relatedTo: [[EBRAINS]]
-- relatedTo: [[openMINDS]]
-- relatedTo: [[UBERON]]
+- relatedTo: [[EBRAINS]] (primary legacy infrastructure created by the HBP)
+- relatedTo: [[openMINDS]] (EBRAINS metadata framework developed within the HBP)
+- relatedTo: [[UBERON]] (HBP contributed significantly to brain region annotation using UBERON terms)
 
 ## Resources
 - https://www.humanbrainproject.eu
