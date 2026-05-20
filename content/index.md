@@ -34,13 +34,13 @@ This graph collects that information in one place and maps the connections from 
 <span><span class="node-dot" style="background:var(--color-node-governance)"></span>Governance</span>
 </div>
 
-## Interoperable connections
-Each node is one of these entities in the open science ecosystem, and each connection represents a predicated relationship: a repository accepts data in a standard format, a working group governs a specification, or a repository is recommended by a policy. The graph currently covers 235 entity nodes across four directories, 20 Perspectives and a [[glossary]].
+## How the graph is wired
+Each node is one of these entities in the open science ecosystem, and each connection represents a labelled relationship: a repository *accepts* data in a standard format, a working group *governs* a specification, or a repository is *recommended by* a policy.
 
-The relationships between nodes are created in a Connections sections of each node, or within the body text. The type of relationships are drawn from a controlled predicate vocabulary to support interoperability with other open science registries and knowledge graphs. Because no single standard vocabulary exists that describes the multi-level relationships of our graph, we combine standards terms from [[FAIRsharing]], schema.org, and [[Dublin Core]]. To keep it human understandable, explainations might be added as well. The design rationale and full predicate inventory are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
+The types of relationship are drawn from a controlled vocabulary to support interoperability with other open science registries and knowledge graphs. No single standard covers the multi-level relationships we need, so we combine terms from [[FAIRsharing]], schema.org and [[Dublin Core]], with plain-language explanations where useful. The design and dictionary are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
 
 ## Directories
-Nodes are organised across directories, each with a curated summary.
+The graph currently covers 235 entity nodes organised across four directories, each with a curated summary. A fifth directory, Perspectives, offers 20 domain and geographical overviews rather than entity nodes, and a [[glossary]] provides an A-Z index.ss
 
 | Directory | Description |
 | --------- | ----------- |
@@ -112,7 +112,7 @@ Each node has a YAML frontmatter that can be used to make queries via the Datavi
 | `last_reviewed` | Date of last fact-check pass (`YYYY-MM-DD`)                                                                                                      |
 
 ## Contributing
-The field changes continuously, and so do its standards, tools and actors. The graph changes and with it, and will grow as people contribute and fill in the darker corners. To understand how to contribute, the technical details, rules and conventions can be found in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
+The field changes continuously, and so do its standards, tools and actors. The graph changes with it, and will grow as people contributes. sTo understand how to contribute, the technical details, rules and conventions can be found in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
 
 ## Citing 
 Please cite this work as:
