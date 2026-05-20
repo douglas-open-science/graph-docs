@@ -35,7 +35,7 @@ ICD-10 is the WHO standard classification of diseases, health conditions, and ca
 ## Connections
 - relatedTo: [[OMOP CDM]] (ICD-10 is a core vocabulary in OMOP CDM for condition coding)
 - implements: [[HL7 FHIR]]
-- relatedTo: [[SNOMED CT]] (official WHO cross-map between ICD-10 and SNOMED CT)
+- correspondsWith: [[SNOMED CT]]
 - relatedTo: [[MONDO]] (MONDO maps all ICD-10 disease codes to its unified hierarchy)
 - relatedTo: [[ORDO]] (ORDO cross-maps to ICD-10 for rare disease coding)
 - relatedTo: [[ICD-11]] (ICD-11 supersedes ICD-10; official WHO transition cross-map available)

@@ -43,7 +43,7 @@ UK DRI is a member of the UK Health Data Research Alliance ([[HDR UK]]), enablin
 UK DRI researchers access the Dementias Platform UK (DPUK), an MRC-funded platform providing access to 2M+ individuals across 40+ longitudinal cohort studies, with substantial overlap with [[UK Biobank]] data.
 
 ## Connections
-- relatedTo: [[CURE-ND]] (founding member of the pan-European neurodegeneration research alliance)
+- memberOf: [[CURE-ND]]
 - relatedTo: [[JPND]] (active participant in transnational neurodegeneration funding programme)
 - relatedTo: [[HDR UK]] (member institution of the UK health data research alliance)
 

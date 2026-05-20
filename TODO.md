@@ -38,7 +38,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **Global South.md** — perspective intentionally sparse; expand as new nodes are added. IDOR is the most natural next addition.
 
 ### Predicate vocabulary — Phase 6 (remaining)
-- [ ] **Review `relatedTo:` lines** — parenthetical annotations now encouraged (rule added to CONTRIBUTING.md). Restore context to stripped lines where useful. Incremental; best done during normal content editing.
+- [x] **Review `relatedTo:` lines for sharper predicates** — completed 2026-05-20. Added two new predicates: `correspondsWith:` (symmetric, peer-level formally published terminology cross-map; not for integrative ontology relationships or ETL interoperability) and `memberOf:` (formal consortium or alliance membership without structural containment; less strong than `isPartOf:`). Applied `correspondsWith:` to ICD-10 ↔ SNOMED CT and ICD-11 ↔ SNOMED CT. Applied `memberOf:` to CURE-ND founding members (DZNE, Mission Lucidity, Paris Brain Institute, UK DRI). Fixed three inconsistent predicate uses: `endorsedBy: [[CNIL]]` in Health Data Hub and SNDS (consistent with EDS AP-HP); `endorsedBy: [[EHDS]]` in SNDS; `implements: [[GDPR]]` in Open Brain Consent. **Action required:** add `correspondsWith|memberOf` to the FORMAL variable in `phase6_review.sh`.
 - [ ] **Forward-direction completeness** — `Required by:` removals need `accepts:`/`requires:` in depending nodes.
 
 ### Structural
@@ -48,7 +48,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **SubMOC tag links** — tag links under section headers display only the leaf label (e.g. `institute` instead of `type/institute`). Proper fix requires a custom Quartz component.
 
 ### Build
-- [ ] The selected node in a graph turns a default blue. Instead it should be the color based on its type.
+- [x] **Selected node colour** — resolved 2026-05-20. The `color()` function in `graph.inline.ts` no longer special-cases the current-page node with `--secondary` fill. The current node now receives its type-based fill colour like any other node. A 2px `--secondary` stroke ring added in the Pixi node initialisation loop provides the "you are here" affordance without overriding category. Both changes documented with block comments in `graph.inline.ts` and in QUARTZ.md modification 3.
 
 ---
 

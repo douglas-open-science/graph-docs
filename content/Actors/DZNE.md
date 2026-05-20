@@ -45,7 +45,7 @@ DZNE participates in the [Helmholtz Metadata Collaboration](https://helmholtz-me
 DZNE is an active participant in [[JPND]] (Joint Programme — Neurodegenerative Disease Research), the primary European transnational funding framework for neurodegeneration.
 
 ## Connections
-- relatedTo: [[CURE-ND]] (founding member of the pan-European neurodegeneration research alliance)
+- memberOf: [[CURE-ND]]
 - relatedTo: [[EBRAINS]] (DZNE researchers contribute neuroimaging data, models, and analytical workflows to EBRAINS)
 - relatedTo: [[EOSC]] (DZNE aligns with EOSC via the Helmholtz Metadata Collaboration and EOSC-compatible data practices)
 - relatedTo: [[BBMRI-ERIC]] (DZNE biobanks contribute to BBMRI-ERIC.de, the German BBMRI national node)

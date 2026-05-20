@@ -375,6 +375,8 @@ The practical meaning of interoperability: a node carrying `accepts: [[BIDS]]` u
 
 The full predicate inventory with sources, categories, and directionality is in [Predicate vocabulary](#predicate-vocabulary) below.
 
+The full vocabulary is: `implements`, `accepts`, `outputs`, `recommendedBy`, `extends`, `isPartOf`, `fundedBy`, `requires`, `governedBy`, `endorsedBy`, `nationalNodeOf`, `operatedBy`, `producedBy`, `registeredIn`, `correspondsWith`, `memberOf`, `relatedTo`.
+
 ### Predicate vocabulary
 Every Connections line uses one predicate from this vocabulary. Predicates are camelCase for multi-word terms and lowercase for single-word terms.
 
@@ -400,6 +402,8 @@ The most common error is writing the predicate from the wrong node. Writing `gov
 | `operatedBy` | custom | Structural | Target institution directly operates this digital resource, distinct from the governing or funding body. |
 | `producedBy` | custom | Structural | The target actor created or maintains this standard, resource, or tool. |
 | `registeredIn` | custom | Structural | Entity's trials, datasets, or identifiers are formally registered in the target system. |
+| `correspondsWith` | custom | Structural | Two peer-level standards or terminologies have a jointly maintained, formally published concept-level correspondence document. Symmetric: both nodes carry it pointing at each other. Applies only when both standards bodies co-maintain the mapping and neither is derived from or incorporates the other. Do not use for integrative relationships (where one ontology incorporates another as a source) or for ETL/pipeline interoperability. |
+| `memberOf` | schema.org | Structural | Entity is a recognised formal member of a consortium, alliance, or programme but retains full institutional independence and is not a structural sub-unit. Less strong than `isPartOf:`, which implies structural hierarchy or containment. Based on schema.org `memberOf`. |
 | `relatedTo` | FAIRsharing | Fallback | A direct relationship exists but no more specific predicate applies. Use sparingly; when in doubt, omit the link rather than weakening the graph with an uninformative edge. A brief parenthetical annotation is encouraged to specify the nature of the relationship, since the predicate itself does not. For example: `relatedTo: [[GA4GH]] (DUO consent ontology)`. Parentheticals are not needed on any other predicate, where the relationship type is already carried by the predicate name. |
 
 ### Wikilinks in body prose

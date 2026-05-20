@@ -25,7 +25,7 @@ Since 2020, the HDH has led the standardisation of the [[SNDS]] base to [[OMOP C
 
 ## Connections
 - isPartOf: [[SNDS]]
-- relatedTo: [[CNIL]] (CNIL authorises HDH data processing projects and conducts ongoing data protection oversight)
+- endorsedBy: [[CNIL]]
 - implements: [[OMOP CDM]]
 - implements: [[HL7 FHIR]]
 - isPartOf: [[OHDSI]]
