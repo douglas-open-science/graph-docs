@@ -1,3 +1,10 @@
-.obsidian/*.json
 .obsidian/*
-/*.json
+workspace.json
+workspace-mobile.json
+app.json
+appearance.json
+core-plugins.json
+community-plugins.json
+hotkeys.json
+graph.json
+bookmarks.json
