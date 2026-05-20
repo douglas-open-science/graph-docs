@@ -11,9 +11,10 @@ tags:
 
 ---
 # Open Neuroscience Graph
-Welcome to Open Neuroscience Graph. This graph covers the data standards, for data and repositories, the repositories of datasets, and actors that collect or develop the tools to use them, as well as the networks, workgroups, consortia and policies that govern and coordinate these initiatives.
 
-This graphs allows researchers, data stewards or developers to navigate the relationships between principle, to policy, implementation and artefact (data or tool). Science is a complex and evolving field, and so are it's standards, principles and actors. This tool and the underlying architecture is therefor designed to evolve with it, and I hope is inviting to those who contribute.
+Open neuroscience depends on many data standards across modalities and across the research cycle, supported by repositories, tools, consortia, working groups and policies that define and coordinate them. It is a global effort. Working out which standard applies to your data, which tool implements which policy, which repositories accept which data, or who maintains what, can be very difficult. The answers are scattered across websites and documents, sometimes in technical or institutional language.
+
+This graph collects that information in one place and maps the connections from principle to policy to implementation to artefact (data or tool). This allows researchers, data stewards, developers and policy-makers to see how the pieces fit together, with each entry explained in plain concise language.
 
 <div class="hero-graph-outer">
 <div class="hero-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.5,"centerForce":0.2,"linkDistance":30,"fontSize":0.6,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.9,"removeTags":[]}'></div>
@@ -111,9 +112,9 @@ Each node has a YAML frontmatter that can be used to make queries via the Datavi
 | `last_reviewed` | Date of last fact-check pass (`YYYY-MM-DD`)                                                                                                      |
 
 ## Contributing
-Technical details, rules and conventions for contributing and documenting nodes can be found in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
+The field changes continuously, and so do its standards, tools and actors. The graph changes and with it, and will grow as people contribute and fill in the darker corners. To understand how to contribute, the technical details, rules and conventions can be found in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
 
-## Citing
+## Citing 
 Please cite this work as:
 Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900
 
