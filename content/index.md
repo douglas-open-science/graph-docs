@@ -11,10 +11,9 @@ tags:
 
 ---
 # Open Neuroscience Graph
-Welcome to Open Neuroscience Graph, a map of the open science ecosystem for neuroscience. It covers the data standards, repositories and tools, coordinating networks, policies, and research actors that shape the field today. Whether you are a researcher, data steward or developer, this site can help you understand and navigate the ecosystem.
+Welcome to Open Neuroscience Graph. This graph covers the data standards, for data and repositories, the repositories of datasets, and actors that collect or develop the tools to use them, as well as the networks, workgroups, consortia and policies that govern and coordinate these initiatives.
 
-## Open neuroscience as an interconnected network
-Each entity is a node in the open science network, and each connection represents a typed, verified relationship: a repository accepts data in a standard format, a working group governs a specification, or a repository is recommended by a policy. Relationship types are drawn from a controlled predicate vocabulary combining terms from [[FAIRsharing]], schema.org, and [[Dublin Core]], supplemented by governance-specific predicates, to support interoperability with open science registries and knowledge graphs. The design rationale and full predicate inventory are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md). The graph currently covers 235 entity nodes across four directories, 20 Perspectives and a [[glossary]].
+This graphs allows researchers, data stewards or developers to navigate the relationships between principle, to policy, implementation and artefact (data or tool). Science is a complex and evolving field, and so are it's standards, principles and actors. This tool and the underlying architecture is therefor designed to evolve with it, and I hope is inviting to those who contribute.
 
 <div class="hero-graph-outer">
 <div class="hero-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.5,"centerForce":0.2,"linkDistance":30,"fontSize":0.6,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.9,"removeTags":[]}'></div>
@@ -33,6 +32,11 @@ Each entity is a node in the open science network, and each connection represent
 <span><span class="node-dot" style="background:var(--color-node-platform)"></span>Resources</span>
 <span><span class="node-dot" style="background:var(--color-node-governance)"></span>Governance</span>
 </div>
+
+## Interoperable connections
+Each node is one of these entities in the open science ecosystem, and each connection represents a predicated relationship: a repository accepts data in a standard format, a working group governs a specification, or a repository is recommended by a policy. The graph currently covers 235 entity nodes across four directories, 20 Perspectives and a [[glossary]].
+
+The relationships between nodes are created in a Connections sections of each node, or within the body text. The type of relationships are drawn from a controlled predicate vocabulary to support interoperability with other open science registries and knowledge graphs. Because no single standard vocabulary exists that describes the multi-level relationships of our graph, we combine standards terms from [[FAIRsharing]], schema.org, and [[Dublin Core]]. To keep it human understandable, explainations might be added as well. The design rationale and full predicate inventory are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
 
 ## Directories
 Nodes are organised across directories, each with a curated summary.
