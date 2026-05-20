@@ -11,7 +11,6 @@ tags:
   - type/repository
   - domain/electrophysiology
   - domain/behavior
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-05-20
 publish: true
@@ -29,7 +28,7 @@ EMBER is operationally distinct from [[DANDI Archive]] but uses DANDI as its und
 - fundedBy: [[NIH BRAIN Initiative]]
 - implements: [[NWB]]
 - implements: [[BIDS]]
-- relatedTo: [[DANDI Archive]] (uses DANDI as storage infrastructure; datasets discoverable through both portals)
+- relatedTo: [[DANDI Archive]] (uses DANDI as storage infrastructure with datasets discoverable through both portals)
 - relatedTo: [[Center for Open Neuroscience]] (Dartmouth/CON is a co-developing institution)
 
 ## Resources

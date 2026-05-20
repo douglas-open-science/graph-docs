@@ -114,5 +114,9 @@ Technical details, rules and conventions for contributing and documenting nodes 
 Please cite this work as:
 Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900
 
+## Registrations
+[[FAIRsharing]] ID: https://fairsharing.org/8243
+[[ELIXIR]] bio.tools ID: https://bio.tools/open_neuroscience_graph
+
 ## License
 This work is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Copyright (c) 2026 Stephen Whitmarsh. See [LICENSE.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md) for the full terms.
