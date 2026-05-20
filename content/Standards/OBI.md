@@ -26,7 +26,7 @@ OBI is an OBO Foundry ontology covering the full lifecycle of biomedical experim
 - `OBI:0000299` — datum (a piece of data)
 
 ## Connections
-- isPartOf: [[OBO Foundry]]
+- endorsedBy: [[OBO Foundry]]
 - relatedTo: [[BIDS]] (study-level protocol metadata extensions)
 
 ## Resources

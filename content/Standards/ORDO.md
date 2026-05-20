@@ -40,7 +40,7 @@ Orphanet is coordinated by INSERM and funded by the European Commission. Europea
 ## Connections
 - producedBy: [[Orphanet]]
 - isPartOf: [[MONDO]]
-- isPartOf: [[OBO Foundry]]
+- endorsedBy: [[OBO Foundry]]
 
 ## Resources
 - https://www.orpha.net

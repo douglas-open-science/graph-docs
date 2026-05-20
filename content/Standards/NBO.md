@@ -30,7 +30,7 @@ NBO covers the following domains (examples of terms given for each):
 These terms are used to annotate behavioural data from preclinical phenotyping platforms, to standardise assessment descriptions across multisite clinical cohort studies, and to enable cross-species comparison by bridging human clinical terms with model organism phenotype descriptions.
 
 ## Connections
-- isPartOf: [[OBO Foundry]]
+- endorsedBy: [[OBO Foundry]]
 - relatedTo: [[HPO]] (human phenotype abnormalities), [[UBERON]] (anatomical localisation)
 
 ## Resources

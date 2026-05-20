@@ -16,7 +16,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 ---
 
 ## Open
-- [ ] add predicate annotation [[OBO Foundry]]
+- [x] add predicate annotation [[OBO Foundry]] — `isPartOf` replaced with `endorsedBy` in all nine member ontology nodes (GO, HPO, UBERON, MONDO, ORDO, OBI, Cell Ontology, ChEBI, NBO). OBO Foundry Connections section corrected: invalid multi-target `relatedTo` line removed; `relatedTo: [[GA4GH]]` and `relatedTo: [[INCF]]` added with annotations.
 - [x] Revisit OSF, and consider a separate node for Center for Open Science.
 - [x] icm/uses and icm/participates overview pages don't show nodes in graph
 - [x] In narrow / phone display, the search and dark toggle shouldn't jump to a right panel, but stay under logo.
@@ -55,10 +55,10 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ### To validate
 - https://europepmc.org/
-- https://biii.eu/
-- https://bio.tools/
-- https://irdirc.org/
-- French National Database on Rare Diseases (BNDMR)
+- [x] **bio.tools** — added 2026-05-20. `type/tool`, `domain/multimodal`, `isPartOf: [[ELIXIR]]`. ELIXIR Tools Platform registry; vault registered as biotools:open_neuroscience_graph. Founding year, tool count, and parent_org (University of Southern Denmark) to verify from primary source before setting `verified: true`.
+- **BIII** (https://biii.eu/) — evaluated 2026-05-20. Conditional hold. Passes Test 1 (`domain/bioimaging`). Test 3 generates only `relatedTo` edges without verified ELIXIR membership or BioImage Archive relationship. Re-evaluate once ELIXIR service catalogue entry or BioImage Archive connection is confirmed from primary source.
+- **IRDiRC** (https://irdirc.org/) — already in vault (`Governance/IRDIRC.md`). Confirm node is complete and run through pre-edit gate.
+- **BNDMR** (French National Database on Rare Diseases) — already in vault (`Resources/BNDMR.md`). Confirm node is complete and run through pre-edit gate.
 - Sorbonne University and its open science commitments and portals:
 https://www.sorbonne-universite.fr/en/research-1/research-strategy/commitments-open-science#:~:text=Sorbonne%20University%20is%20committed%20to,soon%20as%20they%20are%20published.
 - ORAD et. https://sante.gouv.fr/systeme-de-sante/numerique-en-sante/espace-europeen-des-donnees-de-sante-eeds/article/ce-que-prevoit-le-reglement-eeds#:~:text=La%20d%C3%A9signation%20d'un%20Organisme,un%20environnement%20de%20traitement%20s%C3%A9curis%C3%A9.

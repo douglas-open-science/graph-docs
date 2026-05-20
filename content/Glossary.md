@@ -64,6 +64,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | BIDS Governance | [[BIDS Steering Group]] |
 | BIDS Steering Group | [[BIDS Steering Group]] |
 | Bio-Formats | [[Bio-Formats]] |
+| bio.tools | [[bio.tools]] |
 | BioImage Archive | [[BioImage Archive]] |
 | Biobanking and Biomolecular Resources Research Infrastructure | [[BBMRI-ERIC]] |
 | bioRxiv | [[bioRxiv]] |
@@ -184,6 +185,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | EHDS | [[EHDS\|European Health Data Space Regulation]] |
 | ELIXIR | [[ELIXIR\|ELIXIR Europe]] |
 | ELIXIR RDMkit | [[RDMkit]] |
+| ELIXIR Tools Registry | [[bio.tools\|ELIXIR Tools Registry]] |
 | ELIXIR-FR | [[IFB\|Institut Français de Bioinformatique]] |
 | EMBL | [[EMBL\|European Molecular Biology Laboratory]] |
 | EMBL-EBI | [[EMBL]] |

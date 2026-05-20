@@ -29,6 +29,7 @@ Open repositories, preprint servers, and publication archives used across resear
 ## Research data management tools and identifiers
 Cross-domain tools for data management planning, persistent identification, and FAIR guidance.
 
+- [[bio.tools]] is the ELIXIR registry of bioinformatics tools, databases, and web services, assigning persistent biotools IDs and using the EDAM ontology to annotate tool function and data types.
 - [[DataCite]] is the international DOI registration agency for research data and software, underpinning [[Zenodo]], [[OpenNeuro]], [[DANDI Archive]], and [[Recherche Data Gouv]].
 - [[FAIRsharing]] is a curated registry of data standards, repositories, and data policies.
 - [[ORCID]] provides persistent digital identifiers for researchers, embedded across repositories, funders, and publishers.

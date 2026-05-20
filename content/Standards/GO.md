@@ -26,7 +26,7 @@ The Gene Ontology is a controlled vocabulary for describing gene product attribu
 
 ## Connections
 - relatedTo: [[ChEBI]] (chemical entity identifiers in molecular function and process terms)
-- isPartOf: [[OBO Foundry]]
+- endorsedBy: [[OBO Foundry]]
 
 ## Resources
 - https://geneontology.org

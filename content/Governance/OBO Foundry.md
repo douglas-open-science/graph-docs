@@ -47,7 +47,8 @@ The following OBO Foundry member ontologies have dedicated nodes:
 OntoBee (https://www.ontobee.org) is the OBO ontology browser. The EBI Ontology Lookup Service (https://www.ebi.ac.uk/ols) is the EMBL-EBI ontology browser supporting all OBO Foundry members. BioPortal (https://bioportal.bioontology.org) is the NCBO ontology portal hosting OBO and non-OBO ontologies. Protégé (https://protege.stanford.edu) is the primary ontology editing tool used by OBO Foundry curators. ROBOT (https://robot.obolibrary.org) is a command-line tool for OBO ontology manipulation and quality control.
 
 ## Connections
-- relatedTo: [[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], [[Cell Ontology]], [[ChEBI]]
+- relatedTo: [[GA4GH]] (OBO Foundry ontologies, including HPO and ORDO, underpin GA4GH data standards such as Phenopackets and VRS)
+- relatedTo: [[INCF]] (parallel governance roles; INCF endorses neuroscience data standards while OBO Foundry certifies biomedical ontologies; several OBO member ontologies are endorsed by INCF for neuroinformatics use)
 
 ## Resources
 - https://obofoundry.org (OBO Foundry portal — full ontology list)

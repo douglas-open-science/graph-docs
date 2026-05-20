@@ -34,7 +34,7 @@ MONDO is an integrated cross-species disease ontology that harmonises major dise
 - relatedTo: [[ICD-11]] (MONDO maps to ICD-11 codes for each disease entity)
 - relatedTo: [[ORDO]] (MONDO integrates ORDO as its primary source for rare disease concepts)
 - relatedTo: [[HPO]] (HPO describes phenotypes; MONDO describes diseases; closely co-developed by the Monarch Initiative)
-- isPartOf: [[OBO Foundry]]
+- endorsedBy: [[OBO Foundry]]
 
 ## Resources
 - https://monarchinitiative.org/disease

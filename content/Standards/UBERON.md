@@ -32,7 +32,7 @@ UBERON provides cross-species brain region terms, enabling comparison across spe
 | UBERON:0001133 | Cerebral cortex |
 
 ## Connections
-- isPartOf: [[OBO Foundry]]
+- endorsedBy: [[OBO Foundry]]
 
 ## Resources
 - https://uberon.org
