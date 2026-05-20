@@ -1,8 +1,9 @@
 ---
 title: Glossary
-type: MOC
 hideInGraph: true
 last_reviewed: 2026-05-13
+tags:
+  - type/MOC
 ---
 
 # Glossary

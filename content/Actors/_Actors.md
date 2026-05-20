@@ -1,10 +1,8 @@
 ---
 hidefolderlist: true
-type: MOC
 hideInGraph: true
 description: "Research institutes, consortia, biobanks, programmes, and research facilities in open neuroscience. Includes Paris Brain Institute, Allen Institute, IBL, UK Biobank, IFB, and France BioImaging."
 tags:
-  - MOC
   - type/MOC
 
 ---

@@ -264,9 +264,18 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     if (val) resolvedNodeColors[tag] = val
   }
 
-  // calculate color
+  // Returns the type-based fill colour for a node.
+  //
+  // Fill colour is determined purely by category (the type/ tag on the node).
+  // The current-page node (nodeId === slug) is NOT special-cased here — it
+  // receives the same colour as any other node of its type. Visual distinction
+  // for the current page is handled by a --secondary stroke ring added to the
+  // Pixi Graphics object in the node initialisation loop below, keeping fill
+  // ("what category am I") and stroke ("am I the page you are on") as
+  // independent concerns. Previously the current node returned --secondary as
+  // its fill, overriding its type colour and making it look like an untyped or
+  // differently-categorised node. Untagged nodes fall back to --gray.
   const color = (d: NodeData) => {
-    if (d.id === slug) return computedStyleMap["--secondary"]
     for (const tag of d.tags) {
       const c = resolvedNodeColors[tag]
       if (c) return c
@@ -490,8 +499,17 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
         }
       })
 
+    // Stroke rings distinguish special node kinds from regular content nodes.
+    // Tag nodes (upstream behaviour, unchanged): 2px --tertiary ring.
+    // Current-page node: 2px --secondary ring. The stroke makes the page you
+    // are currently viewing identifiable without overriding its fill colour.
+    // Previously the current node used --secondary as its fill, which erased
+    // its category colour entirely. Separating fill (category) from stroke
+    // ("current page") preserves both pieces of information simultaneously.
     if (isTagNode) {
       gfx.stroke({ width: 2, color: computedStyleMap["--tertiary"] })
+    } else if (nodeId === slug) {
+      gfx.stroke({ width: 2, color: computedStyleMap["--secondary"] })
     }
 
     nodesContainer.addChild(gfx)

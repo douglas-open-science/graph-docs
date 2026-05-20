@@ -227,7 +227,7 @@ Add a small snippet to the site footer:
 - [x] `robots.txt` present at `quartz/static/robots.txt`
 - [x] Software Heritage archived → `swh:1:rev:5c2132d375da2233e60b5345dd6da92bab807af9`
 - [x] bio.tools registered → `biotools:open_neuroscience_graph`
-- [ ] `w3id.org/openneuroscience` namespace PR submitted and merged
+- [x] `w3id.org/openneuroscience` namespace PR submitted and merged
 - [x] FAIRsharing submitted
 - [ ] Wikidata item created
 - [ ] Internet Archive saved

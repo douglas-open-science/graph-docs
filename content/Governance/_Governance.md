@@ -1,10 +1,8 @@
 ---
 hidefolderlist: true
-type: MOC
 hideInGraph: true
 description: "Open science policies, coordinating networks, and governance frameworks, including EOSC, ELIXIR, FAIR Principles, and GDPR."
 tags:
-  - MOC
   - type/MOC
 
 ---

@@ -1,14 +1,12 @@
 ---
 title: Open Neuroscience
 description: "Knowledge graph of the open neuroscience ecosystem: data standards, platforms, repositories, policies, and governance bodies, with depth in France and Europe."
-type: MOC
 hideInGraph: true
 aliases:
   - Open Neuroscience Graph
   - ONG
   - MOC
 tags:
-  - MOC
   - type/MOC
 
 ---
@@ -70,6 +68,7 @@ Each node is tagged with the type of entity (`#type/`), and its research domain 
 | <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/network\|type/network]] | Coordinating or federating body connecting institutions or services |
 | <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/working-group\|type/working-group]] | Community body that develops specifications or governance norms |
 | [[tags/type/perspective\|type/perspective]] | Navigational overview, not a discrete entity |
+| [[tags/type/MOC\|type/MOC]] | Navigational index or directory listing, not a discrete entity |
 
 ### Entity domain
 

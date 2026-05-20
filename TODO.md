@@ -42,10 +42,13 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **Forward-direction completeness** — `Required by:` removals need `accepts:`/`requires:` in depending nodes.
 
 ### Structural
-- [ ] **`#MOC` vs `#type/MOC`** — inconsistent use across the vault; audit and standardise.
+- [x] **`#MOC` vs `#type/MOC`** — resolved 2026-05-20. Standard is `tags: [type/MOC]` only. Removed flat `type: MOC` frontmatter key and bare `tags: MOC` from all six MOC files (`Glossary.md`, `index.md`, `_Actors.md`, `_Governance.md`, `_Resources.md`, `_Standards.md`). `_Perspectives.md` was already correct.
 - [ ] **MOC.md** — add "Computational neuroscience and reproducibility" structural axis (pending `multimodal` domain decision above).
 - [ ] **Glossary** — DMP guides and similar reference documents are not entities; decide whether and how to index them.
 - [ ] **SubMOC tag links** — tag links under section headers display only the leaf label (e.g. `institute` instead of `type/institute`). Proper fix requires a custom Quartz component.
+
+### Build
+- [ ] The selected node in a graph turns a default blue. Instead it should be the color based on its type.
 
 ---
 

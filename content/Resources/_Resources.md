@@ -1,10 +1,8 @@
 ---
 hidefolderlist: true
-type: MOC
 hideInGraph: true
 description: "Data repositories, software tools, and digital services in open neuroscience, including OpenNeuro, DANDI Archive, EBRAINS, LORIS, and Health Data Hub."
 tags:
-  - MOC
   - type/MOC
 
 ---

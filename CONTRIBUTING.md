@@ -146,6 +146,8 @@ The distinction from `type/fileformat` is functional, not technical: BIDS define
 
 **`type/perspective`** — Not a discrete entity. A navigational lens on the graph representing a geographic region or thematic domain. Used to make the scope and coverage of the vault explicit and filterable. See inclusion criteria Test 2 for conditions on creating a perspective node.
 
+**`type/MOC`** — Not a discrete entity. A navigational index or directory listing file (Map of Content). Used on `_Actors.md`, `_Standards.md`, `_Resources.md`, `_Governance.md`, `_Perspectives.md`, `Glossary.md`, and `index.md`. Never applied to content nodes.
+
 ### Double-typing rule
 A node may carry a primary and a secondary `type/` tag when it genuinely operates in two distinct roles. The primary tag determines directory placement and graph colour. The secondary tag enables filtering for both roles.
 
@@ -281,7 +283,7 @@ Every content node carries at least one tag from each prefix.
 | Standards | `type/fileformat` · `type/ontology` · `type/datamodel` · `type/protocol` |
 | Resources | `type/repository` · `type/tool` |
 | Governance | `type/policy` · `type/principles` · `type/network` · `type/working-group` |
-| Structural | `type/perspective` |
+| Structural | `type/perspective` · `type/MOC` |
 
 A node may carry a primary and a secondary `type/` tag. The primary tag determines directory and graph colour. See the [double-typing rule](#double-typing-rule) for conditions.
 

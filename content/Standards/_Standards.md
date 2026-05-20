@@ -1,10 +1,8 @@
 ---
 hidefolderlist: true
-type: MOC
 hideInGraph: true
 description: "Data format standards, data models, and ontologies for neuroscience, including BIDS, NWB, DICOM, HL7 FHIR, OMOP CDM, and SNOMED CT."
 tags:
-  - MOC
   - type/MOC
 
 ---
