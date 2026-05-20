@@ -95,6 +95,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | CellxGene | [[CELLxGENE]] |
 | CENIR | [[CENIR\|Centre de NeuroImagerie de Recherche]] |
 | Center for Global Clinical Research Data | [[VIVLI]] |
+| Center for Open Neuroscience | [[Center for Open Neuroscience]] |
 | Center for Open Science | [[OSF\|Open Science Framework]] |
 | Centre d'Acquisition et de Traitement des Images | [[CATI]] |
 | Centre d'Investigation Clinique Neurosciences | [[CIC Neurosciences]] |
@@ -127,6 +128,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Comité pour la Science Ouverte | [[CoSO]] |
 | Commission Nationale de l'Informatique et des Libertés | [[CNIL]] |
 | Commissariat à l'énergie atomique et aux énergies alternatives | [[CEA]] |
+| CON | [[Center for Open Neuroscience]] |
 | CONP | [[CONP\|Canadian Open Neuroscience Platform]] |
 | Connectivity Informatics Technology Initiative File Format | [[CIFTI]] |
 | COAR | [[COAR\|Confederation of Open Access Repositories]] |
@@ -185,6 +187,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | ELIXIR-FR | [[IFB\|Institut Français de Bioinformatique]] |
 | EMBL | [[EMBL\|European Molecular Biology Laboratory]] |
 | EMBL-EBI | [[EMBL]] |
+| EMBER | [[EMBER Archive\|Ecosystem for Multi-modal Brain-behavior Experimentation and Research]] |
+| EMBER Archive | [[EMBER Archive]] |
+| Ecosystem for Multi-modal Brain-behavior Experimentation and Research | [[EMBER Archive]] |
 | EMPIAR | [[EMPIAR\|Electron Microscopy Public Image Archive]] |
 | ENA | [[ENA\|European Nucleotide Archive]] |
 | Electron Microscopy Public Image Archive | [[EMPIAR]] |

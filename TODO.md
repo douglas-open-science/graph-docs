@@ -51,8 +51,12 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [x] **re3data** — added 2026-05-15.
 - [x] **Science Europe** — added 2026-05-15.
 - [x] **Open Neuroscience** (open-neuroscience.com) — added 2026-05-15.
+- [x] **Center for Open Neuroscience** (CON) — added 2026-05-20. `type/institute`, `domain/reproducibility`, `domain/multimodal`. Dartmouth College. Produces DataLad (already in vault), co-leads DANDI Archive, maintains NeuroDebian. Director serves on BIDS Steering Committee and NWB TAC. `producedBy:` added to DataLad.md. Added to `_Actors.md`, Reproducibility and Provenance perspective, North America perspective.
+- [x] **EMBER Archive** — added 2026-05-20. `type/repository`, `domain/electrophysiology`, `domain/behavior`, `domain/multimodal`. Official BRAIN Initiative BBQS programme data archive. Developed by JHU/APL, UCLA, UPenn, Dartmouth/CON, MIT. Uses NWB and BIDS; DANDI as storage backend; AWS Open Data. Added to `_Resources.md` (Neurophysiology repositories), North America perspective, Glossary.
+- [ ] **NeuroFedora** — evaluated 2026-05-20. Does not qualify. Volunteer Fedora SIG packaging ~170 neuroscience tools. Fails Test 2 (no data infrastructure) and Test 5 (precedent commits to all Linux neuroscience packaging communities).
+- [ ] **Open Neuroscience Initiative textbook** (Lim 2021, DePaul University) — evaluated 2026-05-20. Does not qualify. A textbook is a publication, not an ecosystem entity.
+- [ ] **Alan Turing Institute** — evaluated 2026-05-20. Does not qualify. Only vault edge is historical hosting of The Turing Way (ended June 2025), already expressed as plain-text `parent_org`. No neuroscience-specific data infrastructure.
 - [ ] **IDOR** (Instituto D'Or de Pesquisa e Ensino, Brazil) — evaluated 2026-05-13. Passes Test 1 (neuroimaging, clinical) and Test 3 (edge: `Partners with: [[BRIDGE]]`, leads Latin America BRIDGE component). Fails Test 2 on current evidence: core facilities (3T MRI, genomics) serve internal research rather than the broader community; no public neuroscience data repository or open dataset documented; "Open D'Or" is an innovation agency, not data infrastructure. Coordination role in BRIDGE is substantive but primarily participatory. Re-evaluate if BRIDGE work produces an open regional data framework, or if neuroimaging infrastructure opens to external researchers.
-- [ ] **Alan Turing Institute** — consider as `type/institute` node. The Turing Way node lists it only as `parent_org` plain text. If added, update The Turing Way Connections section with an `Originally hosted by` link.
 
 ### Content — verification pending
 

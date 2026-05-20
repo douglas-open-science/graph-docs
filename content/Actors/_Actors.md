@@ -19,6 +19,7 @@ This index covers entities with institutional identity: research institutes, mul
 - [[Allen Institute for Brain Science]] co-founded [[NWB]] and produces open-access brain atlases and large-scale electrophysiology datasets archived on [[DANDI Archive]].
 - [[AP-HP]] (Assistance Publique — Hôpitaux de Paris) operates [[EDS AP-HP]] and partners with [[Health Data Hub]] on national health data access.
 - [[CEA]] (Commissariat à l'Énergie Atomique et aux Énergies Alternatives) is a French national research organisation with major neuroscience and neuroimaging activity, operating NeuroSpin and contributing to [[CATI]].
+- [[Center for Open Neuroscience]] (CON) is a Dartmouth College research center that produces [[DataLad]], co-leads the [[DANDI Archive]], and maintains NeuroDebian; its director serves on the [[BIDS]] Steering Committee and the [[NWB]] technical advisory committee.
 - [[Donders Institute]] (Radboud University) is a European open-data pioneer with a mandatory data sharing policy and the home of the FieldTrip MEG/EEG analysis toolbox.
 - [[DZNE]] (German Centre for Neurodegenerative Diseases) is a Helmholtz Association institute, an active contributor to [[EBRAINS]], and a participant in [[JPND]].
 - [[Institut Curie]] is a French comprehensive cancer research centre with major activity in molecular and cellular biology and a participant in French genomics infrastructure.

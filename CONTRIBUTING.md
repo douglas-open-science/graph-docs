@@ -503,7 +503,7 @@ Before publishing a new node:
 - [ ] All cross-references use `[[wikilinks]]` to existing vault nodes
 - [ ] `icm/uses` or `icm/participates` tag added only if substantiated
 - [ ] Node added to the relevant section of `_<Directory>.md`
-- [ ] Abbreviations and significant aliases added to `Glossary.md`
+- [ ] **`Glossary.md` updated** — every new node requires at least two entries: one for the full name and one for each abbreviation or alias. Format: `| Full Name | [[NodeTitle]] |` and `| ABBREV | [[NodeTitle\|Full Name]] |`. The Glossary is strictly alphabetical. Nodes without a natural abbreviation still need their full name entered.
 - [ ] Relevant Perspectives reviewed; node added as inline text where it adds value
 - [ ] All quantitative figures include an approximate date
 - [ ] `verified: true` set after fact-check pass; Resources section contains primary URLs consulted

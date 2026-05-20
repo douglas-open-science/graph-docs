@@ -66,6 +66,7 @@ Archives, management platforms, and format tools for biological microscopy data.
 
 ## Neurophysiology repositories
 - [[DANDI Archive]] is the open archive for neurophysiology data funded by the [[NIH BRAIN Initiative]], requiring [[NWB]] format for all submissions.
+- [[EMBER Archive]] is the official data archive for the [[NIH BRAIN Initiative]]'s BBQS programme, storing multimodal neurophysiological and behavioural datasets using [[NWB]], [[BIDS]], and DANDI storage infrastructure.
 - [[G-Node]] (German Neuroinformatics Node) is the German national neuroinformatics repository for electrophysiology and neuroimaging data.
 
 ## Neuroscience data management tools
