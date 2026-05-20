@@ -8,7 +8,6 @@ aliases:
   - MOC
 tags:
   - type/MOC
-  - MOC
 ---
 # Open Neuroscience Graph
 
