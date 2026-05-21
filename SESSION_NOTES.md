@@ -1,3 +1,4 @@
+ls ~/Library/Application\ Support/Claude/claude_desktop_config.json
 # Session Notes — Vault Work Session 5
 **Date:** 2026-05-20  
 **Status at close:** clean, all open work recorded in TODO.md
