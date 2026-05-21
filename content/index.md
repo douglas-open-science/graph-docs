@@ -46,7 +46,7 @@ The graph currently covers 235 entity nodes organised across four directories, e
 | <span class="node-dot" style="background:var(--color-node-actor)"></span>[[_Actors\|Actors]] | Research institutes, consortia, programmes, biobanks, and research facilities. |
 | <span class="node-dot" style="background:var(--color-node-standard)"></span>[[_Standards\|Standards]] | Data format standards, ontologies, data models, and research protocols. |
 | <span class="node-dot" style="background:var(--color-node-platform)"></span>[[_Resources\|Resources]] | Digital repositories and software tools for managing, sharing, and accessing research data. |
-| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[_Governance\|Governance]] | Coordinating networks, policies, principles, and working groups. |
+| <span style="white-space:nowrap"><span class="node-dot" style="background:var(--color-node-governance)"></span>[[_Governance\|Governance]]</span> | Coordinating networks, policies, principles, and working groups. |
 | [[_Perspectives\|Perspectives]] | Overviews by geography and research or data domain. |
 
 ## Tags
@@ -115,11 +115,12 @@ The field changes continuously, and so do its standards, tools and actors. The g
 
 ## Citing 
 Please cite this work as:
+
 Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900
 
 ## Registrations
-[[FAIRsharing]]: https://fairsharing.org/8243
-[[bio.tools]]: https://bio.tools/open_neuroscience_graph
+- [[FAIRsharing]]: https://fairsharing.org/8243
+- [[bio.tools]]: https://bio.tools/open_neuroscience_graph
 
 ## License
 This work is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Copyright (c) 2026 Stephen Whitmarsh. See [LICENSE.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md) for the full terms.
