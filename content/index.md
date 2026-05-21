@@ -41,13 +41,13 @@ The types of relationship are drawn from a controlled vocabulary to support inte
 ## Directories
 The graph currently covers 235 entity nodes organised across four directories, each with a curated summary. A fifth directory, Perspectives, offers 20 domain and geographical overviews rather than entity nodes, and a [[glossary]] provides an A-Z index.
 
-| Directory                                                                                             | Description                                                                    |
-| ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[_Actors\|Actors]]          | Research institutes, consortia, programmes, biobanks, and research facilities. |
-| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[_Standards\|Standards]] | Data format standards, ontologies, data models, and research protocols.        |
-| <span class="node-dot" style="background:var(--color-node-platform)"></span>[[_Resources\|Resources]] | Digital repositories and tools to manage, share, and access research data.     |
-| [[_Governance\|Governance]]                                                                           | Coordinating networks, policies, principles, and working groups.               |
-| [[_Perspectives\|Perspectives]]                                                                       | Overviews by geography and research or data domain.                            |
+| <span style="display:inline-block;min-width:160px">Directory</span> | Description |
+| --------- | ----------- |
+| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[_Actors\|Actors]] | Research institutes, consortia, programmes, biobanks, and research facilities. |
+| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[_Standards\|Standards]] | Data format standards, ontologies, data models, and research protocols. |
+| <span class="node-dot" style="background:var(--color-node-platform)"></span>[[_Resources\|Resources]] | Digital repositories and tools to manage, share, and access research data. |
+| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[_Governance\|Governance]] | Coordinating networks, policies, principles, and working groups. |
+| [[_Perspectives\|Perspectives]] | Overviews by geography and research or data domain. |
 
 ## Tags
 Each node is tagged with the type of entity (`#type/`), and its research domain or topic (`domain/`). Clicking any tag opens an index of all tagged nodes. 
