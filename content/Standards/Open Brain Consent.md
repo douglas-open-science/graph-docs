@@ -6,7 +6,8 @@ website: https://open-brain-consent.readthedocs.io
 status: active
 founded: 2012
 parent_org: Community initiative
-verified: false
+verified: true
+last_reviewed: 2026-05-21
 tags:
   - type/protocol
   - domain/neuroimaging

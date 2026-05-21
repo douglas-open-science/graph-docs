@@ -38,6 +38,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Alzheimer's Disease Neuroimaging Initiative | [[ADNI]] |
 | Alzheimer's Disease Ontology | [[ADO]] |
 | AMP-AD | [[Synapse AMP-AD]] |
+| ANC | [[ANC\|Austrian NeuroCloud]] |
 | Anatomical Therapeutic Chemical Classification | [[ATC]] |
 | AnnData | [[AnnData\|Annotated Data (h5ad format)]] |
 | ANR | [[ANR Open Science Policy\|Agence Nationale de la Recherche Science Ouverte]] |
@@ -51,6 +52,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | ATC | [[ATC\|Anatomical Therapeutic Chemical Classification]] |
 | ATC/DDD | [[ATC\|Anatomical Therapeutic Chemical Classification]] |
 | Australian Research Data Commons | [[ARDC]] |
+| Austrian NeuroCloud | [[ANC]] |
 | BAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
 | Banque ADN et Cellules | [[Banque ADN et Cellules\|Banque ADN et Cellules ICM]] |
 | Banque ADN ICM | [[Banque ADN et Cellules]] |
@@ -201,6 +203,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Entrepôt de Données de Santé AP-HP | [[EDS AP-HP]] |
 | Entrepôt national de données de recherche | [[Recherche Data Gouv]] |
 | EOSC | [[EOSC\|European Open Science Cloud]] |
+| EPINOV | [[EPINOV\|Improving EPilepsy surgery management and progNOsis using Virtual brain technology]] |
 | ERN-EpiCARE | [[ERN Vocabularies]] |
 | ERN vocabularies | [[ERN Vocabularies]] |
 | ERN-RND | [[ERN Vocabularies]] |
@@ -547,9 +550,13 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | UK DRI | [[UK DRI\|UK Dementia Research Institute]] |
 | UKB | [[UK Biobank]] |
 | UNESCO Open Science Recommendation | [[UNESCO Open Science Recommendation]] |
+| VBT | [[Virtual Brain Twin]] |
 | VCF | [[VCF\|Variant Call Format]] |
 | Variant Call Format | [[VCF]] |
 | Variation Representation Specification | [[VRS]] |
+| VEP | [[EPINOV\|Virtual Epileptic Patient]] |
+| Virtual Brain Twin | [[Virtual Brain Twin]] |
+| Virtual Epileptic Patient | [[EPINOV]] |
 | VIVLI | [[VIVLI\|Center for Global Clinical Research Data]] |
 | Vrije Universiteit | [[Vrije Universiteit Amsterdam]] |
 | Vrije Universiteit Amsterdam | [[Vrije Universiteit Amsterdam]] |

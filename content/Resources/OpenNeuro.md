@@ -30,6 +30,7 @@ Datasets can be accessed via direct web download, the [[DataLad]] CLI (lightweig
 - requires: [[BIDS]]
 - registeredIn: [[DataCite]]
 - implements: [[DataLad]]
+- implements: [[Open Brain Consent]]
 - relatedTo: [[NEMAR]] (NEMAR mirrors OpenNeuro EEG/MEG/iEEG datasets and provides neurophysiology-specific quality tools)
 
 ## Resources

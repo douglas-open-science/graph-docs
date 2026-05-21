@@ -5,11 +5,12 @@ website: https://publicneuro.eu
 status: active
 founded: 2021
 parent_org: Neurobiology Research Unit, Copenhagen University Hospital
-verified: false
-last_reviewed: 2026-05-13
+verified: true
+last_reviewed: 2026-05-21
 tags:
   - type/repository
   - domain/neuroimaging
+  - domain/electrophysiology
 
 ---
 
@@ -23,6 +24,9 @@ Deposit of fully anonymised data is free. Additional services including curation
 
 ## Connections
 - requires: [[BIDS]]
+- relatedTo: [[OpenNeuro]] (companion repository for fully open CC0 data; GDPR-restricted data routes here instead)
+- implements: [[GDPR]]
+- implements: [[Open Brain Consent]]
 
 ## Resources
 - https://publicneuro.eu
