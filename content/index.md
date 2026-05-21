@@ -41,7 +41,7 @@ The types of relationship are drawn from a controlled vocabulary to support inte
 ## Directories
 The graph currently covers 235 entity nodes organised across four directories, each with a curated summary. A fifth directory, Perspectives, offers 20 domain and geographical overviews rather than entity nodes, and a [[glossary]] provides an A-Z index.
 
-| <span style="display:inline-block;">Directory</span>                                       | Description                                                                    |
+| Directory                                                                                                 | Description                                                                    |
 | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
 | <span class="node-dot" style="background:var(--color-node-actor)"></span>[[_Actors\|Actors]]              | Research institutes, consortia, programmes, biobanks, and research facilities. |
 | <span class="node-dot" style="background:var(--color-node-standard)"></span>[[_Standards\|Standards]]     | Data format standards, ontologies, data models, and research protocols.        |
