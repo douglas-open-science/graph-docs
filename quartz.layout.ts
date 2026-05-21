@@ -58,14 +58,16 @@ const graphConfig = {
 }
 const GraphOnContentPages = ConditionalRender({
   component: Component.Graph(graphConfig),
-  // Hide on MOC pages only. Tag and perspective pages are handled in graph.inline.ts.
+  // Suppress on MOC pages. The vault uses the tag system for type classification;
+  // MOC pages carry type/MOC as a tag, not as a standalone frontmatter field.
+  // Tag and perspective pages are handled in graph.inline.ts.
   condition: (props) =>
-    props.fileData.frontmatter?.type !== "MOC",
+    !props.fileData.frontmatter?.tags?.includes("type/MOC"),
 })
 
 const TagListOnContentPages = ConditionalRender({
   component: Component.TagList({ filter: (tag) => HIDDEN_TAGS.has(tag) }),
-  condition: (props) => props.fileData.frontmatter?.type !== "MOC",
+  condition: (props) => !props.fileData.frontmatter?.tags?.includes("type/MOC"),
 })
 
 // components for pages that display a single page (e.g. a single note)

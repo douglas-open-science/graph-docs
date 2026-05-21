@@ -31,7 +31,7 @@ const SchemaOrg: QuartzComponent = ({ fileData, cfg }: QuartzComponentProps) => 
     fileData.frontmatter?.name ??
     slug) as string
   const modified = fileData.dates?.modified?.toISOString() ?? new Date().toISOString()
-  const isMOC = fileData.frontmatter?.type === "MOC"
+  const isMOC = (fileData.frontmatter?.tags as string[] | undefined)?.includes("type/MOC") ?? false
 
   const jsonLd = isMOC
     ? {
