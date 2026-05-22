@@ -11,7 +11,7 @@ Here is a self-contained **Implementation Brief** you can hand to any developer 
 | Zenodo Concept DOI | https://doi.org/10.5281/zenodo.20181900 | ✅ |
 | bio.tools | https://bio.tools/open_neuroscience_graph (`biotools:open_neuroscience_graph`) | ✅ |
 | Software Heritage | `swh:1:rev:5c2132d375da2233e60b5345dd6da92bab807af9` | ✅ |
-| w3id namespace | https://w3id.org/openneuroscience | ⏳ PR pending |
+| w3id | https://w3id.org/openneuroscience/graph | ✅ |
 | FAIRsharing | — | ⏳ to do |
 | Wikidata | — | ⏳ to do |
 | re3data | — | ⏳ optional |
