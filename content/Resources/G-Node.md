@@ -22,6 +22,7 @@ G-Node is a German national neuroinformatics repository and data infrastructure 
 
 ## Connections
 - nationalNodeOf: [[INCF]]
+- accepts: [[BIDS]]
 
 ## Resources
 - https://www.g-node.org

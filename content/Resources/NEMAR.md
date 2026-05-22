@@ -23,6 +23,7 @@ NEMAR adds value over plain [[OpenNeuro]] access through automated data quality 
 
 ## Connections
 - relatedTo: [[OpenNeuro]] (NEMAR is a specialised EEG/MEG/iEEG gateway; datasets auto-mirrored from OpenNeuro within 24h)
+- implements: [[BIDS]]
 - implements: [[DataLad]]
 
 ## Resources

@@ -20,6 +20,7 @@ DANDI is the primary public archive for neurophysiology and systems neuroscience
 
 ## Connections
 - requires: [[NWB]]
+- accepts: [[BIDS]] (BIDS-organised NWB datasets supported via BEP032)
 
 ## Resources
 - https://dandiarchive.org
