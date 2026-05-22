@@ -58,6 +58,7 @@ Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related 
 Archives, management platforms, and format tools for biological microscopy data.
 
 - [[Bio-Formats]] is the [[OME]] Java library for reading over 160 proprietary microscopy file formats, embedded in [[OMERO]], Fiji, and most open-source bioimaging software.
+- [[BIII]] (BioImage Informatics Index / BISE) is the ELIXIR-affiliated community-curated registry of bioimaging software tools, workflows, and training materials, annotated using the EDAM-Bioimaging ontology.
 - [[BioImage Archive]] is the [[EMBL]]-EBI broad-intake repository for all biological image data accompanying publications.
 - [[EMPIAR]] (Electron Microscopy Public Image Archive) is the [[EMBL]]-EBI repository for raw cryo-electron microscopy image data.
 - [[IDR]] (Image Data Resource) is the [[EMBL]]-EBI reference image repository built on [[OMERO]], hosting published microscopy datasets.

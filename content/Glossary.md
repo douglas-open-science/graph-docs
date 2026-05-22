@@ -66,9 +66,13 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | BIDS | [[BIDS\|Brain Imaging Data Structure]] |
 | BIDS Governance | [[BIDS Steering Group]] |
 | BIDS Steering Group | [[BIDS Steering Group]] |
+| BIII | [[BIII\|BioImage Informatics Index]] |
+| BISE | [[BIII\|BioImage Informatics Search Engine]] |
 | Bio-Formats | [[Bio-Formats]] |
 | bio.tools | [[bio.tools]] |
 | BioImage Archive | [[BioImage Archive]] |
+| BioImage Informatics Index | [[BIII]] |
+| BioImage Informatics Search Engine | [[BIII]] |
 | Biobanking and Biomolecular Resources Research Infrastructure | [[BBMRI-ERIC]] |
 | bioRxiv | [[bioRxiv]] |
 | BNDMR | [[BNDMR\|Base Nationale de Données Maladies Rares]] |
