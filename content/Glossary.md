@@ -367,6 +367,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Mutualised Digital Spaces for FAIR Data in Life and Health Sciences | [[MUDIS4LS]] |
 | Nash Family Department of Neuroscience | [[Mount Sinai Neuroscience]] |
 | National Health Data System | [[SNDS]] |
+| National Research Data Infrastructure for Neuroscience | [[NFDI Neuroscience]] |
 | NBO | [[NBO\|Neurobehavior Ontology]] |
 | NCBI ClinVar | [[ClinVar]] |
 | NCBI Database of Single Nucleotide Polymorphisms | [[dbSNP]] |
@@ -395,6 +396,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Neuroimaging Informatics Tools and Resources Clearinghouse | [[NITRC]] |
 | Neuroscience Information Framework | [[NIF]] |
 | Neuroscience Multi-Omic Archive | [[NeMO Archive]] |
+| NFDI Neuroscience | [[NFDI Neuroscience\|National Research Data Infrastructure for Neuroscience]] |
+| NFDI-Neuro | [[NFDI Neuroscience]] |
 | NIF | [[NIF\|Neuroscience Information Framework]] |
 | NIDM | [[NIDM\|Neuroimaging Data Model]] |
 | NIDM-Experiment | [[NIDM]] |

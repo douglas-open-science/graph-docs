@@ -46,6 +46,7 @@ National and European research infrastructure networks, ERICs, data commons, and
 - [[F-CRIN]] (French Clinical Research Infrastructure Network) is the French national partner of [[ECRIN]], federating the CIC network and DRCIs across French university hospital groups.
 - [[INBS]] is the umbrella coordinating all French national biology and health infrastructures, including [[France BioImaging]], [[France Life Imaging]], [[IFB]], and the BIOBANQUES biobank network.
 - [[OpenAIRE]] is the EU open science infrastructure that operates [[Zenodo]], harvests 900+ repositories, and monitors Horizon Europe open-access compliance.
+- [[NFDI Neuroscience]] (NFDI-Neuro) is the neuroscience consortium of the German National Research Data Infrastructure, building FAIR research data management infrastructure for the German neuroscience community in formal partnership with [[EBRAINS]].
 
 ## Health data and regulation
 Legal frameworks, regulatory authorities, health IT standardisation, and health data access governance.

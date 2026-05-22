@@ -27,5 +27,5 @@ Germany's ELIXIR node is de.NBI (German Network for Bioinformatics Infrastructur
 
 ## International Engagement
 
-[[DZNE]] and Forschungszentrum Jülich contribute to [[EBRAINS]], the open brain research platform created by the Human Brain Project. Germany is a founding member of [[JPND]] and a participant in the [[ENIGMA Consortium]]. [[DataLad]], developed at Jülich, underpins the data management layer of [[CONP]] and multiple [[BIDS]]-based data sharing workflows internationally.
+[[DZNE]] and Forschungszentrum Jülich contribute to [[EBRAINS]], the open brain research platform created by the Human Brain Project. Germany is a founding member of [[JPND]] and a participant in the [[ENIGMA Consortium]]. [[DataLad]], developed at Jülich, underpins the data management layer of [[CONP]] and multiple [[BIDS]]-based data sharing workflows internationally. [[NFDI Neuroscience]] (NFDI-Neuro), part of the DFG-funded National Research Data Infrastructure, is the German consortium building FAIR RDM standards, tools, and training for the neuroscience community, in formal partnership with [[EBRAINS]] and co-led by [[G-Node]].
 
