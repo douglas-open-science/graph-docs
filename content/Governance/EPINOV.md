@@ -10,7 +10,7 @@ founded: 2018
 closed: 2023
 parent_org: ANR / PIA3 / INS (INSERM-AMU Marseille)
 tags:
-  - type/initiative
+  - type/programme
   - domain/clinical
   - domain/electrophysiology
 verified: true

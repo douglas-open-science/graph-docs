@@ -111,7 +111,7 @@ Each node has a YAML frontmatter that can be used to make queries via the Datavi
 | `last_reviewed` | Date of last fact-check pass (`YYYY-MM-DD`)                                                                                                      |
 
 ## Contributing
-The field changes continuously, and so do its standards, tools and actors. The graph changes with it, and will grow as people contributes. sTo understand how to contribute, the technical details, rules and conventions can be found in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
+The field changes continuously, and so do its standards, tools and actors. The graph changes with it, and will grow as people contribute. The technical details, rules and conventions to contribute can be found in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
 
 ## Citing 
 Please cite this work as:

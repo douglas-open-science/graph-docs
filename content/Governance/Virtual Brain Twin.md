@@ -8,7 +8,7 @@ status: active
 founded: 2023
 parent_org: EBRAINS / Horizon Europe
 tags:
-  - type/initiative
+  - type/programme
   - domain/clinical
   - domain/electrophysiology
   - domain/multimodal
