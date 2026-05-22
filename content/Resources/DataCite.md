@@ -22,6 +22,7 @@ DataCite is an international non-profit organisation providing persistent identi
 - **Fabrica** (doi.datacite.org) is the DOI registration service used by repositories and data centres to mint and manage DOIs for datasets, software, and other non-publication scholarly outputs.
 - **Metadata Schema** (schema.datacite.org) is the specification defining required and recommended metadata fields for DataCite DOIs. It is aligned with [[Dublin Core]] and [[DCAT]], supports [[ORCID]] for creator identification and [[ROR]] for institutions, and includes typed relationship fields (IsSupplementTo, IsDerivedFrom, IsVersionOf, etc.) that enable machine-readable links between datasets and associated publications or software.
 - **Commons** (commons.datacite.org) is the public search interface for discovering all DataCite-registered research outputs.
+- **Metadata Dashboard** (metadata.datacite.org) is a quality-monitoring tool for evaluating metadata completeness across DataCite repositories and member organisations, identifying opportunities to improve discoverability and impact.
 
 ## Role in the Repository Ecosystem
 Virtually every open repository in this graph uses DataCite DOIs as persistent identifiers for deposited objects:

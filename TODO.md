@@ -28,6 +28,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **Sorbonne University** — open science commitments to evaluate: https://www.sorbonne-universite.fr/en/research-1/research-strategy/commitments-open-science
 
 ### Content — verification
+- [ ] EOSS European Open Science School
 - [ ] **bio.tools** (`Resources/bio.tools.md`) — `verified: false`. Confirm founding year (2015), tool count (27,000+), parent_org (University of Southern Denmark / ELIXIR-DK).
 - [ ] **G-Node** (`Resources/G-Node.md`) — 10-year preservation and GDPR claims from Recherche Data Gouv spreadsheet; verify from G-Node primary source.
 - [ ] **Public-nEUro** (`Resources/Public-nEUro.md`) — founding year and post-2027 funding horizon unconfirmed.
