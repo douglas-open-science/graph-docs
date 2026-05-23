@@ -24,13 +24,13 @@ The Human Brain Project was a 10-year EU FET Flagship initiative (2013–2023), 
 [[EBRAINS]] is the primary legacy of the HBP, a permanent open research infrastructure providing brain atlas and data sharing services, simulation and HPC for computational neuroscience, the openMINDS metadata framework, and Live Papers (interactive reproducible publications).
 
 ### openMINDS
-[[openMINDS]] is the HBP/EBRAINS metadata framework for standardising neuroscience research data and the required metadata schema for depositing data on [[EBRAINS]].
+Development of [[openMINDS]], the metadata framework for neuroscience research products, was initiated within the HBP. It is now maintained independently under the openMetadataInitiative and adopted by [[EBRAINS]] for its Knowledge Graph and Atlas services.
 
 ### UBERON Contributions
 The HBP contributed significantly to the development and application of [[UBERON]] (cross-species anatomy ontology) for brain region annotation in atlases and data models, establishing it as the standard for linking brain structure names across species in computational models and data repositories.
 
 ### Multi-Level Brain Atlas
-The HBP created the Julich Brain Atlas, a cytoarchitectonic probabilistic atlas of the human brain at cellular resolution, integrated into [[EBRAINS]] and freely available. The atlas provides probability maps for 200+ brain areas and is linked to [[UBERON]] anatomy terms.
+The HBP created the Julich Brain Atlas, a cytoarchitectonic probabilistic atlas of the human brain at cellular resolution developed at [[INM Jülich]], integrated into [[EBRAINS]] and freely available. The atlas provides probability maps for 200+ brain areas and is linked to [[UBERON]] anatomy terms.
 
 ### Neuromorphic Computing
 The HBP built two neuromorphic computing platforms, SpiNNaker (Manchester) and BrainScaleS (Heidelberg), available via [[EBRAINS]] for energy-efficient neural simulation, relevant to computational neuroscience and AI hardware research.
@@ -47,7 +47,7 @@ The HBP established FAIR data sharing practices in neuroscience at a European sc
 
 ## Connections
 - relatedTo: [[EBRAINS]] (primary legacy infrastructure created by the HBP)
-- relatedTo: [[openMINDS]] (EBRAINS metadata framework developed within the HBP)
+- relatedTo: [[openMINDS]] (development of openMINDS initiated within the HBP; now an independent community framework)
 - relatedTo: [[UBERON]] (HBP contributed significantly to brain region annotation using UBERON terms)
 
 ## Resources

@@ -322,6 +322,10 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Infrastructures Nationales en Biologie Santé | [[INBS]] |
 | INBS | [[INBS\|Infrastructures Nationales en Biologie Santé]] |
 | INCF | [[INCF\|International Neuroinformatics Coordinating Facility]] |
+| INM | [[INM Jülich\|Institut für Neurowissenschaften und Medizin]] |
+| INM Jülich | [[INM Jülich]] |
+| Institut für Neurowissenschaften und Medizin | [[INM Jülich]] |
+| Institute of Neuroscience and Medicine | [[INM Jülich]] |
 | INSERM CIC-1422 | [[CIC Neurosciences]] |
 | Inserm DSO | [[Inserm Open Science]] |
 | Inserm Open Science | [[Inserm Open Science]] |
@@ -359,7 +363,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Medical Subject Headings | [[MeSH]] |
 | medRxiv | [[medRxiv]] |
 | MeSH | [[MeSH\|Medical Subject Headings]] |
-| MIS | [[SPARC SDS\|SPARC Data Structure]] |
+| MIS | Minimal Information Specification — a separate SPARC semantic metadata scheme, distinct from [[SPARC SDS]] |
 | Mission Lucidity | [[Mission Lucidity]] |
 | MNI | [[MNI\|Montreal Neurological Institute-Hospital]] |
 | MONDO | [[MONDO\|Monarch Disease Ontology]] |

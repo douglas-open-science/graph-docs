@@ -29,3 +29,4 @@ NITRC operates three complementary services. NITRC-R (Resource Registry) is the 
 - https://www.nitrc.org
 - https://nitrc.org/ir/ (NITRC Image Repository)
 - https://doi.org/10.1016/j.neuroimage.2014.02.068 (Kennedy et al. 2016, NeuroImage)
+- https://scicrunch.org/resolver/SCR_003430 ([[RRID]]: SCR_003430)

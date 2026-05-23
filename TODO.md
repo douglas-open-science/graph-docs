@@ -22,16 +22,14 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **IDOR** (Instituto D'Or de Pesquisa e Ensino, Brazil) — evaluated 2026-05-13. Fails Test 2 (core facilities serve internal research). Re-evaluate if BRIDGE produces an open regional data framework or neuroimaging infrastructure opens to external researchers.
 
 ### Content — nodes to add
-- [ ] **Sorbonne University** — open science commitments to evaluate: https://www.sorbonne-universite.fr/en/research-1/research-strategy/commitments-open-science
-- [ ] **INM Jülich** (Institut für Neurowissenschaften und Medizin, Forschungszentrum Jülich) — consider as `type/institute` Actor node; produces [[DataLad]] and [[openMINDS]], contributes to [[EBRAINS]]/FENIX, co-leads [[NFDI Neuroscience]]. Evaluate once NFDI Neuroscience node is settled.
-- [x] ~~RRID registrations~~ — completed 2026-05-21. RRIDs added to 10 nodes: OpenNeuro SCR_005031, REDCap SCR_003445, OMERO SCR_002629, OSF SCR_003238, DataLad SCR_003931, BrainLife.io SCR_020940, Zenodo SCR_004129, NeMO Archive SCR_016152, BIDS SCR_016124, G-Node SCR_007279. Remaining batch in RRID verification pass (see Content verification).
-- [x] ~~**CoreTrustSeal**~~ — node created 2026-05-23. `type/working-group`, `domain/reproducibility`, `domain/multimodal`. Independent certification body for trustworthy data repositories; merger of DSA and WDS, founded 2017; 16 core requirements; versioned on 3-year cycle. Connections: `isPartOf: [[RDA]]`, `relatedTo: [[FAIR Principles]]`. `endorsedBy: [[CoreTrustSeal]]` added to OpenNeuro, DANDI Archive, EGA, Zenodo. Glossary entries added for `CoreTrustSeal` and `CTS`.
-- [ ] **EC AI Office / AI in Science** — evaluate: https://digital-strategy.ec.europa.eu/en/policies/ai-office and https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/artificial-intelligence-ai-science_en. Assess whether AI Office warrants a node or is better referenced as plain text in [[EC Open Science Policy]].
+- [x] ~~**INM Jülich**~~ — node created 2026-05-23. `type/institute`, `domain/reproducibility`, `domain/multimodal`. Institut für Neurowissenschaften und Medizin, Forschungszentrum Jülich (Helmholtz). INM-7 co-produces [[DataLad]]; INM divisions contributed to HBP/[[EBRAINS]] data infrastructure; participant in [[NFDI Neuroscience]]. `producedBy: [[INM Jülich]]` added to DataLad. Glossary entries added for INM, INM Jülich, Institut für Neurowissenschaften und Medizin, Institute of Neuroscience and Medicine.
+- [ ] **Sorbonne University** — evaluated 2026-05-23. Fails Test 2 (open science commitments are institutional compliance, not open neuroscience data infrastructure) and Test 5 (commits to adding every French research university with an open science charter). Close: add the Sorbonne Declaration on Research Data Rights (2020) as plain text reference in the France perspective.
+- [ ] **EC AI Office / AI in Science** — evaluated 2026-05-23. Fails Test 1 (AI Act governance generates no vault-domain tags) and Test 2 (primary activity is general AI regulation, not open neuroscience infrastructure coordination). Close: add as plain text reference in [[EC Open Science Policy]].
 
 ### Content — verification
 - [ ] **EOSS European Open Science School** — evaluate as node.
 - [x] ~~**bio.tools**~~ — verified 2026-05-21. Founded 2015 ✓, 30,000+ tools (updated from 27,000+) ✓, parent_org ELIXIR/SDU ✓.
-- [ ] **RRID verification pass** — confirm and add RRIDs for: XNAT (likely SCR_004733), LORIS (likely SCR_005518), FAIRsharing (likely SCR_003009), NITRC (likely SCR_004621), NIF (likely SCR_003107), DANDI Archive, NeuroVault, NEMAR. Verify each at scicrunch.org before adding.
+- [x] ~~**RRID verification pass**~~ — completed 2026-05-21. All 8 RRIDs confirmed from primary sources at scicrunch.org. Every initial guess was wrong — verification was essential. Confirmed and added: XNAT SCR_003048 (guessed SCR_004733), LORIS SCR_000590 (guessed SCR_005518), FAIRsharing SCR_004177 (guessed SCR_003009), NITRC SCR_003430 (guessed SCR_004621), NIF SCR_002894 (guessed SCR_003107), DANDI Archive SCR_017571, NeuroVault SCR_003806, NEMAR SCR_019100.
 - [ ] **G-Node** (`Resources/G-Node.md`) — 10-year preservation and GDPR claims from Recherche Data Gouv spreadsheet; verify from G-Node primary source.
 - [ ] **Public-nEUro** (`Resources/Public-nEUro.md`) — founding year and post-2027 funding horizon unconfirmed.
 - [ ] **arXiv** — verify Plan S / cOAlition S formal compliance; add `recommendedBy: [[cOAlition S]]` only once confirmed.
@@ -56,7 +54,11 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ### 2026-05-23
 
+- **Audit: SPARC SDS** — full audit 2026-05-23. Four issues corrected: (1) `MIS` alias removed — MIS (Minimal Information Specification) is a separate SPARC standard, not an alias for SDS; Glossary entry corrected. (2) BIDS governance row in comparison table corrected from "INCF / BIDS Steering Group" to "BIDS Steering Group" — INCF endorses but does not govern BIDS. (3) SDS 2.0 (June 2022) and BIDS design lineage added to Overview. (4) `endorsedBy: [[INCF]]` and `relatedTo: [[BIDS]]` added to Connections. `last_reviewed: 2026-05-23` added.
 - **New node: CoreTrustSeal** (`Governance/CoreTrustSeal.md`) — `type/working-group`, `domain/reproducibility`, `domain/multimodal`. Independent certification body for trustworthy data repositories; emerged from merger of DSA and WDS under RDA, founded 2017; 16 core requirements versioned on 3-year cycle (current: 2026-2028). `endorsedBy: [[CoreTrustSeal]]` added to OpenNeuro, DANDI Archive, EGA, Zenodo. Glossary entries added for `CoreTrustSeal` and `CTS`.
+- **New node: INM Jülich** (`Actors/INM Jülich.md`) — `type/institute`, `domain/reproducibility`, `domain/multimodal`. Institut für Neurowissenschaften und Medizin, Forschungszentrum Jülich (Helmholtz). INM-7 co-produces DataLad; INM divisions contributed to HBP/EBRAINS data infrastructure; participant in NFDI Neuroscience. `producedBy: [[INM Jülich]]` added to DataLad. 4 Glossary entries added.
+- **Evaluated, closed: Sorbonne University** — fails Test 2 (compliance not infrastructure) and Test 5 (precedent). Sorbonne Declaration on Research Data Rights added as plain text to France perspective.
+- **Evaluated, closed: EC AI Office** — fails Test 1 and Test 2. Added as plain text reference in EC Open Science Policy.
 
 ### 2026-05-21
 

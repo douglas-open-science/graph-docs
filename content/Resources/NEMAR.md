@@ -29,3 +29,4 @@ NEMAR adds value over plain [[OpenNeuro]] access through automated data quality 
 ## Resources
 - https://nemar.org
 - https://doi.org/10.1093/database/baac096 (Delorme et al. 2022, Database)
+- https://scicrunch.org/resolver/SCR_019100 ([[RRID]]: SCR_019100)

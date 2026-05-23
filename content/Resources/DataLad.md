@@ -21,6 +21,7 @@ DataLad is a free and open-source data management system that brings version con
 
 ## Connections
 - producedBy: [[Center for Open Neuroscience]]
+- producedBy: [[INM Jülich]]
 
 ## Resources
 - https://www.datalad.org

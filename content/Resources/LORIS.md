@@ -44,3 +44,4 @@ ADNI (Alzheimer's Disease Neuroimaging Initiative) is one of LORIS's earliest la
 - https://github.com/aces/Loris (source code)
 - https://demo.loris.ca (public demo instance)
 - https://mcin.ca/technology/loris/ (MCIN overview)
+- https://scicrunch.org/resolver/SCR_000590 ([[RRID]]: SCR_000590)

@@ -27,7 +27,7 @@ EBRAINS is the open neuroscience research infrastructure created by the [[Human 
 - The EBRAINS Knowledge Graph is a semantic graph database linking datasets, models, software, publications, and researchers, queryable via API.
 
 ### Brain Atlases
-The EBRAINS Human Brain Atlas includes the Julich Brain Atlas (JBA), a probabilistic cytoarchitectonic atlas of 200+ cortical and subcortical areas developed at Forschungszentrum Jülich, as well as mouse, rat, macaque, and other species atlases. Brain region annotations use [[UBERON]] for cross-species interoperability, and all atlases are accessible via the EBRAINS Interactive Atlas Viewer.
+The EBRAINS Human Brain Atlas includes the Julich Brain Atlas (JBA), a probabilistic cytoarchitectonic atlas of 200+ cortical and subcortical areas developed at [[INM Jülich]], as well as mouse, rat, macaque, and other species atlases. Brain region annotations use [[UBERON]] for cross-species interoperability, and all atlases are accessible via the EBRAINS Interactive Atlas Viewer.
 
 ### Simulation and HPC
 Neuromorphic Computing provides access to SpiNNaker (Manchester) and BrainScaleS (Heidelberg) neuromorphic hardware platforms. HPC access is provided via FENIX, a federation of five European supercomputing centres (JSC/Jülich, CSCS, CINECA, BSC, and CEA) established by the Human Brain Project specifically to serve EBRAINS. Four of these centres host systems operated by the European High Performance Computing Joint Undertaking (EuroHPC JU), including JUPITER, Europe's first exascale supercomputer deployed at JSC in 2025, making large-scale brain simulation and AI-driven neuroimaging analysis accessible to the neuroscience community. NEST, NEURON, and TVB are simulation engines available via EBRAINS Lab.
@@ -38,7 +38,7 @@ Live Papers are interactive, reproducible scientific publications that embed dat
 ## Connections
 - producedBy: [[Human Brain Project]]
 - isPartOf: [[EOSC]]
-- requires: [[openMINDS]]
+- implements: [[openMINDS]]
 - implements: [[UBERON]]
 
 ## Resources

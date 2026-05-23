@@ -28,3 +28,4 @@ DANDI is the primary public archive for neurophysiology and systems neuroscience
 - https://docs.dandiarchive.org (documentation)
 - https://github.com/dandi/dandi-archive (source code)
 - https://www.dandiarchive.org/handbook/ (submission handbook)
+- https://scicrunch.org/resolver/SCR_017571 ([[RRID]]: SCR_017571)

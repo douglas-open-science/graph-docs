@@ -33,3 +33,4 @@ RRIDs are assigned across six resource categories:
 - https://scicrunch.org (SciCrunch resource registry — RRID resolver)
 - https://neuinfo.org/rin/suggested-data-repositories (recommended repositories)
 - https://www.rrids.org (RRID initiative)
+- https://scicrunch.org/resolver/SCR_002894 ([[RRID]]: SCR_002894)
