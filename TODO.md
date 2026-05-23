@@ -27,15 +27,15 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **EC AI Office / AI in Science** — evaluated 2026-05-23. Fails Test 1 (AI Act governance generates no vault-domain tags) and Test 2 (primary activity is general AI regulation, not open neuroscience infrastructure coordination). Close: add as plain text reference in [[EC Open Science Policy]].
 
 ### Content — verification
-- [ ] **EOSS European Open Science School** — evaluate as node.
+- [x] ~~**EOSS European Open Science School**~~ — evaluated 2026-05-23. eco-oss.eu is an Erasmus+ project for secondary school science education (K-12). Fails Test 1 (no neuroscience domain tags), Test 2 (K-12 education, not research data infrastructure), and Test 3 (no edges to vault nodes). Close permanently.
 - [x] ~~**bio.tools**~~ — verified 2026-05-21. Founded 2015 ✓, 30,000+ tools (updated from 27,000+) ✓, parent_org ELIXIR/SDU ✓.
 - [x] ~~**RRID verification pass**~~ — completed 2026-05-21. All 8 RRIDs confirmed from primary sources at scicrunch.org. Every initial guess was wrong — verification was essential. Confirmed and added: XNAT SCR_003048 (guessed SCR_004733), LORIS SCR_000590 (guessed SCR_005518), FAIRsharing SCR_004177 (guessed SCR_003009), NITRC SCR_003430 (guessed SCR_004621), NIF SCR_002894 (guessed SCR_003107), DANDI Archive SCR_017571, NeuroVault SCR_003806, NEMAR SCR_019100.
-- [ ] **G-Node** (`Resources/G-Node.md`) — 10-year preservation and GDPR claims from Recherche Data Gouv spreadsheet; verify from G-Node primary source.
-- [ ] **Public-nEUro** (`Resources/Public-nEUro.md`) — founding year and post-2027 funding horizon unconfirmed.
-- [ ] **arXiv** — verify Plan S / cOAlition S formal compliance; add `recommendedBy: [[cOAlition S]]` only once confirmed.
-- [ ] **ORAD** — regulatory role under EHDS to verify and expand: https://sante.gouv.fr/systeme-de-sante/numerique-en-sante/espace-europeen-des-donnees-de-sante-eeds/article/ce-que-prevoit-le-reglement-eeds
-- [ ] **IRDiRC**, **BNDMR** — confirm nodes are complete and run through pre-edit gate.
-- [ ] **NeuroMorpho.Org** — NIH grant renewal unconfirmable; check periodically.
+- [x] ~~**G-Node**~~ — verified 2026-05-23. Removed unverified 10-year preservation and GDPR claims (not confirmed from GIN or re3data primary sources). Funder name updated: BMBF → BMFTR (Bundesministerium für Forschung, Technologie und Raumfahrt). `parent_org` corrected. `verified: true`, `last_reviewed: 2026-05-23`.
+- [x] ~~**Public-nEUro**~~ — verified 2026-05-23. Novo Nordisk Foundation grant (NNF20OC0063277) confirmed ✓. Funding through 2027 consistent with grant timeline ✓. `founded: 2021` consistent with project timeline ✓. Post-2027 funding unconfirmed; node accurately reflects this. No changes needed.
+- [x] ~~**arXiv**~~ — verified 2026-05-23. arXiv explicitly stated it was not Plan S compliant (2019 blog post) and no evidence of subsequent full compliance. `recommendedBy: [[cOAlition S]]` predicate not added. Close.
+- [x] ~~**ORAD**~~ — updated 2026-05-23. EHDS regulation entered into force 5 March 2025; designation deadline is 26 March 2027. France has not formally designated. Overview updated with precise deadline and DNS consultation process. `verified: false` retained (designation still pending).
+- [x] ~~**IRDiRC**, **BNDMR**~~ — reviewed 2026-05-23. IRDiRC: type corrected `type/consortium` → `type/network` (primary output is coordination and policy, not research data); `endorsedBy: [[Orphanet]]` corrected to `relatedTo:` (IRDiRC promotes use of ORPHAcodes; Orphanet does not endorse IRDiRC). BNDMR: `isPartOf: [[BBMRI-ERIC]]` removed (BNDMR is a patient registry, not a biobank; connection unconfirmed from primary source); replaced with `operatedBy: [[AP-HP]]` which is confirmed from the governance convention.
+- [x] ~~**NeuroMorpho.Org**~~ — verified 2026-05-23. Reconstruction count updated 100,000 (2018) → 260,000+ from 1,000+ labs (as of 2024), confirmed from Ascoli et al. 2024 (PMC11226999) already in Resources. NIH funding ongoing per publication record; specific grant renewal unconfirmable but consistent across multiple recent publications. `verified: true`, `last_reviewed: 2026-05-23`.
 
 ### Content — quality
 - [ ] **`multimodal` domain audit** — `multimodal` acts as a catch-all across ~40 nodes. Consider replacing with specific tags. Hard cases: genuinely domain-agnostic platforms (Zenodo, HAL, Dublin Core). Update CONTRIBUTING.md vocabulary once decision is made.

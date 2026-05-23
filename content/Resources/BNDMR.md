@@ -20,7 +20,7 @@ BNDMR is the French national patient registry for rare diseases, established und
 
 ## Connections
 - relatedTo: [[Orphanet]] (uses ORPHAcodes as the standard disease coding system)
-- isPartOf: [[BBMRI-ERIC]]
+- operatedBy: [[AP-HP]]
 
 ## Resources
 - https://www.bndmr.fr
