@@ -1,5 +1,11 @@
 Here is a self-contained **Implementation Brief** you can hand to any developer (or AI assistant) with repository access. It assumes a statically-built site (Quartz on GitLab Pages) that rebuilds on every content push.
 
+## Connections
+- registeredIn: [[Zenodo]]
+- registeredIn: [[bio.tools]]
+- registeredIn: [[FAIRsharing]]
+- registeredIn: [[re3data]] (optional)
+
 ---
 
 # Registered Identifiers

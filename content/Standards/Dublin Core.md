@@ -36,6 +36,7 @@ Dublin Core is a metadata standard providing 15 basic elements (title, creator, 
 | `dc:rights` | License | "CC BY 4.0" |
 
 ## Connections
+- relatedTo: [[FAIR Principles]] (Dublin Core's 15 elements form a foundational vocabulary for FAIR-compliant metadata description)
 
 ## Resources
 - https://dublincore.org

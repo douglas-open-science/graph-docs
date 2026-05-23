@@ -21,6 +21,10 @@ ROR (Research Organization Registry) is a community-led registry that provides p
 ## How ROR Works
 Each organisation receives a unique ROR ID in the format `https://ror.org/XXXXXXXXX`. ROR records include the official name, aliases, country, organisation type, external identifiers (ISNI, GRID, Wikidata), and relationships to parent and child organisations. The full ROR dataset is openly available under CC0. ROR IDs are resolved at `https://ror.org/<id>` and via a public API.
 
+## Connections
+- relatedTo: [[ORCID]] (ORCID is the complementary persistent identifier for researchers; ROR and ORCID are designed to work together as the person and organisation layers of the PID ecosystem)
+- relatedTo: [[DataCite]] (DataCite is a founding coalition partner co-maintaining ROR and integrates ROR IDs as the standard institution identifier in its metadata schema)
+
 ## Resources
 - https://ror.org
 - https://ror.org/about (ROR overview and governance)
