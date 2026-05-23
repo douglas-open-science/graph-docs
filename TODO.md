@@ -1,5 +1,3 @@
-# TODO
-
 ## How to work on a node
 
 See `CONTRIBUTING.md` for the full editing workflow, pre-edit gate, link discipline rules, and accuracy standards. In brief:
@@ -24,12 +22,16 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **IDOR** (Instituto D'Or de Pesquisa e Ensino, Brazil) — evaluated 2026-05-13. Fails Test 2 (core facilities serve internal research). Re-evaluate if BRIDGE produces an open regional data framework or neuroimaging infrastructure opens to external researchers.
 
 ### Content — nodes to add
-- [ ] **Alan Turing Institute** — consider as `type/institute` node if The Turing Way re-establishes a formal hosting relationship.
 - [ ] **Sorbonne University** — open science commitments to evaluate: https://www.sorbonne-universite.fr/en/research-1/research-strategy/commitments-open-science
+- [ ] **INM Jülich** (Institut für Neurowissenschaften und Medizin, Forschungszentrum Jülich) — consider as `type/institute` Actor node; produces [[DataLad]] and [[openMINDS]], contributes to [[EBRAINS]]/FENIX, co-leads [[NFDI Neuroscience]]. Evaluate once NFDI Neuroscience node is settled.
+- [x] ~~RRID registrations~~ — completed 2026-05-21. RRIDs added to 10 nodes: OpenNeuro SCR_005031, REDCap SCR_003445, OMERO SCR_002629, OSF SCR_003238, DataLad SCR_003931, BrainLife.io SCR_020940, Zenodo SCR_004129, NeMO Archive SCR_016152, BIDS SCR_016124, G-Node SCR_007279. Remaining batch in RRID verification pass (see Content verification).
+- [x] ~~**CoreTrustSeal**~~ — node created 2026-05-23. `type/working-group`, `domain/reproducibility`, `domain/multimodal`. Independent certification body for trustworthy data repositories; merger of DSA and WDS, founded 2017; 16 core requirements; versioned on 3-year cycle. Connections: `isPartOf: [[RDA]]`, `relatedTo: [[FAIR Principles]]`. `endorsedBy: [[CoreTrustSeal]]` added to OpenNeuro, DANDI Archive, EGA, Zenodo. Glossary entries added for `CoreTrustSeal` and `CTS`.
+- [ ] **EC AI Office / AI in Science** — evaluate: https://digital-strategy.ec.europa.eu/en/policies/ai-office and https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/artificial-intelligence-ai-science_en. Assess whether AI Office warrants a node or is better referenced as plain text in [[EC Open Science Policy]].
 
 ### Content — verification
-- [ ] EOSS European Open Science School
-- [ ] **bio.tools** (`Resources/bio.tools.md`) — `verified: false`. Confirm founding year (2015), tool count (27,000+), parent_org (University of Southern Denmark / ELIXIR-DK).
+- [ ] **EOSS European Open Science School** — evaluate as node.
+- [x] ~~**bio.tools**~~ — verified 2026-05-21. Founded 2015 ✓, 30,000+ tools (updated from 27,000+) ✓, parent_org ELIXIR/SDU ✓.
+- [ ] **RRID verification pass** — confirm and add RRIDs for: XNAT (likely SCR_004733), LORIS (likely SCR_005518), FAIRsharing (likely SCR_003009), NITRC (likely SCR_004621), NIF (likely SCR_003107), DANDI Archive, NeuroVault, NEMAR. Verify each at scicrunch.org before adding.
 - [ ] **G-Node** (`Resources/G-Node.md`) — 10-year preservation and GDPR claims from Recherche Data Gouv spreadsheet; verify from G-Node primary source.
 - [ ] **Public-nEUro** (`Resources/Public-nEUro.md`) — founding year and post-2027 funding horizon unconfirmed.
 - [ ] **arXiv** — verify Plan S / cOAlition S formal compliance; add `recommendedBy: [[cOAlition S]]` only once confirmed.
@@ -52,47 +54,50 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ## Completed
 
+### 2026-05-23
+
+- **New node: CoreTrustSeal** (`Governance/CoreTrustSeal.md`) — `type/working-group`, `domain/reproducibility`, `domain/multimodal`. Independent certification body for trustworthy data repositories; emerged from merger of DSA and WDS under RDA, founded 2017; 16 core requirements versioned on 3-year cycle (current: 2026-2028). `endorsedBy: [[CoreTrustSeal]]` added to OpenNeuro, DANDI Archive, EGA, Zenodo. Glossary entries added for `CoreTrustSeal` and `CTS`.
+
 ### 2026-05-21
 
-- **New nodes** — EPINOV (`type/programme`, `domain/clinical`, `domain/electrophysiology`), Virtual Brain Twin (`type/programme`, `domain/clinical`, `domain/multimodal`), ANC / Austrian NeuroCloud (`type/tool`, `domain/multimodal`, first European Neurobagel node), BIII (`type/tool`, `domain/bioimaging`, ELIXIR service confirmed).
+- **New nodes** — EPINOV (`type/programme`, `domain/clinical`, `domain/electrophysiology`), Virtual Brain Twin (`type/programme`, `domain/clinical`, `domain/multimodal`), ANC / Austrian NeuroCloud (`type/tool`, `domain/multimodal`, first European Neurobagel node), BIII (`type/tool`, `domain/bioimaging`, ELIXIR service confirmed), NFDI Neuroscience (`type/network`, `domain/reproducibility`).
 - **New nodes (earlier in session)** — Science Europe, re3data, Open Neuroscience (open-neuroscience.com), COAR, OpenDOAR. All added to relevant MOC files, Perspectives, and Glossary.
-- **Fixed: `type/initiative` → `type/programme`** — EPINOV and Virtual Brain Twin corrected to the controlled vocabulary type. Other `type/initiative` nodes (EEG101, BRIDGE, ABDN, ALBA Network, Open Science NL) were already correctly `type/programme` from Phase 3.
-- **Fixed: Quartz `type/MOC` tag detection** — `quartz.layout.ts` and `SchemaOrg.tsx` conditions changed from `frontmatter.type === "MOC"` to `frontmatter.tags?.includes("type/MOC")`. The vault never used a standalone `type:` field; the stale check silently passed for every page, re-enabling the sidebar graph on index.md and MOC pages.
-- **Fixed: graph label persistence bug** — `renderLabels()` in `graph.inline.ts` now tweens non-active labels to `restingAlpha` (computed from `currentTransform`) rather than `n.label.alpha`. The previous code froze labels at alpha 1 after hover because `n.label.alpha` was already 1 at `pointerleave`. Also: hovered node AND direct neighbours now show labels on hover (`n.active` condition replaces `hoveredNodeId === nodeId`). Documented in QUARTZ.md modifications 4 and 5.
-- **Hero graph** — full-vault graph embedded in `index.md` below "Open neuroscience as an interconnected network". `graph.inline.ts` extended to scan `.hero-graph-container` elements. CSS in `custom.scss`. Missing `scale` parameter bug fixed. Documented in QUARTZ.md modification 5.
-- **FAIR registration** — w3id `https://w3id.org/openneuroscience/graph` confirmed and added to `index.md` Registrations and `FAIR registration.md` table. Zenodo DOI `https://doi.org/10.5281/zenodo.20181900` confirmed as correct Concept DOI across all files. FAIR registration checklist updated.
-- **Forward-direction completeness** — added missing BIDS/NWB predicates: DANDI Archive (`accepts: [[BIDS]]` via BEP032), NEMAR (`implements: [[BIDS]]`), G-Node (`accepts: [[BIDS]]`).
-- **Node updates** — Public-nEUro: `domain/electrophysiology` added, `verified: true`, `relatedTo: [[OpenNeuro]]` and `implements: [[GDPR]]` and `implements: [[Open Brain Consent]]` added. Open Brain Consent: `verified: true`. EBRAINS: Simulation and HPC section expanded with FENIX five-centre detail, EuroHPC JU named, JUPITER noted. EPINOV/VBT: style fixes (em-dashes removed, predicates corrected to vocabulary, individual names removed).
-- **Node count** — 239 entity nodes (Actors 41, Standards 56, Resources 74, Governance 68, Perspectives 20).
+- **RRID additions** — confirmed and added to 10 nodes: OpenNeuro SCR_005031, REDCap SCR_003445, OMERO SCR_002629, OSF SCR_003238, DataLad SCR_003931, BrainLife.io SCR_020940, Zenodo SCR_004129, NeMO Archive SCR_016152, BIDS SCR_016124, G-Node SCR_007279.
+- **bio.tools verified** — tool count updated 27,000+ → 30,000+, `verified: true`.
+- **Fixed: `type/initiative` → `type/programme`** — EPINOV and Virtual Brain Twin corrected. Other `type/initiative` nodes already correct from Phase 3.
+- **Fixed: Quartz `type/MOC` tag detection** — `quartz.layout.ts` and `SchemaOrg.tsx` conditions updated to check `frontmatter.tags?.includes("type/MOC")`.
+- **Fixed: graph label persistence bug** — `renderLabels()` tweens non-active labels to `restingAlpha`. Hovered node and direct neighbours now show labels on hover.
+- **Hero graph** — full-vault graph embedded in `index.md`. Missing `scale` parameter bug fixed. Documented in QUARTZ.md.
+- **FAIR registration** — w3id `https://w3id.org/openneuroscience/graph` confirmed; added to `index.md` and `FAIR registration.md`.
+- **Forward-direction completeness** — DANDI Archive (`accepts: [[BIDS]]`), NEMAR (`implements: [[BIDS]]`), G-Node (`accepts: [[BIDS]]`).
+- **Node count** — 240 entity nodes (Actors 41, Standards 56, Resources 74, Governance 69, Perspectives 20).
 - **Evaluated, closed: EuroHPC JU** — no standalone node; relationship expressed as plain text in EBRAINS.md.
 - **Evaluated, closed: Brain-Score** — deferred (see Open).
 - **Evaluated, closed: OSTrails** — deferred (see Open).
-- **Evaluated, closed: iRISE / OSIRIS / TIER2** — out of scope (general science reproducibility policy; no neuroscience connection).
-- **Evaluated, closed: OpenDOAR** — added as a slim node after scope discussion.
 
 ### 2026-05-20
 
-- **OBO Foundry predicate annotation** — `isPartOf: [[OBO Foundry]]` replaced with `endorsedBy: [[OBO Foundry]]` in nine member ontology nodes.
-- **New node: bio.tools** (`Resources/bio.tools.md`) — `type/tool`, `domain/multimodal`. `verified: false` pending primary-source check.
-- **New node: Center for Open Neuroscience** (CON, `Actors/`) — `type/institute`, `domain/reproducibility`, `domain/multimodal`. Dartmouth College.
+- **OBO Foundry predicate annotation** — `isPartOf:` replaced with `endorsedBy:` in nine member ontology nodes.
+- **New node: bio.tools** (`Resources/bio.tools.md`) — `type/tool`, `domain/multimodal`.
+- **New node: Center for Open Neuroscience** (CON, `Actors/`) — `type/institute`, `domain/reproducibility`.
 - **New node: EMBER Archive** (`Resources/`) — `type/repository`, BBQS programme archive; NWB and BIDS.
 - **Evaluated, closed: NeuroFedora, Open Neuroscience Initiative textbook, Alan Turing Institute, Europe PMC** — none qualify.
 
 ### 2026-05-17
 
 - **Taxonomy overhaul** — full audit; 16-type system finalised; `type/initiative` → `type/programme` (21 nodes); `type/terminology` → `type/ontology` (24 nodes); Resources directory renamed from Platforms. CONTRIBUTING.md rewritten. Phase 5–8 scripts run.
-- **Predicate vocabulary Phase 6/7** — ~70 files fixed; `correspondsWith:` and `memberOf:` added; remaining REVIEW_PREDICATES.md pass resolved.
+- **Predicate vocabulary Phase 6/7** — ~70 files fixed; `correspondsWith:` and `memberOf:` added.
 
 ### 2026-05-16
 
 - **Perspectives** — `_Perspectives.md` rewritten; four domain files edited; `hideInGraph: true` propagated to all 20 perspective files.
-- **Quartz** — hero graph overlay, expand button, CSS extensions. `Graph.tsx` expand button config fix.
+- **Quartz** — hero graph overlay, expand button, CSS extensions.
 - **Node fixes** — ADNI, LONI IDA, ENIGMA Consortium.
 - **Evaluated, closed: Neuromatch** — training platform, out of scope.
 
 ### 2026-05-15
 
-- **FAIR registration** — Zenodo DOI minted, Software Heritage archived, bio.tools registered. `SchemaOrg.tsx`, `robots.txt` created.
+- **FAIR registration** — Zenodo DOI minted, Software Heritage archived, bio.tools registered.
 - **Quartz** — graph zoom, mobile layout, dark mode toggle, search bar fixes.
 - **New nodes** — re3data, Science Europe, Open Neuroscience, Protocols.io, OpenDOAR.
 
@@ -101,7 +106,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - **New nodes** — ALBA Network, EEG101, The Turing Way, G-Node, NeuroMorpho.Org, Public-nEUro, EMPIAR, BRIDGE, ABDN. Global South perspective added.
 - **Verification passes** — BRIDGE, ABDN, The Turing Way, G-Node, NeuroMorpho.Org, Public-nEUro, EMPIAR.
 - **Evaluated, closed: scienceplusplus.org/metascience, ISA framework** — out of scope.
-- **DATAVIEW.md** renamed and expanded. index.md tag tables unified.
+- **DATAVIEW.md** renamed and expanded.
 
 ### Earlier
 

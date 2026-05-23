@@ -39,7 +39,7 @@ Each node is one of these entities in the open science ecosystem, and each conne
 The types of relationship are drawn from a controlled vocabulary to support interoperability with other open science registries and knowledge graphs. No single standard covers the multi-level relationships we need, so we combine terms from [[FAIRsharing]], schema.org and [[Dublin Core]], with plain-language explanations where useful. The design and dictionary are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
 
 ## Directories
-The graph currently covers 240 entity nodes organised across four directories, each with a curated summary. A fifth directory, Perspectives, offers 20 domain and geographical overviews rather than entity nodes, and a [[glossary]] provides an A-Z index.
+The graph currently covers 241 entity nodes organised across four directories, each with a curated summary. A fifth directory, Perspectives, offers 20 domain and geographical overviews rather than entity nodes, and a [[glossary]] provides an A-Z index.
 
 | Directory                                                                                                 | Description                                                                    |
 | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |

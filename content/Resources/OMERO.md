@@ -36,3 +36,4 @@ OMERO is the client-server image data management platform produced by the [[OME]
 ## Resources
 - https://www.openmicroscopy.org/omero/
 - https://omero-guides.readthedocs.io
+- https://scicrunch.org/resolver/SCR_002629 ([[RRID]]: SCR_002629)

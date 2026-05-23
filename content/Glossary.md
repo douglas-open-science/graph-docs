@@ -138,15 +138,20 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Commissariat à l'énergie atomique et aux énergies alternatives | [[CEA]] |
 | CON | [[Center for Open Neuroscience]] |
 | CONP | [[CONP\|Canadian Open Neuroscience Platform]] |
+| CoreTrustSeal | [[CoreTrustSeal]] |
 | Connectivity Informatics Technology Initiative File Format | [[CIFTI]] |
 | COAR | [[COAR\|Confederation of Open Access Repositories]] |
 | COAR Notify | [[COAR]] |
 | COAR Vocabularies | [[COAR]] |
 | Confederation of Open Access Repositories | [[COAR]] |
+| Core Trust Seal | [[CoreTrustSeal]] |
+| CoreTrustSeal | [[CoreTrustSeal]] |
+| CTS | [[CoreTrustSeal]] |
 | CoSO | [[CoSO\|Comité pour la Science Ouverte]] |
 | CRAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
 | CSP | [[Code de la Sante Publique\|Code de la Santé Publique]] |
 | CTIS | [[CTIS\|Clinical Trials Information System]] |
+| CTS | [[CoreTrustSeal]] |
 | CTG | [[ClinicalTrials.gov]] |
 | CURE-ND | [[CURE-ND\|Catalysing a United Response in Europe to Neurodegenerative Diseases]] |
 | CZ CELLxGENE | [[CELLxGENE]] |

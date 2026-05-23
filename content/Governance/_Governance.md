@@ -63,6 +63,7 @@ Legal frameworks, regulatory authorities, health IT standardisation, and health 
 ## Data standards and reproducibility
 International bodies that govern technical data standards, interoperability frameworks, and reproducibility infrastructure.
 
+- [[CoreTrustSeal]] is the international peer-review certification framework for trustworthy data repositories, based on 16 Core Requirements aligned with [[FAIR Principles]] and ISO 16363, certifying over 160 repositories worldwide.
 - [[FAIR Principles]] are the 15 Findable, Accessible, Interoperable, and Reusable principles published by Wilkinson et al. in 2016.
 - [[GA4GH]] (Global Alliance for Genomics and Health) governs [[VCF]], [[VRS]], [[Phenopackets]], [[SAM-BAM-CRAM]], and other genomic data sharing standards.
 - [[INCF]] (International Neuroinformatics Coordinating Facility) coordinates and facilitates open neuroscience standards, endorsing [[BIDS]], [[NWB]], [[HED]], [[NIDM]], [[NeuroML]], [[Neo]], and [[SWC]]. Its own products include Neurostars and the INCF TrainingSpace.

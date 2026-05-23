@@ -36,6 +36,7 @@ The Federated EGA initiative extends the EGA model to national nodes, allowing c
 
 ## Connections
 - isPartOf: [[ELIXIR]]
+- endorsedBy: [[CoreTrustSeal]]
 - relatedTo: [[GA4GH]] (EGA uses GA4GH DUO ontology for machine-readable consent terms governing data access conditions)
 
 ## Resources

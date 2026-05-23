@@ -27,3 +27,4 @@ DataLad is a free and open-source data management system that brings version con
 - https://handbook.datalad.org (DataLad Handbook)
 - https://github.com/datalad/datalad
 - https://doi.org/10.21105/joss.03834 (Halchenko et al. 2021, JOSS)
+- https://scicrunch.org/resolver/SCR_003931 ([[RRID]]: SCR_003931)

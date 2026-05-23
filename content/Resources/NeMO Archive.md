@@ -42,3 +42,4 @@ NeMO is the primary repository for [[BICAN]] data. The Human Brain Cell Atlas pr
 - https://nemoarchive.org
 - https://assets.nemoarchive.org (NeMO Analytics workspace)
 - https://nemoarchive.org/data-access-request (controlled access request)
+- https://scicrunch.org/resolver/SCR_016152 ([[RRID]]: SCR_016152)

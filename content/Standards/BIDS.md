@@ -48,3 +48,4 @@ BIDS distinguishes two dataset layers. **Raw BIDS** is unprocessed data as acqui
 - https://github.com/bids-standard (GitHub organisation)
 - https://bids-apps.neuroimaging.io (BIDS Apps ecosystem)
 - https://bids.neuroimaging.io/get_started.html (getting started guide)
+- https://scicrunch.org/resolver/SCR_016124 ([[RRID]]: SCR_016124)

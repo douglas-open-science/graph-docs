@@ -27,9 +27,11 @@ Zenodo sits at the intersection of French and European open science mandates. It
 ## Connections
 - operatedBy: [[OpenAIRE]]
 - isPartOf: [[EOSC]]
+- endorsedBy: [[CoreTrustSeal]]
 
 ## Resources
 - https://zenodo.org
 - https://about.zenodo.org (policies, principles, infrastructure)
 - https://developers.zenodo.org (REST API documentation)
 - https://zenodo.org/help (help and documentation)
+- https://scicrunch.org/resolver/SCR_004129 ([[RRID]]: SCR_004129)

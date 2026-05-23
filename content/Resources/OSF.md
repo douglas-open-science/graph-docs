@@ -36,3 +36,4 @@ Widely used in psychology and increasingly in neuroscience and clinical research
 - https://www.cos.io (Center for Open Science)
 - https://osf.io/registries (OSF Registries — preregistration)
 - https://www.topfactor.org (TOP Guidelines journal adoption tracker)
+- https://scicrunch.org/resolver/SCR_003238 ([[RRID]]: SCR_003238)
