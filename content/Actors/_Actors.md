@@ -36,15 +36,22 @@ This index covers entities with institutional identity: research institutes, mul
 - [[Vrije Universiteit Amsterdam]] operates a formal university-wide Open Science Programme since 2022, committing to exclusive open access and FAIR-aligned research data management across all faculties.
 
 ## Consortia and Cohort Projects
+- [[ABCD Study]] is a longitudinal multisite study of brain development in approximately 10,000 children at 21 US sites, the largest paediatric neuroimaging study as of 2024, with data distributed via [[NIMH Data Archive]] and [[dbGaP]].
 - [[ADNI]] (Alzheimer's Disease Neuroimaging Initiative) is a multisite open clinical neuroimaging cohort covering the full Alzheimer's disease spectrum, with data accessible via [[LONI IDA]].
 - [[BICAN]] (BRAIN Initiative Cell Atlas Network) is an NIH-funded programme building a comprehensive multi-resolution mammalian brain cell atlas, with data deposited in [[NeMO Archive]] and [[CELLxGENE]].
 - [[Brain-MINDS]] is the Japan AMED-funded brain mapping programme producing an open marmoset atlas, with its SRPBS human fMRI dataset available on [[OpenNeuro]].
+- [[Cam-CAN]] is an open cross-sectional lifespan MRI and MEG dataset of approximately 700 healthy adults aged 18–87, produced by the MRC Cognition and Brain Sciences Unit in Cambridge and available via [[OpenNeuro]].
 - [[ENIGMA Consortium]] conducts federated neuroimaging meta-analysis across more than 45 working groups covering neurological and psychiatric diseases.
 - [[Human Connectome Project]] produced a landmark open MRI dataset and developed the [[CIFTI]] surface-volume format.
 - [[IBL]] (International Brain Laboratory) operates a fully open data and code model, with its Brain Wide Map dataset archived on [[DANDI Archive]] in [[NWB]] format.
 - [[iCRIN]] is the ICM programme for infrastructure and clinical research in neurosciences, coordinating clinical trial capacity across ICM hospital departments.
+- [[Lifelines]] is a three-generation Dutch population cohort and biobank enrolling approximately 167,000 participants, a founding partner of BBMRI-NL, with genomics data via [[EGA]].
 - [[Mission Lucidity]] is a Belgian neurotechnology research consortium (imec, KU Leuven, VIB, UZ Leuven) focused on decoding neurodegenerative diseases.
+- [[Netherlands Brain Bank]] (NBB) is an independent non-profit Dutch brain tissue biobank established in 1985, distributing postmortem brain tissue and neuropathological records to researchers worldwide under an open access policy.
 - [[NIH BRAIN Initiative]] is the primary US funder of open neuroscience data infrastructure, including [[DANDI Archive]] and the [[NWB]] data sharing mandate.
+- [[NKI-RS]] is a community-ascertained open-science lifespan neuroimaging sample (ages 6–85), continuously expanding with approximately 1,400 participants as of 2024, distributed via [[OpenNeuro]].
+- [[PPMI]] (Parkinson's Precision Medicine Initiative) is a longitudinal multisite Parkinson's disease biomarker study operating across approximately 50 clinical sites, with data distributed via [[LONI IDA]].
+- [[Rotterdam Study]] is a Dutch population cohort and biobank established in 1990, enrolling approximately 15,000 participants as of 2024 with extensive neuroimaging and genomics components.
 - [[UK Biobank]] provides data from 500,000 participants including brain MRI for 50,000+, genomics, and linked NHS records, accessible via the Research Analysis Platform.
 
 ## Research Facilities and Platform Networks

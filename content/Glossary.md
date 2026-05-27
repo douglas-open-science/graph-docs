@@ -23,10 +23,13 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | .swc | [[SWC]] |
 | .vmrk | [[BrainVision\|BrainVision Data Format]] |
 | .vhdr | [[BrainVision\|BrainVision Data Format]] |
+| ABCD | [[ABCD Study\|Adolescent Brain Cognitive Development Study]] |
+| ABCD Study | [[ABCD Study]] |
 | ABDN | [[ABDN\|African Brain Data Network]] |
 | AD Knowledge Portal | [[Synapse AMP-AD]] |
 | ADNI | [[ADNI\|Alzheimer's Disease Neuroimaging Initiative]] |
 | ADO | [[ADO\|Alzheimer's Disease Ontology]] |
+| Adolescent Brain Cognitive Development Study | [[ABCD Study]] |
 | African Brain Data Network | [[ABDN]] |
 | Agence du Numérique en Santé | [[ANS]] |
 | Agence Nationale de la Recherche | [[ANR Open Science Policy]] |
@@ -92,6 +95,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | C-BIG | [[C-BIG\|Clinical Biospecimen Imaging and Genetic Repository]] |
 | C-BIGR | [[C-BIG\|Clinical Biospecimen Imaging and Genetic Repository]] |
 | CA24148 | [[EEG101\|EEG101 COST Action]] |
+| Cam-CAN | [[Cam-CAN\|Cambridge Centre for Ageing and Neuroscience]] |
+| CamCAN | [[Cam-CAN]] |
+| Cambridge Centre for Ageing and Neuroscience | [[Cam-CAN]] |
 | Canadian Open Neuroscience Platform | [[CONP]] |
 | Catalysing a United Response in Europe to Neurodegenerative Diseases | [[CURE-ND]] |
 | CATI | [[CATI\|Centre d'Acquisition et de Traitement des Images]] |
@@ -156,8 +162,11 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | CURE-ND | [[CURE-ND\|Catalysing a United Response in Europe to Neurodegenerative Diseases]] |
 | CZ CELLxGENE | [[CELLxGENE]] |
 | DAC | [[DAC\|Data Analysis Core]] |
+| DANS | [[DANS\|Data Archiving and Networked Services]] |
+| DANS-KNAW | [[DANS]] |
 | DANDI | [[DANDI Archive]] |
 | DANDI Archive | [[DANDI Archive]] |
+| Data Archiving and Networked Services | [[DANS]] |
 | Data Analysis Core | [[DAC]] |
 | Data Catalog Vocabulary | [[DCAT]] |
 | DataCite | [[DataCite]] |
@@ -177,6 +186,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | DNA Data Bank of Japan | [[DDBJ]] |
 | Donders Institute | [[Donders Institute\|Donders Institute for Brain, Cognition and Behaviour]] |
 | Donders Institute for Brain, Cognition and Behaviour | [[Donders Institute]] |
+| Donders Repository | [[Radboud Data Repository]] |
 | DORA | [[DORA\|San Francisco Declaration on Research Assessment]] |
 | DORANum | [[OPIDoR]] |
 | DMP OPIDoR | [[OPIDoR]] |
@@ -213,6 +223,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Entrepôt national de données de recherche | [[Recherche Data Gouv]] |
 | EOSC | [[EOSC\|European Open Science Cloud]] |
 | EPINOV | [[EPINOV\|Improving EPilepsy surgery management and progNOsis using Virtual brain technology]] |
+| ERGO | [[Rotterdam Study\|Rotterdam Study (ERGO)]] |
 | ERN-EpiCARE | [[ERN Vocabularies]] |
 | ERN vocabularies | [[ERN Vocabularies]] |
 | ERN-RND | [[ERN Vocabularies]] |
@@ -352,6 +363,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | ICD-O-3.2 | [[ICD-O-3]] |
 | Joint Programme Neurodegenerative Disease Research | [[JPND]] |
 | JPND | [[JPND\|Joint Programme Neurodegenerative Disease Research]] |
+| LifeLines | [[Lifelines]] |
+| Lifelines | [[Lifelines]] |
+| Lifelines Cohort | [[Lifelines]] |
 | LONI IDA | [[LONI IDA\|LONI Image and Data Archive]] |
 | LONI Image and Data Archive | [[LONI IDA]] |
 | Logical Observation Identifiers Names and Codes | [[LOINC]] |
@@ -375,9 +389,11 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | MuDiS4LS | [[MUDIS4LS]] |
 | Mutualised Digital Spaces for FAIR Data in Life and Health Sciences | [[MUDIS4LS]] |
 | Nash Family Department of Neuroscience | [[Mount Sinai Neuroscience]] |
+| Nathan Kline Institute Rockland Sample | [[NKI-RS]] |
 | National Health Data System | [[SNDS]] |
 | National Research Data Infrastructure for Neuroscience | [[NFDI Neuroscience]] |
 | NBO | [[NBO\|Neurobehavior Ontology]] |
+| NBB | [[Netherlands Brain Bank]] |
 | NCBI ClinVar | [[ClinVar]] |
 | NCBI Database of Single Nucleotide Polymorphisms | [[dbSNP]] |
 | NCBI GEO | [[NCBI GEO\|NCBI Gene Expression Omnibus]] |
@@ -385,6 +401,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | NCIT | [[NCIT\|NCI Thesaurus]] |
 | NCI Thesaurus | [[NCIT]] |
 | NDA | [[NIMH Data Archive]] |
+| Nederlandse Hersenbank | [[Netherlands Brain Bank]] |
+| Netherlands Brain Bank | [[Netherlands Brain Bank]] |
 | NeMO Archive | [[NeMO Archive\|Neuroscience Multi-Omic Archive]] |
 | NEMAR | [[NEMAR\|NeuroElectroMagnetic data Archive and tools Resource]] |
 | Neo | [[Neo]] |
@@ -418,6 +436,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | NIH DMS Policy | [[NIH Open Science Policy\|NIH Data Management and Sharing Policy]] |
 | NIMH Data Archive | [[NIMH Data Archive]] |
 | Nipoppy | [[Neurobagel]] |
+| NKI-RS | [[NKI-RS\|Nathan Kline Institute Rockland Sample]] |
+| NKI Rockland Sample | [[NKI-RS]] |
 | NLM Drug Terminology | [[RxNorm]] |
 | NITRC | [[NITRC\|Neuroimaging Informatics Tools and Resources Clearinghouse]] |
 | NITRC-IR | [[NITRC]] |
@@ -429,6 +449,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | NWB Working Group | [[NWB Working Group]] |
 | NWB:N | [[NWB]] |
 | Neurodata Without Borders | [[NWB]] |
+| OASIS | [[OASIS\|Open Access Series of Imaging Studies]] |
+| OASIS Brains | [[OASIS]] |
+| OASIS-3 | [[OASIS]] |
 | OBC | [[Open Brain Consent]] |
 | OBO | [[OBO Foundry\|Open Biological and Biomedical Ontology Foundry]] |
 | OBO Foundry | [[OBO Foundry\|Open Biological and Biomedical Ontology Foundry]] |
@@ -448,6 +471,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | OMOP CDM | [[OMOP CDM\|Observational Medical Outcomes Partnership Common Data Model]] |
 | Ontario Brain Institute | [[Ontario Brain Institute]] |
 | Online Mendelian Inheritance in Man | [[OMIM]] |
+| Open Access Series of Imaging Studies | [[OASIS]] |
 | Open Biological and Biomedical Ontology Foundry | [[OBO Foundry]] |
 | Open Brain Consent | [[Open Brain Consent]] |
 | Open Microscopy Environment | [[OME]] |
@@ -472,6 +496,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | OSF | [[OSF\|Open Science Framework]] |
 | OSIRIS | [[OSIRIS]] |
 | Ouvrir la Science | [[Ouvrir la Science\|Plan National pour la Science Ouverte]] |
+| Parkinson's Precision Medicine Initiative | [[PPMI]] |
+| Parkinson's Progression Markers Initiative | [[PPMI]] |
 | Paris Brain Institute | [[Paris Brain Institute]] |
 | Pasteur | [[Institut Pasteur]] |
 | PBI | [[Paris Brain Institute]] |
@@ -481,6 +507,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Plan National pour la Science Ouverte | [[Ouvrir la Science]] |
 | Plan S | [[cOAlition S]] |
 | PNSO | [[Ouvrir la Science]] |
+| PPMI | [[PPMI\|Parkinson's Precision Medicine Initiative]] |
 | PROV | [[PROV-O\|W3C PROV Ontology]] |
 | PROV-O | [[PROV-O\|W3C PROV Ontology]] |
 | Protocols.io | [[Protocols.io\|protocols.io]] |
@@ -488,9 +515,11 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | python-neo | [[Neo]] |
 | QUAREP-LiMi | [[QUAREP-LiMi\|Quality Assessment and Reproducibility for Instruments and Images in Light Microscopy]] |
 | Quality Assessment and Reproducibility for Instruments and Images in Light Microscopy | [[QUAREP-LiMi]] |
+| Radboud Data Repository | [[Radboud Data Repository]] |
 | Radboud Donders | [[Donders Institute]] |
 | RDA | [[RDA\|Research Data Alliance]] |
 | RDG | [[Recherche Data Gouv]] |
+| RDR | [[Radboud Data Repository]] |
 | RDMkit | [[RDMkit\|ELIXIR Research Data Management Toolkit]] |
 | re3data | [[re3data\|Registry of Research Data Repositories]] |
 | re3data.org | [[re3data]] |
@@ -519,6 +548,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | RIKEN Center for Brain Science | [[RIKEN CBS]] |
 | ROR | [[ROR\|Research Organization Registry]] |
 | RRID | [[RRID\|Research Resource Identifiers]] |
+| Rotterdam Study | [[Rotterdam Study]] |
 | RTmfm | [[RTmfm\|Réseau Thématique de Microscopie Fonctionnelle Multi-échelles]] |
 | RxNorm | [[RxNorm]] |
 | Sage Bionetworks | [[Synapse AMP-AD]] |
