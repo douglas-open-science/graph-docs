@@ -27,10 +27,10 @@ This graph collects that information in one place and maps the connections from 
 <div class="global-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.5,"centerForce":0.2,"linkDistance":30,"fontSize":0.6,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.9,"removeTags":[]}'></div>
 </div>
 <div class="graph-legend">
-<span><span class="node-dot" style="background:var(--color-node-actor)"></span>Actors</span>
-<span><span class="node-dot" style="background:var(--color-node-standard)"></span>Standards</span>
-<span><span class="node-dot" style="background:var(--color-node-platform)"></span>Resources</span>
-<span><span class="node-dot" style="background:var(--color-node-governance)"></span>Governance</span>
+<span><svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>Actors</span>
+<span><svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>Standards</span>
+<span><svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)"/></svg>Resources</span>
+<span><svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>Governance</span>
 </div>
 
 ## How the graph is wired
@@ -43,10 +43,10 @@ The graph currently covers 241 entity nodes organised across four directories, e
 
 | Directory                                                                                                 | Description                                                                    |
 | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[_Actors\|Actors]]              | Research institutes, consortia, programmes, biobanks, and research facilities. |
-| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[_Standards\|Standards]]     | Data format standards, ontologies, data models, and research protocols.        |
-| <span class="node-dot" style="background:var(--color-node-platform)"></span>[[_Resources\|Resources]]     | Digital repositories and tools to manage, share, and access research data.     |
-| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[_Governance\|Governance]] | Coordinating networks, policies, principles, and working groups.               |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[_Actors\|Actors]]              | Research institutes, consortia, programmes, biobanks, and research facilities. |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>[[_Standards\|Standards]]     | Data format standards, ontologies, data models, and research protocols.        |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)"/></svg>[[_Resources\|Resources]]     | Digital repositories and tools to manage, share, and access research data.     |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[_Governance\|Governance]] | Coordinating networks, policies, principles, and working groups.               |
 | [[_Perspectives\|Perspectives]]                                                                           | Overviews by geography and research or data domain.                            |
 
 ## Tags
@@ -56,21 +56,21 @@ Each node is tagged with the type of entity (`#type/`), and its research domain 
 
 | Value | Description |
 | ----- | ----------- |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/institute\|type/institute]] | Research-performing organisation |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/consortium\|type/consortium]] | Multi-institution research collaboration |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/programme\|type/programme]] | Time-limited or goal-oriented funded activity |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/biobank\|type/biobank]] | Biological or clinical population collection |
-| <span class="node-dot" style="background:var(--color-node-actor)"></span>[[tags/type/facility\|type/facility]] | Physical or compute service provider with institutional identity |
-| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[tags/type/fileformat\|type/fileformat]] | File-level encoding specification |
-| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[tags/type/ontology\|type/ontology]] | Controlled vocabulary for annotation |
-| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[tags/type/datamodel\|type/datamodel]] | Organisational or relational data structure |
-| <span class="node-dot" style="background:var(--color-node-standard)"></span>[[tags/type/protocol\|type/protocol]] | Research or reporting procedure standard |
-| <span class="node-dot" style="background:var(--color-node-platform)"></span>[[tags/type/repository\|type/repository]] | Digital archive for depositing and retrieving research outputs |
-| <span class="node-dot" style="background:var(--color-node-platform)"></span>[[tags/type/tool\|type/tool]] | Software system or digital service for data management or analysis |
-| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/policy\|type/policy]] | Legal or institutional mandate with enforcement conditions |
-| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/principles\|type/principles]] | Voluntary normative framework that informs policy |
-| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/network\|type/network]] | Coordinating or federating body connecting institutions or services |
-| <span class="node-dot" style="background:var(--color-node-governance)"></span>[[tags/type/working-group\|type/working-group]] | Community body that develops specifications or governance norms |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[tags/type/institute\|type/institute]] | Research-performing organisation |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[tags/type/consortium\|type/consortium]] | Multi-institution research collaboration |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[tags/type/programme\|type/programme]] | Time-limited or goal-oriented funded activity |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[tags/type/biobank\|type/biobank]] | Biological or clinical population collection |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[tags/type/facility\|type/facility]] | Physical or compute service provider with institutional identity |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>[[tags/type/fileformat\|type/fileformat]] | File-level encoding specification |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>[[tags/type/ontology\|type/ontology]] | Controlled vocabulary for annotation |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>[[tags/type/datamodel\|type/datamodel]] | Organisational or relational data structure |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>[[tags/type/protocol\|type/protocol]] | Research or reporting procedure standard |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)"/></svg>[[tags/type/repository\|type/repository]] | Digital archive for depositing and retrieving research outputs |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)"/></svg>[[tags/type/tool\|type/tool]] | Software system or digital service for data management or analysis |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[tags/type/policy\|type/policy]] | Legal or institutional mandate with enforcement conditions |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[tags/type/principles\|type/principles]] | Voluntary normative framework that informs policy |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[tags/type/network\|type/network]] | Coordinating or federating body connecting institutions or services |
+| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[tags/type/working-group\|type/working-group]] | Community body that develops specifications or governance norms |
 | [[tags/type/perspective\|type/perspective]] | Navigational overview, not a discrete entity |
 | [[tags/type/MOC\|type/MOC]] | Navigational index or directory listing, not a discrete entity |
 
