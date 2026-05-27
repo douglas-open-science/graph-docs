@@ -1,5 +1,6 @@
 .obsidian/*
 node_modules/*
+public/*
 workspace.json
 workspace-mobile.json
 app.json
