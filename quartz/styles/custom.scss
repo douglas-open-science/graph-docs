@@ -22,15 +22,20 @@
 }
 
 // Mobile: stack right-sidebar widgets (graph, tags, backlinks) vertically.
-// Without this, Quartz places them in a flex row on narrow screens which
-// squeezes the graph and tag list together horizontally.
+// base.scss sets flex-direction: row on .sidebar.right inside the deep selector
+// .page > #quartz-body .sidebar.right (specificity 1,3,0). A plain .sidebar.right
+// rule (specificity 0,2,0) loses that fight even with a later cascade position.
+// Matching the selector exactly wins cleanly. flex and max-height on children
+// must also be unset to override the flex: 1 / max-height: 24rem base.scss applies.
 @media all and (max-width: 800px) {
-  .sidebar.right {
+  .page > #quartz-body .sidebar.right {
     flex-direction: column;
     gap: 1rem;
 
     & > * {
       width: 100%;
+      flex: unset;
+      max-height: unset;
     }
   }
 }
@@ -115,9 +120,14 @@
   }
 
   .sidebar.left .graph.mobile-only .graph-outer {
-    height: 260px;
+    height: 220px;
     margin-top: 0.25rem;
     margin-bottom: 0;
+    // The PixiJS canvas captures all pointer/touch events for graph drag and zoom.
+    // On mobile, swiping up on the canvas would pan the graph rather than scrolling
+    // the page. touch-action: pan-y passes vertical swipes to the browser as native
+    // page scroll, while horizontal swipes remain available for graph interaction.
+    touch-action: pan-y;
   }
 
   // Hide the graph legend under the mobile-top graph to keep things tidy;
