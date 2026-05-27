@@ -29,7 +29,9 @@ Euro-BioImaging has a mandate to promote open access to imaging instrumentation 
 ## Connections
 - isPartOf: [[ESFRI]]
 - isPartOf: [[EOSC]]
+- relatedTo: [[OME]] (deep partnership for OME-Zarr format standardisation and OMERO deployment at nodes)
 - relatedTo: [[QUAREP-LiMi]]
+- relatedTo: [[foundingGIDE]] (coordinated project to establish Global Image Data Ecosystem)
 
 ## Resources
 - https://www.eurobioimaging.eu

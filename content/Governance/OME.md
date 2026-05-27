@@ -26,6 +26,8 @@ The Open Microscopy Environment is a consortium of universities, research labora
 - [[IDR]] (Image Data Resource) is a public reference image repository hosted at EMBL-EBI using OMERO, complementing the BioImage Archive.
 
 ## Connections
+- relatedTo: [[Euro-BioImaging]] (OMERO deployed at all Euro-BioImaging nodes; OME-Zarr adopted as the format standard across the infrastructure)
+- relatedTo: [[France BioImaging]] (OMERO deployed at all France BioImaging platforms)
 
 ## Resources
 - https://www.openmicroscopy.org

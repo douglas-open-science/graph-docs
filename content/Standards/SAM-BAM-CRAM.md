@@ -23,7 +23,7 @@ SAM (Sequence Alignment Map), BAM (Binary Alignment Map), and CRAM are the stand
 
 ## Connections
 - governedBy: [[GA4GH]] (hts-specs)
-- extends: [[FASTQ]] (raw reads from sequencer)
+- relatedTo: [[FASTQ]] (produced by aligning FASTQ reads to a reference genome)
 - relatedTo: [[VCF]] (VCF files are produced downstream from variant calling on SAM/BAM/CRAM alignments)
 - relatedTo: [[AnnData]] (SAM/BAM/CRAM alignments are quantified to produce count matrices stored in AnnData format)
 

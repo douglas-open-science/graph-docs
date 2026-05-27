@@ -86,6 +86,7 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 - [[IRDIRC]] (International Rare Diseases Research Consortium) is the international consortium of funders and research organisations coordinating global rare disease research and data sharing standards.
 - [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration.
 - [[MUDIS4LS]] is an [[IFB]]-coordinated funded project building FAIR digital infrastructure for French life sciences.
+- [[foundingGIDE]] is a funded international project coordinated by [[Euro-BioImaging]], launched in 2024, to lay the technical and governance foundations for a Global Image Data Ecosystem (GIDE) connecting biological and biomedical image data resources across Europe, Australia, and Japan.
 - [[TransCelerate]] is a pharmaceutical industry consortium promoting [[CDISC]] standards and clinical trial data sharing.
 - [[YODA Project]] (Yale Open Data Access) is an independent third-party platform for clinical trial data sharing.
 

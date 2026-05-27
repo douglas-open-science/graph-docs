@@ -262,6 +262,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Findable Accessible Interoperable Reusable | [[FAIR Principles]] |
 | FLI | [[France Life Imaging]] |
 | FNSO | [[Ouvrir la Science\|Plan National pour la Science Ouverte]] |
+| foundingGIDE | [[foundingGIDE\|Global Image Data Ecosystem]] |
 | France BioImaging | [[France BioImaging]] |
 | France Génomique | [[France Génomique]] |
 | France Life Imaging | [[France Life Imaging]] |
@@ -275,6 +276,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | GA4GH Phenopackets | [[Phenopackets]] |
 | GA4GH VRS | [[VRS\|Variation Representation Specification]] |
 | GDPR | [[GDPR\|General Data Protection Regulation]] |
+| GIDE | [[foundingGIDE\|Global Image Data Ecosystem]] |
+| Global Image Data Ecosystem | [[foundingGIDE]] |
 | Gene Ontology | [[GO\|Gene Ontology]] |
 | General Data Protection Regulation | [[GDPR]] |
 | GEO | [[NCBI GEO\|NCBI Gene Expression Omnibus]] |

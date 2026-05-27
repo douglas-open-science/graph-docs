@@ -4,10 +4,10 @@ aliases:
   - FASTQ format
   - .fastq
   - .fq
-website: https://samtools.github.io/hts-specs/SAMv1.pdf
+website: https://doi.org/10.1093/nar/gkp1137
 status: active
 founded: 2004
-parent_org: Wellcome Sanger Institute (Cock et al. 2010; informal community standard)
+parent_org: Wellcome Sanger Institute (informal community standard)
 tags:
   - icm/uses
   - type/fileformat

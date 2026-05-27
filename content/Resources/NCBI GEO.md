@@ -33,6 +33,8 @@ GEO is part of the International Nucleotide Sequence Database Collaboration (INS
 ## Connections
 - relatedTo: [[DDBJ]] (INSDC partner; sequence data synchronised globally between GEO, DDBJ, and ENA)
 - relatedTo: [[ENA]] (INSDC partner; sequence data synchronised globally)
+- relatedTo: [[SRA]] (raw FASTQ reads from GEO submissions are archived in NCBI SRA and cross-linked to GEO series records)
+- relatedTo: [[dbGaP]] (dbGaP is the controlled-access counterpart for sensitive individual-level genomic data that cannot be deposited openly in GEO)
 
 ## Resources
 - https://www.ncbi.nlm.nih.gov/geo/

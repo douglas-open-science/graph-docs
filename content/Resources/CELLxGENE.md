@@ -33,6 +33,7 @@ All submissions must conform to the CELLxGENE schema, which mandates [[Cell Onto
 - implements: [[AnnData]]
 - implements: [[Cell Ontology]]
 - implements: [[UBERON]]
+- relatedTo: [[BICAN]] (CELLxGENE Discover is a primary data sharing portal for BICAN Brain Initiative Cell Atlas datasets)
 
 ## Resources
 - https://cellxgene.cziscience.com (portal)

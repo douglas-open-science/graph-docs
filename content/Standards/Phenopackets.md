@@ -22,7 +22,7 @@ The GA4GH Phenopacket Schema is a community standard for the computable exchange
 ## Connections
 - governedBy: [[GA4GH]]
 - implements: [[HPO]]
-- implements: [[VCF]]
+- relatedTo: [[VCF]] (variant information in a Phenopacket can be represented using VCF notation)
 - implements: [[VRS]]
 - implements: [[HL7 FHIR]]
 
