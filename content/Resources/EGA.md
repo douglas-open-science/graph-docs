@@ -28,7 +28,7 @@ The European Genome-phenome Archive (EGA) is the primary European controlled-acc
 - Phenotypic data includes clinical annotations, diagnoses, and biomarkers linked to genomic data.
 - Multi-omics covers integrated datasets combining several data types.
 
-## Access Model
+## Access
 EGA uses a two-tier access model. For data submission, researchers deposit data and establish a DAC with defined access conditions (consent-based, IRB-linked). For data access, external researchers apply to the DAC and approved applicants receive secure download credentials. This model complies with GDPR and enables sharing of sensitive health data under controlled conditions.
 
 ## Federated EGA (FEGA)

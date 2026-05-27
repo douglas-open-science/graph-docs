@@ -99,7 +99,9 @@ Every content node carries at least one `type/` tag from the controlled vocabula
 *Examples: NIH BRAIN Initiative, Brain/MINDS, Human Brain Project, JPND, CURE-ND.*
 
 **`type/biobank`** — A biological or clinical population collection that provides researchers with access to biological samples, associated clinical data, or both. The defining characteristic is large-scale collection from human participants for research reuse.
-*Examples: UK Biobank.*
+*Examples: UK Biobank, Rotterdam Study, PPMI, ADNI.*
+
+Directory placement depends on institutional identity. A biobank with its own governance, staff, ethics committee, and access processes belongs in **Actors** as a primary `type/biobank` node. A dataset series or platform that constitutes a population collection but has no independent institutional presence belongs in **Resources** with `type/repository` as the primary type and `type/biobank` as the secondary type. OASIS is the canonical example of the latter: it is a named series of datasets produced by a university lab and distributed via XNAT Central, with no own governance, staff, or access committee.
 
 **`type/facility`** — A physical or compute service provider with institutional identity, from a single-institution core technology platform to a national network of facilities. Researchers access it directly to obtain imaging time, sequencing services, computational resources, or other technical capabilities. Distinguished from a digital tool (Resources) by having staff, equipment, and physical or organisational presence.
 *Examples: CENIR, iGENSEQ, France BioImaging, IFB, France Life Imaging, France Génomique, NeurATRIS, Huma-Num, ARDC.*
@@ -163,6 +165,8 @@ Apply the secondary tag only when:
 | OHDSI | `type/working-group` | `type/datamodel` | Stewards OMOP CDM governance as primary role and maintains the data model specification |
 | EBRAINS | `type/repository` | `type/tool` | Data archive with deposit and DOI as primary role, also providing atlas viewer and HPC |
 | IFB | `type/facility` | `type/network` | Provides national compute and FAIR services as primary role and federates 20+ bioinformatics platforms |
+| OASIS | `type/repository` | `type/biobank` | Dataset series with no independent institutional identity; distributed via XNAT Central with no own governance or staff; the population-collection nature is real but secondary to its function as a data archive |
+| C-BIG | `type/repository` | `type/biobank` | Data platform operated by The Neuro as primary role; also banks biospecimens and clinical data from neurological patients |
 
 Do not add a secondary type to express that a node is "associated with" or "operates in the context of" a second type. Association is not dual function.
 
