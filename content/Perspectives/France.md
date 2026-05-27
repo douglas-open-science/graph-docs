@@ -11,9 +11,7 @@ France has one of the most structured national open science ecosystems in Europe
 
 ## Open Science Policy
 
-The [[Ouvrir la Science]] national plan drives French open science mandates, implemented through [[ANR Open Science Policy]], [[CNRS Open Science]], and [[Inserm Open Science]], directing deposits to [[HAL]] (publications), [[Recherche Data Gouv]] (data), and [[Software Heritage]] (code), with [[OPIDoR]] providing the DMP infrastructure. These align upward to [[EOSC]] and [[OpenAIRE]] at the European level, and to the [[UNESCO Open Science Recommendation]] and [[cOAlition S]] at the global level.
-
-The [[Ouvrir la Science]] national plan, first published in 2018 and extended in 2021, sets the policy framework. It mandates open access to publications via [[HAL]], FAIR research data management with deposit in [[Recherche Data Gouv]] when no domain-specific repository is available, and open source software preservation via [[Software Heritage]]. Implementation is coordinated through [[CoSO]] (Comité pour la Science Ouverte) and carried out by the research organisations: [[ANR Open Science Policy]] applies to all ANR-funded projects, while [[CNRS Open Science]] and [[Inserm Open Science]] implement the same principles institutionally. Progress is monitored through the [[Barometre Science Ouverte]]. France also co-leads [[cOAlition S]] and aligns with [[EOSC]] at the European level.
+The [[Ouvrir la Science]] national plan, first published in 2018 and extended in 2021, mandates open access to publications via [[HAL]], FAIR research data management with deposit in [[Recherche Data Gouv]] when no domain-specific repository is available, and open source software preservation via [[Software Heritage]]. Implementation is coordinated through [[CoSO]] (Comité pour la Science Ouverte) and carried out by the research organisations: [[ANR Open Science Policy]] applies to all ANR-funded projects, while [[CNRS Open Science]] and [[Inserm Open Science]] implement the same principles institutionally. Data management plans are supported through [[OPIDoR]]. Progress is monitored through the [[Barometre Science Ouverte]]. France co-leads [[cOAlition S]] and aligns with [[EOSC]] and [[OpenAIRE]] at the European level, and with the [[UNESCO Open Science Recommendation]] globally.
 
 ## Research Data Infrastructure
 
@@ -24,8 +22,6 @@ France has three dedicated national platforms for research data and open science
 The Collège des Données de la Recherche publishes and maintains a list of trusted thematic repositories endorsed for data deposit under the French open science policy framework. The April 2025 revision of this list (v2) removed [[OpenNeuro]], [[DANDI Archive]], [[NeMO Archive]], and PRIME-DE. All four are NIH-funded, US-based repositories. No reason was given publicly. The removal coincides with a period of severe NIH funding instability, in which the BRAIN Initiative budget fell by more than half between 2023 and 2025 and overall NIH grant award rates dropped sharply. The current list is published on [Ouvrir la Science](https://www.ouvrirlascience.fr/selectionner-un-entrepot-thematique-de-confiance-pour-le-depot-de-donnees-methodologie-et-analyse-de-loffre-existante/).
 
 ## National Research Infrastructures (INBS)
-
-[[France Life Imaging]], [[France BioImaging]], [[IFB]], [[NeurATRIS]], and [[France Génomique]] are the French national research infrastructures connecting upward to their European counterparts ([[Euro-BioImaging]], [[ELIXIR]], [[EATRIS]], [[EOSC]]), which in turn participate in global networks including [[GA4GH]], [[INCF]], and [[RDA]]. Individual platforms are labelled and funded through [[IBiSA]], which feeds into the [[INBS]] umbrella. At the institute level, European neurodegeneration research alliances including [[CURE-ND]] and [[JPND]] link institutes such as [[DZNE]], [[UK DRI]], [[Mission Lucidity]], and [[Paris Brain Institute]] across borders.
 
 France's life sciences research infrastructure is organised through the [[INBS]] umbrella, which federates five national infrastructures:
 - [[IFB]] (Institut Français de Bioinformatique) is the French node of [[ELIXIR]] and provides bioinformatics computing, training, and FAIR data services.
@@ -46,7 +42,7 @@ Health data in France is governed by a distinct regulatory stack. The [[Code de 
 - [[Institut Curie]] is a Paris-based cancer research and treatment institution hosting the PICT-IBiSA imaging platform, a [[France BioImaging]] node that participates in [[QUAREP-LiMi]].
 - [[Institut de Myologie]] is the international reference centre for neuromuscular diseases, co-located at Pitié-Salpêtrière and a founding node of [[NeurATRIS]].
 - [[Institut Pasteur]] is a private non-profit research foundation and a founding [[France BioImaging]] node, home to the Icy bioimage analysis software.
-- [[Paris Brain Institute]] is a non-profit neuroscience foundation at Pitié-Salpêtrière, co-governed by [[Sorbonne Universite]], CNRS, Inserm, and AP-HP, combining fundamental research, clinical neurology, and translational science.
+- [[Paris Brain Institute]] is a non-profit neuroscience foundation at Pitié-Salpêtrière, co-governed by [[Sorbonne Universite]], CNRS, Inserm, and AP-HP, combining fundamental research, clinical neurology, and translational science. It is a member of the [[CURE-ND]] alliance for joint neurodegenerative disease research alongside [[DZNE]], [[Mission Lucidity]], and [[UK DRI]].
 - [[Sorbonne Universite]] is one of Europe's oldest research universities, co-governing [[Paris Brain Institute]] alongside CNRS, Inserm, and AP-HP.
 
 ## Clinical Translation
