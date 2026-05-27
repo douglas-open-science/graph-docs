@@ -18,7 +18,7 @@ The [[EC Open Science Policy]] drives open science across Horizon Europe-funded 
 The core of European life sciences infrastructure is coordinated through the [[ESFRI]] Health and Food Research Infrastructure cluster, comprising five European Research Infrastructure Consortia (ERICs), a legal framework established by the EU to enable pan-European research infrastructures with shared governance and funding:
 - [[ELIXIR]] federates national bioinformatics nodes across 23 countries, with EMBL-EBI as the hub and national nodes including [[IFB]] (France) providing compute, training, and FAIR services.
 - [[Euro-BioImaging]] federates advanced microscopy and bioimage analysis nodes, with the French node at [[France BioImaging]].
-- [[BBMRI-ERIC]] federates European biobanks and provides the Negotiator platform for data access.
+- [[BBMRI-ERIC]] federates European biobanks and provides the Negotiator platform for data access. Dutch BBMRI-NL members include [[Lifelines]] and [[Rotterdam Study]].
 - [[EATRIS]] federates translational research infrastructure including the French node [[NeurATRIS]].
 - [[ECRIN]] supports multinational clinical trial conduct through national partners including F-CRIN in France.
 

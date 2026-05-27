@@ -16,10 +16,10 @@ tags:
 # RDR — Radboud Data Repository
 
 ## Overview
-The Radboud Data Repository (RDR) is the institutional open data repository of Radboud University and Radboud University Medical Centre, launched in January 2021 to provide FAIR-compliant archiving and publication of research data across all Radboud disciplines, from humanities to life sciences, with persistent DOIs and flexible access controls. In November 2023 the Donders Repository — the dedicated neuroimaging and electrophysiology data repository of the [[Donders Institute]] — was merged into the RDR, making it the designated archive for all Donders publications and the primary distribution point for open neuroscience datasets including MRI, fMRI, diffusion MRI, MEG, and EEG data. As of 2024 the RDR holds over 800 published collections and applies mandatory data sharing policy across Radboud research institutes. Datasets are formatted in [[BIDS]] where applicable, consistent with Donders practice.
+The Radboud Data Repository (RDR) is the institutional open data repository of Radboud University and Radboud University Medical Centre, launched in January 2021 to provide FAIR-compliant long-term archiving and publication of research data across all Radboud disciplines with persistent DOIs. In November 2023 it absorbed the Donders Repository, the dedicated neuroimaging and electrophysiology archive of the [[Donders Institute]], making it the designated deposit point for all Donders publications. As of 2024 the RDR holds over 800 published collections and applies a mandatory data sharing policy across Radboud research institutes.
 
 ## Access
-Datasets carry individual access conditions set by the depositing researcher, ranging from fully open to registered access with a data use agreement, to closed archiving for scientific integrity. Browse and search access to metadata is publicly available without registration. Data download for open datasets requires no account; restricted datasets require registration and approval.
+Datasets carry individual access conditions set by the depositing researcher, ranging from fully open to registered access with a data use agreement, to closed archiving for scientific integrity. Browse and search access to metadata is publicly available without registration. Open datasets are freely downloadable without an account. Restricted datasets require registration and approval of a data use agreement.
 
 ## Connections
 - accepts: [[BIDS]]
