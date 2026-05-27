@@ -100,10 +100,30 @@ export default ((opts?: Partial<GraphOptions>) => {
           </button>
         </div>
         <div class="graph-legend">
-          <span><span class="node-dot" style="background:var(--color-node-actor)"></span>Actors</span>
-          <span><span class="node-dot" style="background:var(--color-node-standard)"></span>Standards</span>
-          <span><span class="node-dot" style="background:var(--color-node-platform)"></span>Resources</span>
-          <span><span class="node-dot" style="background:var(--color-node-governance)"></span>Governance</span>
+          <span>
+            <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true">
+              <circle cx="4" cy="4" r="4" fill="var(--color-node-actor)" />
+            </svg>
+            Actors
+          </span>
+          <span>
+            <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true">
+              <rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)" />
+            </svg>
+            Standards
+          </span>
+          <span>
+            <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true">
+              <polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)" />
+            </svg>
+            Resources
+          </span>
+          <span>
+            <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true">
+              <polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)" />
+            </svg>
+            Governance
+          </span>
         </div>
         <div class="global-graph-outer">
           <div class="global-graph-container" data-cfg={JSON.stringify(expandedGraph)}></div>

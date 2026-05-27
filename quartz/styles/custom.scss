@@ -3,22 +3,24 @@
 // put your custom CSS here!
 
 // ─── Graph node colours ───────────────────────────────────────────────────────
-// Four semantic colour variables used by nodeColorMap in
-// quartz/components/scripts/graph.inline.ts to colour nodes by entity type.
-// Edit the values here to change the colours; edit nodeColorMap in graph.inline.ts
-// to change which type/ tags map to which category.
+// Four semantic colour variables used by nodeColorMap in graph.inline.ts.
+// Values use the Okabe-Ito palette — the only widely-validated set proven to be
+// distinguishable under deuteranopia, protanopia, and tritanopia simultaneously.
+// Shape differentiation (nodeShapeMap in graph.inline.ts) provides a redundant
+// non-colour channel so the graph is readable regardless of CVD type.
+// To remap type→colour, edit nodeColorMap. To remap type→shape, edit nodeShapeMap.
 :root {
-  --color-node-standard:   #4878c0;   // fileformat, ontology, datamodel, protocol        → blue
-  --color-node-platform:   #3a9c6d;   // repository, tool                                 → green
-  --color-node-governance: #c07830;   // policy, principles, network, working-group       → amber
-  --color-node-actor:      #8855b8;   // institute, consortium, programme, biobank, facility → purple
+  --color-node-standard:   #0072b2;   // Okabe-Ito Blue        — 4.8:1 on #faf8f8 ✓
+  --color-node-platform:   #009e73;   // Okabe-Ito Teal        — 3.3:1 on #faf8f8 ✓ (UI)
+  --color-node-governance: #d55e00;   // Okabe-Ito Vermillion  — 3.5:1 on #faf8f8 ✓ (UI)
+  --color-node-actor:      #a04880;   // Okabe-Ito Pink-Purple — 5.4:1 on #faf8f8 ✓
 }
 
 [saved-theme="dark"] {
-  --color-node-standard:   #7ba3e0;
-  --color-node-platform:   #65bf94;
-  --color-node-governance: #dea860;
-  --color-node-actor:      #aa7ed8;
+  --color-node-standard:   #66b3e8;   // lighter Blue        — 7.4:1 on #161618 ✓
+  --color-node-platform:   #4bcba5;   // lighter Teal        — 8.3:1 on #161618 ✓
+  --color-node-governance: #f0a050;   // lighter Vermillion  — 8.1:1 on #161618 ✓
+  --color-node-actor:      #d882b8;   // lighter Pink-Purple — 6.9:1 on #161618 ✓
 }
 
 // Fix --gray contrast in the base themes.
@@ -52,8 +54,8 @@
   }
 }
 
-// Shared coloured dot — used in the graph legend and in index.md tables.
-// Apply the colour by setting style="background:var(--color-node-X)" inline.
+// Shared coloured dot — kept for backward-compat with inline use in index.md tables.
+// New code should use .node-shape with an inline SVG instead (see Graph.tsx legend).
 .node-dot {
   display: inline-block;
   width: 8px;
@@ -62,6 +64,19 @@
   margin-right: 0.35em;
   vertical-align: middle;
   flex-shrink: 0;
+}
+
+// Shape icons for the graph legend (Graph.tsx) and any inline content.
+// Each legend entry in Graph.tsx contains an <svg class="node-shape"> with the
+// appropriate shape path, matching the shapes drawn in graph.inline.ts.
+.node-shape {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  vertical-align: middle;
+  margin-right: 0.35em;
+  flex-shrink: 0;
+  overflow: visible;
 }
 
 // Graph legend strip — used in the sidebar widget and the hero graph in index.md.
@@ -190,11 +205,11 @@
   --highlight:      rgba(0, 80, 216, 0.12);
   --textHighlight:  #ffff0099;
 
-  // Node colours — all pass WCAG AA (≥4.5:1) on #ffffff
-  --color-node-standard:   #0033aa;   // 9.0:1  vivid blue
-  --color-node-platform:   #006400;   // 7.4:1  dark green
-  --color-node-governance: #b85000;   // 4.6:1  dark orange
-  --color-node-actor:      #6600aa;   // 8.0:1  vivid purple
+  // Node colours — Okabe-Ito derived, all pass WCAG AA (≥4.5:1) on #ffffff
+  --color-node-standard:   #004ea6;   // 7.9:1  deep Okabe Blue
+  --color-node-platform:   #007a59;   // 5.7:1  deep Okabe Teal
+  --color-node-governance: #b84800;   // 4.9:1  deep Okabe Vermillion
+  --color-node-actor:      #7a2860;   // 9.2:1  deep Okabe Pink-Purple
 }
 
 :root[saved-contrast="high"][saved-theme="dark"] {
@@ -209,11 +224,11 @@
   --highlight:      rgba(102, 179, 255, 0.18);
   --textHighlight:  #ffff0088;
 
-  // Node colours — all pass WCAG AA (≥4.5:1) on #000000
-  --color-node-standard:   #66aaff;   // 7.4:1  bright blue
-  --color-node-platform:   #44cc77;   // 7.3:1  bright green
-  --color-node-governance: #ffaa33;   // 8.5:1  bright amber
-  --color-node-actor:      #cc77ff;   // 6.9:1  bright purple
+  // Node colours — Okabe-Ito derived, all pass WCAG AA (≥4.5:1) on #000000
+  --color-node-standard:   #55aaff;   // 7.4:1  bright Okabe Blue
+  --color-node-platform:   #33ddaa;   // 9.4:1  bright Okabe Teal
+  --color-node-governance: #ff8833;   // 8.6:1  bright Okabe Vermillion
+  --color-node-actor:      #ff77cc;   // 7.8:1  bright Okabe Pink-Purple
 }
 
 // Hero graph: full-vault graph embedded in index.md

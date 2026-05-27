@@ -85,8 +85,14 @@ export const defaultContentPageLayout: PageLayout = {
     LogoTitle(),
     Component.Search(),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
-    Component.Darkmode(),
-    HighContrast(),
+    Component.Flex({
+      components: [
+        { Component: Component.Darkmode() },
+        { Component: HighContrast() },
+      ],
+      direction: "row",
+      gap: "0.5rem",
+    }),
   ],
   right: [
     GraphOnContentPages,
@@ -105,8 +111,14 @@ export const defaultListPageLayout: PageLayout = {
     LogoTitle(),
     Component.Search(),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
-    Component.Darkmode(),
-    HighContrast(),
+    Component.Flex({
+      components: [
+        { Component: Component.Darkmode() },
+        { Component: HighContrast() },
+      ],
+      direction: "row",
+      gap: "0.5rem",
+    }),
   ],
   right: [
     GraphOnContentPages,

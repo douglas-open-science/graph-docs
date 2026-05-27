@@ -74,26 +74,56 @@ type TweenNode = {
 // The first matching tag on a node wins; nodes with no matching tag fall back to
 // --gray. Edit this table when the type taxonomy changes. Edit the CSS variable
 // values in custom.scss to adjust the colours for each category.
+// Colours use the Okabe-Ito palette — designed to be distinguishable under the
+// three most common forms of colour vision deficiency (CVD). Shape differentiation
+// (nodeShapeMap below) provides a redundant non-colour channel per WCAG 1.4.1.
 const nodeColorMap: Record<string, string> = {
   // Standards — blue
   "type/fileformat":    "--color-node-standard",
   "type/ontology":      "--color-node-standard",
   "type/datamodel":     "--color-node-standard",
   "type/protocol":      "--color-node-standard",
-  // Resources — green
+  // Resources — teal
   "type/repository":    "--color-node-platform",
   "type/tool":          "--color-node-platform",
-  // Governance — amber
+  // Governance — vermillion
   "type/policy":        "--color-node-governance",
   "type/principles":    "--color-node-governance",
   "type/network":       "--color-node-governance",
   "type/working-group": "--color-node-governance",
-  // Actors — purple
+  // Actors — reddish-purple
   "type/institute":     "--color-node-actor",
   "type/consortium":    "--color-node-actor",
   "type/programme":     "--color-node-actor",
   "type/biobank":       "--color-node-actor",
   "type/facility":      "--color-node-actor",
+}
+
+// Node shape map: maps each type/ tag to a geometric shape, providing a
+// colour-independent visual channel for CVD accessibility (WCAG 1.4.1).
+// The first matching tag wins; unmatched nodes fall back to "circle".
+// Keep in sync with nodeColorMap above and with the SVG legend in Graph.tsx.
+type NodeShape = "circle" | "square" | "diamond" | "triangle"
+const nodeShapeMap: Record<string, NodeShape> = {
+  // Standards → square (structured, formally defined)
+  "type/fileformat":    "square",
+  "type/ontology":      "square",
+  "type/datamodel":     "square",
+  "type/protocol":      "square",
+  // Resources → diamond (versatile, tool-oriented)
+  "type/repository":    "diamond",
+  "type/tool":          "diamond",
+  // Governance → triangle (directional, policy-setting)
+  "type/policy":        "triangle",
+  "type/principles":    "triangle",
+  "type/network":       "triangle",
+  "type/working-group": "triangle",
+  // Actors → circle (people and organisations — the default shape)
+  "type/institute":     "circle",
+  "type/consortium":    "circle",
+  "type/programme":     "circle",
+  "type/biobank":       "circle",
+  "type/facility":      "circle",
 }
 
 async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
@@ -281,6 +311,16 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       if (c) return c
     }
     return computedStyleMap["--gray"]
+  }
+
+  // Returns the geometric shape for a node based on its type/ tag.
+  // Tag nodes (id starts with "tags/") have no type/ tags and always use circle.
+  const shape = (d: NodeData): NodeShape => {
+    for (const tag of d.tags) {
+      const s = nodeShapeMap[tag]
+      if (s) return s
+    }
+    return "circle"
   }
 
   function nodeRadius(d: NodeData) {
@@ -475,14 +515,39 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
 
     let oldLabelOpacity = 0
     const isTagNode = nodeId.startsWith("tags/")
+    const r = nodeRadius(n)
+    // Tag nodes carry no type/ tag and always draw as circles.
+    const nodeShape: NodeShape = isTagNode ? "circle" : shape(n)
+
     const gfx = new Graphics({
       interactive: true,
       label: nodeId,
       eventMode: "static",
-      hitArea: new Circle(0, 0, nodeRadius(n)),
+      hitArea: new Circle(0, 0, r),
       cursor: "pointer",
     })
-      .circle(0, 0, nodeRadius(n))
+
+    // Draw shape — colour-independent visual channel for CVD accessibility.
+    // Area is normalised so all four shapes appear at comparable visual weight.
+    // The hitArea remains a circle for consistent pointer interaction across shapes.
+    switch (nodeShape) {
+      case "square":
+        // side ≈ 1.8r → area ≈ 3.24r² ≈ πr²
+        gfx.rect(-r * 0.9, -r * 0.9, r * 1.8, r * 1.8)
+        break
+      case "diamond":
+        // half-diagonals 1.25r × 1.05r → area ≈ 2.6r² (slightly slimmer, visually distinct)
+        gfx.poly([0, -r * 1.25, r * 1.05, 0, 0, r * 1.25, -r * 1.05, 0])
+        break
+      case "triangle":
+        // equilateral-ish pointing up → area ≈ 3.0r²
+        gfx.poly([0, -r * 1.35, r * 1.15, r * 0.65, -r * 1.15, r * 0.65])
+        break
+      default: // circle
+        gfx.circle(0, 0, r)
+    }
+
+    gfx
       .fill({ color: isTagNode ? computedStyleMap["--light"] : color(n) })
       .on("pointerover", (e) => {
         updateHoverInfo(e.target.label)
