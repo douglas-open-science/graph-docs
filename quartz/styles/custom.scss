@@ -70,6 +70,22 @@
   max-width: none;
 }
 
+// Explorer's mobile CSS (explorer.scss compiled) sets position: sticky on
+// .sidebar.left:has(.explorer) — a selector with specificity (1,4,0). Because
+// .explorer.desktop-only is always in the DOM (just visually hidden), :has(.explorer)
+// matches on every page, overriding base.scss's position: initial (specificity 1,3,0).
+// We match the same selector here so our rule wins by cascade order (custom.scss
+// is compiled after all component styles). The remaining properties restore the
+// values that explorer.scss also overrides (padding, background).
+@media all and (max-width: 800px) {
+  .page > #quartz-body .sidebar.left:has(.explorer) {
+    position: static;
+    height: auto;
+    padding: 2rem 0 0.75rem;
+    background-color: transparent;
+  }
+}
+
 // Mobile: wrap the left sidebar so search and darkmode appear under the logo
 // rather than being pushed to the right by the flex row.
 @media all and (max-width: 800px) {
