@@ -2,6 +2,7 @@ import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import ConditionalRender from "./quartz/components/ConditionalRender"
 import LogoTitle from "./quartz/components/LogoTitle"
+import HighContrast from "./quartz/components/HighContrast"
 import SchemaOrg from "./quartz/components/SchemaOrg"
 
 // Tags that are structural/internal and should not appear in the public tag list.
@@ -85,6 +86,7 @@ export const defaultContentPageLayout: PageLayout = {
     Component.Search(),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
     Component.Darkmode(),
+    HighContrast(),
   ],
   right: [
     GraphOnContentPages,
@@ -104,6 +106,7 @@ export const defaultListPageLayout: PageLayout = {
     Component.Search(),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
     Component.Darkmode(),
+    HighContrast(),
   ],
   right: [
     GraphOnContentPages,

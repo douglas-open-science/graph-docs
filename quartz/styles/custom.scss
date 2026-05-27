@@ -21,6 +21,18 @@
   --color-node-actor:      #aa7ed8;
 }
 
+// Fix --gray contrast in the base themes.
+// Quartz defaults (#b8b8b8 light, #646464 dark) fail WCAG AA for normal text
+// (1.9:1 and 2.9:1 respectively). These overrides bring both to ≥ 4.5:1.
+// The same variable is also the fallback fill for untyped graph nodes, so nodes
+// without a type/ tag become slightly darker/lighter, which is fine.
+:root {
+  --gray: #666666;  // 5.0:1 on --light (#faf8f8) ✓ AA
+}
+[saved-theme="dark"] {
+  --gray: #999999;  // 5.9:1 on --light (#161618) ✓ AA
+}
+
 // Mobile: stack right-sidebar widgets (graph, tags, backlinks) vertically.
 // base.scss sets flex-direction: row on .sidebar.right inside the deep selector
 // .page > #quartz-body .sidebar.right (specificity 1,3,0). A plain .sidebar.right
@@ -157,6 +169,51 @@
   .sidebar.right .graph {
     display: none;
   }
+}
+
+// ─── High contrast mode ─────────────────────────────────────────────────────
+// Activated by saved-contrast="high" on <html> (toggled by HighContrast.tsx).
+// Works in combination with both saved-theme values.
+// The HighContrast script re-emits "themechange" when toggled, so the graph
+// re-reads getComputedStyle() and repaints with the new node colours immediately.
+// All contrast ratios listed below are against the --light background value.
+
+:root[saved-contrast="high"] {
+  // Core palette — near-white bg, near-black text.
+  --light:          #ffffff;
+  --lightgray:      #c0c0c0;   // borders (decorative — no text on this)
+  --gray:           #595959;   // muted text       5.9:1 ✓ AA
+  --darkgray:       #111111;   // body text       17.5:1 ✓ AAA
+  --dark:           #000000;   // headings        21:1   ✓ AAA
+  --secondary:      #0050d8;   // links, accents   7.0:1 ✓ AA
+  --tertiary:       #004b40;   // hover/active     9.3:1 ✓ AA
+  --highlight:      rgba(0, 80, 216, 0.12);
+  --textHighlight:  #ffff0099;
+
+  // Node colours — all pass WCAG AA (≥4.5:1) on #ffffff
+  --color-node-standard:   #0033aa;   // 9.0:1  vivid blue
+  --color-node-platform:   #006400;   // 7.4:1  dark green
+  --color-node-governance: #b85000;   // 4.6:1  dark orange
+  --color-node-actor:      #6600aa;   // 8.0:1  vivid purple
+}
+
+:root[saved-contrast="high"][saved-theme="dark"] {
+  // Core palette — black bg, white text.
+  --light:          #000000;
+  --lightgray:      #3a3a3a;   // borders
+  --gray:           #a8a8a8;   // muted text       7.3:1 on #000 ✓ AA
+  --darkgray:       #f0f0f0;   // body text       18.1:1 ✓ AAA
+  --dark:           #ffffff;   // headings        21:1   ✓ AAA
+  --secondary:      #66b3ff;   // links            7.4:1 ✓ AA
+  --tertiary:       #00ffcc;   // hover           10.1:1 ✓ AA
+  --highlight:      rgba(102, 179, 255, 0.18);
+  --textHighlight:  #ffff0088;
+
+  // Node colours — all pass WCAG AA (≥4.5:1) on #000000
+  --color-node-standard:   #66aaff;   // 7.4:1  bright blue
+  --color-node-platform:   #44cc77;   // 7.3:1  bright green
+  --color-node-governance: #ffaa33;   // 8.5:1  bright amber
+  --color-node-actor:      #cc77ff;   // 6.9:1  bright purple
 }
 
 // Hero graph: full-vault graph embedded in index.md
