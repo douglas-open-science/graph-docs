@@ -94,6 +94,45 @@
   }
 }
 
+// Mobile graph replaces the logo on content pages.
+// The mobile-only graph widget is placed first in the left sidebar in
+// quartz.layout.ts, wrapped in MobileOnly(GraphOnContentPages). It renders only
+// on non-MOC pages (so index.md and sub-MOCs keep their logo). The :has()
+// selector hides the logo whenever that graph element is present, meaning logo
+// and graph are mutually exclusive on mobile — no extra JS or class needed.
+@media all and (max-width: 800px) {
+  // Hide logo when the mobile graph has been rendered into the sidebar.
+  .sidebar.left:has(.graph.mobile-only) .logo-title {
+    display: none;
+  }
+
+  // Mobile-top graph: full-width first row, with a comfortable height.
+  .sidebar.left .graph.mobile-only {
+    flex: 0 0 100%;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  .sidebar.left .graph.mobile-only .graph-outer {
+    height: 260px;
+    margin-top: 0.25rem;
+    margin-bottom: 0;
+  }
+
+  // Hide the graph legend under the mobile-top graph to keep things tidy;
+  // remove this rule if you want the legend visible there too.
+  .sidebar.left .graph.mobile-only .graph-legend {
+    display: none;
+  }
+
+  // Suppress the right-sidebar graph on mobile — it is now shown at the top
+  // of the page instead. Tags and Backlinks continue to show as before.
+  .sidebar.right .graph {
+    display: none;
+  }
+}
+
 // Hero graph: full-vault graph embedded in index.md
 .hero-graph-container {
   width: 100%;

@@ -80,6 +80,7 @@ export const defaultContentPageLayout: PageLayout = {
     // Component.TagList(),
   ],
   left: [
+    Component.MobileOnly(GraphOnContentPages),
     LogoTitle(),
     Component.Search(),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
@@ -98,6 +99,7 @@ export const defaultContentPageLayout: PageLayout = {
 export const defaultListPageLayout: PageLayout = {
   beforeBody: [Component.Breadcrumbs()],
   left: [
+    Component.MobileOnly(GraphOnContentPages),
     LogoTitle(),
     Component.Search(),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),

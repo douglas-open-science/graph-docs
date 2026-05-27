@@ -53,6 +53,8 @@ The intended extension point for all project-specific CSS. Upstream Quartz leave
 
 **Mobile right-panel layout.** On narrow screens the right-sidebar widgets (graph, tag list, backlinks) sit in a flex row by default and squeeze together horizontally. A `@media (max-width: 800px)` rule on `.sidebar.right` sets `flex-direction: column` and `width: 100%` on its children to stack them vertically instead.
 
+**Mobile graph-at-top / logo suppression.** On mobile, the graph widget is rendered at the top of the left sidebar (above search/darkmode) via `Component.MobileOnly(GraphOnContentPages)` added as the first `left:` item in both `defaultContentPageLayout` and `defaultListPageLayout` in `quartz.layout.ts`. It renders only on non-MOC pages, so `index.md` and sub-MOC pages keep the logo. A CSS `:has()` rule hides `.logo-title` whenever `.graph.mobile-only` is present in the sidebar — logo and graph are mutually exclusive on mobile without any JS. The mobile graph is styled full-width (`flex: 0 0 100%`) with a 260px height. The right-sidebar `.graph` is suppressed on mobile (`.sidebar.right .graph { display: none }`) to avoid showing the graph twice. The graph legend is also hidden in this position to save vertical space (remove that rule in `custom.scss` to restore it).
+
 **Upgrade note:** if upstream Quartz changes the mobile breakpoint value in `variables.scss` from `800px`, update the `max-width` media query in `custom.scss` to match.
 
 ---
