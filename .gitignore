@@ -1,6 +1,7 @@
 .obsidian/*
 node_modules/*
 public/*
+quartz/.quartz-cache/*
 workspace.json
 workspace-mobile.json
 app.json
