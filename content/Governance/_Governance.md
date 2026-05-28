@@ -22,6 +22,7 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[CoSO]] (Comité pour la Science Ouverte) coordinates the implementation of [[Ouvrir la Science]] across French research organisations.
 - [[CoARA]] (Coalition for Advancing Research Assessment) is the European institutional reform agreement signed in 2022 committing signatories to transform research assessment in line with [[DORA]] principles.
 - [[DORA]] (San Francisco Declaration on Research Assessment) calls on funders, institutions, and publishers to end use of the Impact Factor as a surrogate for research quality.
+- [[ECoC]] (European Code of Conduct for Research Integrity) is ALLEA's voluntary framework for research integrity across all disciplines, formally recognised by the European Commission as the primary standard for Horizon-funded projects.
 - [[EC Open Science Policy]] sets Horizon Europe open-access mandates and Plan S requirements, and provides the policy foundation for [[EOSC]] and [[EHDS]].
 - [[GFRN]] (Global Federation of Reproducibility Networks) is the international umbrella for national reproducibility networks, including the French RFRR.
 - [[Open Science NL]] is the Dutch national open science programme (regieorgaan within NWO), established in 2023 to accelerate the transition to open science in the Netherlands.

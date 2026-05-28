@@ -17,7 +17,7 @@ tags:
 # Donders Institute for Brain, Cognition and Behaviour
 
 ## Overview
-The Donders Institute at Radboud University (Nijmegen, Netherlands) is a neuroscience institute with approximately 800 researchers across four centres covering cognitive neuroimaging, neuroscience, cognition, and language. It has been an early adopter of institutional open data practices, operating its own data repository (now merged into the Radboud Data Repository) and mandating data sharing for all publications. It is a major contributor to [[EBRAINS]], a key [[BIDS]] adopter, and a frequent collaborator in [[ENIGMA Consortium]] working groups.
+The Donders Institute at Radboud University (Nijmegen, Netherlands) is a neuroscience institute with approximately 800 researchers across four centres covering cognitive neuroimaging, neuroscience, cognition, and language. It has been an early adopter of institutional open data practices, operating its own data repository (now merged into the Radboud Data Repository) and mandating data sharing for all publications. It deposits open datasets to [[EBRAINS]], is an active [[BIDS]] adopter, and is a frequent collaborator in [[ENIGMA Consortium]] working groups.
 
 ## Four Centres
 - Donders Centre for Cognitive Neuroimaging (DCCN) covers MEG, EEG, and fMRI (3T, 7T).
@@ -35,7 +35,7 @@ The Donders Institute at Radboud University (Nijmegen, Netherlands) is a neurosc
 ## Connections
 - registeredIn: [[RDR]]
 - implements: [[BIDS]]
-- relatedTo: [[EBRAINS]] (major data contributor; deposits open datasets and contributes to EBRAINS service development)
+- relatedTo: [[EBRAINS]] (deposits open datasets; Radboud University was a Human Brain Project partner)
 - relatedTo: [[Netherlands Brain Bank]] (postmortem human brain tissue source used in neuroscience research at Donders Institute)
 
 ## Resources

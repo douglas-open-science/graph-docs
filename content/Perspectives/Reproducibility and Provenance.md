@@ -10,7 +10,7 @@ tags:
 
 ## Advocacy and frameworks
 
-[[GFRN]] coordinates national reproducibility networks, including the French Reproducibility Network (RFRR), advocating for open and rigorous research practices across disciplines. [[The Turing Way]] is a community-led open handbook covering reproducible research, project design, collaboration, and research ethics, serving as a cross-cutting methodological reference across the open science ecosystem.
+[[GFRN]] coordinates national reproducibility networks, including the French Reproducibility Network (RFRR), advocating for open and rigorous research practices across disciplines. [[The Turing Way]] is a community-led open handbook covering reproducible research, project design, collaboration, and research ethics, serving as a cross-cutting methodological reference across the open science ecosystem. [[ECoC]] (ALLEA European Code of Conduct for Research Integrity) is the foundational institutional framework for research integrity across European disciplines, formally recognised by the European Commission as the primary standard for all Horizon-funded projects. Its 2023 revision explicitly addressed open science practices and updated data management guidance in line with GDPR.
 
 ## Pre-registration and protocols
 

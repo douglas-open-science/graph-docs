@@ -34,6 +34,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Agence du Numérique en Santé | [[ANS]] |
 | Agence Nationale de la Recherche | [[ANR Open Science Policy]] |
 | AIBS | [[Allen Institute for Brain Science]] |
+| ALLEA ECoC | [[ECoC\|European Code of Conduct for Research Integrity]] |
 | ALBA | [[ALBA Network]] |
 | ALBA Declaration | [[ALBA Network\|ALBA Declaration on Equity and Inclusion]] |
 | ALBA Declaration on Equity and Inclusion | [[ALBA Network]] |
@@ -198,6 +199,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | EBRAINS | [[EBRAINS]] |
 | EC Open Science | [[EC Open Science Policy\|European Commission Open Science Policy]] |
 | EC Open Science Policy | [[EC Open Science Policy\|European Commission Open Science Policy]] |
+| ECoC | [[ECoC\|European Code of Conduct for Research Integrity]] |
 | ECRIN | [[ECRIN\|European Clinical Research Infrastructure Network]] |
 | EDF | [[EDF\|European Data Format]] |
 | EDF+ | [[EDF\|European Data Format]] |
@@ -236,6 +238,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | European Advanced Translational Research Infrastructure | [[EATRIS]] |
 | European Bioinformatics Institute | [[EMBL]] |
 | European Clinical Research Infrastructure Network | [[ECRIN]] |
+| European Code of Conduct for Research Integrity | [[ECoC]] |
 | European Data Format | [[EDF]] |
 | European Genome-phenome Archive | [[EGA]] |
 | European Health Data Space Regulation | [[EHDS]] |
