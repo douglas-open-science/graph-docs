@@ -63,6 +63,7 @@ Physical and compute service providers with institutional identity, from single-
 - [[France Life Imaging]] is the French national in vivo imaging infrastructure, with [[CATI]] as its neuroimaging data management node.
 - [[Huma-Num]] is the French national digital humanities infrastructure, operating DARIAH and CLARIN French nodes and providing tools such as Nakala and Isidore for humanities and social sciences researchers.
 - [[IBiSA]] is the GIS that labels and funds technological platforms and biological resource centres in biology, health, and agronomy.
+- [[de.NBI]] (German Network for Bioinformatics Infrastructure) is the German national bioinformatics infrastructure and the German node of [[ELIXIR]] (ELIXIR-DE), providing compute, training, and FAIR data management support across eight service centres.
 - [[IFB]] (Institut Français de Bioinformatique) is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR), providing compute, FAIR tools, and training.
 - [[NeurATRIS]] is the French national translational neuroscience infrastructure and the French node of [[EATRIS]], providing direct translational research services.
 

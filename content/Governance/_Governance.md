@@ -22,6 +22,7 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[CoSO]] (Comité pour la Science Ouverte) coordinates the implementation of [[Ouvrir la Science]] across French research organisations.
 - [[CoARA]] (Coalition for Advancing Research Assessment) is the European institutional reform agreement signed in 2022 committing signatories to transform research assessment in line with [[DORA]] principles.
 - [[DORA]] (San Francisco Declaration on Research Assessment) calls on funders, institutions, and publishers to end use of the Impact Factor as a surrogate for research quality.
+- [[DFG Open Science]] (Deutsche Forschungsgemeinschaft) requires data management plans and open access to publications and research data for all DFG-funded projects, and coordinates and funds the [[NFDI]] initiative as Germany's primary public research funder.
 - [[ECoC]] (European Code of Conduct for Research Integrity) is ALLEA's voluntary framework for research integrity across all disciplines, formally recognised by the European Commission as the primary standard for Horizon-funded projects.
 - [[EC Open Science Policy]] sets Horizon Europe open-access mandates and Plan S requirements, and provides the policy foundation for [[EOSC]] and [[EHDS]].
 - [[GFRN]] (Global Federation of Reproducibility Networks) is the international umbrella for national reproducibility networks, including the French RFRR.
@@ -47,6 +48,7 @@ National and European research infrastructure networks, ERICs, data commons, and
 - [[F-CRIN]] (French Clinical Research Infrastructure Network) is the French national partner of [[ECRIN]], federating the CIC network and DRCIs across French university hospital groups.
 - [[INBS]] is the umbrella coordinating all French national biology and health infrastructures, including [[France BioImaging]], [[France Life Imaging]], [[IFB]], and the BIOBANQUES biobank network.
 - [[OpenAIRE]] is the EU open science infrastructure that operates [[Zenodo]], harvests 900+ repositories, and monitors Horizon Europe open-access compliance.
+- [[NFDI]] is Germany's national research data infrastructure association, coordinating approximately 30 thematic consortia as of 2024 (among them [[NFDI Neuroscience]], NFDI4Health, and NFDI4Bioimage) to build discipline-specific FAIR data management services and standards for the German research community.
 - [[NFDI Neuroscience]] (NFDI-Neuro) is the neuroscience consortium of the German National Research Data Infrastructure, building FAIR research data management infrastructure for the German neuroscience community in formal partnership with [[EBRAINS]].
 
 ## Health data and regulation

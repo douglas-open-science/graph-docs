@@ -179,9 +179,15 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | dbGaP | [[dbGaP\|Database of Genotypes and Phenotypes]] |
 | dbSNP | [[dbSNP\|NCBI Database of Single Nucleotide Polymorphisms]] |
 | DDBJ | [[DDBJ\|DNA Data Bank of Japan]] |
+| de.NBI | [[de.NBI\|German Network for Bioinformatics Infrastructure]] |
+| deNBI | [[de.NBI]] |
 | Defined Daily Dose | [[ATC\|Anatomical Therapeutic Chemical Classification]] |
+| Deutsche Forschungsgemeinschaft | [[DFG Open Science\|Deutsche Forschungsgemeinschaft]] |
 | Deutsches Zentrum für Neurodegenerative Erkrankungen | [[DZNE]] |
 | DICOM | [[DICOM\|Digital Imaging and Communications in Medicine]] |
+| DFG | [[DFG Open Science\|Deutsche Forschungsgemeinschaft]] |
+| DFG Open Science | [[DFG Open Science]] |
+| DFG Research Data Policy | [[DFG Open Science]] |
 | Digital Imaging and Communications in Medicine | [[DICOM]] |
 | DINUM open data | [[data.gouv.fr]] |
 | DNA Data Bank of Japan | [[DDBJ]] |
@@ -210,6 +216,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | ELIXIR | [[ELIXIR\|ELIXIR Europe]] |
 | ELIXIR RDMkit | [[RDMkit]] |
 | ELIXIR Tools Registry | [[bio.tools\|ELIXIR Tools Registry]] |
+| ELIXIR-DE | [[de.NBI\|German Network for Bioinformatics Infrastructure]] |
 | ELIXIR-FR | [[IFB\|Institut Français de Bioinformatique]] |
 | EMBL | [[EMBL\|European Molecular Biology Laboratory]] |
 | EMBL-EBI | [[EMBL]] |
@@ -285,6 +292,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | General Data Protection Regulation | [[GDPR]] |
 | GEO | [[NCBI GEO\|NCBI Gene Expression Omnibus]] |
 | German Centre for Neurodegenerative Diseases | [[DZNE]] |
+| German Network for Bioinformatics Infrastructure | [[de.NBI]] |
 | German Neuroinformatics Node | [[G-Node]] |
 | GFRN | [[GFRN\|Global Federation of Reproducibility Networks]] |
 | GIS IBiSA | [[IBiSA]] |
@@ -395,6 +403,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | MuDiS4LS | [[MUDIS4LS]] |
 | Mutualised Digital Spaces for FAIR Data in Life and Health Sciences | [[MUDIS4LS]] |
 | Nash Family Department of Neuroscience | [[Mount Sinai Neuroscience]] |
+| National Research Data Infrastructure Germany | [[NFDI\|Nationale Forschungsdateninfrastruktur]] |
+| Nationale Forschungsdateninfrastruktur | [[NFDI]] |
 | Nathan Kline Institute Rockland Sample | [[NKI-RS]] |
 | National Health Data System | [[SNDS]] |
 | National Research Data Infrastructure for Neuroscience | [[NFDI Neuroscience]] |
@@ -429,6 +439,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Neuroimaging Informatics Tools and Resources Clearinghouse | [[NITRC]] |
 | Neuroscience Information Framework | [[NIF]] |
 | Neuroscience Multi-Omic Archive | [[NeMO Archive]] |
+| NFDI | [[NFDI\|Nationale Forschungsdateninfrastruktur]] |
+| NFDI e.V. | [[NFDI]] |
 | NFDI Neuroscience | [[NFDI Neuroscience\|National Research Data Infrastructure for Neuroscience]] |
 | NFDI-Neuro | [[NFDI Neuroscience]] |
 | NIF | [[NIF\|Neuroscience Information Framework]] |

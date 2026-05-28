@@ -23,6 +23,7 @@ NFDI Neuroscience (NFDI-Neuro) is the neuroscience consortium of the German Nati
 Community workshops and a monthly webinar series on neuroscience RDM have run since 2019. A survey of the German neuroscience community conducted in 2021 and published in eNeuro (2023) documented RDM needs across subdisciplines including neuroimaging, electrophysiology, and molecular neuroscience, and directly informed the consortium's infrastructure priorities. NFDI-Neuro develops standards, tools, and training materials while building interoperability between national platforms and international initiatives.
 
 ## Connections
+- isPartOf: [[NFDI]]
 - relatedTo: [[EBRAINS]] (formal partner for FAIR neuroscience data infrastructure; RDM work co-developed with EBRAINS AISBL)
 - relatedTo: [[G-Node]] (German Neuroinformatics Node, one of the three co-leading institutions)
 
