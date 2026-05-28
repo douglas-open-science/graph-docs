@@ -26,7 +26,7 @@ The neuroimaging sub-study has collected brain MRI (structural T1, FLAIR, diffus
 Data are available to external researchers through a formal application process via the Erasmus MC data access committee. Summary-level genetic data from Rotterdam Study GWAS are deposited in the [[EGA]]. The Rotterdam Study is registered with [[BBMRI-ERIC]] as a node in the European biobanking infrastructure.
 
 ## Connections
-- isPartOf: [[BBMRI-ERIC]]
+- memberOf: [[BBMRI-ERIC]]
 - registeredIn: [[EGA]]
 - memberOf: [[ENIGMA Consortium]]
 

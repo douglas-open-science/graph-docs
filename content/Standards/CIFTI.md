@@ -24,6 +24,7 @@ CIFTI is a neuroimaging file format for surface and volume combined (greyordinat
 ## Connections
 - extends: [[NIfTI]] (NIfTI-2 as container format)
 - relatedTo: [[BIDS]] (CIFTI derivatives extension proposal BEP003)
+- producedBy: [[Human Connectome Project]]
 
 ## Resources
 - https://www.nitrc.org/projects/cifti/

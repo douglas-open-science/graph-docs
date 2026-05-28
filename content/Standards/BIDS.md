@@ -37,7 +37,7 @@ BIDS distinguishes two dataset layers. **Raw BIDS** is unprocessed data as acqui
 ## Connections
 - governedBy: [[BIDS Steering Group]]
 - endorsedBy: [[INCF]]
-- requires: [[NIfTI]]
+- accepts: [[NIfTI]]
 - accepts: [[HED]]
 - accepts: [[EDF]]
 - accepts: [[BrainVision]]

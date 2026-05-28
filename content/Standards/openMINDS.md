@@ -26,6 +26,7 @@ openMINDS is organised into domain-specific schema collections. The core collect
 - implements: [[UBERON]]
 - implements: [[BIDS]]
 - implements: [[NWB]]
+- producedBy: [[Human Brain Project]]
 
 ## Resources
 - https://openminds-specification.readthedocs.io

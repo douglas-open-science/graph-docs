@@ -21,11 +21,7 @@ verified: true
 DICOM is the standard for storing, transmitting, and displaying medical imaging data. Developed jointly by the ACR (American College of Radiology) and NEMA (National Electrical Manufacturers Association) from 1983, DICOM defines both the file format for medical images and the network protocol for communicating between imaging devices, PACS systems, and clinical applications. Imaging data at neuroimaging research centres typically originates as DICOM and is converted to [[NIfTI]] and organised into [[BIDS]] for research use.
 
 ## DICOM Object Model
-A DICOM dataset is organised hierarchically:
-- **Patient** → **Study** → **Series** → **Instance (Image)**
-- Each level has a unique identifier (Patient ID, Study Instance UID, Series Instance UID, SOP Instance UID)
-- A **DICOM file** = one or more pixel data frames + a structured header of metadata **tags**
-- Tags are identified by (Group, Element) pairs, e.g. (0010,0020) = Patient ID, (0008,0060) = Modality (MR, PT, CT…)
+A DICOM dataset is organised hierarchically into Patient, Study, Series, and Instance (Image) levels. Each level carries a unique identifier (Patient ID, Study Instance UID, Series Instance UID, and SOP Instance UID). A DICOM file consists of one or more pixel data frames combined with a structured header of metadata tags identified by (Group, Element) pairs, such as (0010,0020) for Patient ID and (0008,0060) for Modality (MR, PT, CT).
 
 ## Key SOP Classes (Modalities)
 DICOM defines **Service-Object Pair (SOP) Classes** for each imaging modality and service type:

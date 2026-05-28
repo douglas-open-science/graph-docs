@@ -31,7 +31,6 @@ The flagship dataset is the [[ABCD Study|Adolescent Brain Cognitive Development 
 Access requires completion of a Data Use Certification (DUC) reviewed by a data access committee, with all use restricted to non-commercial research purposes. There is no cost to researchers. The NDA Query Tool can be used to browse available variables and participant counts before submitting a request.
 
 ## Connections
-- fundedBy: [[NIH BRAIN Initiative]]
 - recommendedBy: [[NIH Open Science Policy]]
 
 ## Resources

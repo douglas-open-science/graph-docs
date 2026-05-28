@@ -8,7 +8,7 @@ founded: 2005
 parent_org: Karolinska Institutet
 verified: true
 tags:
-  - type/consortium
+  - type/working-group
   - domain/multimodal
 
 ---

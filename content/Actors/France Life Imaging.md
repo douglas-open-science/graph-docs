@@ -27,7 +27,6 @@ The transverse hub, IAM (Information Analysis and Management), builds the hardwa
 ## Connections
 - operatedBy: [[CEA]]
 - relatedTo: [[Euro-BioImaging]]
-- relatedTo: [[CENIR]]
 
 ## Resources
 - https://www.francelifeimaging.fr

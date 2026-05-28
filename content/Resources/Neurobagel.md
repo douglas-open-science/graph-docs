@@ -1,7 +1,7 @@
 ---
 name: Neurobagel
 aliases:
-  - Nipoppy
+  - Neurobagel ecosystem
 website: https://neurobagel.org
 status: active
 founded: 2021

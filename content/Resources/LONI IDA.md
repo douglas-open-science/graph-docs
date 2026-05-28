@@ -27,8 +27,7 @@ Beyond ADNI, the IDA hosts studies including [[PPMI]], ABIDE (Autism Brain Imagi
 Access is governed by data use agreements reviewed per study. Each hosted study maintains its own access conditions and terms. Registration on the IDA portal is required, and access to each study is requested and approved individually. There is no cost to researchers.
 
 ## Connections
-- relatedTo: [[ADNI]] (ADNI is the primary flagship dataset hosted and distributed through LONI IDA)
-- relatedTo: [[BIDS]] (LONI IDA distributes BIDS-formatted neuroimaging datasets from supported studies)
+- accepts: [[BIDS]]
 
 ## Resources
 - https://ida.loni.usc.edu

@@ -34,6 +34,8 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **Glossary** — DMP guides and similar reference documents are not entities; decide whether and how to index them.
 - [ ] **SubMOC tag links** — tag links under section headers display only the leaf label (e.g. `institute` instead of `type/institute`). Proper fix requires a custom Quartz component.
 - [ ] **Predicate vocabulary** — add `correspondsWith` and `memberOf` to the FORMAL variable in `phase6_review.sh`.
+- [ ] **`registeredIn` predicate scope** — used consistently across the vault for dataset-to-platform deposits (e.g. OASIS → XNAT, NKI-RS → OpenNeuro) but the formal definition covers trials and identifiers, not dataset hosting. Decide whether to narrow the predicate to registry use only and introduce a dedicated `hostedIn` or `depositedIn` predicate for platform deposits, or formally extend the definition to cover both. Affects ~8 nodes. Prompted by neuroimaging audit 2026-05-28.
+- [ ] **NKI-RS — verify `relatedTo: [[INCF]]`** — annotation added (neuroimaging audit 2026-05-28), but the underlying relationship is unconfirmed. Check whether NKI-RS or its parent INDI initiative is explicitly listed or endorsed by INCF. Set `verified: true` only after confirmation. If no direct INCF relationship is found, remove the connection line entirely.
 
 ---
 
