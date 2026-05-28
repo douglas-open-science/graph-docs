@@ -9,7 +9,7 @@ export const Favicon: QuartzEmitterPlugin = () => ({
   async *emit({ argv }) {
     const iconPath = joinSegments(QUARTZ, "static", "icon.png")
 
-    const faviconContent = sharp(iconPath).resize(48, 48).toFormat("png")
+    const faviconContent = await sharp(iconPath).resize(48, 48).toFormat("png").toBuffer()
 
     yield write({
       ctx: { argv } as BuildCtx,

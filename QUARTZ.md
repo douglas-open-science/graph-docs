@@ -139,6 +139,26 @@ Injects a `<script type="application/ld+json">` block into every page at build t
 
 **Stale file:** `quartz/plugins/transformers/folderMocSlug - Copy.ts` is a leftover draft from an earlier implementation attempt and can be safely deleted.
 
+### `Favicon` emitter — `.toBuffer()` (defensive)
+
+**File:** `quartz/plugins/emitters/favicon.ts`  
+**Upstream file, modified**
+
+The original emitter passes the Sharp Transform stream directly to `write()`, which calls `fs.promises.writeFile`. This is valid in Node.js 18+ (the minimum Quartz requirement), so no data loss occurs. The change to `.toBuffer()` is defensive: it resolves the Sharp pipeline to a `Buffer` before the write, making the data-flow explicit and removing dependence on Node.js stream-to-file coercion behaviour that could change across versions.
+
+Note: this change does not affect the ICO format concern described in `Head.tsx` below.
+
+### `Head.tsx` — absolute favicon path and explicit MIME type
+
+**File:** `quartz/components/Head.tsx`  
+**Upstream file, modified**
+
+The original `<link rel="icon">` used `joinSegments(baseDir, "static/icon.png")`, producing a relative path that varies by page depth (e.g. `../../static/icon.png` for `Standards/BIDS`). With `enableSPA: true`, the client router changes the URL after initial load without re-fetching HTML, so the relative path set on first load may stop resolving correctly during SPA navigation.
+
+Changed to `<link rel="icon" type="image/png" sizes="any" href="/static/icon.png" />` — an absolute path that is correct from any page at any depth and survives SPA navigation. The `type="image/png"` attribute makes the MIME type explicit; `sizes="any"` signals that the browser can scale the PNG to whatever size the UI requires, which is appropriate for a single scalable source. The now-unused `iconPath` variable was removed.
+
+**Favicon source file:** `quartz/static/icon.png` is read by both the `Favicon` emitter (resized to 48×48 for `favicon.ico`) and the `<link rel="icon">` tag (served at its original resolution via `/static/icon.png`). A high-resolution source (512×512 recommended) gives the browser clean downscaling material for HiDPI displays and gives Sharp a better source to downsample from for `favicon.ico`. To set the favicon, replace `quartz/static/icon.png` with the desired image — copy from `content/` or from a dedicated export of the site logo.
+
 ### `ContentIndex` emitter — `hideInGraph` field
 
 **File:** `quartz/plugins/emitters/contentIndex.tsx`  
@@ -232,10 +252,12 @@ Any new MOC or structural index page added to the vault should also receive `hid
 
 When rebasing onto a newer Quartz version:
 
-1. **`contentIndex.tsx`** — check whether `ContentDetails` or the emit loop changed. Re-apply the `hideInGraph` field and the frontmatter read.
-2. **`graph.inline.ts`** — check whether the `data` map construction, the tag-link loop, or `renderLabels()` changed. Re-apply: the `hideInGraph` filter; the `nodeColorMap` constant and `resolvedNodeColors` resolution; the Okabe-Ito colour comments; the `nodeShapeMap` constant and `NodeShape` type; the `color()` and `shape()` functions; the current-page `--secondary` stroke ring in the node initialisation loop (alongside the existing tag-node `--tertiary` ring); the `switch (nodeShape)` block replacing the original `.circle()` call; the `initialZoom` transform block; the `n.active` condition and `restingAlpha` formula in `renderLabels()`; the hero graph container scan; the tag/perspective page seeding block; and the `forceX`/`forceY` gravity forces.
-3. **`Graph.tsx`** — this is an upstream file with one local modification: the `.graph-legend` div uses `<svg class="node-shape">` elements with PixiJS-matching shapes instead of the original `<span class="node-dot">` CSS circles. Re-apply if upstream changes the legend markup.
-4. **`quartz.layout.ts`** — re-apply the Explorer `sortFn` with the `order` array inlined inside the function body (not in an outer variable). Verify that `FileTrieNode` still exposes `displayName` and `isFolder` as the correct comparison properties.
-5. **`FolderMocSlug`** — verify that `simplifySlug()`, `AliasRedirects`, and the `data-slug` attribute on the body element still behave as expected. The transformer is self-contained so re-applying it is low risk.
-6. Custom components in `quartz/components/` are additive and do not touch upstream files. They should survive upgrades without changes. Each custom component must be added to `quartz/components/index.ts` (an upstream file) so it is available as `Component.X` in `quartz.layout.ts`. This is the only modification made to `index.ts`: one import line and one export name per custom component. Components imported directly in `quartz.layout.ts` (currently `ConditionalRender`, `LogoTitle`, `HighContrast`, `SchemaOrg`) bypass the barrel and do not need an `index.ts` entry, but they are registered there anyway for consistency.
-6. Delete `quartz/plugins/transformers/folderMocSlug - Copy.ts` if it is still present.
+1. **`favicon.ts`** — the `.toBuffer()` call is defensive only. If upstream changes the Sharp pipeline, verify the output is still valid PNG bytes passed to `write()`.
+2. **`Head.tsx`** — check whether the `<link rel="icon">` line changed. Re-apply the absolute `/static/icon.png` href and `type="image/png"` attribute in place of the upstream relative-path approach.
+3. **`contentIndex.tsx`** — check whether `ContentDetails` or the emit loop changed. Re-apply the `hideInGraph` field and the frontmatter read.
+4. **`graph.inline.ts`** — check whether the `data` map construction, the tag-link loop, or `renderLabels()` changed. Re-apply: the `hideInGraph` filter; the `nodeColorMap` constant and `resolvedNodeColors` resolution; the Okabe-Ito colour comments; the `nodeShapeMap` constant and `NodeShape` type; the `color()` and `shape()` functions; the current-page `--secondary` stroke ring in the node initialisation loop (alongside the existing tag-node `--tertiary` ring); the `switch (nodeShape)` block replacing the original `.circle()` call; the `initialZoom` transform block; the `n.active` condition and `restingAlpha` formula in `renderLabels()`; the hero graph container scan; the tag/perspective page seeding block; and the `forceX`/`forceY` gravity forces.
+5. **`Graph.tsx`** — this is an upstream file with one local modification: the `.graph-legend` div uses `<svg class="node-shape">` elements with PixiJS-matching shapes instead of the original `<span class="node-dot">` CSS circles. Re-apply if upstream changes the legend markup.
+6. **`quartz.layout.ts`** — re-apply the Explorer `sortFn` with the `order` array inlined inside the function body (not in an outer variable). Verify that `FileTrieNode` still exposes `displayName` and `isFolder` as the correct comparison properties.
+7. **`FolderMocSlug`** — verify that `simplifySlug()`, `AliasRedirects`, and the `data-slug` attribute on the body element still behave as expected. The transformer is self-contained so re-applying it is low risk.
+8. Custom components in `quartz/components/` are additive and do not touch upstream files. They should survive upgrades without changes. Each custom component must be added to `quartz/components/index.ts` (an upstream file) so it is available as `Component.X` in `quartz.layout.ts`. This is the only modification made to `index.ts`: one import line and one export name per custom component. Components imported directly in `quartz.layout.ts` (currently `ConditionalRender`, `LogoTitle`, `HighContrast`, `SchemaOrg`) bypass the barrel and do not need an `index.ts` entry, but they are registered there anyway for consistency.
+9. Delete `quartz/plugins/transformers/folderMocSlug - Copy.ts` if it is still present.

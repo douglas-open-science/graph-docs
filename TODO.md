@@ -14,7 +14,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 ---
 
 ## Open
-- [ ] fix Favicon
+- [x] fix Favicon
 
 ### Deferred evaluations
 - [ ] **Reflect on HPC infrastructure as a node category** — prompted by EuroHPC JU evaluation (2026-05-21). FENIX is the strongest candidate (established specifically for EBRAINS); national providers (GENCI, HLRS, CSC, CINECA) follow by the same logic. Decision needed before any HPC node is added.
