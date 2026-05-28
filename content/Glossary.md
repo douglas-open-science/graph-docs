@@ -386,6 +386,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | LOINC | [[LOINC\|Logical Observation Identifiers Names and Codes]] |
 | Longitudinal Online Research and Imaging System | [[LORIS]] |
 | LORIS | [[LORIS\|Longitudinal Online Research and Imaging System]] |
+| Max Planck Institute for Human Cognitive and Brain Sciences | [[MPI CBS]] |
 | MedDRA | [[MedDRA\|Medical Dictionary for Regulatory Activities]] |
 | Medical Dictionary for Regulatory Activities | [[MedDRA]] |
 | Medical Subject Headings | [[MeSH]] |
@@ -399,6 +400,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Montreal Neurological Institute | [[MNI]] |
 | Montreal Neurological Institute-Hospital | [[MNI]] |
 | Mount Sinai Neuroscience | [[Mount Sinai Neuroscience]] |
+| MPI CBS | [[MPI CBS\|Max Planck Institute for Human Cognitive and Brain Sciences]] |
+| MPI Leipzig | [[MPI CBS]] |
 | MUDIS4LS | [[MUDIS4LS\|Mutualised Digital Spaces for FAIR Data in Life and Health Sciences]] |
 | MuDiS4LS | [[MUDIS4LS]] |
 | Mutualised Digital Spaces for FAIR Data in Life and Health Sciences | [[MUDIS4LS]] |
@@ -441,6 +444,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Neuroscience Multi-Omic Archive | [[NeMO Archive]] |
 | NFDI | [[NFDI\|Nationale Forschungsdateninfrastruktur]] |
 | NFDI e.V. | [[NFDI]] |
+| NFDI4Bioimage | [[NFDI4Bioimage]] |
+| NFDI4BIOIMAGE | [[NFDI4Bioimage]] |
+| NFDI4Health | [[NFDI4Health]] |
 | NFDI Neuroscience | [[NFDI Neuroscience\|National Research Data Infrastructure for Neuroscience]] |
 | NFDI-Neuro | [[NFDI Neuroscience]] |
 | NIF | [[NIF\|Neuroscience Information Framework]] |

@@ -25,6 +25,7 @@ This index covers entities with institutional identity: research institutes, mul
 - [[Institut Pasteur]] is the French biomedical research institute with activity in neuroscience, genomics, and infectious disease, hosting [[DDBJ]]-aligned sequence resources.
 - [[INM Jülich]] (Institut für Neurowissenschaften und Medizin, Forschungszentrum Jülich) is a Helmholtz Association neuroscience institute, co-producer of [[DataLad]], contributor to [[EBRAINS]] and Human Brain Project infrastructure, and participant in [[NFDI Neuroscience]].
 - [[MNI]] (Montreal Neurological Institute-Hospital, The Neuro) is the founding institution of open neuroscience in Canada, home to [[LORIS]], [[TOSI]], [[C-BIG]], and a founding node of [[CONP]].
+- [[MPI CBS]] (Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig) produces large open neuroimaging datasets including the MPI-Leipzig Mind-Brain-Body dataset, available in [[BIDS]] format on [[OpenNeuro]].
 - [[Mount Sinai Neuroscience]] (Friedman Brain Institute) is the lead site for the CommonMind Consortium and PsychENCODE and a major contributor to [[Synapse AMP-AD]].
 - [[Ontario Brain Institute]] operates the FAIR neuroinformatics platform [[Brain-CODE]] and is a founding sponsor of [[CONP]].
 - [[Paris Brain Institute]] is a French non-profit neuroscience institute at Pitié-Salpêtrière, combining fundamental research, clinical neurology, and translational science across five scientific axes and ten shared core platforms.
