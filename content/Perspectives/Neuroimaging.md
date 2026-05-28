@@ -6,7 +6,7 @@ tags:
 
 ---
 
-# Neuroimaging Data
+# Neuroimaging
 
 Neuroimaging data in open science is organised around a shared standard, a network of repositories, and a growing library of open cohort datasets.
 

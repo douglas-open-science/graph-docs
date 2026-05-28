@@ -6,7 +6,7 @@ tags:
 
 ---
 
-# Genomics and Single-Cell Data
+# Genomics and Single-Cell
 
 Genomic sequencing produces data at successive stages — raw reads, aligned sequences, and processed variants or expression matrices — each with its own formats, repositories, and governance.
 
