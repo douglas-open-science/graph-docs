@@ -1,5 +1,5 @@
 ---
-title: Open Neuroscience
+title: Open Neuroscience Graph
 description: "Knowledge graph of the open neuroscience ecosystem: data standards, platforms, repositories, policies, and governance bodies, with depth in France and Europe."
 hideInGraph: true
 aliases:
