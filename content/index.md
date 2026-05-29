@@ -17,7 +17,7 @@ This graph collects that information in one place and maps the connections from 
 
 ## Where to start
 
-If you are a researcher planning to share data from a study, start with the perspective for your data modality ([[Neuroimaging]], [[Electrophysiology]], [[Genomics and Single-Cell]], or another in the [[_Perspectives|Perspectives]] directory) to find the relevant format standards and repositories. Then check the geographic perspective for your country or region to identify funder mandates and national platforms.
+If you are a researcher planning to share data from a study, [[Sharing your data]] is a step-by-step guide from consent and formatting through to repository selection and deposit registration. For deeper coverage of standards and repositories by modality, see the relevant domain perspective ([[Neuroimaging]], [[Electrophysiology]], or others). For funder mandates and national platforms, see the geographic perspective for your country or region.
 
 If you are a data steward or research support professional, the [[Study Registration and Data Management]] perspective covers pre-registration and data management planning. The geographic perspectives ([[France]], [[Europe]], [[North America]], and others) map the funder requirements and national infrastructure relevant to your institution.
 
@@ -45,7 +45,7 @@ If you are a policymaker or infrastructure planner, the [[Europe]] perspective m
 Each node represents an entity in the open science ecosystem, and each connection carries a labelled relationship: a repository `accepts` a file format, a working group `governs` a specification, a standard is `endorsed` by a coordinating body. Click any node to follow its connections. Click any standard to see which repositories implement it. The full vocabulary of entity types, research domains, and relationship labels is in [[Vocabulary]].
 
 ## Directories
-The graph currently covers 261 entity nodes organised across four directories, each with a curated summary. A fifth directory, Perspectives, offers 20 overviews organised by geography, data modality, and research theme rather than entity nodes, and a [[Glossary]] provides an A-Z index.
+The graph currently covers 261 entity nodes organised across four directories, each with a curated summary. A fifth directory, Perspectives, offers 21 overviews organised by geography, data modality, research theme, and practical workflow guides rather than entity nodes, and a [[Glossary]] provides an A-Z index.
 
 | Directory                                                                                                 | Description                                                                    |
 | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |

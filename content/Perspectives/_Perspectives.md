@@ -9,9 +9,14 @@ tags:
 
 # Perspectives
 
-This directory provides curated overviews of the open neuroscience ecosystem from three complementary angles. Geographical perspectives describe the infrastructure and policy landscape as it exists in a country or region. Data modality perspectives map the standards, platforms, and governance relevant to a specific type of research data. Research theme perspectives cover the cross-cutting practices and domain-specific contexts that organise open science work. The vault currently has greater depth in the French and European context than elsewhere, reflecting both its origin at the [[Paris Brain Institute]] and the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure in Western Europe. If you have content to make this graph (and the field) more inclusive, please get in touch via the repository or by email.
+This directory provides curated overviews of the open neuroscience ecosystem from four complementary angles. Practical guides assemble existing vault nodes into step-by-step workflows for common researcher tasks. Geographical perspectives describe the infrastructure and policy landscape as it exists in a country or region. Data modality perspectives map the standards, platforms, and governance relevant to a specific type of research data. Research theme perspectives cover the cross-cutting practices and domain-specific contexts that organise open science work. The vault currently has greater depth in the French and European context than elsewhere, reflecting both its origin at the [[Paris Brain Institute]] and the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure in Western Europe. If you have content to make this graph (and the field) more inclusive, please get in touch via the repository or by email.
+
+## Practical guides
+
+- [[Sharing your data]] assembles the relevant vault nodes into a step-by-step workflow covering consent, format selection, repository choice, and deposit registration, with modality and geographic branches.
 
 ## Geographical
+
 - [[France]] has one of the most structured national open science ecosystems in Europe, anchored by the [[Ouvrir la Science]] plan, five national research infrastructures under [[INBS]], and a regulated health data access framework built around [[Health Data Hub]] and [[EDS AP-HP]].
 - [[Europe]] describes the EU-level policy and infrastructure layer, covering [[EC Open Science Policy]], [[EOSC]], [[EHDS]], [[cOAlition S]], and the pan-European ERIC bodies ([[ELIXIR]], [[Euro-BioImaging]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]]) and [[EMBL]]-EBI data archives.
 - [[Germany]] is shaped by the NFDI national research data infrastructure initiative, Helmholtz-led open neuroscience contributions from [[DZNE]] and Forschungszentrum Jülich, and the [[G-Node]] national neuroinformatics repository.
@@ -23,6 +28,7 @@ This directory provides curated overviews of the open neuroscience ecosystem fro
 - [[Global South]] documents the representation gap in global open neuroscience data and the initiatives working to address it, including [[BRIDGE]], [[ABDN]], [[Open Neuroscience]], and [[IBRO]].
 
 ## Data modalities
+
 Each perspective below maps the standards, repositories, and governance relevant to a specific type of research data. These perspectives align directly with the `domain/` tag vocabulary used across the vault.
 
 - [[Neuroimaging]] covers the open data ecosystem for brain imaging, organised around [[BIDS]] as the central standard, with repositories, landmark cohorts, and meta-analysis infrastructure.
@@ -32,6 +38,7 @@ Each perspective below maps the standards, repositories, and governance relevant
 - [[Cognitive and Behavioural Neuroscience]] describes the more fragmented open data landscape for cognitive and behavioural neuroscience, centred on controlled vocabularies for annotating cognitive processes and experimental tasks.
 
 ## Research themes
+
 Each perspective below addresses a domain-specific research context or a cross-cutting open science practice rather than a single data modality. They are organised below from the most domain-specific to the most cross-cutting.
 
 - [[Rare Disease and Phenotyping]] covers phenotyping standards and variant curation infrastructure for rare neurological disease, centred on [[HPO]], [[ORDO]], and [[ClinGen]].
