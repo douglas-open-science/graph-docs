@@ -15,6 +15,14 @@ Open neuroscience depends on many data standards across modalities and across th
 
 This graph collects that information in one place and maps the connections from principle to policy to implementation to artefact (data or tool). This allows researchers, data stewards, developers and policy-makers to see how the pieces fit together, with each entry explained in plain concise language.
 
+## Where to start
+
+If you are a researcher planning to share data from a study, start with the perspective for your data modality ([[Neuroimaging]], [[Electrophysiology]], [[Genomics and Single-Cell]], or another in the [[_Perspectives|Perspectives]] directory) to find the relevant format standards and repositories. Then check the geographic perspective for your country or region to identify funder mandates and national platforms.
+
+If you are a data steward or research support professional, the [[Study Registration and Data Management]] perspective covers pre-registration and data management planning. The geographic perspectives ([[France]], [[Europe]], [[North America]], and others) map the funder requirements and national infrastructure relevant to your institution.
+
+If you are a policymaker or infrastructure planner, the [[Europe]] perspective maps EU-level policy and infrastructure (EOSC, EHDS, ERICs, and open science mandates) and each national perspective covers country-level implementation. The [[_Governance|Governance]] directory gives a structured overview of coordinating bodies, policies, and working groups.
+
 <div class="hero-graph-outer">
 <div class="hero-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.5,"centerForce":0.2,"linkDistance":30,"fontSize":0.6,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.9,"removeTags":[]}'></div>
 <button class="global-graph-icon" aria-label="Global Graph">
@@ -34,9 +42,7 @@ This graph collects that information in one place and maps the connections from 
 </div>
 
 ## How the graph is wired
-Each node is one of these entities in the open science ecosystem, and each connection represents a labelled relationship: a repository *accepts* data in a standard format, a working group *governs* a specification, or a repository is *recommended by* a policy.
-
-The types of relationship are drawn from a controlled vocabulary to support interoperability with other open science registries and knowledge graphs. No single standard covers the multi-level relationships we need, so we combine terms from [[FAIRsharing]], schema.org and [[Dublin Core]], with plain-language explanations where useful. The design and dictionary are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
+Each node represents an entity in the open science ecosystem, and each connection carries a labelled relationship: a repository `accepts` a file format, a working group `governs` a specification, a standard is `endorsed` by a coordinating body. Click any node to follow its connections. Click any standard to see which repositories implement it. The full vocabulary of entity types, research domains, and relationship labels is in [[Vocabulary]].
 
 ## Directories
 The graph currently covers 261 entity nodes organised across four directories, each with a curated summary. A fifth directory, Perspectives, offers 20 overviews organised by geography, data modality, and research theme rather than entity nodes, and a [[Glossary]] provides an A-Z index.
@@ -49,78 +55,16 @@ The graph currently covers 261 entity nodes organised across four directories, e
 | <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[_Governance\|Governance]] | Coordinating networks, policies, principles, and working groups.               |
 | [[_Perspectives\|Perspectives]]                                                                           | Overviews by geography and research or data domain.                            |
 
-## Tags
-Each node is tagged with the type of entity (`#type/`), and its research domain or topic (`domain/`). Clicking any tag opens an index of all tagged nodes. 
-
-### Entity type
-
-| Value | Description |
-| ----- | ----------- |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[tags/type/institute\|type/institute]] | Research-performing organisation |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[tags/type/consortium\|type/consortium]] | Multi-institution research collaboration |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[tags/type/programme\|type/programme]] | Time-limited or goal-oriented funded activity |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[tags/type/biobank\|type/biobank]] | Biological or clinical population collection |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[tags/type/facility\|type/facility]] | Physical or compute service provider with institutional identity |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>[[tags/type/fileformat\|type/fileformat]] | File-level encoding specification |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>[[tags/type/ontology\|type/ontology]] | Controlled vocabulary for annotation |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>[[tags/type/datamodel\|type/datamodel]] | Organisational or relational data structure |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>[[tags/type/protocol\|type/protocol]] | Research or reporting procedure standard |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)"/></svg>[[tags/type/repository\|type/repository]] | Digital archive for depositing and retrieving research outputs |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)"/></svg>[[tags/type/tool\|type/tool]] | Software system or digital service for data management or analysis |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[tags/type/policy\|type/policy]] | Legal or institutional mandate with enforcement conditions |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[tags/type/principles\|type/principles]] | Voluntary normative framework that informs policy |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[tags/type/network\|type/network]] | Coordinating or federating body connecting institutions or services |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[tags/type/working-group\|type/working-group]] | Community body that develops specifications or governance norms |
-| [[tags/type/perspective\|type/perspective]] | Navigational overview, not a discrete entity |
-| [[tags/type/MOC\|type/MOC]] | Navigational index or directory listing, not a discrete entity |
-
-### Entity domain
-
-| Value                                                       | Description                                                                         |
-| ----------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [[tags/domain/neuroimaging\|domain/neuroimaging]]           | MRI, fMRI, PET, and related structural or functional brain imaging                  |
-| [[tags/domain/electrophysiology\|domain/electrophysiology]] | EEG, MEG, iEEG, LFP, and multi-electrode or single-unit recordings                  |
-| [[tags/domain/clinical\|domain/clinical]]                   | Clinical trials, patient registries, health data, and regulated research settings   |
-| [[tags/domain/genomics\|domain/genomics]]                   | DNA/RNA sequencing, variant data, single-cell omics, and multi-omics                |
-| [[tags/domain/multimodal\|domain/multimodal]]               | Entities spanning multiple domains; serves as a catch-all (under review)            |
-| [[tags/domain/bioimaging\|domain/bioimaging]]               | Light microscopy, electron microscopy, and biological imaging                       |
-| [[tags/domain/behavior\|domain/behavior]]                   | Behavioural, cognitive, and psychophysiological measurements                        |
-| [[tags/domain/health\|domain/health]]                       | Health data infrastructure, interoperability standards, and health data governance  |
-| [[tags/domain/reproducibility\|domain/reproducibility]]     | Open code, workflow management, provenance tracking, and replication infrastructure |
-
-### Additional tags
-The `icm/` tag is used to map our institute onto this graph, but can be ignored.
-
-| Value                                       | Description                                            |
-| ------------------------------------------- | ------------------------------------------------------ |
-| [[tags/icm/uses\|icm/uses]]                 | ICM actively uses this resource                        |
-| [[tags/icm/participates\|icm/participates]] | ICM participates in this initiative or governance body |
-
-## Dataview
-Each node has a YAML frontmatter that can be used to make queries via the Dataview [Obsidian](https://obsidian.md/) plugin. These fields are not rendered on the published site. The fields are shown below. For further explanation and examples see [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/DATAVIEW.md)
-
-| Field           | Description                                                                                                                                      |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `name`          | Full official name                                                                                                                               |
-| `aliases`       | Acronyms and alternate names; used for wikilink resolution so that e.g. `[[BIDS]]` and `[[Brain Imaging Data Structure]]` both resolve correctly |
-| `website`       | Primary URL                                                                                                                                      |
-| `status`        | `active` · `legacy` · `proposed`                                                                                                                 |
-| `founded`       | Year as integer                                                                                                                                  |
-| `parent_org`    | Parent organisation — plain text only, no wikilinks in YAML                                                                                      |
-| `verified`      | `true` once all claims have been checked against primary sources                                                                                 |
-| `last_reviewed` | Date of last fact-check pass (`YYYY-MM-DD`)                                                                                                      |
+Browse by domain: [[tags/domain/neuroimaging|neuroimaging]] · [[tags/domain/electrophysiology|electrophysiology]] · [[tags/domain/genomics|genomics]] · [[tags/domain/bioimaging|bioimaging]] · [[tags/domain/behavior|behavior]] · [[tags/domain/clinical|clinical]] · [[tags/domain/health|health]] · [[tags/domain/reproducibility|reproducibility]]. Browse by entity type in [[Vocabulary]].
 
 ## Contributing
-The field changes continuously, and so do its standards, tools and actors. The graph changes with it, and will grow as people contribute. The technical details, rules and conventions to contribute can be found in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
+The field changes continuously, and so do its standards, tools and actors. Contributions, corrections, and suggestions are welcome. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/DATAVIEW.md).
 
-## Citing 
+## Citing
 Please cite this work as:
 Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900
 
-## Registrations
-- [[FAIRsharing]]: https://fairsharing.org/8243
-- [[bio.tools]]: https://bio.tools/open_neuroscience_graph
-- w3id: https://w3id.org/openneuroscience/graph
+The graph is also registered in [[FAIRsharing]] (https://fairsharing.org/8243), [[bio.tools]] (https://bio.tools/open_neuroscience_graph), and via w3id (https://w3id.org/openneuroscience/graph).
 
 ## License
 This work is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Copyright (c) 2026 Stephen Whitmarsh. See [LICENSE.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md) for the full terms.

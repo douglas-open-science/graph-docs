@@ -628,6 +628,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Virtual Brain Twin | [[Virtual Brain Twin]] |
 | Virtual Epileptic Patient | [[EPINOV]] |
 | VIVLI | [[VIVLI\|Center for Global Clinical Research Data]] |
+| Vocabulary | [[Vocabulary]] |
 | Vrije Universiteit | [[Vrije Universiteit Amsterdam]] |
 | Vrije Universiteit Amsterdam | [[Vrije Universiteit Amsterdam]] |
 | VRS | [[VRS\|Variation Representation Specification]] |
