@@ -11,46 +11,46 @@ The graph uses three controlled vocabularies to structure every node and connect
 
 ## Entity types
 
-Each node carries a `type/` tag that determines its directory, its shape in the graph view, and the role it plays in the ecosystem. A node may carry a second type tag when it genuinely operates in two distinct roles.
+Each node carries a `type/` tag that determines its directory, its shape in the graph view, and the role it plays in the ecosystem. Each tag is a clickable link that opens the index of all nodes carrying that type. The four shapes in the graph correspond to the four directories: ● circles for Actors, ■ squares for Standards, ◆ diamonds for Resources, ▲ triangles for Governance. A node may carry a second type tag when it genuinely operates in two distinct roles.
 
-### Actors
+### ● Actors
 Entities with institutional identity: staff, governance, and physical or organisational presence.
 
 | Type | Description |
 | ---- | ----------- |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg> [[tags/type/institute\|type/institute]] | A research-performing organisation: an institute, university, or national research body with its own staff and governance. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg> [[tags/type/consortium\|type/consortium]] | A multi-institution collaboration that jointly produces research data or findings. The consortium itself conducts the research. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg> [[tags/type/programme\|type/programme]] | A time-limited funded activity organised around a defined research or infrastructure objective, typically with a funding period and deliverables. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg> [[tags/type/biobank\|type/biobank]] | A large-scale biological or clinical collection from human participants, providing samples or data for research reuse. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg> [[tags/type/facility\|type/facility]] | A physical or compute service provider (from a single-institution core lab to a national facility network) that researchers use directly for imaging, sequencing, or computing. |
+| [[tags/type/institute\|type/institute]] | A research-performing organisation: an institute, university, or national research body with its own staff and governance. |
+| [[tags/type/consortium\|type/consortium]] | A multi-institution collaboration that jointly produces research data or findings. The consortium itself conducts the research. |
+| [[tags/type/programme\|type/programme]] | A time-limited funded activity organised around a defined research or infrastructure objective, typically with a funding period and deliverables. |
+| [[tags/type/biobank\|type/biobank]] | A large-scale biological or clinical collection from human participants, providing samples or data for research reuse. |
+| [[tags/type/facility\|type/facility]] | A physical or compute service provider (from a single-institution core lab to a national facility network) that researchers use directly for imaging, sequencing, or computing. |
 
-### Standards
+### ■ Standards
 Formal specifications defining how data is encoded, organised, or described.
 
 | Type | Description |
 | ---- | ----------- |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg> [[tags/type/fileformat\|type/fileformat]] | A specification defining how data is encoded at the file level: the byte structure or syntax of a file on disk. Examples: NIfTI, FASTQ, EDF, VCF. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg> [[tags/type/ontology\|type/ontology]] | A controlled vocabulary used to annotate entities, describing what something is, what it does, or where it is in the body. Examples: HPO, SNOMED CT, UBERON. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg> [[tags/type/datamodel\|type/datamodel]] | A specification defining how data is organised or related: folder structures, schemas, or relational models. BIDS and NWB are data models. They specify organisation, not file encoding. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg> [[tags/type/protocol\|type/protocol]] | A formal procedure standard for research conduct, data collection, or reporting. Example: Open Brain Consent. |
+| [[tags/type/fileformat\|type/fileformat]] | A specification defining how data is encoded at the file level: the byte structure or syntax of a file on disk. Examples: NIfTI, FASTQ, EDF, VCF. |
+| [[tags/type/ontology\|type/ontology]] | A controlled vocabulary used to annotate entities, describing what something is, what it does, or where it is in the body. Examples: HPO, SNOMED CT, UBERON. |
+| [[tags/type/datamodel\|type/datamodel]] | A specification defining how data is organised or related: folder structures, schemas, or relational models. BIDS and NWB are data models. They specify organisation, not file encoding. |
+| [[tags/type/protocol\|type/protocol]] | A formal procedure standard for research conduct, data collection, or reporting. Example: Open Brain Consent. |
 
-### Resources
+### ◆ Resources
 Digital systems: data repositories and software tools with no independent institutional identity.
 
 | Type | Description |
 | ---- | ----------- |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)"/></svg> [[tags/type/repository\|type/repository]] | A digital archive where research outputs are deposited by contributors and retrieved by users. Examples: OpenNeuro, EGA, Zenodo. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)"/></svg> [[tags/type/tool\|type/tool]] | A software system or digital service for managing, processing, discovering, or accessing research data, but not primarily a data archive. Examples: LORIS, REDCap, DataLad, FAIRsharing. |
+| [[tags/type/repository\|type/repository]] | A digital archive where research outputs are deposited by contributors and retrieved by users. Examples: OpenNeuro, EGA, Zenodo. |
+| [[tags/type/tool\|type/tool]] | A software system or digital service for managing, processing, discovering, or accessing research data, but not primarily a data archive. Examples: LORIS, REDCap, DataLad, FAIRsharing. |
 
-### Governance
+### ▲ Governance
 Entities whose primary activity is coordinating, regulating, or setting norms for the open science ecosystem.
 
 | Type | Description |
 | ---- | ----------- |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg> [[tags/type/policy\|type/policy]] | A legal instrument, institutional mandate, or funder requirement with enforcement conditions. Examples: GDPR, ANR Open Science Policy, EHDS. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg> [[tags/type/principles\|type/principles]] | A voluntary normative framework that informs policy without itself carrying enforcement. Examples: FAIR Principles, DORA, CoARA, ECoC. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg> [[tags/type/network\|type/network]] | A coordinating or federating body that connects institutions or national nodes into a shared infrastructure. Distinguished from a consortium (which produces research) and a working group (which produces specifications). Examples: EOSC, ELIXIR, BBMRI-ERIC, NFDI. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg> [[tags/type/working-group\|type/working-group]] | A community body that produces specifications, governance frameworks, or endorsement decisions. Examples: BIDS Steering Group, GA4GH, INCF, RDA. |
+| [[tags/type/policy\|type/policy]] | A legal instrument, institutional mandate, or funder requirement with enforcement conditions. Examples: GDPR, ANR Open Science Policy, EHDS. |
+| [[tags/type/principles\|type/principles]] | A voluntary normative framework that informs policy without itself carrying enforcement. Examples: FAIR Principles, DORA, CoARA, ECoC. |
+| [[tags/type/network\|type/network]] | A coordinating or federating body that connects institutions or national nodes into a shared infrastructure. Distinguished from a consortium (which produces research) and a working group (which produces specifications). Examples: EOSC, ELIXIR, BBMRI-ERIC, NFDI. |
+| [[tags/type/working-group\|type/working-group]] | A community body that produces specifications, governance frameworks, or endorsement decisions. Examples: BIDS Steering Group, GA4GH, INCF, RDA. |
 
 ---
 
