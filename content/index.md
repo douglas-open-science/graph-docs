@@ -58,11 +58,8 @@ Each node represents an entity in the open science ecosystem, and each connectio
 The field changes continuously, and so do its standards, tools and actors. Contributions, corrections, and suggestions are therefore very welcome. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/DATAVIEW.md).
 
 ## Know biases
-The vault currently has greater depth in the French and European context than elsewhere, reflecting both its origin at the [[Paris Brain Institute]] and the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure in Western Europe. If you have content to make this graph (and the field) more inclusive, please get in touch via the repository or by email. 
+The vault currently has greater depth in the French and European context than elsewhere, reflecting both the maintainer's position at the [[Paris Brain Institute]] as well as the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure in Western Europe. If you have content to make this graph (and the field) more inclusive, please get in touch via the repository or by email. 
 
 ## Citing
 Please cite this work as:
 Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900. Open Neuroscience Graph is also registered in [[FAIRsharing]] (https://fairsharing.org/8243), [[bio.tools]] (https://bio.tools/open_neuroscience_graph), and via w3id (https://w3id.org/openneuroscience/graph).
-
-## License
-This work is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Copyright (c) 2026 Stephen Whitmarsh. See [LICENSE.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md) for the full terms.
