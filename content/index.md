@@ -1,6 +1,6 @@
 ---
 title: Open Neuroscience Graph
-description: "Knowledge graph of the open neuroscience ecosystem: data standards, platforms, repositories, policies, and governance bodies, with depth in France and Europe."
+description: "Knowledge graph of the global open neuroscience ecosystem: data standards, platforms, repositories, policies, and governance bodies"
 hideInGraph: true
 aliases:
   - Open Neuroscience Graph
@@ -11,13 +11,13 @@ tags:
 ---
 # Open Neuroscience Graph
 
-Open neuroscience depends on many data standards across modalities and across the research cycle, supported by repositories, tools, consortia, working groups and policies that define and coordinate them. It is a global effort. Working out which standard applies to your data, which tool implements which policy, which repositories accept which data, or who maintains what, can be very difficult. The answers are scattered across websites and documents, sometimes in technical or institutional language.
-
-This graph collects that information in one place and maps the connections from principle to policy to implementation to artefact (data or tool). This allows researchers, data stewards, developers and policy-makers to see how the pieces fit together, with each entry explained in plain concise language.
+Open neuroscience is a global effort built on a dense and fragmented infrastructure: standards, repositories, tools, consortia, working groups, and policies that overlap, depend on each other, and change continuously. This graph maps the connections between 261 curated entity nodes, from principle to policy to implementation to artefact, so that researchers, data stewards, developers, and policymakers can see how the pieces fit together in one place, with each entry explained in plain language.
 
 ## Where to start
 
-If you are a researcher planning to share data from a study, [[Sharing your data]] is a step-by-step guide from consent and formatting through to repository selection and deposit registration. For deeper coverage of standards and repositories by modality, see the relevant domain perspective ([[Neuroimaging]], [[Electrophysiology]], or others). For funder mandates and national platforms, see the geographic perspective for your country or region.
+The vault is organised across four entity directories ([[_Actors|Actors]], [[_Standards|Standards]], [[_Resources|Resources]], and [[_Governance|Governance]]), each with a curated summary. [[_Perspectives|Perspectives]] offer overviews by geography, data modality, research theme, and practical workflows. The [[Glossary]] provides an A-Z index of all entries, acronyms, and abbreviations.
+
+If you are a researcher planning to share data from a study, [[Sharing your data]] is a step-by-step guide from consent and formatting through to repository selection and deposit registration. For deeper coverage of standards and repositories by modality, see the relevant domain [[_Perspectives|perspective]] ([[Neuroimaging]], [[Electrophysiology]], or others). For funder mandates and national platforms, see the geographic [[_Perspectives|perspective]] for your country or region.
 
 If you are a data steward or research support professional, the [[Study Registration and Data Management]] perspective covers pre-registration and data management planning. The geographic perspectives ([[France]], [[Europe]], [[North America]], and others) map the funder requirements and national infrastructure relevant to your institution.
 
@@ -45,7 +45,6 @@ If you are a policymaker or infrastructure planner, the [[Europe]] perspective m
 Each node represents an entity in the open science ecosystem, and each connection carries a labelled relationship: a repository `accepts` a file format, a working group `governs` a specification, a standard is `endorsed` by a coordinating body. Click any node to follow its connections. Click any standard to see which repositories implement it. The full vocabulary of entity types, research domains, and relationship labels is in [[Vocabulary]].
 
 ## Directories
-The graph currently covers 261 entity nodes organised across four directories, each with a curated summary. A fifth directory, Perspectives, offers 21 overviews organised by geography, data modality, research theme, and practical workflow guides rather than entity nodes, and a [[Glossary]] provides an A-Z index.
 
 | Directory                                                                                                 | Description                                                                    |
 | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
@@ -55,10 +54,11 @@ The graph currently covers 261 entity nodes organised across four directories, e
 | <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[_Governance\|Governance]] | Coordinating networks, policies, principles, and working groups.               |
 | [[_Perspectives\|Perspectives]]                                                                           | Overviews by geography and research or data domain.                            |
 
-Browse by domain: [[tags/domain/neuroimaging|neuroimaging]] · [[tags/domain/electrophysiology|electrophysiology]] · [[tags/domain/genomics|genomics]] · [[tags/domain/bioimaging|bioimaging]] · [[tags/domain/behavior|behavior]] · [[tags/domain/clinical|clinical]] · [[tags/domain/health|health]] · [[tags/domain/reproducibility|reproducibility]]. Browse by entity type in [[Vocabulary]].
-
 ## Contributing
-The field changes continuously, and so do its standards, tools and actors. Contributions, corrections, and suggestions are welcome. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/DATAVIEW.md).
+The field changes continuously, and so do its standards, tools and actors. Contributions, corrections, and suggestions are therefore very welcome. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/DATAVIEW.md).
+
+## Know biases
+The vault currently has greater depth in the French and European context than elsewhere, reflecting both its origin at the [[Paris Brain Institute]] and the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure in Western Europe. If you have content to make this graph (and the field) more inclusive, please get in touch via the repository or by email. 
 
 ## Citing
 Please cite this work as:

@@ -21,3 +21,5 @@ Open neuroimaging data is deposited in [[OpenNeuro]], [[EBRAINS]], [[Public-nEUr
 ## Cohorts and datasets
 
 The [[Human Connectome Project]] and [[ADNI]] are landmark open neuroimaging cohorts that have shaped the field's data standards and analysis practices. Population and lifespan datasets include the [[ABCD Study]] (longitudinal paediatric brain development, USA), [[Cam-CAN]] (lifespan MRI and MEG in 700 healthy adults, UK), [[NKI-RS]] (community-ascertained lifespan sample with MRI and EEG, USA), [[OASIS]] (MRI and PET for normal ageing and Alzheimer's disease, USA), and the [[Rotterdam Study]] (population-based neuroimaging and genetics, Netherlands). Large-scale federated neuroimaging meta-analysis is coordinated through the [[ENIGMA Consortium]].
+
+For the reproducibility and provenance tools that apply to neuroimaging workflows, see [[Reproducibility and Provenance]]. For a step-by-step guide to formatting and depositing a neuroimaging dataset, see [[Sharing your data]].

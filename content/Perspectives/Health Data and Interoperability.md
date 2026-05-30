@@ -20,3 +20,5 @@ tags:
 ## Governance
 
 [[OMOP CDM]] is maintained by [[OHDSI]] and promoted by [[BBMRI-ERIC]] for cross-biobank data standardisation across European biobank networks.
+
+For the European regulatory framework governing health data access and secondary use, see the [[Europe]] perspective.

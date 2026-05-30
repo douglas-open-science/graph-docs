@@ -20,3 +20,5 @@ tags:
 ## Data exchange standards
 
 [[Phenopackets]] (the GA4GH Phenopacket Schema) is the standard for computable genotype-phenotype data exchange, capturing [[HPO]] phenotypic features, diagnoses, and variant data in a single structured package. [[BBMRI-ERIC]] promotes [[Phenopackets]] and [[OMOP CDM]] for cross-biobank discoverability across European biobank networks.
+
+For the clinical data models and interoperability infrastructure that connect rare disease phenotyping to health data platforms, see [[Health Data and Interoperability]].

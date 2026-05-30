@@ -48,3 +48,5 @@ Health data in France is governed by a distinct regulatory stack. The [[Code de 
 ## Clinical Translation
 France has produced notable examples of translational neuroscience research operating through national open science infrastructure. The [[EPINOV]] project (2018–2023) was an ANR/PIA3-funded multicentre RCT in which personalised whole-brain simulation models, built from individual patients' SEEG data, were tested as a guide to epilepsy surgery planning across 12 French hospitals. Its open dataset of 30 personalised virtual brain models was deposited on [[EBRAINS]] following trial completion. The successor project, [[Virtual Brain Twin]], is an active Horizon Europe initiative expanding the same approach to psychiatric conditions through [[EBRAINS]] infrastructure.
 
+For the open data repositories and standards used by French neuroimaging infrastructure, including [[CATI]] and [[Public-nEUro]], see [[Neuroimaging]].
+

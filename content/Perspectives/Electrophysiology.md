@@ -31,3 +31,5 @@ The [[IBL]] (International Brain Laboratory) produces open large-scale electroph
 ## Clinical electrophysiology
 
 SEEG (stereoelectroencephalography) is the invasive electrophysiology modality at the centre of the [[EPINOV]] clinical trial and the [[Virtual Brain Twin]] project. In both, personalised whole-brain simulation models are driven by individual patients' SEEG recordings to localise epileptogenic zones and predict surgical outcomes, creating a direct pipeline from clinical electrophysiology data to open computational brain models deposited on [[EBRAINS]].
+
+For a step-by-step guide to formatting and depositing electrophysiology data, see [[Sharing your data]].

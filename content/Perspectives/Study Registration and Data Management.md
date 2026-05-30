@@ -21,3 +21,5 @@ For clinical trials, registration before first patient enrolment is legally mand
 ## Data management plans
 
 [[OPIDoR]] provides the French national infrastructure for data management planning, with templates aligned with [[ANR Open Science Policy]] and [[FAIR Principles]]. Data management plans are a requirement for ANR-funded projects and are increasingly mandated across Horizon Europe and UKRI-funded research, specifying where data will be stored, how it will be described, and under what conditions it will be made available.
+
+For the funder mandates and national infrastructure that govern data management requirements, see the [[Europe]] perspective and the relevant geographic perspective for your region. For a practical guide from consent through to data deposit, see [[Sharing your data]].

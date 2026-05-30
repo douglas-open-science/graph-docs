@@ -23,3 +23,5 @@ Individual patient data from completed trials can be shared via controlled-acces
 ## Notable examples
 
 [[EPINOV]] was a French national multicentre RCT (2018–2023, 356 patients, 12 centres) testing whether personalised whole-brain simulation using SEEG data could improve epilepsy surgery outcomes. Funded by ANR under PIA3 and registered on [[ClinicalTrials.gov]] (NCT03643016), it deposited an open dataset of 30 personalised virtual brain models on [[EBRAINS]] following trial completion. [[Virtual Brain Twin]], its direct successor, is an active Horizon Europe initiative expanding the same personalised brain modelling approach to psychiatric conditions through [[EBRAINS]] infrastructure.
+
+For the clinical data models and interoperability standards that govern trial data exchange and secondary use, see [[Health Data and Interoperability]]. For trial registration and data management planning as standalone topics, see [[Study Registration and Data Management]].
