@@ -2,49 +2,28 @@
 name: Commission Nationale de l'Informatique et des Libertés
 aliases:
   - CNIL
-website: https://www.cnil.fr
+  - French Data Protection Authority
+website: https://www.cnil.fr/en
 status: active
 founded: 1978
-parent_org: French State (independent administrative authority)
+parent_org: French Government
 tags:
-  - type/policy
-  - domain/clinical
-  - domain/health
-  - domain/genomics
-verified: true
+  - type/authority
+  - domain/multimodal
+verified: false
 ---
 
 # CNIL — Commission Nationale de l'Informatique et des Libertés
 
 ## Overview
-CNIL is France's independent data protection authority, established by the Loi Informatique et Libertés (loi n° 78-17) of 6 January 1978, one of the earliest national data protection laws in the world, predated only by those of Germany (1971) and Sweden (1973). CNIL is responsible for ensuring that data processing activities in France comply with the GDPR (Regulation EU 2016/679) and its French implementing legislation, and has powers of investigation, sanction, and guidance. It issues binding authorisations for certain categories of sensitive data processing, including health and genetic data, and virtually any research project involving personal health data in France requires either a CNIL authorisation or a declaration of conformity to a CNIL reference methodology before data collection or processing can begin. Under [[EHDS]], CNIL will play a supervisory role in French compliance with secondary use provisions, working alongside the [[Health Data Hub]] and whichever body France formally designates as its HDAB.
-
-## Role in Health and Research Data
-
-Health data is a special category under GDPR (Article 9) and requires explicit legal basis and, in France, specific CNIL oversight. CNIL has developed a set of reference methodologies (Méthodologies de Référence, MR) that define standard conditions under which research involving personal health data may proceed without individual authorisation, provided the study conforms strictly to the methodology. Studies that do not conform to a reference methodology require an individual CNIL authorisation, which involves a formal dossier and review process, and in some cases a prior opinion from the CESREES (Comité Ethique et Scientifique pour les Recherches, les Etudes et les Evaluations dans le domaine de la Santé).
-
-## Relationship to Health Data Hub and SNDS
-
-Access to the [[SNDS]] via the [[Health Data Hub]] is conditional on CNIL authorisation or conformity to the relevant reference methodology for SNDS-based research. The [[Health Data Hub]] operates under a CNIL-approved framework and acts as a trusted intermediary, but individual research projects accessing [[SNDS]] data through the platform must still obtain their own CNIL clearance. CNIL audits [[Health Data Hub]] operations and has previously issued formal notices regarding data hosting arrangements.
-
-## Relationship to Biobanks and Genomics
-
-[[Banque ADN et Cellules]] and all French biobanks operating under the [[Code de la Sante Publique]] must comply with CNIL requirements for the collection, storage and reuse of biological samples and associated personal data.
-
-## Relationship to GDPR and EHDS
-
-CNIL is France's designated supervisory authority under GDPR and participates in the European Data Protection Board (EDPB), which coordinates enforcement across EU member states. In the context of [[EHDS]], CNIL will play a role in overseeing French compliance with secondary use provisions, working alongside whichever body France formally designates as its HDAB. The HDAB designation remains unresolved as of 2025 (see [[ANS]] and [[Health Data Hub]]).
-
-## Relationship to ANS and Code de la Santé Publique
-
-CNIL works in close coordination with [[ANS]] on health IT standardisation and data security requirements. The [[Code de la Sante Publique]] provides the legislative framework within which CNIL operates for health research, defining the categories of research that require ethics committee approval (CPP or CESREES) alongside CNIL clearance.
+The Commission Nationale de l'Informatique et des Libertés (CNIL) is France's independent data protection authority, established in 1978 and designated as France's national supervisory authority under the [[GDPR]] (Article 51). CNIL enforces data protection law, issues binding decisions and practical guidance for researchers and organisations processing personal data, and authorises secondary use of sensitive health datasets including the [[SNDS]] national health data system under the CESREES pathway. Its délibération no. 2020-091 provides specific conditions under which cookieless web analytics are exempt from the ePrivacy consent requirement, and has been widely adopted as a practical compliance framework for audience measurement tools including Matomo. CNIL coordinates with other EU supervisory authorities through the European Data Protection Board (EDPB) and is the lead authority for data protection matters concerning French research institutions.
 
 ## Connections
-- relatedTo: [[GDPR]] (national supervisory authority)
-- relatedTo: [[Health Data Hub]] (authorises and audits health data processing)
-- relatedTo: [[SNDS]] (grants research access authorisations)
-- relatedTo: [[ANS]] (health IT standardisation coordination)
-- relatedTo: [[Code de la Sante Publique]]
+- relatedTo: [[GDPR]] (CNIL is France's designated national supervisory authority established under GDPR Article 51)
+- relatedTo: [[EHDS]] (CNIL is France's national supervisory authority for EHDS implementation under Article 36, which routes EHDS enforcement through existing GDPR national authorities)
+- relatedTo: [[Health Data Hub]] (CNIL regulates health data access through the CESREES authorisation pathway under which the Health Data Hub operates)
 
 ## Resources
-- https://www.cnil.fr
+- https://www.cnil.fr/en
+- https://www.cnil.fr/fr/cookies-et-traceurs-que-dit-la-loi (CNIL guidance on cookies and trackers)
+- https://www.cnil.fr/sites/cnil/files/atoms/files/deliberation_2020-091.pdf (délibération no. 2020-091 on analytics exempt from consent)

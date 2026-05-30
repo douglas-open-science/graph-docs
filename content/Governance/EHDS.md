@@ -19,7 +19,7 @@ tags:
 # EHDS — European Health Data Space Regulation
 
 ## Overview
-Regulation (EU) 2025/327, adopted on 11 February 2025 and in force from 26 March 2025, establishes the European Health Data Space — the EU's first sector-specific data space and a stated cornerstone of the European Health Union. It creates a unified legal, technical, and governance framework for accessing, sharing, and reusing electronic health data across all EU Member States, covering both primary use (direct patient care) and secondary use (research, innovation, policy, public health). Most obligations do not apply immediately: general provisions and EHR interoperability requirements apply from March 2027, and secondary use provisions for most data categories from March 2029.
+Regulation (EU) 2025/327, adopted on 11 February 2025 and in force from 26 March 2025, establishes the European Health Data Space (the EU's first sector-specific data space and a stated cornerstone of the European Health Union). It creates a unified legal, technical, and governance framework for accessing, sharing, and reusing electronic health data across all EU Member States, covering both primary use (direct patient care) and secondary use (research, innovation, policy, public health). Most obligations do not apply immediately: general provisions and EHR interoperability requirements apply from March 2027, and secondary use provisions for most data categories from March 2029.
 
 ## Two Pillars
 
@@ -40,6 +40,7 @@ The EHDS Board coordinates implementation across Member States, with two represe
 
 ## Connections
 - relatedTo: [[GDPR]] (EHDS builds on GDPR for health data processing; EHDS special category rules supplement GDPR Article 9)
+- relatedTo: [[CNIL]] (France's national supervisory authority for EHDS implementation; EHDS routes its supervisory mechanism through existing GDPR national authorities under Article 36)
 - relatedTo: [[Health Data Hub]] (primary candidate for France's national Health Data Access Body under EHDS)
 - relatedTo: [[ORAD]] (French designation for the national health data access body EHDS requires each Member State to establish)
 - relatedTo: [[SNDS]] (key French health data asset in scope for EHDS secondary use framework)

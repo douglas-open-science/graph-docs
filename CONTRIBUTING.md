@@ -56,7 +56,7 @@ The function bar differs by node type. Use the primary `type/` tag the entity wo
 | `fileformat` · `ontology` · `datamodel` · `protocol` | Actively used in neuroscience data workflows: deposited to, exchanged with, or annotated by platforms or pipelines already in the vault |
 | `repository` · `tool` | Holds, processes, or provides access to neuroscience data in at least one vault domain; or provides shared tooling that vault-domain nodes directly depend on |
 | `facility` | Provides direct physical or compute services to neuroscience researchers; operates in at least one vault domain; is not merely a member of a coordinating network already in the vault |
-| `policy` · `principles` · `network` · `working-group` | Primary or substantial activity is governing, standardising, or coordinating open infrastructure in at least one vault domain, not merely participating in or endorsing something that does |
+| `policy` · `principles` · `network` · `working-group` · `authority` | Primary or substantial activity is governing, standardising, coordinating, or enforcing open infrastructure in at least one vault domain, not merely participating in or endorsing something that does |
 | `institute` · `biobank` | Operates specific open data infrastructure (repositories, core facilities, open datasets) in a vault domain, not solely conducting research or holding network membership |
 | `consortium` · `programme` | Primary or substantial activity is conducting, funding, or coordinating research that produces open data or standards in at least one vault domain |
 | `perspective` | Not a discrete entity. Created when there is already enough vault content in a region or thematic area to warrant a navigational entry point. Requires at least two or three existing vault nodes in scope before creating. |
@@ -143,6 +143,9 @@ The distinction from `type/fileformat` is functional, not technical: BIDS define
 
 **`type/working-group`** — A community governance or standards development body whose primary output is specifications, norms, or governance frameworks. It convenes experts to develop, endorse, or maintain formal standards or community practices.
 *Examples: BIDS Steering Group, NWB Working Group, GA4GH, OBO Foundry, INCF, OHDSI, RDA, COAR, OME, QUAREP-LiMi, RTmfm, IHE.*
+
+**`type/authority`** — An independent governmental or supranational regulatory body with legal mandate to issue binding decisions, authorisations, or enforcement actions. Distinguished from `type/policy` (the legal instrument the body enforces) and `type/network` (a coordinating body without regulatory power). Includes national data protection authorities, medicines regulators, and supranational supervisory bodies.
+*Examples: CNIL, EDPB.*
 
 ### Structural
 
@@ -286,7 +289,7 @@ Every content node carries at least one tag from each prefix.
 | Actors | `type/institute` · `type/consortium` · `type/programme` · `type/biobank` · `type/facility` |
 | Standards | `type/fileformat` · `type/ontology` · `type/datamodel` · `type/protocol` |
 | Resources | `type/repository` · `type/tool` |
-| Governance | `type/policy` · `type/principles` · `type/network` · `type/working-group` |
+| Governance | `type/policy` · `type/principles` · `type/network` · `type/working-group` · `type/authority` |
 | Structural | `type/perspective` · `type/MOC` |
 
 A node may carry a primary and a secondary `type/` tag. The primary tag determines directory and graph colour. See the [double-typing rule](#double-typing-rule) for conditions.

@@ -11,9 +11,9 @@ The graph uses three controlled vocabularies to structure every node and connect
 
 ## Entity types
 
-Each node carries a `type/` tag that determines its directory, its shape in the graph view, and the role it plays in the ecosystem. Each tag is a clickable link that opens the index of all nodes carrying that type. The four shapes in the graph correspond to the four directories: ● circles for Actors, ■ squares for Standards, ◆ diamonds for Resources, ▲ triangles for Governance. A node may carry a second type tag when it genuinely operates in two distinct roles.
+Each node carries a `type/` tag that determines its directory, its shape in the graph view, and the role it plays in the ecosystem. Each tag is a clickable link that opens the index of all nodes carrying that type. A node may carry a second type tag when it genuinely operates in two distinct roles.
 
-### ● Actors
+### Actors
 Entities with institutional identity: staff, governance, and physical or organisational presence.
 
 | Type | Description |
@@ -24,7 +24,7 @@ Entities with institutional identity: staff, governance, and physical or organis
 | [[tags/type/biobank\|type/biobank]] | A large-scale biological or clinical collection from human participants, providing samples or data for research reuse. |
 | [[tags/type/facility\|type/facility]] | A physical or compute service provider (from a single-institution core lab to a national facility network) that researchers use directly for imaging, sequencing, or computing. |
 
-### ■ Standards
+### Standards
 Formal specifications defining how data is encoded, organised, or described.
 
 | Type | Description |
@@ -34,7 +34,7 @@ Formal specifications defining how data is encoded, organised, or described.
 | [[tags/type/datamodel\|type/datamodel]] | A specification defining how data is organised or related: folder structures, schemas, or relational models. BIDS and NWB are data models. They specify organisation, not file encoding. |
 | [[tags/type/protocol\|type/protocol]] | A formal procedure standard for research conduct, data collection, or reporting. Example: Open Brain Consent. |
 
-### ◆ Resources
+### Resources
 Digital systems: data repositories and software tools with no independent institutional identity.
 
 | Type | Description |
@@ -42,11 +42,12 @@ Digital systems: data repositories and software tools with no independent instit
 | [[tags/type/repository\|type/repository]] | A digital archive where research outputs are deposited by contributors and retrieved by users. Examples: OpenNeuro, EGA, Zenodo. |
 | [[tags/type/tool\|type/tool]] | A software system or digital service for managing, processing, discovering, or accessing research data, but not primarily a data archive. Examples: LORIS, REDCap, DataLad, FAIRsharing. |
 
-### ▲ Governance
+### Governance
 Entities whose primary activity is coordinating, regulating, or setting norms for the open science ecosystem.
 
 | Type | Description |
 | ---- | ----------- |
+| [[tags/type/authority\|type/authority]] | An independent governmental or supranational regulatory body with legal mandate to issue binding decisions, authorisations, or enforcement actions. Covers national data protection authorities, medicines regulators, and supranational supervisory bodies. Examples: CNIL, EDPB. |
 | [[tags/type/policy\|type/policy]] | A legal instrument, institutional mandate, or funder requirement with enforcement conditions. Examples: GDPR, ANR Open Science Policy, EHDS. |
 | [[tags/type/principles\|type/principles]] | A voluntary normative framework that informs policy without itself carrying enforcement. Examples: FAIR Principles, DORA, CoARA, ECoC. |
 | [[tags/type/network\|type/network]] | A coordinating or federating body that connects institutions or national nodes into a shared infrastructure. Distinguished from a consortium (which produces research) and a working group (which produces specifications). Examples: EOSC, ELIXIR, BBMRI-ERIC, NFDI. |

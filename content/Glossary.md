@@ -129,10 +129,12 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Clinical Biospecimen Imaging and Genetic Repository | [[C-BIG]] |
 | Clinical Data Interchange Standards Consortium | [[CDISC]] |
 | Clinical Genome Resource | [[ClinGen]] |
+| CNIL | [[CNIL\|Commission Nationale de l'Informatique et des Libertés]] |
+| Commission Nationale de l'Informatique et des Libertés | [[CNIL]] |
+| French Data Protection Authority | [[CNIL]] |
 | Clinical Trials Information System | [[CTIS]] |
 | ClinGen | [[ClinGen\|Clinical Genome Resource]] |
 | ClinVar | [[ClinVar]] |
-| CNIL | [[CNIL\|Commission Nationale de l'Informatique et des Libertés]] |
 | CNRS Open Science | [[CNRS Open Science]] |
 | CoARA | [[CoARA\|Coalition for Advancing Research Assessment]] |
 | Coalition for Advancing Research Assessment | [[CoARA]] |
