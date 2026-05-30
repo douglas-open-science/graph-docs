@@ -20,6 +20,7 @@ The Commission Nationale de l'Informatique et des Libertés (CNIL) is France's i
 
 ## Connections
 - relatedTo: [[GDPR]] (CNIL is France's designated national supervisory authority established under GDPR Article 51)
+- memberOf: [[EDPB]] (CNIL is France's representative on the European Data Protection Board)
 - relatedTo: [[EHDS]] (CNIL is France's national supervisory authority for EHDS implementation under Article 36, which routes EHDS enforcement through existing GDPR national authorities)
 - relatedTo: [[Health Data Hub]] (CNIL regulates health data access through the CESREES authorisation pathway under which the Health Data Hub operates)
 

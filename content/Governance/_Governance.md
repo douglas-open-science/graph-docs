@@ -57,10 +57,21 @@ National and European research infrastructure networks, ERICs, data commons, and
 ## Health data and regulation
 Legal frameworks, regulatory authorities, health IT standardisation, and health data access governance.
 
-- [[ANS]] (Agence du Numérique en Santé) is the French health IT standardisation agency. It manages the French [[SNOMED CT]] national release and publishes French [[HL7 FHIR]] implementation guides.
+### Data protection authorities
+- [[AP]] (Autoriteit Persoonsgegevens) is the Netherlands' national data protection authority and EDPB representative.
+- [[BfDI]] (Bundesbeauftragter für den Datenschutz und die Informationsfreiheit) is Germany's federal data protection commissioner and EDPB representative, with jurisdiction over federal research institutions including the Helmholtz Association and [[NFDI]].
 - [[CNIL]] is the French independent data protection authority, issuing authorisations and reference methodologies for health and genomic research data.
+- [[EDPB]] (European Data Protection Board) is the independent EU body coordinating national data protection authorities and issuing binding cross-border decisions under GDPR.
+- [[FDPIC]] (Federal Data Protection and Information Commissioner) is Switzerland's data protection authority, relevant to Swiss institutions contributing to EU-funded neuroscience infrastructure including [[EBRAINS]].
+- [[ICO]] (Information Commissioner's Office) is the UK's data protection authority, enforcing UK GDPR for UK research institutions including [[UK Biobank]] and [[HDR UK]].
+- [[IMY]] (Integritetsskyddsmyndigheten) is Sweden's data protection authority and EDPB representative, with oversight of Swedish biobank and neuroscience data processing.
+- [[OPC]] (Office of the Privacy Commissioner of Canada) is Canada's federal privacy authority, relevant to Canadian neuroscience data sharing through [[CONP]].
+
+### Health data governance
+- [[ANS]] (Agence du Numérique en Santé) is the French health IT standardisation agency. It manages the French [[SNOMED CT]] national release and publishes French [[HL7 FHIR]] implementation guides.
 - [[Code de la Sante Publique]] is the French public health law governing health data access, biobanking, and clinical research authorisations.
 - [[EHDS]] (European Health Data Space Regulation) mandates [[HL7 FHIR]] for EHR exchange and has been in force since March 2025.
+- [[EMA]] (European Medicines Agency) is the EU regulatory authority for medicines, mandating [[CDISC]] standards for regulatory data submissions and operating the [[CTIS]] clinical trials system.
 - [[GDPR]] (General Data Protection Regulation, EU 2016/679) is the foundational EU legal framework governing personal data processing, with health data and genetic data designated as special categories requiring additional safeguards under Article 9.
 - [[ORAD]] (Organisme Responsable de l'Accès aux Données de Santé) is the French national health data access body to be designated under [[EHDS]], with the [[Health Data Hub]] as the primary candidate.
 - [[HDR UK]] (Health Data Research UK) is the UK national health data science institute, working with [[FAIR Principles]], [[OMOP CDM]], and [[HL7 FHIR]].

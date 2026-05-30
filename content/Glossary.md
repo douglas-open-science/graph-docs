@@ -49,6 +49,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | ANR Open Science | [[ANR Open Science Policy]] |
 | ANS | [[ANS\|Agence du Numérique en Santé]] |
 | AP-HP | [[AP-HP\|Assistance Publique Hôpitaux de Paris]] |
+| AP | [[AP\|Autoriteit Persoonsgegevens]] |
+| Autoriteit Persoonsgegevens | [[AP]] |
+| Dutch Data Protection Authority | [[AP]] |
 | ARDC | [[ARDC\|Australian Research Data Commons]] |
 | arXiv | [[arXiv]] |
 | arXiv.org | [[arXiv]] |
@@ -63,6 +66,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Baromètre Français de la Science Ouverte | [[Barometre Science Ouverte]] |
 | Base Nationale de Données Maladies Rares | [[BNDMR]] |
 | BBMRI | [[BBMRI-ERIC\|Biobanking and Biomolecular Resources Research Infrastructure]] |
+| BfDI | [[BfDI\|Bundesbeauftragter für den Datenschutz und die Informationsfreiheit]] |
+| Bundesbeauftragter für den Datenschutz und die Informationsfreiheit | [[BfDI]] |
 | BBMRI-ERIC | [[BBMRI-ERIC\|Biobanking and Biomolecular Resources Research Infrastructure]] |
 | BCF | [[VCF\|Variant Call Format]] |
 | BIA | [[BioImage Archive]] |
@@ -211,6 +216,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | ECRIN | [[ECRIN\|European Clinical Research Infrastructure Network]] |
 | EDF | [[EDF\|European Data Format]] |
 | EDF+ | [[EDF\|European Data Format]] |
+| EDPB | [[EDPB\|European Data Protection Board]] |
 | EDS AP-HP | [[EDS AP-HP\|Entrepôt de Données de Santé AP-HP]] |
 | EEG101 | [[EEG101\|Fundamentals of Open & Rigorous EEG Science]] |
 | EGA | [[EGA\|European Genome-phenome Archive]] |
@@ -242,6 +248,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | ESFRI | [[ESFRI\|European Strategy Forum on Research Infrastructures]] |
 | Etalab | [[data.gouv.fr]] |
 | EuBI | [[Euro-BioImaging]] |
+| EMA | [[EMA\|European Medicines Agency]] |
+| European Data Protection Board | [[EDPB]] |
+| European Medicines Agency | [[EMA]] |
 | Euro-BioImaging | [[Euro-BioImaging\|Euro-BioImaging ERIC]] |
 | EudraCT successor | [[CTIS]] |
 | European Advanced Translational Research Infrastructure | [[EATRIS]] |
@@ -275,6 +284,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | FLI | [[France Life Imaging]] |
 | FNSO | [[Ouvrir la Science\|Plan National pour la Science Ouverte]] |
 | foundingGIDE | [[foundingGIDE\|Global Image Data Ecosystem]] |
+| FDPIC | [[FDPIC\|Federal Data Protection and Information Commissioner]] |
+| Federal Commissioner for Data Protection and Freedom of Information | [[BfDI]] |
+| Federal Data Protection and Information Commissioner | [[FDPIC]] |
 | France BioImaging | [[France BioImaging]] |
 | France Génomique | [[France Génomique]] |
 | France Life Imaging | [[France Life Imaging]] |
@@ -348,6 +360,10 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Infrastructures en Biologie Santé et Agronomie | [[IBiSA]] |
 | Infrastructures Nationales en Biologie Santé | [[INBS]] |
 | INBS | [[INBS\|Infrastructures Nationales en Biologie Santé]] |
+| ICO | [[ICO\|Information Commissioner's Office]] |
+| Information Commissioner's Office | [[ICO]] |
+| Integritetsskyddsmyndigheten | [[IMY]] |
+| IMY | [[IMY\|Integritetsskyddsmyndigheten]] |
 | INCF | [[INCF\|International Neuroinformatics Coordinating Facility]] |
 | INM | [[INM Jülich\|Institut für Neurowissenschaften und Medizin]] |
 | INM Jülich | [[INM Jülich]] |
@@ -510,6 +526,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | OpenSesame | [[OpenSesame]] |
 | openEHR | [[openEHR]] |
 | openMINDS | [[openMINDS\|Open Metadata Initiative for Neuroscience Data Structures]] |
+| OPC | [[OPC\|Office of the Privacy Commissioner of Canada]] |
+| Office of the Privacy Commissioner of Canada | [[OPC]] |
 | OpenAIRE | [[OpenAIRE]] |
 | OpenDOAR | [[OpenDOAR\|Directory of Open Access Repositories]] |
 | Directory of Open Access Repositories | [[OpenDOAR]] |
@@ -594,6 +612,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | SNDS | [[SNDS\|Système National des Données de Santé]] |
 | SNIIRAM | [[SNDS]] |
 | SNOMED | [[SNOMED CT]] |
+| Swedish Authority for Privacy Protection | [[IMY]] |
 | SNOMED CT | [[SNOMED CT\|Systematized Nomenclature of Medicine Clinical Terms]] |
 | Software Heritage | [[Software Heritage]] |
 | Sorbonne University | [[Sorbonne Universite\|Sorbonne Université]] |

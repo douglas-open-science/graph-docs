@@ -22,6 +22,7 @@ CONP is the Canadian infrastructure for open neuroscience data sharing, providin
 - implements: [[DataLad]]
 - relatedTo: [[LORIS]] (primary data management backend for several CONP-affiliated sites)
 - relatedTo: [[OpenNeuro]] (international partner platform; some datasets cross-listed)
+- relatedTo: [[OPC]] (Canadian neuroscience data sharing through CONP operates within the privacy regulatory framework the OPC oversees)
 
 ## Resources
 - https://conp.ca
