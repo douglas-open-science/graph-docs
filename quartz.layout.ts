@@ -14,6 +14,7 @@ const explorerConfig = {
   filterFn: (node: any) => ![
     "tags",        // Quartz tag index
     "CONTRIBUTE",  // linked from footer instead
+    "Privacy",     // linked from footer instead
   ].includes(node.slugSegment),
   // Sort top-level directories in the same order as the graph legend and index tables.
   // IMPORTANT: the order array must be inlined inside the function body.
@@ -44,6 +45,7 @@ export const sharedPageComponents: SharedLayout = {
       GitLab: "https://gitlab.com/icm-institute/dac/opensciencegraph",
       Contribute: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTE.md",
       License: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md",
+      Privacy: "/Privacy",
     },
   }),
 }
