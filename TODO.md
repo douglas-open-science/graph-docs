@@ -15,7 +15,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ## Open
 - [x] fix Favicon
-
+- [ ] audit https://openneuroscience.org/Governance/EHDS versus open science policy description France.
 ### Audit 2026-05-29 — Completeness, coherence, and impact
 
 Full audit and rationale: see conversation of 2026-05-29. Items are ordered by priority within each category. Start at the top of Category 1 each session; move completed items to `## Completed` with the session date.

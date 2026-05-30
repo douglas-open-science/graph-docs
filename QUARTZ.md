@@ -157,6 +157,8 @@ The original `<link rel="icon">` used `joinSegments(baseDir, "static/icon.png")`
 
 Changed to `<link rel="icon" type="image/png" sizes="any" href="/static/icon.png" />` — an absolute path that is correct from any page at any depth and survives SPA navigation. The `type="image/png"` attribute makes the MIME type explicit; `sizes="any"` signals that the browser can scale the PNG to whatever size the UI requires, which is appropriate for a single scalable source. The now-unused `iconPath` variable was removed.
 
+**Matomo analytics (cookieless):** Two inline `<script>` blocks added just before `</head>`: (1) the Matomo init snippet with `disableCookies()` as the first push — GDPR-compliant, no consent banner required; (2) a `nav` event listener that fires `trackPageView` on each Quartz SPA navigation. Analytics instance at `https://analytics.stephenwhitmarsh.com/`, Site ID 1. When rebasing, re-apply both blocks. If the Matomo instance moves, update the URL in block 1 only.
+
 **Favicon source file:** `quartz/static/icon.png` is read by both the `Favicon` emitter (resized to 48×48 for `favicon.ico`) and the `<link rel="icon">` tag (served at its original resolution via `/static/icon.png`). A high-resolution source (512×512 recommended) gives the browser clean downscaling material for HiDPI displays and gives Sharp a better source to downsample from for `favicon.ico`. To set the favicon, replace `quartz/static/icon.png` with the desired image — copy from `content/` or from a dedicated export of the site logo.
 
 ### `ContentIndex` emitter — `hideInGraph` field

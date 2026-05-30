@@ -96,6 +96,31 @@ export default (() => {
             return resource
           }
         })}
+
+        {/* Matomo — cookieless analytics */}
+        <script dangerouslySetInnerHTML={{ __html: `
+          var _paq = window._paq = window._paq || [];
+          _paq.push(['disableCookies']);
+          _paq.push(['trackPageView']);
+          _paq.push(['enableLinkTracking']);
+          (function() {
+            var u="https://analytics.stephenwhitmarsh.com/";
+            _paq.push(['setTrackerUrl', u+'matomo.php']);
+            _paq.push(['setSiteId', '1']);
+            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+            g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+          })();
+        ` }} />
+        {/* Matomo — SPA navigation listener for Quartz client-side routing */}
+        <script dangerouslySetInnerHTML={{ __html: `
+          document.addEventListener('nav', function() {
+            if (window._paq) {
+              window._paq.push(['setCustomUrl', window.location.href]);
+              window._paq.push(['setDocumentTitle', document.title]);
+              window._paq.push(['trackPageView']);
+            }
+          });
+        ` }} />
       </head>
     )
   }
