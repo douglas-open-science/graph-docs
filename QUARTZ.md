@@ -161,6 +161,10 @@ Changed to `<link rel="icon" type="image/png" sizes="any" href="/static/icon.png
 
 **Favicon source file:** `quartz/static/icon.png` is read by both the `Favicon` emitter (resized to 48×48 for `favicon.ico`) and the `<link rel="icon">` tag (served at its original resolution via `/static/icon.png`). A high-resolution source (512×512 recommended) gives the browser clean downscaling material for HiDPI displays and gives Sharp a better source to downsample from for `favicon.ico`. To set the favicon, replace `quartz/static/icon.png` with the desired image — copy from `content/` or from a dedicated export of the site logo.
 
+### `CustomFooter.tsx`
+
+Replaces the upstream `Footer` component. The upstream `Footer.tsx` renders `© {year}` twice: once after the Quartz version link and once auto-prepended before the `copyright` config field, producing a duplicate year. `CustomFooter.tsx` is identical in interface and styling but omits the first `© {year}`, giving a clean single copyright line. Using a custom component rather than modifying the upstream file means `Footer.tsx` can be accepted as-is on any Quartz rebase.
+
 ### `ContentIndex` emitter — `hideInGraph` field
 
 **File:** `quartz/plugins/emitters/contentIndex.tsx`  

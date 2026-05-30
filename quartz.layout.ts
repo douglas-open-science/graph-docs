@@ -38,8 +38,8 @@ export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
   afterBody: [SchemaOrg()],
-  footer: Component.Footer({
-    copyright: "Stephen Whitmarsh, Paris Brain Institute",
+  footer: Component.CustomFooter({
+    copyright: "Stephen Whitmarsh",
     licenseUrl: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md",
     links: {
       GitLab: "https://gitlab.com/icm-institute/dac/opensciencegraph",
