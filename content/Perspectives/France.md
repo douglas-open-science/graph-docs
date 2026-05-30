@@ -11,6 +11,17 @@ France has one of the most structured national open science ecosystems in Europe
 
 ## Open Science Policy
 
+The principal open science mandates applicable to French researchers and institutions are summarised below.
+
+| Who | What is required | For whom | In force since |
+| --- | --- | --- | --- |
+| [[Ouvrir la Science]] | Open access to publications via [[HAL]], FAIR data deposit in domain repository or [[Recherche Data Gouv]], source code preservation via [[Software Heritage]] | All French public research organisations | 2018 (extended 2021) |
+| [[ANR Open Science Policy]] | Data management plan required, open access to publications, FAIR data deposit | All ANR-funded projects | 2019 (strengthened 2022) |
+| [[CNRS Open Science]] | Open access to publications, FAIR data management, software preservation | All CNRS researchers | 2019 |
+| [[Inserm Open Science]] | Open access to publications, FAIR data management | All Inserm researchers | 2019 |
+| CNIL / [[Health Data Hub]] | CESREES ethical review and CNIL authorisation required before accessing identifiable health data | All researchers using [[SNDS]] or [[Health Data Hub]] datasets | 2019 |
+| [[EC Open Science Policy]] | DMP from month 6, FAIR deposit, open access to publications | French institutions in Horizon Europe (see [[Europe]]) | 2021 |
+
 The [[Ouvrir la Science]] national plan, first published in 2018 and extended in 2021, mandates open access to publications via [[HAL]], FAIR research data management with deposit in [[Recherche Data Gouv]] when no domain-specific repository is available, and open source software preservation via [[Software Heritage]]. Implementation is coordinated through [[CoSO]] (Comité pour la Science Ouverte) and carried out by the research organisations: [[ANR Open Science Policy]] applies to all ANR-funded projects, while [[CNRS Open Science]] and [[Inserm Open Science]] implement the same principles institutionally. Data management plans are supported through [[OPIDoR]]. Progress is monitored through the [[Barometre Science Ouverte]]. France co-leads [[cOAlition S]] and aligns with [[EOSC]] and [[OpenAIRE]] at the European level, and with the [[UNESCO Open Science Recommendation]] globally.
 
 ## Research Data Infrastructure

@@ -12,6 +12,16 @@ North America has been a major source of open neuroscience data infrastructure, 
 ## United States
 
 ### Funding and Policy
+
+The principal open science mandates applicable to US and Canadian researchers are summarised below.
+
+| Who | What is required | For whom | In force since |
+| --- | --- | --- | --- |
+| [[NIH Open Science Policy]] | Data management and sharing plan, deposit of scientific data in an accessible repository | All NIH-funded researchers | January 2023 |
+| [NIH Public Access Policy](https://publicaccess.nih.gov) | Immediate open access to publications, no embargo | All NIH-funded researchers | December 2025 |
+| [[NIH BRAIN Initiative]] | [[NWB]] format for funded electrophysiology data, [[BIDS]] for neuroimaging | NIH BRAIN Initiative-funded researchers | 2018 |
+| [Canadian Tri-Agency](https://science.gc.ca/site/science/en/interagency-research-funding/policies-and-guidelines/research-data-management) (SSHRC, CIHR, NSERC) | Research data management strategy required, data deposit after project end | All Tri-Agency-funded researchers in Canada | March 2021 |
+
 The [[NIH Open Science Policy]] (NIH Data Management and Sharing Policy, effective 2023) requires all NIH-funded researchers to submit a data management and sharing plan and to deposit scientific data in an accessible repository. The NIH Public Access Policy additionally requires open access to all NIH-funded publications, with immediate open access mandated for new awards from December 2025. The [[NIH BRAIN Initiative]], launched in 2013, is a major driver of open neuroscience data infrastructure in the US, funding [[DANDI Archive]], mandating [[NWB]] for electrophysiology data, and supporting the development of [[BIDS]].
 
 ### Key Data Platforms

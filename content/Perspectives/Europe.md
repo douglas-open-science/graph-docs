@@ -12,6 +12,15 @@ European open neuroscience is shaped by a dense layer of interoperable research 
 
 ## Open science policy
 
+The principal open science mandates applicable to Horizon Europe-funded and European researchers are summarised below.
+
+| Who | What is required | For whom | In force since |
+| --- | --- | --- | --- |
+| [[EC Open Science Policy]] | Data management plan from month 6, FAIR data deposit in trusted repository, immediate open access to publications | All Horizon Europe grantees | 2021 |
+| [[cOAlition S]] / Plan S | Immediate open access under CC BY, no embargo | Researchers funded by any cOAlition S member funder | 2021 |
+| [[EHDS]] | FAIR health data with national secondary access points, [[HL7 FHIR]] for EHR exchange | EU healthcare providers and health data processors | 2025 |
+| [[ECoC]] | Research integrity and data management per the European Code of Conduct | All Horizon Europe-funded researchers | 2018 (2023 revision) |
+
 The [[EC Open Science Policy]] sets open access to publications and FAIR research data as mandatory requirements for all Horizon Europe-funded research since 2021. The [[EOSC]] (European Open Science Cloud) provides the federated technical infrastructure for data sharing and discovery across all European disciplines, with the [[FAIR Principles]] as the explicit normative foundation for its interoperability requirements. [[cOAlition S]] coordinates open access mandates across European funders, requiring immediate open access under the Plan S framework. [[Science Europe]], the Brussels-based association of major European research funding and performing organisations, co-founded cOAlition S and publishes the Practical Guide to the International Alignment of Research Data Management, widely adopted by European funders as a model DMP framework. The [[EHDS]] (European Health Data Space Regulation), in force since March 2025, is the EU regulatory framework for primary and secondary use of health data, designating [[HL7 FHIR]] for EHR exchange and recommending [[OMOP CDM]] for secondary analytical use.
 
 ## Research norms and principles

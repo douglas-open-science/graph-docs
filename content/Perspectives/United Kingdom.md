@@ -11,6 +11,15 @@ The UK's open neuroscience ecosystem is shaped by some of the earliest and most 
 
 ## Open Science Policy
 
+The principal open science mandates applicable to UK researchers and institutions are summarised below.
+
+| Who | What is required | For whom | In force since |
+| --- | --- | --- | --- |
+| [UKRI](https://www.ukri.org/about-us/policies-standards-and-data/good-research-resource-hub/open-research/) | Immediate open access under CC BY, research data management plan required | All UKRI-funded researchers | April 2022 |
+| [Wellcome Trust](https://wellcome.org/grant-funding/guidance/open-access-guidance/open-access-policy) | Immediate open access under CC BY, no embargo | All Wellcome-funded researchers | January 2020 |
+| [[UK DRI]] | Public data release within 24 months of data generation, FAIR-aligned sharing | All UK DRI researchers | 2017 |
+| [[EC Open Science Policy]] | DMP from month 6, FAIR deposit, open access to publications (see [[Europe]]) | UK Horizon-associated institutions | 2024 (UK re-association) |
+
 UK Research and Innovation (UKRI) implemented one of the most comprehensive national open access policies in the world, effective from April 2022, requiring immediate open access under a Creative Commons licence for all peer-reviewed research articles arising from UKRI funding. UKRI joined [[cOAlition S]] and its policy is fully Plan S compliant. The Wellcome Trust, one of the world's largest independent research funders, established an open access mandate as early as 2005 and strengthened it to immediate open access with no embargo in 2020, making it one of the global drivers of the Plan S framework. The UK Reproducibility Network (UKRN), the founding and largest member of [[GFRN]], coordinates reproducibility and open science practice across UK universities through institutional leads and a programme of training and advocacy. [[The Turing Way]], originally developed at the Alan Turing Institute, is the UK's most widely used open handbook for reproducible, ethical, and collaborative data science, with over 350 chapters and a global contributor community as of 2024.
 
 ## Health Data Infrastructure
