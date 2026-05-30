@@ -13,9 +13,7 @@ const config: QuartzConfig = {
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
-    analytics: {
-      provider: "plausible",
-    },
+    analytics: null, // Matomo cookieless analytics added directly in Head.tsx
     locale: "en-US",
     baseUrl: "openneuroscience.org",
     ignorePatterns: ["private", "_templates", ".obsidian", "README.md", "LICENSE.md", "CONTRIBUTE.md", "TODO.md", "DATAVIEW.md", "DASHBOARD.md", "QUARTZ.md", "publish-notice.md", "publish.js"],
