@@ -375,6 +375,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | ICD-O | [[ICD-O-3\|International Classification of Diseases for Oncology, 3rd Edition]] |
 | ICD-O-3 | [[ICD-O-3\|International Classification of Diseases for Oncology, 3rd Edition]] |
 | ICD-O-3.2 | [[ICD-O-3]] |
+| JATOS | [[JATOS\|Just Another Tool for Online Studies]] |
+| Just Another Tool for Online Studies | [[JATOS]] |
 | Joint Programme Neurodegenerative Disease Research | [[JPND]] |
 | JPND | [[JPND\|Joint Programme Neurodegenerative Disease Research]] |
 | LifeLines | [[Lifelines]] |
@@ -503,6 +505,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | open-neuroscience.com | [[Open Neuroscience]] |
 | Open Researcher and Contributor ID | [[ORCID]] |
 | Open Science Framework | [[OSF]] |
+| OpenSesame | [[OpenSesame]] |
 | openEHR | [[openEHR]] |
 | openMINDS | [[openMINDS\|Open Metadata Initiative for Neuroscience Data Structures]] |
 | OpenAIRE | [[OpenAIRE]] |
@@ -518,6 +521,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Orphanet Rare Disease Ontology | [[ORDO]] |
 | ORPHA | [[ORDO]] |
 | OSF | [[OSF\|Open Science Framework]] |
+| OSWeb | [[OpenSesame]] |
 | OSIRIS | [[OSIRIS]] |
 | Ouvrir la Science | [[Ouvrir la Science\|Plan National pour la Science Ouverte]] |
 | Parkinson's Precision Medicine Initiative | [[PPMI]] |

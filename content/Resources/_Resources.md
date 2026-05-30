@@ -78,6 +78,8 @@ Tools and platforms for managing, harmonising, and federating neuroscience datas
 
 - [[BrainLife.io]] is a cloud platform for [[BIDS]] and [[NWB]] analysis with automatic provenance tracking.
 - [[DataLad]] is a distributed data management system providing version control and provenance tracking for large research datasets.
+- [[JATOS]] (Just Another Tool for Online Studies) is an open-source server platform for hosting and managing online behavioural studies, with direct export to [[OSF]].
+- [[OpenSesame]] is an open-source graphical experiment builder for cognitive neuroscience, with an OSWeb component for deploying studies online via [[JATOS]].
 - [[LORIS]] is an open-source platform for multisite neuroimaging data management, developed at [[MNI]] and used by [[ADNI]], [[CONP]], and [[Ontario Brain Institute]].
 - [[LONI IDA]] (Image and Data Archive) is the USC Stevens Neuroimaging and Informatics Institute controlled-access repository hosting [[ADNI]], PPMI, ABIDE, and other landmark neuroimaging cohorts.
 - [[Neo]] is an open-source Python I/O library for reading electrophysiology data across a wide range of proprietary and open formats, endorsed by [[INCF]].
