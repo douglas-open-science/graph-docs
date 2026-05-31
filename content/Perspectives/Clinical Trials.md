@@ -8,13 +8,15 @@ tags:
 
 # Clinical Trials
 
+Clinical trials are interventional studies that test the effect of an intervention on human participants. This perspective covers the data standards for regulatory submissions, the registration and results-reporting requirements, and the platforms for sharing individual patient data after trial completion.
+
 ## Standards
 
-[[CDISC]] (SDTM, ADaM, and CDASH) is the data standard required for regulatory submissions to the FDA and EMA, and forms the data infrastructure for interventional research conducted through [[ECRIN]] and [[NeurATRIS]].
+[[CDISC]] (SDTM, ADaM, and CDASH) is the data standard required for regulatory submissions to the FDA and [[EMA]], and forms the data infrastructure for interventional research conducted through [[ECRIN]] and [[NeurATRIS]]. [[IHE]] profiles define the choreography for how [[HL7 FHIR]], [[DICOM]], and related standards are applied together in clinical interoperability implementations, and serve as the de facto technical compliance layer for [[EHDS]]. The [[OHDSI Clinical Trials Working Group]] is developing conventions for converting CDISC SDTM data into [[OMOP CDM]], enabling trial data to be analysed alongside real-world observational data using OHDSI tooling.
 
 ## Trial registration
 
-Registration of clinical trials before first patient enrolment is a legal requirement in most jurisdictions. [[ClinicalTrials.gov]], operated by NIH, is the primary global registry. The [[CTIS]] (EU Clinical Trials Information System) is the mandatory registration and results reporting platform for all trials conducted under EU clinical trials legislation (CTR 536/2014).
+Registration of clinical trials before first patient enrolment is a legal requirement in most jurisdictions. [[ClinicalTrials.gov]] is the primary global registry. The [[CTIS]] (EU Clinical Trials Information System) is the mandatory registration and results reporting platform for all trials conducted under EU clinical trials legislation.
 
 ## Data sharing after completion
 
@@ -22,6 +24,6 @@ Individual patient data from completed trials can be shared via controlled-acces
 
 ## Notable examples
 
-[[EPINOV]] was a French national multicentre RCT (2018–2023, 356 patients, 12 centres) testing whether personalised whole-brain simulation using SEEG data could improve epilepsy surgery outcomes. Funded by ANR under PIA3 and registered on [[ClinicalTrials.gov]] (NCT03643016), it deposited an open dataset of 30 personalised virtual brain models on [[EBRAINS]] following trial completion. [[Virtual Brain Twin]], its direct successor, is an active Horizon Europe initiative expanding the same personalised brain modelling approach to psychiatric conditions through [[EBRAINS]] infrastructure.
+[[EPINOV]] was a French national multicentre randomised controlled trial (RCT, 2018–2023, 356 patients, 12 centres) testing whether personalised whole-brain simulation using SEEG (stereoelectroencephalography) data could improve epilepsy surgery outcomes. Funded by ANR under PIA3 and registered on [[ClinicalTrials.gov]] (NCT03643016), it deposited an open dataset of 30 personalised virtual brain models on [[EBRAINS]] following trial completion. [[Virtual Brain Twin]], its direct successor, is an active Horizon Europe initiative expanding the same personalised brain modelling approach to psychiatric conditions through [[EBRAINS]] infrastructure.
 
-For the clinical data models and interoperability standards that govern trial data exchange and secondary use, see [[Health Data and Interoperability]]. For trial registration and data management planning as standalone topics, see [[Study Registration and Data Management]].
+For the clinical data models and interoperability standards that govern trial data exchange and secondary use, see [[Health]]. For trial registration and data management planning as standalone topics, see [[Study Registration and Data Management]].

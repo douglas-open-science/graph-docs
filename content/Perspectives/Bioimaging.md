@@ -6,7 +6,9 @@ tags:
 
 ---
 
-# Microscopy and Bioimaging
+# Bioimaging
+
+Bioimaging data in open science is organised around a small set of open file format standards, a network of specialist archives, and coordinated national and European infrastructure for instrument access and platform governance.
 
 ## Standards and quality
 
@@ -18,4 +20,6 @@ tags:
 
 ## Infrastructure and initiatives
 
-National microscopy platforms are federated through [[France BioImaging]] (the French national node) and its European counterpart [[Euro-BioImaging]], which provides open access to imaging technologies across 41 nodes in 18 countries. [[GT-GeDeM]] coordinates FAIR data management practices for microscopy platforms in France. [[BIII]] (BioImage Informatics Index) is the ELIXIR-affiliated community registry for bioimaging software tools, workflows, and training materials. [[foundingGIDE]] is a funded international project coordinated by [[Euro-BioImaging]], launched in 2024, to lay the foundations for a Global Image Data Ecosystem (GIDE) connecting biological and biomedical image data resources across Europe, Australia, and Japan.
+National microscopy platforms are federated through [[France BioImaging]] (the French national node) and its European counterpart [[Euro-BioImaging]], which provides open access to imaging technologies across 41 nodes in 18 countries. [[GT-GeDeM]] coordinates FAIR data management practices for microscopy platforms in France. [[BIII]] (BioImage Informatics Index) is the ELIXIR-affiliated community registry for bioimaging software tools, workflows, and training materials. [[foundingGIDE]] is a funded international project coordinated by [[Euro-BioImaging]], launched in 2024, to lay the foundations for a Global Image Data Ecosystem connecting biological and biomedical image data resources across Europe, Australia, and Japan.
+
+For the computational model repositories that store morphological reconstructions derived from bioimaging, see [[Reproducibility]].

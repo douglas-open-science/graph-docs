@@ -8,9 +8,11 @@ tags:
 
 # Electrophysiology
 
+Electrophysiology data in open science is organised around a complementary pair of standards, a set of annotation tools, and a network of repositories and open datasets.
+
 ## Standards and formats
 
-[[NWB]] (Neurodata Without Borders) and [[BIDS]] together form the open data infrastructure for electrophysiology. [[BIDS]] organises EEG, MEG, and iEEG datasets using [[EDF]] and [[BrainVision]] as standardised file formats. [[NWB]] provides a richer single-file format for neurophysiology recordings including spike trains, LFP, calcium imaging, and behaviour, and is the mandated format for data from [[NIH BRAIN Initiative]]-funded projects.
+[[NWB]] (Neurodata Without Borders) and [[BIDS]] together form the open data infrastructure for electrophysiology. [[BIDS]] organises EEG, MEG, and iEEG datasets using [[EDF]] and [[BrainVision]] as standardised file formats. [[NWB]] provides a richer single-file format for neurophysiology recordings including spike trains, LFP (local field potential), calcium imaging, and behaviour, and is the mandated format for data from [[NIH BRAIN Initiative]]-funded projects.
 
 ## Tools and annotation
 
@@ -18,7 +20,7 @@ tags:
 
 ## Data archives
 
-[[DANDI Archive]] is the principal open archive for [[NWB]]-formatted neurophysiology data, funded by the [[NIH BRAIN Initiative]] and the Simons Foundation. [[G-Node]] (German Neuroinformatics Node), hosted at LMU Munich, is the German national repository for electrophysiology and neuroimaging data, offering GDPR-compliant long-term storage.
+Open electrophysiology data is deposited across several repositories depending on format and context. [[DANDI Archive]] requires [[NWB]] format for all submissions. [[OpenNeuro]] accepts [[BIDS]]-formatted EEG, MEG, and iEEG datasets alongside its neuroimaging collections. [[NEMAR]] mirrors EEG, MEG, and iEEG datasets from [[OpenNeuro]] and provides HPC (high-performance computing) processing support. [[G-Node]] offers long-term GDPR-compliant storage for European electrophysiology and neuroimaging data. [[EBRAINS]] accepts both [[NWB]] and [[BIDS]] data within its federated infrastructure. [[Zenodo]] accepts any file format and serves as a domain-agnostic option. [[FAIRsharing]] and [[re3data]] index further repository options.
 
 ## Notable open datasets
 

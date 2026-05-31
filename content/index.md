@@ -11,7 +11,7 @@ tags:
 ---
 # Open Neuroscience Graph
 
-Open neuroscience is a global effort built on a dense and fragmented infrastructure: standards, repositories, tools, consortia, working groups, and policies that overlap, depend on each other, and change continuously. This graph maps the connections between 277 curated entity nodes, from principle to policy to implementation to artefact, so that researchers, data stewards, developers, and policymakers can see how the pieces fit together in one place, with each entry explained in plain language.
+Open neuroscience is a global effort built on a dense and fragmented infrastructure: standards, repositories, tools, consortia, working groups, and policies that overlap, depend on each other, and change continuously. This graph maps the connections between 281 curated entity nodes, from principle to policy to implementation to artefact, so that researchers, data stewards, developers, and policymakers can see how the pieces fit together in one place, with each entry explained in plain language.
 
 ## Where to start
 
@@ -58,7 +58,9 @@ Each node represents an entity in the open science ecosystem, and each connectio
 The field changes continuously, and so do its standards, tools and actors. Contributions, corrections, and suggestions are therefore very welcome. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md).
 
 ## Know biases
-The vault currently has greater depth in the French and European context than elsewhere, reflecting both the maintainer's position at the [[Paris Brain Institute]] as well as the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure in Western Europe. If you have content to make this graph (and the field) more inclusive, please get in touch via the repository or by email. 
+The vault currently has greater depth in the French and European context than elsewhere, reflecting both the maintainer's position at the [[Paris Brain Institute]] as well as the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure in Western Europe. If you have content to make this graph (and the field) more inclusive, please get in touch via the repository or by email.
+
+The vault also under-represents preclinical and animal neuroscience, which constitutes a large proportion of experimental neuroscience research. Data sharing practices for animal studies are governed by different frameworks (ARRIVE reporting guidelines, 3Rs principles, the SPARC programme) and use standards that are largely distinct from those for human data. [[SPARC SDS]] is the one preclinical data standard currently covered. This is an active and growing area of open data practice that warrants further expansion. 
 
 ## Citing
 Please cite this work as:

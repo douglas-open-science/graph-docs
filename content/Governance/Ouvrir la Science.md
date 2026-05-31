@@ -13,7 +13,7 @@ parent_org: Ministere de l'Enseignement Superieur et de la Recherche
 tags:
   - icm/uses
   - type/policy
-  - domain/multimodal
+
 verified: true
 ---
 

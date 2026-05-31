@@ -10,7 +10,7 @@ founded: 1993
 parent_org: Swiss Federal Government
 tags:
   - type/authority
-  - domain/multimodal
+
 verified: false
 ---
 

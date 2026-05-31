@@ -10,7 +10,7 @@ parent_org: Ministère de l'Enseignement Supérieur et de la Recherche (MESR)
 verified: true
 tags:
   - type/tool
-  - domain/multimodal
+
 
 ---
 

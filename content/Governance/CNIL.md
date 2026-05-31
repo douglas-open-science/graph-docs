@@ -9,7 +9,7 @@ founded: 1978
 parent_org: French Government
 tags:
   - type/authority
-  - domain/multimodal
+
 verified: false
 ---
 

@@ -9,7 +9,7 @@ founded: 2016
 verified: true
 tags:
   - type/principles
-  - domain/multimodal
+
 
 ---
 

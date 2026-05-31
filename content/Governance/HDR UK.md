@@ -10,7 +10,7 @@ verified: true
 tags:
   - type/network
   - type/tool
-  - domain/multimodal
+
 
 ---
 

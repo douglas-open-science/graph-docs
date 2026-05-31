@@ -10,7 +10,7 @@ founded: 2015
 parent_org: Deutsche Forschungsgemeinschaft (DFG)
 tags:
   - type/policy
-  - domain/multimodal
+
 verified: false
 ---
 

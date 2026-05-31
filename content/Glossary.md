@@ -110,6 +110,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | CATI Neuroimaging | [[CATI]] |
 | CCAM | [[CCAM\|Classification Commune des Actes Médicaux]] |
 | CDISC | [[CDISC\|Clinical Data Interchange Standards Consortium]] |
+| Center for Open Science | [[Center for Open Science]] |
+| COS | [[Center for Open Science]] |
 | CEA | [[CEA\|Commissariat à l'énergie atomique et aux énergies alternatives]] |
 | CELLxGENE | [[CELLxGENE\|CZ CELLxGENE Discover]] |
 | CellxGene | [[CELLxGENE]] |
@@ -430,6 +432,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | MeSH | [[MeSH\|Medical Subject Headings]] |
 | MIS | Minimal Information Specification — a separate SPARC semantic metadata scheme, distinct from [[SPARC SDS]] |
 | Mission Lucidity | [[Mission Lucidity]] |
+| ModelDB | [[ModelDB]] |
 | MNI | [[MNI\|Montreal Neurological Institute-Hospital]] |
 | MONDO | [[MONDO\|Monarch Disease Ontology]] |
 | Monarch Disease Ontology | [[MONDO]] |
@@ -585,6 +588,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | RDG | [[Recherche Data Gouv]] |
 | RDR | [[Radboud Data Repository]] |
 | RDMkit | [[RDMkit\|ELIXIR Research Data Management Toolkit]] |
+| Registered Reports | [[Registered Reports]] |
 | re3data | [[re3data\|Registry of Research Data Repositories]] |
 | re3data.org | [[re3data]] |
 | Registry of Research Data Repositories | [[re3data]] |
@@ -644,6 +648,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Systematized Nomenclature of Medicine Clinical Terms | [[SNOMED CT]] |
 | Tanenbaum Open Science Institute | [[TOSI]] |
 | TGIR Huma-Num | [[Huma-Num]] |
+| TOP Guidelines | [[TOP Guidelines\|Transparency and Openness Promotion Guidelines]] |
+| Transparency and Openness Promotion Guidelines | [[TOP Guidelines]] |
+| TOP | [[TOP Guidelines]] |
 | The Florey | [[The Florey]] |
 | The Neuro | [[MNI\|Montreal Neurological Institute-Hospital]] |
 | The Neuro Open Science | [[TOSI]] |

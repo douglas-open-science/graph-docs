@@ -10,7 +10,7 @@ parent_org: National Institutes of Health
 verified: true
 tags:
   - type/policy
-  - domain/multimodal
+
 
 ---
 

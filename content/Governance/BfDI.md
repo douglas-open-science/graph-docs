@@ -9,7 +9,7 @@ founded: 1977
 parent_org: German Federal Government
 tags:
   - type/authority
-  - domain/multimodal
+
 verified: false
 ---
 

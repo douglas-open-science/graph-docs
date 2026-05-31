@@ -35,10 +35,10 @@ Open science infrastructure and policy by country or region.
 
 Standards, repositories, and governance by type of research data, aligned with the vault's `domain/` tags.
 
-- [[Cognitive and Behavioural Neuroscience]]: the more fragmented open data landscape for cognitive and behavioural research, including annotation vocabularies and paradigm-sharing infrastructure.
+- [[Cognition]]: the more fragmented open data landscape for cognitive and behavioural research, including annotation vocabularies and paradigm-sharing infrastructure.
 - [[Electrophysiology]]: open data standards and repositories for electrophysiology, from EEG and MEG to invasive neurophysiology recordings.
-- [[Genomics and Single-Cell]]: the pipeline from raw sequencing reads to single-cell expression data, with the formats, archives, and governance relevant at each stage.
-- [[Microscopy and Bioimaging]]: the open bioimaging ecosystem from file format standards to federated national and European infrastructure.
+- [[Genomics]]: the pipeline from raw sequencing reads to single-cell expression data, with the formats, archives, and governance relevant at each stage.
+- [[Bioimaging]]: the open bioimaging ecosystem from file format standards to federated national and European infrastructure.
 - [[Neuroimaging]]: the open neuroimaging ecosystem, with strong standardisation, a broad repository landscape, and landmark open cohort datasets.
 
 ## Research themes
@@ -47,7 +47,7 @@ Cross-cutting open science practices and domain-specific research contexts.
 
 - [[Clinical Trials]]: regulatory data standards, mandatory trial registration, and individual patient data sharing for clinical research.
 - [[Data Description and Discoverability]]: metadata vocabularies, ontologies, and persistent identifiers for findable and interoperable research data.
-- [[Health Data and Interoperability]]: the standards connecting clinical data warehouses, national health platforms, and the European Health Data Space.
+- [[Health]]: the regulatory constraints on health data, the access models used in practice, and the interoperability standards that enable secondary use for research.
 - [[Rare Disease and Phenotyping]]: phenotyping standards and variant curation infrastructure for rare neurological disease research.
-- [[Reproducibility and Provenance]]: open science infrastructure for reproducibility, from pre-registration and protocol sharing through to computational provenance.
+- [[Reproducibility]]: open science infrastructure for reproducibility, from pre-registration and protocol sharing through to computational provenance.
 - [[Study Registration and Data Management]]: pre-study registration, data management planning, and the funder mandates that require them.

@@ -10,7 +10,7 @@ founded: 2020
 parent_org: Deutsche Forschungsgemeinschaft (DFG)
 tags:
   - type/network
-  - domain/multimodal
+
 verified: false
 ---
 

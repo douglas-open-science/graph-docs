@@ -12,7 +12,7 @@ Open science practice involves three distinct pre-collection commitments: study 
 
 ## Pre-registration
 
-[[OSF]] provides the primary infrastructure for study pre-registration, through which researchers commit designs and hypotheses before data collection, reducing publication bias. Registered Reports is a journal format in which acceptance is conditional on study design quality decided before data collection rather than on results. Pre-registration is not mandated for most non-clinical research but is actively encouraged by [[cOAlition S]] signatories.
+[[OSF]] provides the primary infrastructure for study pre-registration, through which researchers commit designs and hypotheses before data collection, reducing publication bias. [[Registered Reports]] is a journal format in which acceptance is conditional on study design quality decided before data collection rather than on results. Pre-registration is not mandated for most non-clinical research but is actively encouraged by [[cOAlition S]] signatories.
 
 ## Clinical trial registration
 

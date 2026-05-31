@@ -31,6 +31,7 @@ ReproducibiliTea journal clubs are grassroots open science discussion groups at 
 
 ## Connections
 - relatedTo: [[Ouvrir la Science]] (French reproducibility network RFRR aligns with Ouvrir la Science policy framework)
+- relatedTo: [[OSF]] (GFRN national networks promote and use OSF for pre-registration, registered reports, and open materials sharing)
 
 ## Resources
 - https://www.reproducibilitynetwork.com (GFRN)

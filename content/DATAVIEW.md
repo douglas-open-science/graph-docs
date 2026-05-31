@@ -91,6 +91,23 @@ To run a query for a specific directory, change `FROM ""` to `FROM "Platforms"` 
 
 ---
 
+## Node count
+
+Run this query to get the current total of entity nodes before updating the number in `index.md`. It counts all files in the four entity directories and excludes MOC files (prefixed `_`), the node template, and any file tagged `type/MOC` or `type/perspective`.
+
+```dataview
+TABLE WITHOUT ID length(rows) AS "Entity nodes"
+FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
+WHERE !startswith(file.name, "_")
+  AND !contains(tags, "type/MOC")
+  AND !contains(tags, "type/perspective")
+  AND file.name != "node-template"
+FLATTEN 1 AS rows
+GROUP BY true
+```
+
+---
+
 ## Maintenance queries
 
 ### Unverified nodes

@@ -11,7 +11,7 @@ tags:
   - icm/uses
   - type/policy
   - domain/clinical
-  - domain/multimodal
+
 verified: true
 ---
 

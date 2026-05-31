@@ -12,11 +12,15 @@ Neuroimaging data in open science is organised around a shared standard, a netwo
 
 ## Standards and harmonisation
 
-[[BIDS]] is the organising standard for neuroimaging datasets, governing file structure and metadata across MRI, PET, and related modalities. [[CATI]] handles multisite MRI harmonisation for large cohort studies across French and European sites, ensuring protocol consistency and quality control across heterogeneous acquisition environments.
+[[BIDS]] is the organising standard for neuroimaging datasets, governing file structure and metadata across MRI, PET, and related modalities. Scanner output arrives in [[DICOM]] format. The standard pathway is to extract to [[NIfTI]] using dcm2niix before organising with [[BIDS]]. [[CATI]] handles multisite MRI harmonisation for large cohort studies across French and European sites, ensuring protocol consistency and quality control across heterogeneous acquisition environments.
 
-## Open repositories
+## Data archives
 
-Common repositories for open neuroimaging data include [[OpenNeuro]], [[EBRAINS]], [[Public-nEUro]], and [[G-Node]]. [[NeuroVault]] specialises in statistical maps, parcellations, and atlases from published studies. [[FAIRsharing]] and [[re3data]] index further domain-specific options beyond those listed here.
+Neuroimaging data is deposited across repositories depending on access policy, format, and geography. [[OpenNeuro]] hosts open [[BIDS]]-formatted datasets spanning MRI, PET, EEG, MEG, and iEEG under open licences. [[Public-nEUro]] provides a GDPR-compliant European option for human neuroimaging in [[BIDS]] format. [[EBRAINS]] accepts [[BIDS]] and [[NWB]] data within its federated EU brain research infrastructure. [[G-Node]] offers long-term GDPR-compliant storage for German and European neuroimaging and electrophysiology data. [[NeuroVault]] specialises in statistical maps, parcellations, and brain atlases from published studies. For data that does not conform to domain formats, [[Zenodo]] accepts any file format. [[FAIRsharing]] and [[re3data]] index further options.
+
+## Federated search and analysis
+
+Neuroimaging has dedicated infrastructure for federated search and analysis that complements centralised deposit. [[Neurobagel]] enables participant-level cohort search across distributed [[BIDS]] datasets without moving the data, supporting compliance with data protection requirements for studies where full open deposit is not feasible. [[BrainLife.io]] provides cloud-based analysis of [[BIDS]] datasets with automatic provenance tracking and reproducible pipeline execution. The choice between centralised deposit and federated approaches depends primarily on data sensitivity: fully anonymised data suits open centralised repositories, while identifiable or sensitive data suits federated or controlled-access models.
 
 ## Notable open datasets
 
@@ -30,4 +34,4 @@ Common repositories for open neuroimaging data include [[OpenNeuro]], [[EBRAINS]
 
 Large-scale federated meta-analysis across these and other cohorts is coordinated through the [[ENIGMA Consortium]].
 
-For the reproducibility and provenance tools that apply to neuroimaging workflows, see [[Reproducibility and Provenance]]. For a step-by-step guide to formatting and depositing a neuroimaging dataset, see [[Sharing your data]].
+For the reproducibility and provenance tools that apply to neuroimaging workflows, see [[Reproducibility]]. For a step-by-step guide to formatting and depositing a neuroimaging dataset, see [[Sharing your data]].

@@ -10,7 +10,7 @@ parent_org: Agence Nationale de la Recherche
 tags:
   - icm/uses
   - type/policy
-  - domain/multimodal
+
 verified: true
 ---
 

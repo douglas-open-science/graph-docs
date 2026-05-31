@@ -9,7 +9,7 @@ parent_org: CNRS / Investissements d'Avenir PIA
 tags:
   - icm/participates
   - type/network
-  - domain/multimodal
+
 verified: true
 ---
 

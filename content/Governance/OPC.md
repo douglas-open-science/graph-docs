@@ -8,7 +8,7 @@ founded: 1983
 parent_org: Government of Canada
 tags:
   - type/authority
-  - domain/multimodal
+
 verified: false
 ---
 

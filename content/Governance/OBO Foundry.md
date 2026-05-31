@@ -9,7 +9,7 @@ founded: 2001
 parent_org: OBO Foundry Operations Committee
 tags:
   - type/consortium
-  - domain/multimodal
+
 
 ---
 

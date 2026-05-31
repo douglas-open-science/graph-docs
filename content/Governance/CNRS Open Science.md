@@ -9,7 +9,7 @@ parent_org: CNRS
 tags:
   - icm/uses
   - type/policy
-  - domain/multimodal
+
 verified: true
 ---
 

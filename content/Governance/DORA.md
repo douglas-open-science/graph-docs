@@ -19,6 +19,7 @@ DORA is an international declaration calling on research funders, institutions, 
 
 ## Connections
 - endorsedBy: [[EC Open Science Policy]]
+- relatedTo: [[Center for Open Science]] (COS's [[TOP Guidelines]] operationalise DORA-aligned transparency norms for journal and funder compliance)
 
 ## Resources
 - https://sfdora.org

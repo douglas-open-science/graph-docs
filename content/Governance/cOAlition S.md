@@ -9,8 +9,7 @@ founded: 2018
 parent_org: Science Europe (secretariat)
 tags:
   - type/programme
-  - domain/health
-  - domain/multimodal
+
 verified: true
 ---
 

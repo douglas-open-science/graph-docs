@@ -73,6 +73,9 @@ Archives, management platforms, and format tools for biological microscopy data.
 - [[EMBER Archive]] is the official data archive for the [[NIH BRAIN Initiative]]'s BBQS programme, storing multimodal neurophysiological and behavioural datasets using [[NWB]], [[BIDS]], and DANDI storage infrastructure.
 - [[G-Node]] (German Neuroinformatics Node) is the German national neuroinformatics repository for electrophysiology and neuroimaging data.
 
+## Computational models
+- [[ModelDB]] is the primary open repository for published computational neuroscience models, hosted at Yale University, accepting any simulation language with strong support for [[NeuroML]] format.
+
 ## Neuroscience data management tools
 Tools and platforms for managing, harmonising, and federating neuroscience datasets across sites.
 

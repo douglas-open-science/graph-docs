@@ -9,7 +9,7 @@ parent_org: Karolinska Institutet
 verified: true
 tags:
   - type/working-group
-  - domain/multimodal
+
 
 ---
 # INCF — International Neuroinformatics Coordinating Facility

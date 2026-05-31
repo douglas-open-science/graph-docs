@@ -10,7 +10,7 @@ parent_org: Ministere de l'Enseignement Superieur et de la Recherche
 tags:
   - icm/participates
   - type/working-group
-  - domain/multimodal
+
 verified: true
 ---
 

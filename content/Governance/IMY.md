@@ -9,7 +9,7 @@ founded: 2021
 parent_org: Swedish Government
 tags:
   - type/authority
-  - domain/multimodal
+
 verified: false
 ---
 

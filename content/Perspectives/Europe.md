@@ -8,7 +8,7 @@ tags:
 
 # Europe
 
-European open neuroscience is shaped by a dense layer of interoperable research infrastructures, EU-level policy mandates, and a set of coordinated ERIC bodies covering genomics, imaging, clinical trials, and biobanking. Open science requirements are embedded directly into Horizon Europe funding conditions, and shared governance connects national nodes to pan-European bodies through formally structured pathways.
+European open neuroscience is shaped by a dense layer of interoperable research infrastructures, EU-level policy mandates, and a set of coordinated European Research Infrastructure Consortia (ERICs) covering genomics, imaging, clinical trials, and biobanking. Open science requirements are embedded directly into Horizon Europe funding conditions, and shared governance connects national nodes to pan-European bodies through formally structured pathways.
 
 ## Open science policy
 
@@ -43,4 +43,4 @@ The core of European life sciences infrastructure is organised through the [[ESF
 
 [[CURE-ND]] links [[Paris Brain Institute]], [[DZNE]], [[Mission Lucidity]], and [[UK DRI]] for joint neurodegenerative disease research. [[JPND]] coordinates EU Member States for transnational neurodegenerative disease research funding. [[EEG101]] (COST Action CA24148) is a COST-funded European network launched in 2025 to standardise EEG methodology and build open-science infrastructure for EEG research across Europe and beyond.
 
-For the interoperability standards connecting national health data platforms and clinical data warehouses across the EU, see [[Health Data and Interoperability]].
+For the interoperability standards connecting national health data platforms and clinical data warehouses across the EU, see [[Health]].

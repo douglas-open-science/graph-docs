@@ -11,7 +11,7 @@ tags:
   - icm/participates
   - type/working-group
   - domain/bioimaging
-  - domain/multimodal
+
 verified: true
 ---
 

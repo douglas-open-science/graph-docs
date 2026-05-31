@@ -29,6 +29,7 @@ ADO covers the following domains (examples given for each):
 
 ## Connections
 - relatedTo: [[HPO]] (phenotype terms), [[OMIM]] (genetic risk factors), [[LOINC]] (biomarker codes)
+- relatedTo: [[ADNI]] (ADNI clinical staging criteria and biomarker definitions align with ADO vocabulary)
 
 ## Resources
 - https://bioportal.bioontology.org/ontologies/ADO

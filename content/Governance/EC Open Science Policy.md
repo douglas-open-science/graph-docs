@@ -10,7 +10,7 @@ parent_org: European Commission — DG Research and Innovation (DG RTD)
 verified: true
 tags:
   - type/policy
-  - domain/multimodal
+
 
 ---
 

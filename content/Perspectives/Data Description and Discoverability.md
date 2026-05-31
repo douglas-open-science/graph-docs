@@ -16,7 +16,7 @@ Consistent description begins with [[Dublin Core]], a 15-element metadata vocabu
 
 For study-level description, [[OBI]] (Ontology for Biomedical Investigations) provides formal terms covering the full lifecycle of a biomedical experiment: study design, protocols, instruments, assays, and data collection methods. [[UBERON]] provides a cross-species anatomy ontology for brain region annotation, used across [[EBRAINS]], [[NWB]], and the [[Allen Institute for Brain Science]] to enable search by anatomical location independent of species-specific naming conventions.
 
-The provenance layer, which records how data was produced and by which pipeline, is covered in the Reproducibility and Provenance perspective, centred on [[PROV-O]] and [[NIDM]].
+The provenance layer, which records how data was produced and by which pipeline, is covered in the [[Reproducibility]] perspective, centred on [[PROV-O]] and [[NIDM]].
 
 ## Persistent identifiers
 

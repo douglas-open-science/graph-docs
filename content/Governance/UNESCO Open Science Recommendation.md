@@ -9,7 +9,7 @@ parent_org: UNESCO
 verified: true
 tags:
   - type/principles
-  - domain/multimodal
+
 
 ---
 

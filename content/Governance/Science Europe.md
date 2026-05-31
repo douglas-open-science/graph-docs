@@ -7,7 +7,7 @@ founded: 2011
 parent_org: Member organisations
 tags:
   - type/consortium
-  - domain/multimodal
+
 verified: true
 last_reviewed: 2026-05-15
 ---

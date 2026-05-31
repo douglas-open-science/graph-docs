@@ -69,7 +69,7 @@ Each node also carries a `domain/` tag specifying the research area it primarily
 | [[tags/domain/clinical\|domain/clinical]] | Clinical trials, patient registries, and regulated research settings |
 | [[tags/domain/health\|domain/health]] | Health data infrastructure, interoperability standards, and health data governance |
 | [[tags/domain/reproducibility\|domain/reproducibility]] | Open code, workflow management, provenance tracking, and replication infrastructure |
-| [[tags/domain/multimodal\|domain/multimodal]] | Entities spanning three or more domains, or entirely domain-agnostic platforms |
+| [[tags/domain/multimodal\|domain/multimodal]] | Data repositories, tools, and networks whose primary function is handling or coordinating research data across three or more modalities, or that are entirely modality-agnostic infrastructure. Governance, policy, and regulatory entities that apply across domains carry no `domain/` tag. |
 
 ---
 

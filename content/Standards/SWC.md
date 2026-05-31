@@ -20,6 +20,7 @@ SWC is a text-based file format for describing three-dimensional neuronal and gl
 
 ## Connections
 - endorsedBy: [[INCF]] (INCFSN-24-02, 2024)
+- relatedTo: [[NeuroMorpho.Org]] (SWC is the standard format for all morphological reconstructions archived in NeuroMorpho.Org)
 
 ## Resources
 - https://swc-specification.readthedocs.io/en/latest/swc.html (specification)
