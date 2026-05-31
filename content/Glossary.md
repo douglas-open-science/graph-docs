@@ -279,6 +279,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | EVA | [[EVA\|European Variation Archive]] |
 | F-CRIN | [[F-CRIN\|French Clinical Research Infrastructure Network]] |
 | FAIR | [[FAIR Principles]] |
+| FAIR-Checker | [[FAIR-Checker]] |
+| FairChecker | [[FAIR-Checker]] |
+| FAIR Checker | [[FAIR-Checker]] |
 | FAIR Principles | [[FAIR Principles]] |
 | FAIRsharing | [[FAIRsharing]] |
 | Fast Healthcare Interoperability Resources | [[HL7 FHIR]] |
@@ -415,6 +418,10 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | LOINC | [[LOINC\|Logical Observation Identifiers Names and Codes]] |
 | Longitudinal Online Research and Imaging System | [[LORIS]] |
 | LORIS | [[LORIS\|Longitudinal Online Research and Imaging System]] |
+| madbot | [[Madbot\|Metadata And Data Brokering Online Tool]] |
+| Madbot | [[Madbot]] |
+| MADBOT | [[Madbot]] |
+| Metadata And Data Brokering Online Tool | [[Madbot]] |
 | Max Planck Institute for Human Cognitive and Brain Sciences | [[MPI CBS]] |
 | MedDRA | [[MedDRA\|Medical Dictionary for Regulatory Activities]] |
 | Medical Dictionary for Regulatory Activities | [[MedDRA]] |

@@ -80,6 +80,8 @@ Tools and platforms for managing, harmonising, and federating neuroscience datas
 - [[DMP Online]] is the UK Digital Curation Centre's DMP authoring service for UKRI and Wellcome-funded researchers, sharing a codebase with [[DMPTool]].
 - [[DMPTool]] is the US equivalent DMP authoring service, providing NIH-aligned templates and implementing the RDA maDMP standard.
 - [[Data Stewardship Wizard]] (DSW) is an open-source ELIXIR-developed tool for structured DMP creation using knowledge models, with DSW@IFB as the French life sciences instance operated by [[IFB]].
+- [[FAIR-Checker]] is an IFB-developed online tool for assessing the FAIRness of web-accessible research resources, registered as an ELIXIR service and processing ~115,000 evaluations per month.
+- [[Madbot]] (Metadata And Data Brokering Online Tool) is an IFB-developed web application for FAIR-compliant metadata management and automated data submission to open repositories.
 - [[DataLad]] is a distributed data management system providing version control and provenance tracking for large research datasets.
 - [[JATOS]] (Just Another Tool for Online Studies) is an open-source server platform for hosting and managing online behavioural studies, with direct export to [[OSF]].
 - [[OpenSesame]] is an open-source graphical experiment builder for cognitive neuroscience, with an OSWeb component for deploying studies online via [[JATOS]].
