@@ -16,9 +16,10 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 ## Open
 - [x] fix Favicon
 - [x] Clarify city visibility in privacy - or remove
-- [ ] consider relevance of mentioning Matomo in CNIL node
-- [ ] audit https://openneuroscience.org/Governance/EHDS versus open science policy description France.
-- [ ] Move DATAVIEW.md to /content so it sits with Obsidian vault which should start there
+- [x] consider relevance of mentioning Matomo in CNIL node
+- [x] audit https://openneuroscience.org/Governance/EHDS versus open science policy description France.
+- [x] Move DATAVIEW.md to /content so it sits with Obsidian vault which should start there
+- [x] Add type/authority in legend so it gets colored in graph
 ### Audit 2026-05-29 — Completeness, coherence, and impact
 
 Full audit and rationale: see conversation of 2026-05-29. Items are ordered by priority within each category. Start at the top of Category 1 each session; move completed items to `## Completed` with the session date.
@@ -63,6 +64,11 @@ Full audit and rationale: see conversation of 2026-05-29. Items are ordered by p
 - [ ] **France perspective — remove opening superlative.** "One of the most structured national open science ecosystems in Europe" is unprovable. Change to a factual description of the distinctive features: dense INBS infrastructure, mandatory ANR DMP + open access, CNIL-regulated health data framework. Small edit, high polish value.
 - [ ] **Reflect on HPC infrastructure as a node category** — prompted by EuroHPC JU evaluation (2026-05-21). FENIX is the strongest candidate (established specifically for EBRAINS); national providers (GENCI, HLRS, CSC, CINECA) follow by the same logic. Decision needed before any HPC node is added.
 - [ ] **PsychoPy** — evaluate as potential node following OpenSesame/JATOS precedent. PsychoPy added a JATOS export path in 2022, creating a `relatedTo: [[JATOS]]` edge. However its primary online deployment target remains Pavlovia (proprietary), making the JATOS connection weaker than OpenSesame's. Re-evaluate if JATOS integration becomes the primary deployment path, or if a second open-source experiment builder with a vault-node connection clears the category-precedent concern.
+- [ ] **Geographic perspective foothold nodes — expansion triggers.** Four `type/authority` nodes were created as footholds for countries without current vault perspectives. Expand into full geographic perspectives when the following conditions are met:
+  - **Switzerland** ([[FDPIC]]): create a Switzerland perspective when at least two non-authority vault nodes connect to Swiss institutions. Primary candidate: EPFL (`type/institute`, co-leads [[EBRAINS]]). The Swiss revFADP (2023) and EPFL’s EBRAINS co-leadership make this a realistic near-term addition.
+  - **Sweden** ([[IMY]]): create a Sweden perspective when SciLifeLab or Karolinska Institutet is added as a vault node. IMY’s oversight of SciLifeLab data processing is the primary authority connection. Sweden’s BBMRI-ERIC participation and biobank tradition make this a medium-term addition.
+  - **Canada** ([[OPC]]): [[CONP]] and [[TOSI]] are already in the vault. Add a Canada section to the North America perspective (or a standalone Canada perspective) when a third Canadian node is added. Tri-Agency as a funder node is the most natural next step; the OPC→CONP connection already exists.
+  - **Netherlands** ([[AP]]): the Netherlands perspective already exists but is thin. AP is the data protection anchor. Expand when Dutch biobank or genomics infrastructure nodes are added (BBMRI-NL, Biobank Netherlands, or a UMC node).
 - [ ] **Re-evaluate Brain-Score** (brain-score.org) — evaluated 2026-05-21. Fails Test 3 (no edges to vault nodes) and marginal on Test 2 (AI model benchmarking, not data infrastructure). Re-evaluate if Brain-Score integrates with [[DANDI Archive]], [[OpenNeuro]], or adopts [[NWB]] (most likely trigger).
 - [ ] **Re-evaluate OSTrails** (https://ostrails.eu) — evaluated 2026-05-21. Fails Test 5 (opens Horizon Europe RDM project category). Re-evaluate if: (1) a neuroscience-specific pilot matures, (2) ANR formally adopts maDMP tooling from OSTrails, or (3) vault has a policy for this class.
 - [ ] **Helmholtz Association** — Germany gap audit 2026-05-28. Borderline: primary value would be formalising `isPartOf: [[Helmholtz Association]]` connections from [[DZNE]] and [[INM Jülich]], both of which currently carry it only in `parent_org` plain text. Fails Test 5 (commits to adding Max Planck Society, Leibniz Association, Fraunhofer). Re-evaluate if a third Helmholtz neuroscience node is added, or if the vault adopts a policy for major German research organisation parent bodies.

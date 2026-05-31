@@ -91,6 +91,7 @@ const nodeColorMap: Record<string, string> = {
   "type/principles":    "--color-node-governance",
   "type/network":       "--color-node-governance",
   "type/working-group": "--color-node-governance",
+  "type/authority":     "--color-node-governance",
   // Actors — reddish-purple
   "type/institute":     "--color-node-actor",
   "type/consortium":    "--color-node-actor",
@@ -118,6 +119,7 @@ const nodeShapeMap: Record<string, NodeShape> = {
   "type/principles":    "triangle",
   "type/network":       "triangle",
   "type/working-group": "triangle",
+  "type/authority":     "triangle",
   // Actors → circle (people and organisations — the default shape)
   "type/institute":     "circle",
   "type/consortium":    "circle",
