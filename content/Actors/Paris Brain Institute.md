@@ -56,6 +56,7 @@ ICM operates 12 core [technological platforms](https://parisbraininstitute.org/p
 - relatedTo: [[France Life Imaging]]
 - relatedTo: [[France BioImaging]]
 - relatedTo: [[IFB]]
+- relatedTo: [[OPIDoR]] (Paris Brain Institute researchers use OPIDoR for data management planning)
 - memberOf: [[CURE-ND]]
 - isPartOf: [[EEG101]]
 - relatedTo: [[CIC Neurosciences]]

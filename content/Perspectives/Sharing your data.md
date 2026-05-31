@@ -44,4 +44,6 @@ For data that cannot be fully de-identified, a controlled-access repository is r
 
 Deposit the dataset with complete metadata, including [[ORCID]] identifiers for all contributors. Most repositories assign a DOI via [[DataCite]] automatically on submission, making the dataset citable from the moment of deposit.
 
-After depositing, register the dataset in [[FAIRsharing]] to link it to the standards it uses and make it findable alongside related repositories and policies. If the study was pre-registered, link the deposit record to the pre-registration entry in [[OSF]] or the relevant clinical trials registry. For the provenance and reproducibility layer (open code, workflow tracking, and re-executable pipelines alongside your data), see [[Reproducibility and Provenance]].
+After depositing, register the dataset in [[FAIRsharing]] to link it to the standards it uses and make it findable alongside related repositories and policies. If the study was pre-registered, link the deposit record to the pre-registration entry in [[OSF]] or the relevant clinical trials registry. Include the repository DOI in a data availability statement in your paper. A statement saying only "data available on request" requires no actual deposit and routinely results in low retrieval rates. Publishers aligned with [[cOAlition S]] increasingly require a verified deposit DOI rather than a request-based statement.
+
+For the provenance and reproducibility layer (open code, workflow tracking, and re-executable pipelines alongside your data), see [[Reproducibility and Provenance]].

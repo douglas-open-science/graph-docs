@@ -11,7 +11,7 @@ tags:
 ---
 # Open Neuroscience Graph
 
-Open neuroscience is a global effort built on a dense and fragmented infrastructure: standards, repositories, tools, consortia, working groups, and policies that overlap, depend on each other, and change continuously. This graph maps the connections between 272 curated entity nodes, from principle to policy to implementation to artefact, so that researchers, data stewards, developers, and policymakers can see how the pieces fit together in one place, with each entry explained in plain language.
+Open neuroscience is a global effort built on a dense and fragmented infrastructure: standards, repositories, tools, consortia, working groups, and policies that overlap, depend on each other, and change continuously. This graph maps the connections between 275 curated entity nodes, from principle to policy to implementation to artefact, so that researchers, data stewards, developers, and policymakers can see how the pieces fit together in one place, with each entry explained in plain language.
 
 ## Where to start
 

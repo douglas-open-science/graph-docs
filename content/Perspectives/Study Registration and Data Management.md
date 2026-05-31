@@ -8,18 +8,18 @@ tags:
 
 # Study Registration and Data Management
 
-Open science mandates require that studies are registered and data management planned before data collection begins.
+Open science practice involves three distinct pre-collection commitments: study pre-registration, mandatory clinical trial registration, and a data management plan.
 
 ## Pre-registration
 
-[[OSF]] (Open Science Framework) provides infrastructure for pre-registration, through which researchers commit study designs and hypotheses before data collection begins, reducing publication bias. Registered Reports is a journal publication format, adopted by over 300 journals as of 2022, in which peer review and provisional acceptance occur before data collection, making acceptance conditional on study design quality rather than the direction of results.
+[[OSF]] provides the primary infrastructure for study pre-registration, through which researchers commit designs and hypotheses before data collection, reducing publication bias. Registered Reports is a journal format in which acceptance is conditional on study design quality decided before data collection rather than on results. Pre-registration is not mandated for most non-clinical research but is actively encouraged by [[cOAlition S]] signatories.
 
 ## Clinical trial registration
 
-For clinical trials, registration before first patient enrolment is legally mandatory. [[ClinicalTrials.gov]], operated by NIH, is the primary global registry. [[CTIS]] (EU Clinical Trials Information System) is the mandatory registration and results reporting platform for all trials conducted under EU clinical trials legislation (CTR 536/2014).
+For clinical trials, registration before first patient enrolment is legally mandatory. [[ClinicalTrials.gov]] is the primary global registry. [[CTIS]] is mandatory for trials under EU clinical trials legislation.
 
 ## Data management plans
 
-[[OPIDoR]] provides the French national infrastructure for data management planning, with templates aligned with [[ANR Open Science Policy]] and [[FAIR Principles]]. Data management plans are a requirement for ANR-funded projects and are increasingly mandated across Horizon Europe and UKRI-funded research, specifying where data will be stored, how it will be described, and under what conditions it will be made available.
+A data management plan (DMP) is a document specifying where and how research data will be stored, described, and shared. The key decision is making repository and format choices before collection begins, because these choices affect consent wording and acquisition from the outset. The tool used is determined by the funder and institution: [[OPIDoR]] for ANR-funded projects in France, [[DMPTool]] for US-based researchers, [[DMP Online]] for UK-funded research, and the ARGOS service via [[OpenAIRE]] for Horizon Europe grantees. This vault's coverage of DMP tools currently reflects its European weighting. For the specific requirements of your funder or country, see the relevant geographic perspective.
 
-For the funder mandates and national infrastructure that govern data management requirements, see the [[Europe]] perspective and the relevant geographic perspective for your region. For a practical guide from consent through to data deposit, see [[Sharing your data]].
+For a practical guide from consent through to data deposit, see [[Sharing your data]].

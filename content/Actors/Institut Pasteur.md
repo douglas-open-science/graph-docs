@@ -28,6 +28,7 @@ The Institut Pasteur is a founding node of [[France BioImaging]] and hosts the B
 ## Connections
 - isPartOf: [[France BioImaging]]
 - isPartOf: [[INBS]]
+- relatedTo: [[OPIDoR]] (Institut Pasteur has adopted DMP OPIDoR as its official DMP template platform)
 
 ## Resources
 - https://www.pasteur.fr

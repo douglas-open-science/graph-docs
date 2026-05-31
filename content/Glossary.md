@@ -174,9 +174,17 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | DANS-KNAW | [[DANS]] |
 | DANDI | [[DANDI Archive]] |
 | DANDI Archive | [[DANDI Archive]] |
+| Digital Curation Centre | [[DMP Online]] |
+| DMP Online | [[DMP Online]] |
+| DMPonline | [[DMP Online]] |
+| DMPTool | [[DMPTool]] |
+| DMP Tool | [[DMPTool]] |
 | Data Archiving and Networked Services | [[DANS]] |
 | Data Analysis Core | [[DAC]] |
 | Data Catalog Vocabulary | [[DCAT]] |
+| Data Stewardship Wizard | [[Data Stewardship Wizard]] |
+| DSW | [[Data Stewardship Wizard]] |
+| DSW@IFB | [[Data Stewardship Wizard]] |
 | DataCite | [[DataCite]] |
 | DataLad | [[DataLad]] |
 | data.gouv.fr | [[data.gouv.fr]] |
@@ -203,6 +211,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Donders Repository | [[Radboud Data Repository]] |
 | DORA | [[DORA\|San Francisco Declaration on Research Assessment]] |
 | DORANum | [[OPIDoR]] |
+| DMP | Data management plan. Tools: [[OPIDoR]] (France/ANR), [[DMPTool]] (US), [[DMP Online]] (UK), [[Data Stewardship Wizard]] (life sciences/ELIXIR). |
 | DMP OPIDoR | [[OPIDoR]] |
 | Dublin Core | [[Dublin Core\|Dublin Core Metadata Initiative]] |
 | Dublin Core Metadata Initiative | [[Dublin Core]] |

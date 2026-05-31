@@ -77,6 +77,9 @@ Archives, management platforms, and format tools for biological microscopy data.
 Tools and platforms for managing, harmonising, and federating neuroscience datasets across sites.
 
 - [[BrainLife.io]] is a cloud platform for [[BIDS]] and [[NWB]] analysis with automatic provenance tracking.
+- [[DMP Online]] is the UK Digital Curation Centre's DMP authoring service for UKRI and Wellcome-funded researchers, sharing a codebase with [[DMPTool]].
+- [[DMPTool]] is the US equivalent DMP authoring service, providing NIH-aligned templates and implementing the RDA maDMP standard.
+- [[Data Stewardship Wizard]] (DSW) is an open-source ELIXIR-developed tool for structured DMP creation using knowledge models, with DSW@IFB as the French life sciences instance operated by [[IFB]].
 - [[DataLad]] is a distributed data management system providing version control and provenance tracking for large research datasets.
 - [[JATOS]] (Just Another Tool for Online Studies) is an open-source server platform for hosting and managing online behavioural studies, with direct export to [[OSF]].
 - [[OpenSesame]] is an open-source graphical experiment builder for cognitive neuroscience, with an OSWeb component for deploying studies online via [[JATOS]].
