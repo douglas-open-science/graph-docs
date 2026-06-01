@@ -1,44 +1,36 @@
 ---
-dg-publish: false
-publish: false
----
-
----
 name: <Full official name>
 aliases:
   - <Acronym or short name>
 website: <https://...>
-type: <standard | terminology | framework | platform | repository | infrastructure | facility | institute | consortium | initiative | working-group | policy | biobank>
-scope: <french | european | international>
-domain:
-  - <neuroimaging | electrophysiology | clinical | genomics | multimodal | bioimaging | behavior | health>
-status: <active | legacy | proposed>
+status: active
 founded: <YYYY>
-parent_org: <Parent institution or governing body, plain text, no wikilinks in YAML. Use slash-separated string for multiple organisations, e.g. CNRS / Inserm / AP-HP>
+parent_org: <Parent institution or governing body, plain text, no wikilinks. Multiple orgs: CNRS / Inserm / AP-HP>
 tags:
-  - <icm/uses or icm/participates — delete if not applicable>
-sources:
-  - <URL of primary source consulted — official docs, legislation, organisation site>
+  - type/          # required — primary type from controlled vocabulary
+  - domain/        # required — domain from controlled vocabulary
 verified: false
-last_reviewed: <YYYY-MM-DD — set when verified: true is applied>
-dg-publish: true
+last_reviewed:     # YYYY-MM-DD — set when verified: true is applied
 ---
 
-# <Title — see naming conventions in README>
+# ABBREVIATION — Full Name
+<!-- or: # Full Name (ABBREV) — see Naming Conventions in CONTRIBUTING.md -->
 
 ## Overview
-One prose paragraph of 3-6 sentences. Cover: what the entity is, who runs it, its founding context, its core purpose, and why it matters for open neuroscience or the ICM context. Do not use bullet points here.
-
-## <Section name>
-Write descriptive sections as continuous prose. Do not use the **Term** — explanation bullet pattern. If a list is the clearest form, write each item as a complete sentence. Em-dashes are not used as definition separators.
+<!-- Single prose paragraph, 3–6 sentences.
+     Cover: what the entity is, who runs it, founding context,
+     core purpose, and why it matters for open neuroscience.
+     No bullet points. No blank lines splitting the paragraph.
+     No em-dashes. No semicolons joining independent clauses. -->
 
 ## Connections
-- governedBy: [[Parent Node]]
-- governedBy: [[Governing Body]]
-- isPartOf: [[Parent Network or Consortium]]
-- relatedTo: [[Related Node]]
+<!-- Each line: predicate from the controlled vocabulary followed by [[wikilink]].
+     Direction rule: more specific node → authority or parent (never reversed).
+     Remove any line where no predicate accurately fits. -->
+- producedBy: [[Creating Body]]
+- isPartOf: [[Parent Network]]
+- relatedTo: [[Related Node]] (brief annotation explaining the relationship)
 
 ## Resources
-- <Primary website URL>
-- <Documentation or data portal URL if different>
-- <Key publication DOI if applicable>
+- https://primary-website.org
+<!-- Additional URLs: documentation portal, key publication DOI, data portal. -->

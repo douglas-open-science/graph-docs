@@ -33,6 +33,9 @@ The EC co-leads [[cOAlition S]] (with national funders including [[ANR Open Scie
 ### EOSC EU Node
 The EOSC EU Node is the European Commission's own contribution to the EOSC ecosystem, providing direct cloud storage and computing resources for EU-funded research data.
 
+### AI in Science
+The EC AI Office, established in 2024 to oversee the EU AI Act, is developing guidance on the responsible use of AI in research workflows. While governed separately from DG RTD's open science mandate, this guidance addresses concerns that directly intersect with open science practice: training data provenance, model transparency, and scientific integrity in AI-assisted research.
+
 ## Alignment with French Policy
 French open science policy ([[Ouvrir la Science]], [[ANR Open Science Policy]]) is explicitly aligned with EC open science requirements.
 

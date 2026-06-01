@@ -37,8 +37,8 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **Helmholtz Metadata Collaboration (HMC)** — Borderline `type/working-group`. Re-evaluate if HMC produces a publicly adopted metadata schema referenced by vault-domain nodes.
 - [ ] **German Biobank Node (GBN)** — Germany's [[BBMRI-ERIC]] national node. Re-evaluate if GBN develops neuroscience-specific infrastructure or if the vault adopts a policy for BBMRI national nodes.
 - [ ] **IDOR** (Instituto D'Or de Pesquisa e Ensino, Brazil) — Fails Test 2. Re-evaluate if BRIDGE produces an open regional data framework or neuroimaging infrastructure opens to external researchers.
-- [ ] **Sorbonne University** — Fails Tests 2 and 5. Pending: add the Sorbonne Declaration on Research Data Rights (2020) as plain text in the France perspective.
-- [ ] **EC AI Office / AI in Science** — Fails Tests 1 and 2. Pending: add as plain text reference in [[EC Open Science Policy]].
+- [ ] **Sorbonne University** — Fails Tests 2 and 5. Sorbonne Declaration on Research Data Rights (2020) added as plain text to France perspective.
+- [ ] **EC AI Office / AI in Science** — Fails Tests 1 and 2. Added as plain text reference under AI in Science section in [[EC Open Science Policy]].
 
 
 ## Completed
