@@ -30,7 +30,6 @@ Data are freely available via [[OpenNeuro]] and the [[NITRC]] Image Repository w
 - implements: [[BIDS]]
 - relatedTo: [[LORIS]] (phenotype and metadata portal)
 - relatedTo: [[NITRC]] (Image Repository distribution)
-- relatedTo: [[INCF]] (NKI-RS is distributed through INCF-affiliated platforms including NITRC and is endorsed as a community open neuroscience resource)
 
 ## Resources
 - https://www.nki.rfmh.org/research/clinical-research-centers/center-for-advanced-brain-imaging/

@@ -23,7 +23,7 @@ OPIDoR (Optimiser le PIlotage des Données de la Recherche) is the suite of rese
 ## Components
 
 ### DMP OPIDoR
-The national online DMP tool, built on the DMPRoadmap platform shared with [[DMP Online]] and [[DMPTool]], and implementing the [[RDA]] maDMP standard. It provides structured questionnaires, DMP templates for major funders (ANR, Horizon Europe), and a repository of public DMPs. ANR, CNRS, and [[Institut Pasteur]] have adopted it as their official DMP template platform. For life sciences researchers, [[IFB]] operates [[Data Stewardship Wizard]] (DSW@IFB) as a complementary discipline-specific DMP tool.
+The national online DMP tool, built on the DMPRoadmap platform shared with [[DMP Online]] and [[DMPTool]], and implementing the [[RDA]] maDMP standard. Its primary template is based on the [[Science Europe]] Practical Guide to Research Data Management, which ANR adopted as the basis for its own DMP requirements. It provides structured questionnaires, DMP templates for major funders (ANR, Horizon Europe), and a repository of public DMPs. ANR, CNRS, and [[Institut Pasteur]] have adopted it as their official DMP template platform. For life sciences researchers, [[IFB]] operates [[Data Stewardship Wizard]] (DSW@IFB) as a complementary discipline-specific DMP tool.
 
 ### Cat OPIDoR
 A catalogue of research data management services, tools, repositories, and persistent identifier resources available to French researchers. It complements [[Recherche Data Gouv]] as a discovery layer for finding appropriate deposit destinations and support services.
@@ -36,6 +36,7 @@ A legal resources centre for research data management operated within the [[Rech
 
 ## Connections
 - relatedTo: [[RDA]] (DMP OPIDoR implements the RDA maDMP standard via the DMPRoadmap platform)
+- relatedTo: [[Science Europe]] (DMP OPIDoR uses the Science Europe Practical Guide DMP template structure as its default, adopted by ANR as its mandatory DMP template)
 - relatedTo: [[Data Stewardship Wizard]] (DSW@IFB, operated by [[IFB]], is a complementary life sciences DMP tool in the French ecosystem)
 
 ## Resources

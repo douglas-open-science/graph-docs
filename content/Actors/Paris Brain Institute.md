@@ -7,11 +7,7 @@ aliases:
 website: https://institutducerveau-icm.org
 status: active
 founded: 2010
-parent_org:
-  - Sorbonne Universite
-  - CNRS
-  - Inserm
-  - AP-HP
+parent_org: Sorbonne Universite / CNRS / Inserm / AP-HP
 verified: true
 tags:
   - type/institute

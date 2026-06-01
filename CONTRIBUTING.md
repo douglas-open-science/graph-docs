@@ -219,10 +219,8 @@ website: ""
 status: active          # active | legacy | proposed
 founded:                # year as integer, e.g. 2014
 parent_org: ""          # plain text only — no [[wikilinks]] in YAML
-                        # for multiple orgs, use a YAML list:
-                        #   parent_org:
-                        #     - Org A
-                        #     - Org B
+                        # for multiple orgs, use slash-separated string:
+                        #   parent_org: CNRS / Inserm / AP-HP
 tags:
   - type/               # required — primary type; see controlled vocabulary
   - type/               # optional — secondary type only if dual function is genuine
@@ -273,7 +271,7 @@ publish: false
 | `website` | ✅ required | Primary URL |
 | `status` | recommended | `active` / `legacy` / `proposed` |
 | `founded` | recommended | Year as integer (e.g. `2014`) |
-| `parent_org` | optional | Plain text only, no `[[wikilinks]]` in YAML. For multiple organisations, use a YAML list. |
+| `parent_org` | optional | Plain text only, no `[[wikilinks]]` in YAML. For multiple organisations, use a slash-separated string: `CNRS / Inserm / AP-HP`. |
 | `tags` | ✅ required | Classification via prefixed tags. See controlled vocabulary below. Add `icm/uses` or `icm/participates` only if confirmed. |
 | `verified` | optional | Set to `true` only after an active fact-check pass against primary sources. Remove or set `false` after any substantive factual edit until re-verified. |
 | `last_reviewed` | optional | ISO date (`YYYY-MM-DD`). Set alongside `verified: true`. Enables Dataview queries to surface nodes not reviewed within the past year. |
@@ -408,7 +406,7 @@ The most common error is writing the predicate from the wrong node. Writing `gov
 | `nationalNodeOf` | custom | Governance | Entity is the formally designated national representative of the target network. |
 | `operatedBy` | custom | Structural | Target institution directly operates this digital resource, distinct from the governing or funding body. |
 | `producedBy` | custom | Structural | The target actor created or maintains this standard, resource, or tool. |
-| `registeredIn` | custom | Structural | Entity's trials, datasets, or identifiers are formally registered in the target system. |
+| `registeredIn` | custom | Structural | Entity's trials, datasets, or identifiers are formally registered or deposited in the target system, resulting in a persistent identifier (DOI, accession number, or equivalent) being assigned. Originally defined for formal registries and identifier systems (ClinicalTrials.gov, RRID, DataCite); deliberately extended to cover repository deposits where DOI assignment constitutes de facto registration (OpenNeuro, EGA, DANDI Archive). |
 | `correspondsWith` | custom | Structural | Two peer-level standards or terminologies have a jointly maintained, formally published concept-level correspondence document. Symmetric: both nodes carry it pointing at each other. Applies only when both standards bodies co-maintain the mapping and neither is derived from or incorporates the other. Do not use for integrative relationships (where one ontology incorporates another as a source) or for ETL/pipeline interoperability. |
 | `memberOf` | schema.org | Structural | Entity is a recognised formal member of a consortium, alliance, or programme but retains full institutional independence and is not a structural sub-unit. Less strong than `isPartOf:`, which implies structural hierarchy or containment. Based on schema.org `memberOf`. |
 | `relatedTo` | FAIRsharing | Fallback | A direct relationship exists but no more specific predicate applies. Use sparingly; when in doubt, omit the link rather than weakening the graph with an uninformative edge. A brief parenthetical annotation is encouraged to specify the nature of the relationship, since the predicate itself does not. For example: `relatedTo: [[GA4GH]] (DUO consent ontology)`. Parentheticals are not needed on any other predicate, where the relationship type is already carried by the predicate name. |

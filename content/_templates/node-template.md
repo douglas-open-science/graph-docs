@@ -14,7 +14,7 @@ domain:
   - <neuroimaging | electrophysiology | clinical | genomics | multimodal | bioimaging | behavior | health>
 status: <active | legacy | proposed>
 founded: <YYYY>
-parent_org: <Parent institution or governing body, plain text, no wikilinks in YAML>
+parent_org: <Parent institution or governing body, plain text, no wikilinks in YAML. Use slash-separated string for multiple organisations, e.g. CNRS / Inserm / AP-HP>
 tags:
   - <icm/uses or icm/participates — delete if not applicable>
 sources:

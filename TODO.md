@@ -17,12 +17,13 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ### Category 5 — Quality and credibility signals (lower priority, maintenance)
 
-- [ ] **5.1 Verified node count — index.md.** Run the Dataview query in DATAVIEW.md to get the current count of `verified: true` nodes, then add a one-line signal to index.md: e.g. "N of 280 nodes verified against primary sources as of [date]."
-- [ ] **5.2 Public changelog or "Recently added" — index.md.** Add a short "Recently added" note listing the last 3–5 node additions with dates. Signals active maintenance to return visitors.
+- [ ] **5.1 Verified node count — index.md.** Run the Dataview query in DATAVIEW.md to get the current count of `verified: true` nodes, then add a one-line signal to index.md: e.g. "N of 281 nodes verified against primary sources as of [date]."
 
 ### Deferred evaluations
 
-- [x] **Registered Reports** — evaluate as `type/protocol` node. A [[Center for Open Science]] initiative, hosted on [[OSF]] Registries. Potential edges: `relatedTo: [[OSF]]`, `operatedBy: [[Center for Open Science]]`, `endorsedBy: [[cOAlition S]]`. Test 5 is the key question: does including it require adding other publishing formats?
+- [ ] **Computational perspective.** Four `domain/computational` nodes exist (NeuroML, SWC, ModelDB, NeuroMorpho.Org); content currently sits in the Reproducibility perspective's "Computational model sharing" section. Create a standalone Computational perspective when at least one simulation environment node is added (NEURON, OpenSourceBrain, or NEST are the strongest candidates), giving the perspective a complete Standards / Archives / Environments structure.
+- [ ] **Connectomics section in Neuroimaging perspective.** Removed because named datasets (MICrONS, FlyWire, H01) and tools (CAVE) have no vault connections. Re-add when at least one connectomics infrastructure or archive node passes the inclusion tests. MICrONS is the strongest near-term candidate (`producedBy: [[Allen Institute for Brain Science]]`).
+- [ ] **Global South.md** — perspective intentionally sparse; IDOR is the most natural next addition.
 - [ ] **Reflect on HPC infrastructure as a node category.** FENIX is the strongest candidate (established specifically for EBRAINS); national providers (GENCI, HLRS, CSC, CINECA) follow by the same logic. Decision needed before any HPC node is added.
 - [ ] **PsychoPy** — evaluate as potential node following OpenSesame/JATOS precedent. Re-evaluate if JATOS integration becomes the primary deployment path, or if a second open-source experiment builder with a vault-node connection clears the category-precedent concern.
 - [ ] **Geographic perspective foothold nodes — expansion triggers.**
@@ -39,26 +40,20 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 - [ ] **Sorbonne University** — Fails Tests 2 and 5. Pending: add the Sorbonne Declaration on Research Data Rights (2020) as plain text in the France perspective.
 - [ ] **EC AI Office / AI in Science** — Fails Tests 1 and 2. Pending: add as plain text reference in [[EC Open Science Policy]].
 
-### Content — quality
-
-- [ ] **Connectomics section in Neuroimaging perspective.** Removed because named datasets (MICrONS, FlyWire, H01) and tools (CAVE) have no vault connections. Re-add when at least one connectomics infrastructure or archive node passes the inclusion tests. MICrONS is the strongest near-term candidate (`producedBy: [[Allen Institute for Brain Science]]`).
-- [ ] **Global South.md** — perspective intentionally sparse; IDOR is the most natural next addition.
-- [ ] **Science Europe DMP guide** — not an entity; determine whether inline text in existing nodes (Science Europe, RDMkit) is sufficient or a separate approach is needed.
-
-### Structural / build
-
-- [ ] **Automate node count in `index.md`.** Replace hardcoded count with a Quartz emitter plugin that counts `.md` files in `Actors/`, `Standards/`, `Resources/`, and `Governance/` at build time (excluding `_MOC` files and the template), and injects the result into the page.
-- [ ] **`parent_org` field format — standardise across vault.** Two styles coexist: slash-separated single string (IFB, CATI) and YAML list (Paris Brain Institute). Decision needed; update CONTRIBUTING.md and node template; run normalisation pass.
-- [ ] **MOC.md** — add "Computational neuroscience and reproducibility" axis (pending `multimodal` domain decision).
-- [ ] **Glossary** — DMP guides and similar reference documents are not entities; decide whether and how to index them.
-- [ ] **SubMOC tag links** — tag links under section headers display only the leaf label (e.g. `institute` instead of `type/institute`). Proper fix requires a custom Quartz component.
-- [ ] **Predicate vocabulary** — add `correspondsWith` and `memberOf` to the FORMAL variable in `phase6_review.sh`.
-- [ ] **`registeredIn` predicate scope** — used for dataset-to-platform deposits but formal definition covers trials and identifiers only. Decide whether to introduce a dedicated `hostedIn` or `depositedIn` predicate for platform deposits, or formally extend the definition to cover both. Affects ~8 nodes.
-- [ ] **NKI-RS — verify `relatedTo: [[INCF]]`** — annotation added (neuroimaging audit 2026-05-28), but the underlying relationship is unconfirmed. If no direct INCF relationship is found, remove the connection line entirely.
-
----
 
 ## Completed
+
+### 2026-06-01
+
+- **Structural / build items resolved.** `parent_org` format standardised (slash-separated string, Paris Brain Institute normalised, CONTRIBUTING.md and node template updated). `registeredIn` predicate definition extended to cover repository deposits with persistent identifier assignment. NKI-RS `relatedTo: [[INCF]]` removed — relationship was indirect and unverifiable. MOC.md item closed — content covered by existing `_Standards.md`, `_Resources.md` sections and Reproducibility perspective. Glossary DMP guides item closed — DMP guides are reference documents, covered in perspectives and Resources sections. SubMOC tag links deferred as low-value cosmetic issue. `phase6_review.sh` item closed — `correspondsWith` and `memberOf` predicates already documented in CONTRIBUTING.md; shell script automation deferred.
+- **[[Registered Reports]] node created.** `type/principles`, `domain/reproducibility`. Two-stage peer review format (Stage 1 in-principle acceptance, Stage 2 results review). Connections: `operatedBy: [[Center for Open Science]]`, `relatedTo: [[cOAlition S]]`, `relatedTo: [[GFRN]]`, `relatedTo: [[TOP Guidelines]]`. Wikilinks added in Reproducibility perspective, COS.md, and Study Registration.
+- **`parent_org` field standardised.** Decision: slash-separated single string for all nodes, including multi-org cases. Paris Brain Institute normalised from YAML list. CONTRIBUTING.md and node template both updated with explicit format guidance and example.
+- **Perspective deep audit.** All 21 perspectives audited for style (semicolons, em-dashes, abbreviations, compound sentences), validity, and usability. Non-node abbreviations expanded on first use; vault-node abbreviations left to hover popup. Cognitive and Behavioural Neuroscience renamed to Cognition.
+- **Sharing your data restructured.** Before you collect gained sub-headers; Formatting your data replaced with an equitable format reference table covering all modalities; Choosing a repository similarly tabled; Clinical Trials and Health rows added; FAIR-Checker and RDMkit added.
+- **IHE node cleaned up.** French-centric sections removed; title shortened; EHDS and ANS connections expressed via Connections rather than dedicated prose sections.
+- **Genomics federated section added.** GA4GH Beacon explanation moved from Standards to its own Federated search and analysis section.
+- **Health perspective.** Three-type health data distinction clarified in prose without inventing legal categories; OMOP CDM scope made explicit as observational/secondary use only.
+- **Node count: 281** (Registered Reports added).
 
 ### 2026-05-31 (session 2)
 
