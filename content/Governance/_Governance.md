@@ -47,6 +47,7 @@ National and European research infrastructure networks, ERICs, data commons, and
 - [[ESFRI]] is the EU advisory body that produced the ESFRI Roadmap and developed the ERIC legal framework underpinning [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], and [[Euro-BioImaging]].
 - [[Euro-BioImaging]] is the European bioimaging infrastructure. The French national node is [[France BioImaging]] (listed in [[_Actors|Actors]]).
 - [[F-CRIN]] (French Clinical Research Infrastructure Network) is the French national partner of [[ECRIN]], federating the CIC network and DRCIs across French university hospital groups.
+- [[GDI]] (European Genomic Data Infrastructure) is the Horizon Europe programme (2022–2026) deploying federated genomic data access infrastructure across 21 EU countries, implementing the [[1+MG Framework]] with [[EGA]] national nodes as the controlled-access backbone.
 - [[INBS]] is the umbrella coordinating all French national biology and health infrastructures, including [[France BioImaging]], [[France Life Imaging]], [[IFB]], and the BIOBANQUES biobank network.
 - [[OpenAIRE]] is the EU open science infrastructure that operates [[Zenodo]], harvests 900+ repositories, and monitors Horizon Europe open-access compliance.
 - [[NFDI]] is Germany's national research data infrastructure association, coordinating approximately 30 thematic consortia as of 2024 (among them [[NFDI Neuroscience]], [[NFDI4Health]], and [[NFDI4Bioimage]]) to build discipline-specific FAIR data management services and standards for the German research community.
@@ -80,6 +81,7 @@ Legal frameworks, regulatory authorities, health IT standardisation, and health 
 ## Data standards and reproducibility
 International bodies that govern technical data standards, interoperability frameworks, and reproducibility infrastructure.
 
+- [[1+MG Framework]] is the normative reference document for the 1+ Million Genomes initiative, providing guidance on ELSI, data quality, technical standards, and healthcare integration for national genomics programmes across 24 EU countries.
 - [[COS]] (Center for Open Science) is the US-based nonprofit operating the [[OSF]] platform, the [[TOP Guidelines]] transparency framework, and the [[Registered Reports]] publication format.
 - [[CoreTrustSeal]] is the international peer-review certification framework for trustworthy data repositories, based on 16 Core Requirements aligned with [[FAIR Principles]] and ISO 16363, certifying over 160 repositories worldwide.
 - [[FAIR Principles]] are the 15 Findable, Accessible, Interoperable, and Reusable principles published by Wilkinson et al. in 2016.

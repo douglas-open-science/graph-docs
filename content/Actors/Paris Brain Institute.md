@@ -44,8 +44,6 @@ ICM operates 12 core [technological platforms](https://parisbraininstitute.org/p
 
 ## Connections
 - governedBy: [[Sorbonne Universite]]
-- governedBy: [[CNRS Open Science]]
-- governedBy: [[Inserm Open Science]]
 - governedBy: [[AP-HP]]
 - isPartOf: [[NeurATRIS]]
 - relatedTo: [[EBRAINS]]
@@ -55,9 +53,6 @@ ICM operates 12 core [technological platforms](https://parisbraininstitute.org/p
 - relatedTo: [[OPIDoR]] (Paris Brain Institute researchers use OPIDoR for data management planning)
 - memberOf: [[CURE-ND]]
 - isPartOf: [[EEG101]]
-- relatedTo: [[CIC Neurosciences]]
-- relatedTo: [[iCRIN]]
-- relatedTo: [[ECRIN]]
 
 ## Resources
 - https://institutducerveau-icm.org

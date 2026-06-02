@@ -26,6 +26,7 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ### Deferred evaluations
 
+- [ ] **B1MGplus.** Coordination project (2025–2028) supporting the transition from the GDI pilot phase to operational services. Fails Test 2 as a standalone node: its primary output is governance documents for the future Genome EDIC. Create a vault node when the Genome EDIC is formally established as an operational federated consortium (analogous to [[BBMRI-ERIC]] or [[ELIXIR]]).
 - [ ] **Connectomics section in Neuroimaging perspective.** Removed because named datasets (MICrONS, FlyWire, H01) and tools (CAVE) have no vault connections. Re-add when at least one connectomics infrastructure or archive node passes the inclusion tests. MICrONS is the strongest near-term candidate (`producedBy: [[Allen Institute for Brain Science]]`).
 - [ ] **Global South.md** — perspective intentionally sparse; IDOR is the most natural next addition.
 - [ ] **Reflect on HPC infrastructure as a node category.** FENIX is the strongest candidate (established specifically for EBRAINS); national providers (GENCI, HLRS, CSC, CINECA) follow by the same logic. Decision needed before any HPC node is added.

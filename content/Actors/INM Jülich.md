@@ -26,6 +26,7 @@ The INM's commitment to open science is expressed directly through the productio
 ## Connections
 - memberOf: [[NFDI Neuroscience]]
 - relatedTo: [[EBRAINS]] (INM divisions contributed to Human Brain Project and EBRAINS data infrastructure including openMINDS metadata framework)
+- relatedTo: [[INCF]] (INM Jülich is a formally recognised INCF institutional partner in open neuroscience)
 
 ## Resources
 - https://www.fz-juelich.de/en/institutes/inm

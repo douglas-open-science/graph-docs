@@ -22,6 +22,8 @@ Genomic data deposits follow the processing pipeline. Raw reads in [[FASTQ]] for
 
 The [[GA4GH]] Beacon specification defines a standardised query interface that allows institutions to expose whether their database contains a given genomic variant without sharing the underlying data. Participating institutions run a Beacon-compliant service locally and respond to queries from external researchers, enabling cross-institutional genomic discovery without moving sensitive data to a central location. [[BBMRI-ERIC]] operates a network of Beacon nodes across European biobanks, making population-scale variant frequencies queryable across the network.
 
+The [[GDI]] (European Genomic Data Infrastructure) project implements this model at continental scale, deploying a federated infrastructure across 21 EU countries using [[GA4GH]] Beacon and DRS APIs, with [[EGA]] Federated national nodes as the controlled-access repository backbone. GDI implements the [[1+MG Framework]], the normative reference document produced by the 1+ Million Genomes (1+MG) initiative covering ELSI, data quality, technical standards, and healthcare integration for national genomics programmes. The [[Genome of Europe]] project (2024–2028) is building the primary reference dataset for GDI, generating whole-genome sequences from population cohorts across 20+ European countries coordinated through [[BBMRI-ERIC]] national nodes.
+
 ## Single-cell data
 
 Single-cell genomics differs from bulk sequencing in that each cell is profiled individually, producing a cells-by-features matrix as the primary data object rather than a sequence read file. The processing pipeline, tooling, and archives are therefore distinct from those above.

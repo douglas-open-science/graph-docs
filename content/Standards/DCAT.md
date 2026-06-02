@@ -32,6 +32,8 @@ DCAT-AP is the European Application Profile of DCAT — a specification that add
 
 ## Connections
 - extends: [[Dublin Core]] (builds on DC terms)
+- relatedTo: [[EOSC]] (DCAT-AP is the European application profile of DCAT required for data discovery across EOSC data spaces)
+- recommendedBy: [[1+MG Framework]] (DCAT specified for the 1+MG User Portal data catalog layer for cross-border genomic data discovery)
 
 ## Resources
 - https://www.w3.org/TR/vocab-dcat/ (W3C DCAT specification)

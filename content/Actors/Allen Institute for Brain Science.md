@@ -31,6 +31,8 @@ The Allen Institute co-founded [[NWB]] with [[INCF]].
 ## Connections
 - relatedTo: [[NWB]] (co-founded the standard; all large-scale electrophysiology data archived in NWB format)
 - registeredIn: [[DANDI Archive]]
+- relatedTo: [[INCF]] (co-founded [[NWB]] with INCF; Allen Institute is an INCF institutional partner)
+- relatedTo: [[BICAN]] (Allen Institute is a core BICAN participant, producing single-cell brain atlases as BICAN deliverables)
 
 ## Resources
 - https://alleninstitute.org/division/brain-science/

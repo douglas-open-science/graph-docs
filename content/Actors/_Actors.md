@@ -43,6 +43,7 @@ This index covers entities with institutional identity: research institutes, mul
 - [[Brain-MINDS]] is the Japan AMED-funded brain mapping programme producing an open marmoset atlas, with its SRPBS human fMRI dataset available on [[OpenNeuro]].
 - [[Cam-CAN]] is an open cross-sectional lifespan MRI and MEG dataset of approximately 700 healthy adults aged 18–87, produced by the MRC Cognition and Brain Sciences Unit in Cambridge and available via [[OpenNeuro]].
 - [[ENIGMA Consortium]] conducts federated neuroimaging meta-analysis across more than 45 working groups covering neurological and psychiatric diseases.
+- [[Genome of Europe]] is a Horizon Europe programme (2024–2028) building a pan-European reference genome cohort from 20+ countries, coordinated through [[BBMRI-ERIC]] national nodes with data deposited via [[EGA]] controlled access.
 - [[Human Connectome Project]] produced a landmark open MRI dataset and developed the [[CIFTI]] surface-volume format.
 - [[IBL]] (International Brain Laboratory) operates a fully open data and code model, with its Brain Wide Map dataset archived on [[DANDI Archive]] in [[NWB]] format.
 - [[iCRIN]] is the ICM programme for infrastructure and clinical research in neurosciences, coordinating clinical trial capacity across ICM hospital departments.

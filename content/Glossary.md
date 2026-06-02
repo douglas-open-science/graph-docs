@@ -23,6 +23,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | .swc | [[SWC]] |
 | .vmrk | [[BrainVision\|BrainVision Data Format]] |
 | .vhdr | [[BrainVision\|BrainVision Data Format]] |
+| 1+MG Framework | [[1+MG Framework]] |
+| 1+MG Trust Framework | [[1+MG Framework]] |
+| One Plus Million Genomes Framework | [[1+MG Framework]] |
 | ABCD | [[ABCD Study\|Adolescent Brain Cognitive Development Study]] |
 | ABCD Study | [[ABCD Study]] |
 | ABDN | [[ABDN\|African Brain Data Network]] |
@@ -232,6 +235,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | EEG101 | [[EEG101\|Fundamentals of Open & Rigorous EEG Science]] |
 | EGA | [[EGA\|European Genome-phenome Archive]] |
 | EHDS | [[EHDS\|European Health Data Space Regulation]] |
+| ELSI | Ethical, Legal, and Social Implications. Cross-cutting concerns in genomics data governance covering consent frameworks, data privacy, and cross-border regulatory alignment. See [[1+MG Framework]] for application in European genomics infrastructure. |
 | ELIXIR | [[ELIXIR\|ELIXIR Europe]] |
 | ELIXIR RDMkit | [[RDMkit]] |
 | ELIXIR Tools Registry | [[bio.tools\|ELIXIR Tools Registry]] |
@@ -316,7 +320,12 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | GDPR | [[GDPR\|General Data Protection Regulation]] |
 | GIDE | [[foundingGIDE\|Global Image Data Ecosystem]] |
 | Global Image Data Ecosystem | [[foundingGIDE]] |
+| GDI | [[GDI\|European Genomic Data Infrastructure]] |
+| European Genomic Data Infrastructure | [[GDI]] |
+| GDI project | [[GDI]] |
 | Gene Ontology | [[GO\|Gene Ontology]] |
+| Genome of Europe | [[Genome of Europe]] |
+| GoE | [[Genome of Europe]] |
 | General Data Protection Regulation | [[GDPR]] |
 | GEO | [[NCBI GEO\|NCBI Gene Expression Omnibus]] |
 | German Centre for Neurodegenerative Diseases | [[DZNE]] |

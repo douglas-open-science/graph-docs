@@ -27,6 +27,7 @@ The GA4GH Phenopacket Schema is a community standard for the computable exchange
 - relatedTo: [[VCF]] (variant information in a Phenopacket can be represented using VCF notation)
 - implements: [[VRS]]
 - relatedTo: [[HL7 FHIR]] (published FHIR implementation guide defines how Phenopackets can be expressed as FHIR resources)
+- recommendedBy: [[1+MG Framework]] (required for the rare disease use case within the 1+MG initiative)
 
 ## Resources
 - https://www.ga4gh.org/product/phenopackets/

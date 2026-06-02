@@ -6,6 +6,9 @@ The vault is intentionally open and decentralised. Any institute, lab, or indivi
 
 For geographic context and to add nodes from your region, see the [[_Perspectives]] directory. Each regional page describes the relevant ecosystem and invites contributions.
 
+### ICM-origin bias
+This vault originated at the [[Paris Brain Institute|Paris Brain Institute (ICM)]] and reflects that perspective in places, with nodes for ICM platforms and French infrastructure covered in particular depth. Specifically: several ICM core facilities ([[CENIR]], [[iGENSEQ]], [[DAC]], [[Banque ADN et Cellules]], [[CIC Neurosciences]], [[iCRIN]]) exist as dedicated vault nodes, creating backlinks to ICM that equivalent facilities at other institutes do not yet have. The `icm/uses` and `icm/participates` tags make this perspective explicit and filterable without imposing it on the graph as a whole. Contributions that bring equivalent depth to other institute are especially welcome.
+
 The sections below define how to create, edit, and verify nodes so the graph stays accurate, useful, and maintainable by both humans and automated queries.
 
 ---
