@@ -9,8 +9,8 @@ founded: 1977
 parent_org: German Federal Government
 tags:
   - type/authority
-
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # BfDI — Bundesbeauftragter für den Datenschutz und die Informationsfreiheit

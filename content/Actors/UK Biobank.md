@@ -26,7 +26,8 @@ Access is open to approved researchers worldwide through a cost-recovery applica
 
 ## Connections
 - implements: [[OMOP CDM]]
-- fundedBy: [[HDR UK]]
+- implements: [[BIDS]]
+- relatedTo: [[HDR UK]]
 
 ## Resources
 - https://www.ukbiobank.ac.uk

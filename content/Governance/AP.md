@@ -7,10 +7,10 @@ website: https://www.autoriteitpersoonsgegevens.nl/en
 status: active
 founded: 2016
 parent_org: Netherlands Government
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/authority
-
-verified: false
 ---
 
 # AP — Autoriteit Persoonsgegevens

@@ -9,7 +9,8 @@ parent_org: Georg-August-Universität Göttingen
 tags:
   - type/tool
   - domain/behavior
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # JATOS — Just Another Tool for Online Studies

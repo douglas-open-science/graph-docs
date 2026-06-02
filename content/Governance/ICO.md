@@ -8,8 +8,8 @@ founded: 1984
 parent_org: UK Government
 tags:
   - type/authority
-
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # ICO — Information Commissioner's Office

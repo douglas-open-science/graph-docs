@@ -7,7 +7,7 @@ status: active
 founded: 2013
 verified: true
 tags:
-  - type/consortium
+  - type/working-group
   - domain/genomics
   - domain/clinical
 

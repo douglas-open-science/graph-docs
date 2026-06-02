@@ -9,7 +9,8 @@ parent_org: Yale University
 tags:
   - type/repository
   - domain/computational
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # ModelDB

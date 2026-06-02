@@ -5,7 +5,7 @@ aliases:
 website: https://ror.org
 status: active
 founded: 2019
-parent_org:
+parent_org: California Digital Library / Crossref / DataCite / ISNI International Agency
 tags:
   - icm/uses
   - type/datamodel

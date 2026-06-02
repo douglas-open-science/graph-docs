@@ -8,10 +8,10 @@ website: https://www.dfg.de/en/research-funding/principles-dfg-funding/research-
 status: active
 founded: 2015
 parent_org: Deutsche Forschungsgemeinschaft (DFG)
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/policy
-
-verified: false
 ---
 
 # DFG Open Science Policy

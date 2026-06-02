@@ -6,7 +6,8 @@ website: https://www.erasmusmc.nl/en/research/institutes/erasmus-mc-population-g
 status: active
 founded: 1990
 parent_org: Erasmus MC, Rotterdam, Netherlands
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/biobank
   - domain/neuroimaging

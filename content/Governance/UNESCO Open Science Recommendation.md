@@ -24,23 +24,23 @@ The Recommendation directly influenced and aligns with [[Ouvrir la Science]] (Fr
 The Recommendation defines open science across four interconnected pillars:
 
 ### 1. Open Scientific Knowledge
-- Open access to scientific publications (preprints, OA journals, repositories).
-- Open research data aligned with FAIR principles and data sharing mandates.
-- Open educational resources, open source software, and open hardware for scientific instruments.
+- Scientific publications are made openly accessible via preprints, open access journals, and repositories.
+- Research data is shared openly, aligned with FAIR principles and data sharing mandates.
+- Open educational resources, open source software, and open hardware for scientific instruments are promoted.
 
 ### 2. Open Science Infrastructures
-- Non-commercial, publicly owned infrastructure with long-term sustainability.
-- Interoperability and data standards for open repositories.
-- Multilingual and multicultural accessibility.
+- Non-commercial, publicly owned infrastructure with long-term sustainability is required.
+- Interoperability and data standards for open repositories are developed and maintained.
+- Multilingual and multicultural accessibility is ensured across all platforms.
 
 ### 3. Open Engagement with Society
-- Citizen science, participatory research, and science communication.
-- Open science education for researchers and the broader public.
+- Citizen science, participatory research, and science communication are supported as integral to open science practice.
+- Open science education for researchers and the broader public is provided.
 
 ### 4. Open Dialogue with Other Knowledge Systems
-- Recognition of indigenous and traditional knowledge.
-- Inclusive open science that does not impose Western frameworks.
-- Epistemic diversity in scientific practices.
+- Indigenous and traditional knowledge systems are recognised and respected.
+- Inclusive open science practices are promoted that do not impose any single cultural framework.
+- Epistemic diversity across scientific practices and communities is affirmed.
 
 ## Key Definitions
 The Recommendation defines open science as an inclusive construct combining various movements and practices aimed at making multilingual scientific knowledge openly available and reusable, increasing scientific collaborations and information sharing for the benefit of science and society, and opening the processes of scientific knowledge creation, evaluation, and communication to societal actors beyond the traditional scientific community.
@@ -49,7 +49,8 @@ The Recommendation defines open science as an inclusive construct combining vari
 UNESCO monitors implementation through biennial reports from member states. The Global Open Science Conference is a regular ministerial-level meeting UNESCO convenes on open science implementation. France reports implementation via [[CoSO]] and the [[Barometre Science Ouverte]].
 
 ## Connections
-- relatedTo: [[Ouvrir la Science]], [[EC Open Science Policy]]
+- relatedTo: [[Ouvrir la Science]]
+- relatedTo: [[EC Open Science Policy]]
 
 ## Resources
 - https://www.unesco.org/en/open-science

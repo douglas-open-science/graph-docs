@@ -9,7 +9,8 @@ parent_org: Groningen University
 tags:
   - type/tool
   - domain/behavior
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # OpenSesame

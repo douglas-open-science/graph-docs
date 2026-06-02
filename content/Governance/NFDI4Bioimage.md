@@ -9,7 +9,8 @@ parent_org: Nationale Forschungsdateninfrastruktur (NFDI) e.V.
 tags:
   - type/network
   - domain/bioimaging
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # NFDI4Bioimage

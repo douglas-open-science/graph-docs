@@ -8,7 +8,7 @@ founded: 2013
 parent_org: EU, NSF, NIH, Australian Government
 verified: true
 tags:
-  - type/programme
+  - type/working-group
 
 
 ---

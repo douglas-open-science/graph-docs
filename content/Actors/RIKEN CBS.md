@@ -29,10 +29,7 @@ RIKEN CBS manages the [Brain/MINDS Data Portal](https://dataportal.brainminds.jp
 RIKEN's institutional data policy, formally titled the Basic Policy on Management, Disclosure, Sharing, and Use of Research Data, was adopted on March 25, 2020. It establishes that research data generated at RIKEN is regarded as common property of the people of Japan and shall in principle be publicly disclosed. The policy defines a three-tier access model: publicly disclosed data, data with restricted external access, and data with restricted internal access. All useful data must be registered in a repository with metadata conforming to internationally recognised standards, retained for a minimum of 10 years, and licensing requirements for secondary use must be specified in advance. The policy is operationalised through the [RIKEN Open Science Portal](https://metadb.riken.jp/osp/) and each RIKEN centre implements it through centre-specific guidelines. RIKEN CBS also participates in the [RIKEN Open Life Science Platform](https://olsp.riken.jp/en/) (OLSP), which coordinates open sharing of life sciences data across RIKEN centres.
 
 ### AMED Neuroscience Integration Programme
-In 2023, RIKEN CBS was selected as a Core Centre for the AMED Neuroscience Integration Programme (FY2023), led by Director Ryuichiro Kageyama. This programme uses a CBS-developed repository system to share data with participating Japanese neuroscience institutions, with a focus on integrated brain data platforms and computational brain modelling for Brain/MINDS 2.0.
-
-## Connections
-- isPartOf: [[RIKEN]]
+In 2023, RIKEN CBS was selected as a Core Centre for the AMED Neuroscience Integration Programme (FY2023). This programme uses a CBS-developed repository system to share data with participating Japanese neuroscience institutions, with a focus on integrated brain data platforms and computational brain modelling for Brain/MINDS 2.0.
 
 ## Resources
 - https://cbs.riken.jp/en/ (RIKEN CBS)

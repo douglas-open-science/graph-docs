@@ -10,7 +10,6 @@ verified: true
 tags:
   - type/ontology
   - domain/multimodal
-  - domain/behavior
 
 ---
 

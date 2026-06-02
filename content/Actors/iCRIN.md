@@ -6,10 +6,11 @@ website: https://parisbraininstitute.org/clinical-research-infrastructures-icrin
 status: active
 founded: 2019
 parent_org: Paris Brain Institute / AP-HP
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - icm/participates
   - type/programme
-  - domain/clinical
   - domain/multimodal
 
 ---

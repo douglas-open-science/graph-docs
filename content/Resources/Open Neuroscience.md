@@ -8,8 +8,8 @@ parent_org: community-led
 tags:
   - type/repository
   - domain/multimodal
-verified: false
-last_reviewed: 2026-05-15
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # Open Neuroscience

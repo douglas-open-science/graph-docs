@@ -9,7 +9,8 @@ parent_org: European Union
 tags:
   - type/authority
   - domain/clinical
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # EMA — European Medicines Agency

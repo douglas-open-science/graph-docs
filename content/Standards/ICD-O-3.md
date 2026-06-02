@@ -8,6 +8,8 @@ website: https://www.who.int/standards/classifications/other-classifications/int
 status: active
 founded: 2000
 parent_org: WHO / IARC (International Agency for Research on Cancer)
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/ontology
   - domain/clinical
@@ -24,8 +26,7 @@ ICD-O-3 is a dual-axis classification for coding tumours in cancer registries, d
 - **Morphology axis** codes the histological type and biological behaviour of the tumour. Behaviour is encoded as a single digit suffix: benign (/0), uncertain (/1), in situ (/2), malignant primary (/3), or malignant metastatic (/6).
 
 ## Connections
-- Published by: WHO / IARC
-- relatedTo: [[ICD-10]] (shared topography codes)
+- relatedTo: [[ICD-10]] (ICD-O-3 topography codes are shared with ICD-10's neoplasm chapter; cross-map available)
 
 ## Resources
 - https://www.who.int/standards/classifications/other-classifications/international-classification-of-diseases-for-oncology (WHO page)

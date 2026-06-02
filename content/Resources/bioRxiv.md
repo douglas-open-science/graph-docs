@@ -28,7 +28,7 @@ bioRxiv is a Plan S compliant deposit route under the Rights Retention Strategy,
 - extends: [[arXiv]]
 - implements: [[ORCID]]
 - implements: [[DataCite]]
-- recommendedBy: [[cOAlition S]]
+- endorsedBy: [[cOAlition S]]
 
 ## Resources
 - https://www.biorxiv.org

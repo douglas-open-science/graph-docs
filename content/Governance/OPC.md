@@ -8,8 +8,8 @@ founded: 1983
 parent_org: Government of Canada
 tags:
   - type/authority
-
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # OPC — Office of the Privacy Commissioner of Canada

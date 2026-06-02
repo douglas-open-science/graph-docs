@@ -7,6 +7,8 @@ website: https://florey.edu.au
 status: active
 founded: 2012
 parent_org: University of Melbourne
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/institute
   - domain/multimodal
@@ -33,7 +35,7 @@ The Florey and AEP operate within Australia's national research data infrastruct
 
 ## Connections
 - relatedTo: [[ENIGMA Consortium]] (ENIGMA-Epilepsy working group contributor)
-- isPartOf: [[ARDC]]
+- relatedTo: [[ARDC]] (The Florey and its Australian Epilepsy Project operate within the ARDC-coordinated national research data infrastructure)
 
 ## Resources
 - https://florey.edu.au

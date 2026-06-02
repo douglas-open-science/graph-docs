@@ -6,6 +6,8 @@ aliases:
 website: https://alleninstitute.org/division/brain-science/
 status: active
 founded: 2003
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/institute
   - domain/multimodal

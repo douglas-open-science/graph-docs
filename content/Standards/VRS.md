@@ -7,6 +7,8 @@ website: https://vrs.ga4gh.org
 status: active
 founded: 2019
 parent_org: GA4GH (Genomic Knowledge Standards Work Stream)
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/datamodel
   - domain/genomics

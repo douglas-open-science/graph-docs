@@ -10,8 +10,8 @@ founded: 2020
 parent_org: Deutsche Forschungsgemeinschaft (DFG)
 tags:
   - type/network
-
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # NFDI — Nationale Forschungsdateninfrastruktur

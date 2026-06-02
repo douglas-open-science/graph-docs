@@ -7,7 +7,8 @@ website: https://abcdstudy.org
 status: active
 founded: 2015
 parent_org: National Institutes of Health / University of California San Diego (coordinating centre)
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/programme
   - type/biobank

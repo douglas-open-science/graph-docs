@@ -7,6 +7,8 @@ website: https://www.eurobioimaging.eu
 status: active
 founded: 2019
 parent_org: ESFRI / European Commission
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - icm/participates
   - type/network

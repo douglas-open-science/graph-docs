@@ -8,10 +8,12 @@ website: https://www.nki.rfmh.org/research/clinical-research-centers/center-for-
 status: active
 founded: 2011
 parent_org: Nathan Kline Institute for Psychiatric Research, New York
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/biobank
   - domain/neuroimaging
+  - domain/electrophysiology
 ---
 
 # NKI-RS — Nathan Kline Institute Rockland Sample

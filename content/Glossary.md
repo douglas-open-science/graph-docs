@@ -146,6 +146,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | CoARA | [[CoARA\|Coalition for Advancing Research Assessment]] |
 | Coalition for Advancing Research Assessment | [[CoARA]] |
 | Code de la Santé Publique | [[Code de la Sante Publique]] |
+| Center for Open Science | [[COS]] |
+| COS | [[COS\|Center for Open Science]] |
 | cOAlition S | [[cOAlition S\|Plan S]] |
 | Cognitive Atlas | [[Cognitive Atlas]] |
 | Cohort360 | [[EDS AP-HP\|Entrepôt de Données de Santé AP-HP]] |
@@ -551,6 +553,10 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | OpenDOAR | [[OpenDOAR\|Directory of Open Access Repositories]] |
 | Directory of Open Access Repositories | [[OpenDOAR]] |
 | OpenNeuro | [[OpenNeuro]] |
+| Open Source Brain | [[OpenSourceBrain]] |
+| OpenSourceBrain | [[OpenSourceBrain]] |
+| OSB | [[OpenSourceBrain\|Open Source Brain]] |
+| OSBv2 | [[OpenSourceBrain\|Open Source Brain]] |
 | OPIDoR | [[OPIDoR]] |
 | ORCID | [[ORCID\|Open Researcher and Contributor ID]] |
 | ORAD | [[ORAD\|Organisme Responsable de l'Accès aux Données de Santé]] |

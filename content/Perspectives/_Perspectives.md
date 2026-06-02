@@ -39,6 +39,7 @@ Standards, repositories, and governance by type of research data, aligned with t
 - [[Electrophysiology]]: open data standards and repositories for electrophysiology, from EEG and MEG to invasive neurophysiology recordings.
 - [[Genomics]]: the pipeline from raw sequencing reads to single-cell expression data, with the formats, archives, and governance relevant at each stage.
 - [[Bioimaging]]: the open bioimaging ecosystem from file format standards to federated national and European infrastructure.
+- [[Computational]]: computational neuroscience models, morphological reconstructions, and the simulation platforms used to develop and share them.
 - [[Neuroimaging]]: the open neuroimaging ecosystem, with strong standardisation, a broad repository landscape, and landmark open cohort datasets.
 
 ## Research themes

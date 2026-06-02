@@ -46,9 +46,13 @@ File formats and annotation standards for electrophysiology, EEG, and computatio
 - [[BrainVision]] is the Brain Products three-file EEG format (.vhdr/.vmrk/.eeg), one of the formats accepted by [[BIDS]].
 - [[EDF]] (European Data Format) is a widely used format for clinical EEG, iEEG, and polysomnography.
 - [[HED]] (Hierarchical Event Descriptors) provides structured event annotation integrated into [[BIDS]] and [[NWB]].
-- [[NeuroML]] is a simulator-independent XML format for describing computational neuron and network models, endorsed by [[INCF]].
 - [[NWB]] (Neurodata Without Borders) is a community standard for electrophysiology and calcium imaging data.
 - [[SPARC SDS]] is the SPARC Data Structure, the NIH SPARC programme standard for peripheral nervous system data.
+
+## Computational neuroscience
+Data model standards for describing computational neuroscience models. For morphological reconstruction formats used as model input, see [[SWC]] in Bioimaging above.
+
+- [[NeuroML]] is the community data model for simulator-independent descriptions of computational neuron and network models at multiple levels of biological detail, from ion channels to network connectivity, endorsed by [[INCF]].
 
 ## Genomics and single-cell
 Sequencing file formats, variant standards, and single-cell data formats covering the pipeline from raw reads through to annotated expression matrices.

@@ -24,11 +24,11 @@ JPND (Joint Programme on Neurodegenerative Disease Research) is a European resea
 JPND operates through transnational joint calls (JTC, or Joint Transnational Calls), in which national funding agencies co-fund multi-country consortia addressing shared research priorities. Funded categories include basic research into molecular mechanisms of neurodegeneration, translational research covering disease models, biomarkers, and therapeutic targets, clinical research involving trial platforms, digital biomarkers, and prevention, and health and social care research addressing care systems, patient registries, and quality of life.
 
 ## Open Science Alignment
-JPND has established an Ethics Board addressing open data and responsible conduct standards across its funded programmes. The programme explicitly promotes:
-- Data sharing mandates in JTC project agreements.
-- FAIR data management plans for funded projects.
-- Alignment with [[EOSC]] and European open science infrastructure.
-- Collaboration with [[EBRAINS]] for neuroimaging data sharing.
+JPND has established an Ethics Board addressing open data and responsible conduct standards across its funded programmes. Its open science commitments include:
+- Data sharing is mandated in all JTC project agreements.
+- All funded projects are required to produce FAIR data management plans.
+- Alignment with [[EOSC]] and European open science infrastructure is promoted across funded research.
+- Collaboration with [[EBRAINS]] for neuroimaging data sharing is an explicit programme priority.
 
 JPND is also a member of the EBRA (European Brain Research Area) project, which coordinated European and global brain initiatives including HBP/EBRAINS, ERA-Net NEURON, and [[ENIGMA Consortium]].
 

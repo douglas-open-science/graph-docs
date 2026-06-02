@@ -11,6 +11,7 @@ last_reviewed: 2026-05-23
 tags:
   - type/repository
   - domain/bioimaging
+  - domain/computational
 
 ---
 

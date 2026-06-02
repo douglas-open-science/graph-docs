@@ -26,7 +26,7 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[DFG Open Science]] (Deutsche Forschungsgemeinschaft) requires data management plans and open access to publications and research data for all DFG-funded projects, and coordinates and funds the [[NFDI]] initiative as Germany's primary public research funder.
 - [[ECoC]] (European Code of Conduct for Research Integrity) is ALLEA's voluntary framework for research integrity across all disciplines, formally recognised by the European Commission as the primary standard for Horizon-funded projects.
 - [[EC Open Science Policy]] sets Horizon Europe open-access mandates and Plan S requirements, and provides the policy foundation for [[EOSC]] and [[EHDS]].
-- [[GFRN]] (Global Federation of Reproducibility Networks) is the international umbrella for national reproducibility networks, including the French RFRR.
+- [[GFRN]] (Global Federation of Reproducibility Networks) is the international coordinating network for national and regional reproducibility networks, including the French RFRR and the founding UK Reproducibility Network.
 - [[Open Science NL]] is the Dutch national open science programme (regieorgaan within NWO), established in 2023 to accelerate the transition to open science in the Netherlands.
 - [[Inserm Open Science]] is the Inserm institutional open science policy.
 - [[NIH Open Science Policy]] is the NIH Data Management and Sharing Policy (effective 2023), requiring data management plans and open data deposit for all NIH-funded research.
@@ -80,6 +80,7 @@ Legal frameworks, regulatory authorities, health IT standardisation, and health 
 ## Data standards and reproducibility
 International bodies that govern technical data standards, interoperability frameworks, and reproducibility infrastructure.
 
+- [[COS]] (Center for Open Science) is the US-based nonprofit operating the [[OSF]] platform, the [[TOP Guidelines]] transparency framework, and the [[Registered Reports]] publication format.
 - [[CoreTrustSeal]] is the international peer-review certification framework for trustworthy data repositories, based on 16 Core Requirements aligned with [[FAIR Principles]] and ISO 16363, certifying over 160 repositories worldwide.
 - [[FAIR Principles]] are the 15 Findable, Accessible, Interoperable, and Reusable principles published by Wilkinson et al. in 2016.
 - [[GA4GH]] (Global Alliance for Genomics and Health) governs [[VCF]], [[VRS]], [[Phenopackets]], [[SAM-BAM-CRAM]], and other genomic data sharing standards.
@@ -105,7 +106,7 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 - [[MUDIS4LS]] is an [[IFB]]-coordinated funded project building FAIR digital infrastructure for French life sciences.
 - [[foundingGIDE]] is a funded international project coordinated by [[Euro-BioImaging]], launched in 2024, to lay the technical and governance foundations for a Global Image Data Ecosystem (GIDE) connecting biological and biomedical image data resources across Europe, Australia, and Japan.
 - [[TransCelerate]] is a pharmaceutical industry consortium promoting [[CDISC]] standards and clinical trial data sharing.
-- [[YODA Project]] (Yale Open Data Access) is an independent third-party platform for clinical trial data sharing.
+- [[YODA Project]] (Yale Open Data Access) is an independent academic programme that takes independent jurisdiction over access decisions for clinical trial data, removing conflicts of interest between data holders and requesting researchers.
 
 ## Working groups
 Sub-bodies and expert groups operating within larger standards organisations or infrastructures.

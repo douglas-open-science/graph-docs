@@ -9,7 +9,6 @@ parent_org: UKRI / DHSC / Wellcome Trust / BHF / Cancer Research UK / ESRC / EPS
 verified: true
 tags:
   - type/network
-  - type/tool
 
 
 ---

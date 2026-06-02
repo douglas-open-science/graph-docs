@@ -11,7 +11,6 @@ tags:
   - type/programme
   - domain/clinical
   - domain/electrophysiology
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-05-21
 ---

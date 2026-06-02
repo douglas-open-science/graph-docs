@@ -9,7 +9,8 @@ parent_org: University of California
 tags:
   - type/tool
   - domain/multimodal
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # DMPTool

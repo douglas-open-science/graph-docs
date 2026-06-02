@@ -6,8 +6,10 @@ website: https://conp.ca
 status: active
 founded: 2018
 tags:
-  - type/consortium
+  - type/network
   - domain/multimodal
+verified: true
+last_reviewed: 2026-06-01
 
 ---
 

@@ -11,7 +11,8 @@ tags:
   - type/institute
   - domain/neuroimaging
   - domain/behavior
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # MPI CBS — Max Planck Institute for Human Cognitive and Brain Sciences

@@ -11,7 +11,6 @@ tags:
   - type/fileformat
   - domain/neuroimaging
   - domain/clinical
-icon:
 verified: true
 ---
 

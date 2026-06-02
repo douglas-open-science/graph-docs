@@ -7,7 +7,8 @@ website: https://founding-gide.eurobioimaging.eu
 status: active
 founded: 2024
 parent_org: Euro-BioImaging ERIC
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/programme
   - domain/bioimaging

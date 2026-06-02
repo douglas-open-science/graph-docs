@@ -6,6 +6,8 @@ website: https://www.humanbrainproject.eu
 status: completed
 founded: 2013
 parent_org: EU FET Flagship / Horizon 2020
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - icm/participates
   - type/programme
@@ -16,7 +18,7 @@ tags:
 # Human Brain Project (HBP)
 
 ## Overview
-The Human Brain Project was a 10-year EU FET Flagship initiative (2013–2023), one of the two largest scientific projects ever funded by the European Union. Its mission was to build a collaborative European research infrastructure for neuroscience, medicine, and computing. The HBP's most significant legacy is [[EBRAINS]] — the open neuroscience research infrastructure it created.
+The Human Brain Project was a 10-year EU FET Flagship initiative (2013–2023), one of the two largest scientific projects ever funded by the European Union. Its mission was to build a collaborative European research infrastructure for neuroscience, medicine, and computing. The HBP's most significant legacy is [[EBRAINS]], the open neuroscience research infrastructure it created.
 
 ## Key Achievements and Legacy
 
@@ -39,7 +41,7 @@ The HBP built two neuromorphic computing platforms, SpiNNaker (Manchester) and B
 The HBP established FAIR data sharing practices in neuroscience at a European scale. It made [[BIDS]] and [[NWB]] adoption a requirement for HBP data, drove the creation of [[EBRAINS]] data sharing workflows, and contributed to [[INCF]] standards governance.
 
 ## Timeline
-- **2013**: HBP launched; 135 partner institutions; Chris Markram (EPFL) as director
+- **2013**: HBP launched; 135 partner institutions
 - **2015**: Major restructuring following open letter from 800+ neuroscientists criticising original plan; focus shifted to infrastructure
 - **2016–2020**: Infrastructure consolidation; EBRAINS pilot services; atlas development
 - **2020**: EBRAINS officially launched as successor infrastructure

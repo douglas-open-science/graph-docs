@@ -7,6 +7,8 @@ website: https://cbigr-open.loris.ca
 status: active
 founded: 2019
 parent_org: Montreal Neurological Institute-Hospital (The Neuro), McGill University
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/repository
   - type/biobank
@@ -23,7 +25,6 @@ C-BIG (Clinical Biospecimen Imaging and Genetic Repository) is the institutional
 C-BIG operates two access tiers. The open data tier provides unrestricted reuse with no registration. The registered access tier requires a data access agreement for datasets with additional consent or privacy conditions. Both tiers are accessible via the C-BIG portal at cbigr-open.loris.ca.
 
 ## Connections
-- producedBy: [[TOSI]]
 - implements: [[LORIS]]
 - isPartOf: [[TOSI]]
 

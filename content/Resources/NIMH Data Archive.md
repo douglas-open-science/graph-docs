@@ -7,7 +7,8 @@ website: https://nda.nih.gov
 status: active
 founded: 2012
 parent_org: National Institute of Mental Health (NIH)
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/repository
   - domain/neuroimaging
@@ -31,7 +32,7 @@ The flagship dataset is the [[ABCD Study|Adolescent Brain Cognitive Development 
 Access requires completion of a Data Use Certification (DUC) reviewed by a data access committee, with all use restricted to non-commercial research purposes. There is no cost to researchers. The NDA Query Tool can be used to browse available variables and participant counts before submitting a request.
 
 ## Connections
-- recommendedBy: [[NIH Open Science Policy]]
+- implements: [[NIH Open Science Policy]]
 
 ## Resources
 - https://nda.nih.gov

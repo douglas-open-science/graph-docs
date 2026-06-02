@@ -9,6 +9,8 @@ website: https://www.embl.org
 status: active
 founded: 1974
 parent_org: EMBL Member States (27 countries)
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/institute
   - domain/multimodal

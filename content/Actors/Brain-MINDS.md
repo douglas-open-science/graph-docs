@@ -7,6 +7,8 @@ website: https://brainminds.jp/en/
 status: active
 founded: 2014
 parent_org: AMED
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/programme
   - domain/multimodal
@@ -28,7 +30,6 @@ Phase 2 extends toward human brain imaging at population scale, with multi-site 
 
 ## Connections
 - producedBy: [[RIKEN CBS]]
-- fundedBy: [[AMED]]
 - registeredIn: [[OpenNeuro]]
 
 ## Resources

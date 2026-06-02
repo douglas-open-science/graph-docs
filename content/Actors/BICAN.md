@@ -6,6 +6,8 @@ website: https://braininitiative.nih.gov/brain-programs/cell-atlas
 status: active
 founded: 2021
 parent_org: NIH BRAIN Initiative
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/consortium
   - domain/multimodal
@@ -37,6 +39,7 @@ BICAN spans several complementary projects:
 - registeredIn: [[NeMO Archive]]
 - registeredIn: [[DANDI Archive]]
 - registeredIn: [[CELLxGENE]]
+- implements: [[NWB]]
 
 ## Resources
 - https://braininitiative.nih.gov/brain-programs/cell-atlas

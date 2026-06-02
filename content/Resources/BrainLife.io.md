@@ -27,6 +27,6 @@ BrainLife is an open cloud computing platform for FAIR and reproducible neuroima
 ## Resources
 - https://brainlife.io
 - https://brainlife.io/docs/ (documentation)
-- https://github.com/brainlid/brainlife (source code)
+- https://github.com/brain-life (source code)
 - https://doi.org/10.1038/s41592-024-02237-2 (Avesani et al. 2024, Nature Methods)
 - https://scicrunch.org/resolver/SCR_020940 ([[RRID]]: SCR_020940)

@@ -75,6 +75,7 @@ Archives, management platforms, and format tools for biological microscopy data.
 
 ## Computational models
 - [[ModelDB]] is the primary open repository for published computational neuroscience models, hosted at Yale University, accepting any simulation language with strong support for [[NeuroML]] format.
+- [[OpenSourceBrain]] (OSB) is a web platform for sharing and collaboratively developing standardised computational models of neurons and circuits, using [[NeuroML]] as its primary format and integrating [[NWB]] data exploration and [[DANDI Archive]] repository links in OSBv2.
 
 ## Neuroscience data management tools
 Tools and platforms for managing, harmonising, and federating neuroscience datasets across sites.

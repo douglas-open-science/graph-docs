@@ -7,7 +7,8 @@ website: https://www.cam-can.org
 status: active
 founded: 2010
 parent_org: MRC Cognition and Brain Sciences Unit, University of Cambridge
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/programme
   - type/biobank

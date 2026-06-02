@@ -7,6 +7,8 @@ website: https://braininitiative.nih.gov
 status: active
 founded: 2013
 parent_org: National Institutes of Health (NIH)
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/programme
   - domain/multimodal
@@ -22,7 +24,7 @@ The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) Initia
 - [[DANDI Archive]] is the primary public archive for BRAIN Initiative neurophysiology data.
 - [[NWB]] is the mandated data format for BRAIN Initiative electrophysiology data.
 - The BRAIN Initiative Cell Census Network (BICCN) produced a multi-omics cell atlas.
-- NeMO Archive stores genomic and transcriptomic data.
+- [[NeMO Archive]] stores genomic and transcriptomic data.
 - The Brain Image Library (BIL) hosts large-scale volumetric microscopy.
 - DABI covers clinical neuroscience data including epilepsy and traumatic brain injury.
 

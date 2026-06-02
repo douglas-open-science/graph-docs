@@ -10,7 +10,8 @@ tags:
   - type/network
   - domain/health
   - domain/clinical
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # NFDI4Health

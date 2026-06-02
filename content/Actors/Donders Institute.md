@@ -8,6 +8,8 @@ website: https://www.ru.nl/en/donders-institute
 status: active
 founded: 2004
 parent_org: Radboud University / Radboud University Medical Centre, Nijmegen, Netherlands
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/institute
   - domain/multimodal
@@ -26,7 +28,7 @@ The Donders Institute at Radboud University (Nijmegen, Netherlands) is a neurosc
 - Donders Centre for Medical Neuroscience (DCMN) covers clinical neuroscience.
 
 ## Open Science Practices
-- The [Radboud Data Repository](https://data.ru.nl) (RDR) is the institutional open data repository for all Donders datasets, FAIR-compliant with persistent DOIs. The original Donders Repository was merged into the RDR in November 2023.
+- The [[Radboud Data Repository]] (RDR) is the institutional open data repository for all Donders datasets, FAIR-compliant with persistent DOIs. The original Donders Repository was merged into the RDR in November 2023.
 - Mandatory data sharing policy applies to all publications from the institute.
 - Dedicated data management and research data stewardship support staff are in place.
 - Active contribution to [[BIDS]] specification and tooling.

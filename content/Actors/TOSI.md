@@ -7,6 +7,8 @@ website: https://www.mcgill.ca/neuro/open-science/tanenbaum-open-science-institu
 status: active
 founded: 2016
 parent_org: Montreal Neurological Institute-Hospital (The Neuro) / McGill University
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/institute
   - domain/multimodal

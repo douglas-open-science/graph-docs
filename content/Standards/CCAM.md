@@ -6,6 +6,8 @@ website: https://www.atih.sante.fr/les-nomenclatures-de-facturation/ccam
 status: active
 founded: 2005
 parent_org: ATIH / Assurance Maladie (French Ministry of Health)
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - icm/uses
   - type/ontology
@@ -33,7 +35,7 @@ CCAM is the French national classification of medical procedures, used for billi
 
 ## Connections
 - relatedTo: [[SNOMED CT]] (cross-map for procedure semantics)
-- implements: [[HL7 FHIR]] (Procedure resource in French deployments)
+- relatedTo: [[HL7 FHIR]] (CCAM codes used in French HL7 FHIR Procedure resource profiles via the ANS CI-SIS framework)
 
 ## Resources
 - https://www.atih.sante.fr/les-nomenclatures-de-facturation/ccam

@@ -8,7 +8,7 @@ tags:
 
 # Sharing your data
 
-Sharing a neuroscience dataset openly requires decisions at each stage of the research cycle: what consent to obtain, what format to use, where to deposit, and how to register the result so others can find and cite it. This perspective walks through those stages in order. For modality-specific standards and repositories, see the relevant domain perspective: [[Neuroimaging]], [[Electrophysiology]], [[Genomics]], [[Bioimaging]], or [[Cognition]]. For funder mandates and national platforms, see the relevant geographic perspective.
+Sharing a neuroscience dataset openly requires decisions at each stage of the research cycle: what consent to obtain, what format to use, where to deposit, and how to register the result so others can find and cite it. This perspective walks through those stages in order. For modality-specific standards and repositories, see the relevant domain perspective: [[Neuroimaging]], [[Electrophysiology]], [[Genomics]], [[Bioimaging]], [[Cognition]], or [[Computational]]. For funder mandates and national platforms, see the relevant geographic perspective.
 
 ## Before you collect
 
@@ -37,6 +37,7 @@ Every research modality has a community-adopted format standard. Using it is the
 | Single-cell genomics        | h5ad ([[AnnData]] / [[Seurat]])                                   | [[Genomics]]          |
 | Bioimaging                  | [[OME File Formats]] (OME-TIFF or OME-Zarr)                       | [[Bioimaging]]        |
 | Behavioural and cognitive   | [[BIDS]] with [[HED]] event sidecar files                         | [[Cognition]]         |
+| Computational models        | [[NeuroML]] (models), [[SWC]] (morphologies)                      | [[Computational]]     |
 | Clinical trial data         | [[CDISC]] (SDTM, ADaM)                                            | [[Clinical Trials]]   |
 | Health data           | [[OMOP CDM]] harmonisation applied at source by the institution holding the data   | [[Health]]            |
 
@@ -52,6 +53,7 @@ The right repository depends on data modality, access policy, and any funder or 
 | Single-cell genomics         | [[CELLxGENE]], [[NeMO Archive]]                                     | [[EGA]] (EU), [[dbGaP]] (US)                                                      | [[Genomics]]          |
 | Bioimaging                   | [[BioImage Archive]]                                                | —                                                                                 | [[Bioimaging]]        |
 | Behavioural / cognitive      | [[OpenNeuro]] (with recordings), [[OSF]] or [[Zenodo]] (standalone) | —                                                                                 | [[Cognition]]         |
+| Computational models         | [[ModelDB]], [[OpenSourceBrain]]                                    | —                                                                                 | [[Computational]]     |
 | Clinical trial data          | Results via [[ClinicalTrials.gov]]                                  | See [[Clinical Trials]]                                                           | [[Clinical Trials]]   |
 | Health data                  | See [[Health]]                                                      | [[EGA]] (EU), [[dbGaP]] (US), and national platforms (see geographic perspective) | [[Health]]            |
 | Any modality                 | [[Zenodo]]                                                          | —                                                                                 |                       |

@@ -7,7 +7,8 @@ website: https://dans.knaw.nl/en/
 status: active
 founded: 2005
 parent_org: KNAW (Royal Netherlands Academy of Arts and Sciences) / NWO (Dutch Research Council)
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/repository
   - domain/multimodal

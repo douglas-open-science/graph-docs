@@ -36,6 +36,7 @@ Beyond Alzheimer's, Synapse hosts:
 - PsychENCODE is a multi-omics atlas of the human brain across psychiatric disorders and developmental stages.
 
 ## Connections
+- accepts: [[AnnData]] (standard format for expression data across AMP-AD and CommonMind multiomics datasets)
 
 ## Resources
 - https://www.synapse.org (Synapse platform)

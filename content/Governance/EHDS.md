@@ -8,6 +8,8 @@ website: https://health.ec.europa.eu/ehealth-digital-health-and-care/european-he
 status: active
 founded: 2025
 parent_org: European Commission / European Parliament / Council of the EU
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/policy
   - domain/clinical

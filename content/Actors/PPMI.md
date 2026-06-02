@@ -7,7 +7,8 @@ website: https://www.ppmi-info.org
 status: active
 founded: 2010
 parent_org: Michael J. Fox Foundation for Parkinson's Research
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/programme
   - type/biobank
@@ -33,4 +34,5 @@ Data are distributed through the [[LONI IDA|LONI Image and Data Archive]]. Acces
 ## Resources
 - https://www.ppmi-info.org
 - https://ida.loni.usc.edu (data access via LONI IDA)
-- https://doi.org/10.1016/j.parkreldis.2011.09.019 (Marek et al. 2011 — original PPMI design paper)
+- https://doi.org/10.1016/j.parkreldis.2011.09.019 (Marek et al. 2011, original PPMI design paper)
+- https://doi.org/10.1002/ana.78242 (Marek et al. 2026, Annals of Neurology, 15-year review and rename)

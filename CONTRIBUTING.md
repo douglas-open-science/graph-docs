@@ -241,9 +241,10 @@ publish: false
 
 ## [Optional descriptive section]
 <!-- e.g. "## Scope", "## Services", "## Infrastructure"
-     Write as continuous prose. If listing named sub-units,
-     use complete sentences with the name bolded:
-     **SubUnit** does X and Y. -->
+     Write as continuous prose, or use bullet lists where items are parallel
+     and independently meaningful (e.g. a list of outputs, tools, or policy
+     requirements). All bullet items must be complete sentences. Do not use
+     the **Term** — explanation or Term: explanation fragment pattern. -->
 
 ## Connections
 <!-- Each line uses a predicate from the controlled vocabulary followed by a [[wikilink]].
@@ -458,6 +459,8 @@ Wikilinks in the Overview and descriptive sections are permitted only when the t
 - [ ] Every bullet item is a complete sentence
 - [ ] No `**Term** — explanation`, `**Term**: explanation`, or `Term: explanation` fragments
 - [ ] Exception: Connections and Resources sections
+
+Bullets are appropriate when items are parallel and independently meaningful (a list of tools, policy requirements, or outputs). Continuous prose is appropriate when items have logical flow or are better understood as a connected argument. Readability governs the choice — do not convert scannable parallel bullets into a single dense sentence, and do not fragment connected reasoning into isolated bullets.
 
 ### Accuracy
 

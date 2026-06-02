@@ -12,7 +12,8 @@ tags:
   - type/facility
   - type/network
   - domain/multimodal
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # de.NBI — German Network for Bioinformatics Infrastructure

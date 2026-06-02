@@ -10,8 +10,8 @@ parent_org: Nationale Forschungsdateninfrastruktur (NFDI) e.V.
 tags:
   - type/network
   - domain/reproducibility
-verified: false
-last_reviewed: 2026-05-21
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # NFDI Neuroscience

@@ -23,8 +23,7 @@ Open Science NL is the Dutch national programme for open science, formally launc
 The first work programme ran from 2024 to 2025, covering funding instruments for open access, research data, open software, and replication studies. The second work programme (2026 to 2027), approved by the Steering Board in November 2025, covers thirteen instruments across the full open science spectrum including citizen science, AI and open science, replication, and open infrastructure.
 
 ## Connections
-- isPartOf: NWO (Netherlands Research Council, not a vault node)
-- recommendedBy: [[cOAlition S]]
+- relatedTo: [[cOAlition S]] (Open Science NL policy goals are aligned with Plan S open access mandates)
 
 ## Resources
 - https://www.openscience.nl (main portal)

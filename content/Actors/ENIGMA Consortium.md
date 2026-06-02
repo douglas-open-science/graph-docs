@@ -6,6 +6,8 @@ website: https://enigma.ini.usc.edu
 status: active
 founded: 2009
 parent_org: University of Southern California / Keck School of Medicine
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - icm/participates
   - type/consortium

@@ -7,6 +7,8 @@ website: https://www.dzne.de
 status: active
 founded: 2009
 parent_org: Helmholtz Association
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/institute
   - domain/multimodal
@@ -49,7 +51,7 @@ DZNE is an active participant in [[JPND]] (Joint Programme — Neurodegenerative
 - relatedTo: [[EBRAINS]] (DZNE researchers contribute neuroimaging data, models, and analytical workflows to EBRAINS)
 - relatedTo: [[EOSC]] (DZNE aligns with EOSC via the Helmholtz Metadata Collaboration and EOSC-compatible data practices)
 - relatedTo: [[BBMRI-ERIC]] (DZNE biobanks contribute to BBMRI-ERIC.de, the German BBMRI national node)
-- fundedBy: [[JPND]]
+- relatedTo: [[JPND]] (DZNE is an active participant in JPND transnational calls for neurodegeneration research)
 
 ## Resources
 - https://www.dzne.de

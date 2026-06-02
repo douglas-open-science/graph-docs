@@ -7,7 +7,8 @@ website: https://www.lifelines.nl
 status: active
 founded: 2006
 parent_org: University Medical Centre Groningen
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/biobank
   - domain/multimodal

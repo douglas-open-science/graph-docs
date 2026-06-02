@@ -6,9 +6,8 @@ website: https://www.f-crin.fr
 status: active
 founded: 2012
 parent_org: Inserm / French Ministry of Health (DGOS)
-verified: false
-sources:
-  - https://www.f-crin.fr
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/network
   - domain/clinical

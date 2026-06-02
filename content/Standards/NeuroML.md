@@ -8,8 +8,9 @@ status: active
 founded: 2001
 parent_org: NeuroML Editorial Board / Scientific Committee
 verified: true
+last_reviewed: 2026-06-01
 tags:
-  - type/fileformat
+  - type/datamodel
   - domain/computational
 
 ---

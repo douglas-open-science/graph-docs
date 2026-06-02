@@ -7,7 +7,8 @@ website: https://data.ru.nl
 status: active
 founded: 2021
 parent_org: Radboud University / Radboud University Medical Centre, Nijmegen, Netherlands
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/repository
   - domain/multimodal

@@ -6,6 +6,8 @@ website: https://www.ukdri.ac.uk
 status: active
 founded: 2017
 parent_org: Medical Research Council / Alzheimer's Society / Alzheimer's Research UK
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/institute
   - domain/multimodal
@@ -22,13 +24,12 @@ UK DRI is a founding member of the [[CURE-ND]] alliance alongside DZNE, Mission 
 ## Open Science Initiatives
 
 ### FAIR Data Sharing Policy
-UK DRI published a formal FAIR-aligned Data Sharing Policy in 2025, mandating:
-- Data release no later than publication or 24 months after data generation.
-- Deposit in established public repositories listed in re3data.
-- FAIR-compliant metadata and documentation.
-- A dedicated Data Science and Informatics Team to support compliance.
-- An Informatics Steering Committee and Data Working Groups for standards development.
-- An annual Computational Reproducibility Prize recognising researchers producing the most reproducible and openly shared computational work.
+UK DRI published a formal FAIR-aligned Data Sharing Policy in 2025. The policy specifies:
+- Data must be released no later than publication or 24 months after data generation.
+- Data must be deposited in established public repositories listed in [[re3data]] with FAIR-compliant metadata and documentation.
+- A dedicated Data Science and Informatics Team supports implementation across the institute.
+- An Informatics Steering Committee with Data Working Groups oversees ongoing standards development.
+- An annual Computational Reproducibility Prize recognises researchers producing the most reproducible and openly shared computational work.
 
 ### Open Code
 UK DRI maintains an active [GitHub organisation](https://github.com/UKDRI) with open-source pipelines including GWAS and QTL summary statistics standardisation and quality control, fine-mapping pipelines, single-cell transcriptomics analysis for Parkinson's disease, and digital health data ingestion tools for IoT, behavioural, and physiological data.

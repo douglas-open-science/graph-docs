@@ -10,8 +10,8 @@ founded: 1993
 parent_org: Swiss Federal Government
 tags:
   - type/authority
-
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # FDPIC — Federal Data Protection and Information Commissioner

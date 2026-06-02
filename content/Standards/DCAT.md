@@ -7,7 +7,6 @@ website: https://www.w3.org/TR/vocab-dcat/
 status: active
 founded: 2014
 parent_org: W3C (World Wide Web Consortium)
-icon:
 verified: true
 tags:
   - type/datamodel

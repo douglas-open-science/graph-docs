@@ -7,8 +7,10 @@ website: https://obofoundry.org
 status: active
 founded: 2001
 parent_org: OBO Foundry Operations Committee
+verified: true
+last_reviewed: 2026-06-01
 tags:
-  - type/consortium
+  - type/working-group
 
 
 ---

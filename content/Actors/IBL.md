@@ -8,7 +8,10 @@ founded: 2017
 parent_org: Flatiron Institute / Simons Foundation (coordinating)
 tags:
   - type/consortium
-  - domain/multimodal
+  - domain/electrophysiology
+  - domain/behavior
+verified: true
+last_reviewed: 2026-06-01
 
 ---
 
@@ -31,6 +34,7 @@ The International Brain Laboratory is a global consortium of approximately 20 ex
 
 ## Connections
 - registeredIn: [[DANDI Archive]]
+- implements: [[NWB]]
 
 ## Resources
 - https://www.internationalbrainlab.com

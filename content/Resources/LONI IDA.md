@@ -7,7 +7,8 @@ website: https://ida.loni.usc.edu
 status: active
 founded: 2004
 parent_org: USC Stevens Neuroimaging and Informatics Institute
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/repository
   - domain/neuroimaging

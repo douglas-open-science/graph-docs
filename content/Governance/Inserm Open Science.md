@@ -22,9 +22,9 @@ Inserm is the French national biomedical research institute. Its open science po
 
 ## Key Policy Commitments
 - Open access to publications is mandatory via [[HAL]] deposit for all publications from 2020. The HAL-Inserm institutional portal (https://hal.inserm.fr) has been active since 2006, and approximately 81% of Inserm publications are open access according to the internal barometer.
-- FAIR research data: an institutional partition on [[Recherche Data Gouv]] was opened in March 2023. DMP templates are available via [[OPIDoR]], and the guiding principle is "as open as possible, as closed as necessary".
+- FAIR data is managed through an institutional partition on [[Recherche Data Gouv]] opened in March 2023, with DMP templates available via [[OPIDoR]] following the guiding principle of sharing data as openly as possible and as closed as necessary.
 - Open source software deposit in [[Software Heritage]] and [[Zenodo]] is encouraged.
-- Research evaluation reform: Inserm is a DORA signatory since 2018 and co-chairs the French CoARA chapter since 2024.
+- Inserm is a DORA signatory since 2018 and has co-chaired the French CoARA chapter since 2024.
 
 ## DSO Tools and Services
 - HAL-Inserm (https://hal.inserm.fr) is Inserm's institutional portal on the national [[HAL]] archive and the mandatory deposit destination.

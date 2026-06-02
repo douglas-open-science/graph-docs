@@ -37,7 +37,7 @@ Following trial completion, EPINOV published an open dataset of 30 Virtual Epile
 - **November 2023**: Official project end
 
 ## Connections
-- fundedBy: [[ANR Open Science Policy]]
+- relatedTo: [[ANR Open Science Policy]] (EPINOV was ANR/PIA3-funded and subject to ANR open science requirements)
 - registeredIn: [[ClinicalTrials.gov]]
 - registeredIn: [[EBRAINS]] (VEP open dataset of 30 personalised models)
 - relatedTo: [[Human Brain Project]] (TVB simulation framework underpinning the VEP methodology)

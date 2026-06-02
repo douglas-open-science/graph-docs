@@ -7,7 +7,8 @@ website: https://www.brainbank.nl
 status: active
 founded: 1985
 parent_org: Netherlands Institute for Neuroscience (NIN), Amsterdam
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/biobank
   - domain/multimodal

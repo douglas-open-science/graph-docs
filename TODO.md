@@ -15,13 +15,18 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ## Open
 
+- [ ] https://gdi.onemilliongenomes.eu/
+- [ ] https://framework.onemilliongenomes.eu/about-the-framework
+- [ ] https://genomeofeurope.eu/
+- [ ] https://digital-strategy.ec.europa.eu/en/news/beyond-one-million-genome-plus-b1mgplus-project-kicks
+- [ ] Address node centrality of Paris Brain Institute - bias or real
+
 ### Category 5 — Quality and credibility signals (lower priority, maintenance)
 
 - [ ] **5.1 Verified node count — index.md.** Run the Dataview query in DATAVIEW.md to get the current count of `verified: true` nodes, then add a one-line signal to index.md: e.g. "N of 281 nodes verified against primary sources as of [date]."
 
 ### Deferred evaluations
 
-- [ ] **Computational perspective.** Four `domain/computational` nodes exist (NeuroML, SWC, ModelDB, NeuroMorpho.Org); content currently sits in the Reproducibility perspective's "Computational model sharing" section. Create a standalone Computational perspective when at least one simulation environment node is added (NEURON, OpenSourceBrain, or NEST are the strongest candidates), giving the perspective a complete Standards / Archives / Environments structure.
 - [ ] **Connectomics section in Neuroimaging perspective.** Removed because named datasets (MICrONS, FlyWire, H01) and tools (CAVE) have no vault connections. Re-add when at least one connectomics infrastructure or archive node passes the inclusion tests. MICrONS is the strongest near-term candidate (`producedBy: [[Allen Institute for Brain Science]]`).
 - [ ] **Global South.md** — perspective intentionally sparse; IDOR is the most natural next addition.
 - [ ] **Reflect on HPC infrastructure as a node category.** FENIX is the strongest candidate (established specifically for EBRAINS); national providers (GENCI, HLRS, CSC, CINECA) follow by the same logic. Decision needed before any HPC node is added.
@@ -45,6 +50,8 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ### 2026-06-01
 
+- **[[Computational]] perspective created.** Standards (NeuroML, SWC), Archives (ModelDB, NeuroMorpho.Org), Simulation environments (OpenSourceBrain). Reproducibility perspective's Computational model sharing section trimmed to a cross-reference. Added to _Perspectives.md, Sharing your data format and repository tables.
+- **[[OpenSourceBrain]] (OSB) node created.** `type/tool`, `type/repository`, `domain/computational`. Web platform for sharing and collaboratively developing standardised computational models using [[NeuroML]]; OSBv2 integrates [[NWB]] data and [[DANDI Archive]] links. Connections: `implements: [[NeuroML]]`, `accepts: [[NWB]]`, `relatedTo: [[DANDI Archive]]`, `relatedTo: [[ModelDB]]`. Added to _Resources.md Computational models section, Glossary, and Reproducibility perspective. Node count: 282.
 - **Structural / build items resolved.** `parent_org` format standardised (slash-separated string, Paris Brain Institute normalised, CONTRIBUTING.md and node template updated). `registeredIn` predicate definition extended to cover repository deposits with persistent identifier assignment. NKI-RS `relatedTo: [[INCF]]` removed — relationship was indirect and unverifiable. MOC.md item closed — content covered by existing `_Standards.md`, `_Resources.md` sections and Reproducibility perspective. Glossary DMP guides item closed — DMP guides are reference documents, covered in perspectives and Resources sections. SubMOC tag links deferred as low-value cosmetic issue. `phase6_review.sh` item closed — `correspondsWith` and `memberOf` predicates already documented in CONTRIBUTING.md; shell script automation deferred.
 - **[[Registered Reports]] node created.** `type/principles`, `domain/reproducibility`. Two-stage peer review format (Stage 1 in-principle acceptance, Stage 2 results review). Connections: `operatedBy: [[Center for Open Science]]`, `relatedTo: [[cOAlition S]]`, `relatedTo: [[GFRN]]`, `relatedTo: [[TOP Guidelines]]`. Wikilinks added in Reproducibility perspective, COS.md, and Study Registration.
 - **`parent_org` field standardised.** Decision: slash-separated single string for all nodes, including multi-org cases. Paris Brain Institute normalised from YAML list. CONTRIBUTING.md and node template both updated with explicit format guidance and example.

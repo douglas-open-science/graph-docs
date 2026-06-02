@@ -6,7 +6,8 @@ status: proposed
 tags:
   - type/authority
   - domain/health
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 publish: true
 ---
 

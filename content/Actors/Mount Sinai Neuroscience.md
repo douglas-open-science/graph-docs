@@ -8,6 +8,8 @@ website: https://icahn.mssm.edu/research/friedman
 status: active
 founded: 2010
 parent_org: Icahn School of Medicine at Mount Sinai
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/institute
   - domain/multimodal
@@ -31,8 +33,7 @@ Mount Sinai serves as a lead site in the NIMH-funded PsychENCODE Consortium, a 1
 Mount Sinai researchers participate in [[ENIGMA Consortium]] working groups, including ENIGMA-Psychosis, contributing neuroimaging and genetics data to large-scale federated meta-analyses.
 
 ### Center for Disease Neurogenomics
-Large-scale multi-ethnic genomic studies using population biobanks including [[UK Biobank]] for imaging and genetics data.
-- BioMe (Mount Sinai's own biobank, ~60,000 participants)
+Large-scale multi-ethnic genomic studies use population biobanks including [[UK Biobank]] and BioMe, Mount Sinai's own institutional biobank of approximately 60,000 participants, for imaging and genetics data.
 
 ## Connections
 - relatedTo: [[Synapse AMP-AD]] (primary archive for CommonMind and PsychENCODE multiomics datasets)

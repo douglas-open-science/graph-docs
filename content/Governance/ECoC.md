@@ -7,10 +7,11 @@ website: "https://allea.org/code-of-conduct/"
 status: active
 founded: 2011
 parent_org: ALLEA (All European Academies)
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/principles
   - domain/reproducibility
-verified: false
 ---
 
 # ECoC — European Code of Conduct for Research Integrity

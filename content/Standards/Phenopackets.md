@@ -7,6 +7,8 @@ website: https://www.ga4gh.org/product/phenopackets/
 status: active
 founded: 2019
 parent_org: GA4GH
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/datamodel
   - domain/genomics
@@ -24,7 +26,7 @@ The GA4GH Phenopacket Schema is a community standard for the computable exchange
 - implements: [[HPO]]
 - relatedTo: [[VCF]] (variant information in a Phenopacket can be represented using VCF notation)
 - implements: [[VRS]]
-- implements: [[HL7 FHIR]]
+- relatedTo: [[HL7 FHIR]] (published FHIR implementation guide defines how Phenopackets can be expressed as FHIR resources)
 
 ## Resources
 - https://www.ga4gh.org/product/phenopackets/

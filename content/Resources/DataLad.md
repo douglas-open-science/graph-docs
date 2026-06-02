@@ -10,7 +10,6 @@ verified: true
 tags:
   - type/tool
   - domain/reproducibility
-  - domain/multimodal
 
 ---
 

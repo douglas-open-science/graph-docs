@@ -9,8 +9,8 @@ founded: 1978
 parent_org: French Government
 tags:
   - type/authority
-
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # CNIL — Commission Nationale de l'Informatique et des Libertés

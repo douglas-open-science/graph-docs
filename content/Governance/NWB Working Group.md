@@ -5,6 +5,7 @@ aliases:
 website: https://www.nwb.org/governance/
 status: active
 founded: 2015
+parent_org: Allen Institute for Brain Science / NIH BRAIN Initiative
 verified: true
 tags:
   - type/working-group
@@ -18,7 +19,7 @@ tags:
 The NWB Working Group is the independent community governance body for the [[NWB]] standard, overseeing the specification and the NWB Data Extensions (NDX) process. It is a community-driven body.
 
 ## Connections
-- endorsedBy: [[INCF]] 
+- relatedTo: [[INCF]] (INCF endorses the [[NWB]] standard that this working group governs) 
 
 ## Resources
 - https://www.nwb.org/governance/

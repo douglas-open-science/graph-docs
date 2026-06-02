@@ -6,6 +6,8 @@ website: https://braininstitute.ca
 status: active
 founded: 2010
 parent_org: Government of Ontario
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/institute
   - domain/multimodal

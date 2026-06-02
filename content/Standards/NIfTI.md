@@ -14,7 +14,6 @@ tags:
   - icm/uses
   - type/fileformat
   - domain/neuroimaging
-icon:
 verified: true
 ---
 

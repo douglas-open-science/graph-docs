@@ -11,7 +11,8 @@ tags:
   - icm/participates
   - type/institute
   - domain/multimodal
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # Sorbonne Université
@@ -44,8 +45,8 @@ Sorbonne Université aligns with the [[ECoC]] (ALLEA European Code of Conduct fo
 Sorbonne Université is one of the five founding and supervising institutions of [[Paris Brain Institute]], contributing academic staff positions, doctoral programme infrastructure, and the clinical research context through the Faculty of Medicine at Pitié-Salpêtrière. [[Institut de Myologie]], housed at Pitié-Salpêtrière, is a joint Inserm unit specialising in neuromuscular diseases and one of Sorbonne's principal neuroscience-adjacent research structures. Clinical research is organised through the APHP.Sorbonne Université partnership with [[AP-HP]]. Multiple joint CNRS/Inserm UMR research units are hosted across Sorbonne campuses, spanning neuroscience, genetics, and translational medicine.
 
 ## Connections
-- endorsedBy: [[DORA]]
-- endorsedBy: [[CoARA]]
+- relatedTo: [[DORA]] (Sorbonne Université signed DORA in April 2022)
+- relatedTo: [[CoARA]] (Sorbonne Université signed CoARA in November 2022)
 - implements: [[ECoC]]
 
 ## Resources

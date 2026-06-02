@@ -8,6 +8,8 @@ website: https://www.who.int/tools/atc-ddd-toolkit/atc-classification
 status: active
 founded: 1976
 parent_org: WHO Collaborating Centre for Drug Statistics Methodology (Norwegian Institute of Public Health)
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - icm/uses
   - type/ontology
@@ -36,6 +38,9 @@ There are 14 anatomical main groups (A–V). The index is updated annually each 
 
 ## ATC and DDD in Drug Utilisation Research
 ATC is a standardised vocabulary in the [[OMOP CDM]] Athena vocabulary browser, where it supplements [[RxNorm]] as a drug classification hierarchy. It is used for drug utilisation studies and pharmacoepidemiology, imputing drug exposure duration via DDD-based calculations, and mapping across different national drug coding systems.
+
+## Connections
+- relatedTo: [[OMOP CDM]] (ATC is a standardised vocabulary in the OMOP CDM Athena vocabulary browser, used as a drug classification hierarchy supplementing [[RxNorm]])
 
 ## Resources
 - ATC classification: https://www.who.int/tools/atc-ddd-toolkit/atc-classification

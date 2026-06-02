@@ -24,7 +24,7 @@ Computational reproducibility infrastructure centres on [[ReproNim]], which deve
 
 ## Computational model sharing
 
-[[ModelDB]] is the primary open repository for published computational neuroscience models, operated by Yale University since 1996. Researchers deposit the simulation code associated with published papers, enabling verification, reproduction, and reuse across simulation environments. [[NeuroML]] is the recommended structured format for simulator-independent model submissions. [[SWC]] is the standard interchange format for three-dimensional neuronal morphology reconstructions, endorsed by [[INCF]] and used by [[NeuroMorpho.Org]] for all archived reconstructions.
+[[ModelDB]] and [[OpenSourceBrain]] are the primary open resources for computational model deposit and collaborative development. [[NeuroML]] provides the simulator-independent format standard and [[SWC]] covers morphological reconstructions. For the full format and archive landscape, see [[Computational]].
 
 ## Research software and code sharing
 

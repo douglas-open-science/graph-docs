@@ -8,8 +8,8 @@ founded: 2018
 parent_org: European Union
 tags:
   - type/authority
-
-verified: false
+verified: true
+last_reviewed: 2026-06-01
 ---
 
 # EDPB — European Data Protection Board

@@ -7,6 +7,7 @@ status: active
 founded: 2010
 parent_org: NIH / WU-Minn Consortium (Washington University / University of Minnesota)
 verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/consortium
   - domain/neuroimaging

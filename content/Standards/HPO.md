@@ -22,11 +22,10 @@ The Human Phenotype Ontology is a controlled vocabulary for describing human dis
 ## Key Features
 - Terms are organised in a directed acyclic graph hierarchy covering all organ systems, with rich coverage of neurology and psychiatry including seizure types, cognitive phenotypes, movement disorders, and dementia.
 - Terms are linked to OMIM, Orphanet, ClinVar, and DECIPHER disease databases.
-- Available in OWL and OBO formats for computational use.
+- HPO is available in OWL and OBO formats for computational use.
 - Releases are monthly with stable versioned term identifiers in the format HP:XXXXXXX.
 
 ## Connections
-- isPartOf: [[Phenopackets]] (primary phenotype vocabulary)
 - relatedTo: [[SNOMED CT]] (HPO and SNOMED CT cross-mapped for clinical phenotype coding)
 - relatedTo: [[OMOP CDM]] (HPO terms used in OMOP CDM for phenotype-genotype associations)
 - endorsedBy: [[OBO Foundry]]

@@ -8,13 +8,11 @@ website: https://www.w3.org/TR/prov-o/
 status: active
 founded: 2013
 parent_org: W3C (World Wide Web Consortium)
-icon:
 verified: true
 tags:
   - type/datamodel
   - type/ontology
   - domain/reproducibility
-  - domain/multimodal
 
 ---
 
@@ -35,6 +33,9 @@ Three fundamental classes:
 Key relationships: `wasGeneratedBy`, `used`, `wasAttributedTo`, `wasDerivedFrom`, `wasAssociatedWith`
 
 ## Connections
+- relatedTo: [[DCAT]] (DCAT v2 and v3 explicitly import and use PROV-O terms such as `prov:wasUsedBy` and `prov:hadPrimarySource` for describing dataset provenance and processing history)
+- relatedTo: [[FAIR Principles]] (PROV-O is a primary enabling technology for FAIR principle R1.2, which requires data to be associated with detailed provenance)
+- relatedTo: [[Dublin Core]] (PROV-O and Dublin Core are complementary RDF vocabularies frequently used together in research metadata stacks; DC describes what a resource is, PROV-O describes how it came to exist)
 
 ## Resources
 - https://www.w3.org/TR/prov-o/

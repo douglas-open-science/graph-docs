@@ -6,6 +6,8 @@ website: https://neo.readthedocs.io
 status: active
 founded: 2010
 parent_org: NeuralEnsemble (community umbrella)
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/tool
   - domain/electrophysiology

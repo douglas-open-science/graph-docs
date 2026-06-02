@@ -7,6 +7,8 @@ website: https://www.cea.fr
 status: active
 founded: 1945
 parent_org: French Ministry of Higher Education, Research and Innovation
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/institute
   - domain/multimodal
