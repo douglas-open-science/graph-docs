@@ -6,8 +6,8 @@ website: https://www.ebi.ac.uk/empiar
 status: active
 founded: 2013
 parent_org: EMBL-EBI
-verified: false
-last_reviewed: 2026-05-13
+verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/repository
   - domain/bioimaging

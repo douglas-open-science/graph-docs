@@ -110,8 +110,6 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | CATI Neuroimaging | [[CATI]] |
 | CCAM | [[CCAM\|Classification Commune des Actes Médicaux]] |
 | CDISC | [[CDISC\|Clinical Data Interchange Standards Consortium]] |
-| Center for Open Science | [[Center for Open Science]] |
-| COS | [[Center for Open Science]] |
 | CEA | [[CEA\|Commissariat à l'énergie atomique et aux énergies alternatives]] |
 | CELLxGENE | [[CELLxGENE\|CZ CELLxGENE Discover]] |
 | CellxGene | [[CELLxGENE]] |
@@ -404,6 +402,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | International Rare Diseases Research Consortium | [[IRDIRC]] |
 | IRDiRC | [[IRDIRC]] |
 | IRDIRC | [[IRDIRC\|International Rare Diseases Research Consortium]] |
+| IBRO | [[IBRO\|International Brain Research Organization]] |
+| International Brain Research Organization | [[IBRO]] |
 | ICD-10 | [[ICD-10\|International Classification of Diseases, 10th Revision]] |
 | ICD-11 | [[ICD-11\|International Classification of Diseases, 11th Revision]] |
 | ICD-O | [[ICD-O-3\|International Classification of Diseases for Oncology, 3rd Edition]] |
@@ -616,6 +616,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Research Resource Identifiers | [[RRID]] |
 | Réseau Thématique de Microscopie Fonctionnelle Multi-échelles | [[RTmfm]] |
 | RGPD | [[GDPR]] |
+| RIKEN | [[RIKEN CBS\|RIKEN Center for Brain Science]] |
 | RIKEN Brain Science Institute | [[RIKEN CBS]] |
 | RIKEN BSI | [[RIKEN CBS]] |
 | RIKEN CBS | [[RIKEN CBS\|RIKEN Center for Brain Science]] |

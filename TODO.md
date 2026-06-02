@@ -14,7 +14,6 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 ---
 
 ## Open
-
 - [ ] https://gdi.onemilliongenomes.eu/
 - [ ] https://framework.onemilliongenomes.eu/about-the-framework
 - [ ] https://genomeofeurope.eu/

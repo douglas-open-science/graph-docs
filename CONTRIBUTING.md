@@ -227,7 +227,6 @@ tags:
   - domain/             # required — see controlled vocabulary
 verified: false
 last_reviewed:          # ISO date YYYY-MM-DD; set alongside verified: true
-publish: false
 ---
 
 # ABBREVIATION — Full Name
@@ -544,7 +543,6 @@ tags:
   - icm/uses
 verified: true
 last_reviewed: 2024-11-01
-publish: true
 ---
 
 # BIDS — Brain Imaging Data Structure

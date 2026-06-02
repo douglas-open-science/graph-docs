@@ -101,6 +101,8 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 - [[ALBA Network]] is a global initiative promoting equity, diversity, and inclusion in the brain sciences, operating as a division of FENS with [[IBRO]] and SfN as co-founding partners.
 - [[BRIDGE]] (Brain Research International Data Governance & Exchange) is a Wellcome Trust-funded initiative hosted by [[INCF]], building an International Data Governance Framework to enable responsible cross-border sharing of brain and mental health data.
 - [[Human Brain Project]] was the EU Horizon Flagship initiative (2013–2023) that created [[EBRAINS]] and the Julich Brain Atlas (developed at [[INM Jülich]]), and within which development of [[openMINDS]] began.
+- [[ARDC]] (Australian Research Data Commons) is Australia's national FAIR data infrastructure, coordinating data services across all research disciplines under the NCRIS programme.
+- [[IBRO]] (International Brain Research Organization) is the global neuroscience coordinating body founded in 1961, running training grants and capacity-building programmes with particular focus on researchers in lower-income countries.
 - [[IRDIRC]] (International Rare Diseases Research Consortium) is the international consortium of funders and research organisations coordinating global rare disease research and data sharing standards.
 - [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration.
 - [[MUDIS4LS]] is an [[IFB]]-coordinated funded project building FAIR digital infrastructure for French life sciences.

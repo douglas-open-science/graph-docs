@@ -10,7 +10,6 @@ tags:
   - icm/participates
   - type/network
   - domain/clinical
-  - domain/multimodal
 verified: true
 ---
 

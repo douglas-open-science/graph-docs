@@ -1,46 +1,32 @@
 ---
-name: ARDC
+name: Australian Research Data Commons
 aliases:
-  - Australian Research Data Commons
+  - ARDC
 website: https://ardc.edu.au
 status: active
 founded: 2018
-parent_org: Australian Government NCRIS
+parent_org: Australian Government (NCRIS / Department of Education)
 verified: true
+last_reviewed: 2026-06-01
 tags:
   - type/network
-  - type/facility
   - domain/multimodal
-
 ---
 
 # ARDC — Australian Research Data Commons
 
 ## Overview
-ARDC is the Australian national digital research infrastructure facility, established in 2018 by merging three predecessor organisations: the Australian National Data Service (ANDS), Nectar, and Research Data Services. Funded through the Australian Government's National Collaborative Research Infrastructure Strategy (NCRIS), ARDC provides Australian researchers with data infrastructure, platforms, and skills.
+The Australian Research Data Commons (ARDC) is Australia's national FAIR data infrastructure, funded through the National Collaborative Research Infrastructure Strategy (NCRIS) and hosted by the Australian Access Federation. Established in its current form in 2018 through the merger of ANDS, Nectar, and RDS, ARDC provides services, training, infrastructure, and policy coordination for FAIR data sharing across all Australian research disciplines. Its role is broadly analogous to [[EOSC]] in the European context: coordinating national data infrastructure, aligning Australian practice with international FAIR standards, and connecting Australian researchers and repositories to global data ecosystems.
 
-## Key Services and Programmes
-
-### Research Data Australia
-ARDC manages Research Data Australia (RDA), a web portal enabling access to data from 100+ Australian research organisations, cultural institutions, and government agencies. Metadata is described using standardised schemas aligned with [[DCAT]] and [[Dublin Core]], enabling discoverability and EOSC interoperability.
-
-### Nectar Research Cloud
-A national, freely available cloud computing infrastructure for Australian researchers, with 50,000+ core capacity. It provides virtual laboratories and analytical platforms for data-intensive research.
-
-### FAIR Data Infrastructure
-ARDC is Australia's primary FAIR implementation body. FAIR Data 101 is an open training course on FAIR principles. The FAIR Data Self-Assessment Tool provides interactive FAIRness evaluation. The Australian National PID Strategy (2024) coordinates persistent identifier adoption (DOI, ORCID, ROR) across the Australian research sector. The ARDC RVA service supports domain-specific vocabulary publishing and management.
-
-### Domain Data Commons
-ARDC supports discipline-specific data commons. The Biological Psychiatry Data Commons (2025) is a FAIR-aligned psychiatric omics platform using the Gen3 platform, led by Bioplatforms Australia and Australian BioCommons.
-
-### International Alignment
-ARDC actively engages with international open science initiatives. It is an [[RDA]] member and participant in RDA plenaries.
+## Key Activities
+ARDC funds and coordinates the Australian Research Data Infrastructure (ARDI) programme, which supports domain-specific data infrastructure projects across universities and research institutes. It provides the Research Vocabularies Australia service for publishing and discovering controlled vocabularies, the Australian Research Data Registry for nationally coordinated metadata, and the Nectar Research Cloud for compute and data storage. ARDC aligns with [[RDA]] principles and actively contributes to international FAIR data governance through Working Group participation and bilateral agreements with comparable infrastructures in Europe and North America.
 
 ## Connections
-- relatedTo: [[RDA]]
+- relatedTo: [[RDA]] (ARDC participates in RDA plenaries and contributes to Working Groups on FAIR data governance)
+- relatedTo: [[EOSC]] (bilateral alignment between Australian and European national data commons frameworks)
+- relatedTo: [[FAIR Principles]] (ARDC operationalises FAIR principles as the foundation of its national infrastructure strategy)
 
 ## Resources
 - https://ardc.edu.au
-- https://researchdata.edu.au (Research Data Australia portal)
-- https://ardc.edu.au/services/ardc-nectar-research-cloud/
-- https://ardc.edu.au/article/new-biological-psychiatry-data-commons-to-accelerate-mental-health-research-in-australia/
+- https://ardc.edu.au/collaborations/ (ARDC international collaborations)
+- https://ardc.edu.au/services/ (ARDC service catalogue)
