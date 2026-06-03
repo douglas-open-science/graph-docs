@@ -6,7 +6,7 @@ status: active
 founded: 2011
 parent_org: Member organisations
 tags:
-  - type/consortium
+  - type/network
 
 verified: true
 last_reviewed: 2026-05-15

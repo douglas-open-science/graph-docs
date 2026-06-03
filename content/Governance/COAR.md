@@ -8,8 +8,7 @@ status: active
 founded: 2009
 parent_org: Stichting COAR
 tags:
-  - type/consortium
-  - domain/reproducibility
+  - type/working-group
   - domain/multimodal
 verified: true
 last_reviewed: 2026-05-15
@@ -27,7 +26,9 @@ COAR's most significant technical contribution is the Next Generation Repositori
 COAR maintains controlled vocabularies for resource types (article, dataset, software, preprint, and others) and access rights used in repository metadata, enabling consistent description across repository systems and aggregators. These vocabularies are referenced in the W3C DCAT specification and used by [[OpenAIRE]] and [[EOSC]] aggregation pipelines.
 
 ## Connections
-- relatedTo: [[OpenAIRE]], [[EOSC]], [[RDA]]
+- relatedTo: [[OpenAIRE]] (partnership for open access infrastructure and compliance monitoring)
+- relatedTo: [[EOSC]] (COAR repositories feed into EOSC open science infrastructure)
+- relatedTo: [[RDA]] (collaboration on repository interoperability standards)
 - relatedTo: [[cOAlition S]]
 - relatedTo: [[FAIR Principles]]
 

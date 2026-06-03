@@ -377,6 +377,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | IHE | [[IHE\|Integrating the Healthcare Enterprise]] |
 | IHU-A-ICM | [[Institut de Myologie]] |
 | Image Data Resource | [[IDR]] |
+| Improving EPilepsy surgery management and progNOsis using Virtual brain technology | [[EPINOV]] |
 | Informatics for Integrating Biology and the Bedside | [[i2b2]] |
 | Infrastructure de Recherche Translationnelle pour les Biothérapies en Neurosciences | [[NeurATRIS]] |
 | Infrastructure for Clinical Research in Neurosciences | [[iCRIN]] |

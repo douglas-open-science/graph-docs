@@ -10,7 +10,6 @@ parent_org: EU / OpenAIRE consortium (50+ organisations)
 verified: true
 tags:
   - type/network
-  - type/tool
   - domain/multimodal
 
 ---

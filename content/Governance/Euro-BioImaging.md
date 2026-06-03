@@ -12,7 +12,6 @@ last_reviewed: 2026-06-01
 tags:
   - icm/participates
   - type/network
-  - type/facility
   - domain/bioimaging
 
 ---

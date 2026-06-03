@@ -9,7 +9,6 @@ parent_org: ESFRI / EU Member States
 tags:
   - icm/participates
   - type/network
-  - type/facility
   - domain/multimodal
 verified: true
 ---

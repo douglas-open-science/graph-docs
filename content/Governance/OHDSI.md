@@ -8,7 +8,7 @@ founded: 2014
 parent_org: Columbia University (coordinating)
 verified: true
 tags:
-  - type/consortium
+  - type/working-group
   - domain/clinical
   - domain/health
 
@@ -43,11 +43,6 @@ OHDSI coordinates multi-database **network studies** — analytical studies that
 
 ### Phenotype Library
 OHDSI maintains an open **Phenotype Library** of validated ATLAS cohort definitions for hundreds of clinical conditions, enabling researchers to reuse rigorously validated phenotype algorithms for disease cohorts.
-
-## Connections
-- implements: [[SNOMED CT]]
-- implements: [[LOINC]]
-- implements: [[ICD-10]]
 
 ## Resources
 - https://ohdsi.org

@@ -110,6 +110,9 @@ GROUP BY true
 
 ## Maintenance queries
 
+
+
+
 ### Unverified nodes
 
 Nodes where `verified` is absent or `false`. Review against primary sources before setting `verified: true`.
@@ -184,6 +187,21 @@ WHERE any(tags, (t) => startswith(t, "type/")) AND !contains(tags, "type/MOC") A
 FLATTEN filter(tags, (t) => startswith(t, "type/") AND t != "type/MOC" AND t != "type/perspective") AS tag
 GROUP BY tag
 SORT length(rows) DESC
+```
+
+---
+
+### Type mismatch in Governance
+
+Governance nodes carrying a type that belongs in a different directory (`type/consortium`, `type/institute`, `type/biobank`, `type/facility`, `type/tool`, `type/repository`). These nodes should either be retyped or moved.
+
+```dataview
+TABLE tags
+FROM "Governance"
+WHERE any(tags, (t) => contains(["type/consortium", "type/institute", "type/biobank", "type/facility", "type/tool", "type/repository"], t))
+  AND !contains(tags, "type/MOC")
+  AND !startswith(file.name, "_")
+SORT file.name ASC
 ```
 
 ---

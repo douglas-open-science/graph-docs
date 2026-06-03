@@ -14,7 +14,6 @@ This index covers entities whose primary activity is governing, standardising, r
 Policy mandates, monitoring, and open science frameworks at all scopes — French national, European, and international.
 
 - [[ANR Open Science Policy]] mandates a Data Management Plan, open access publication, and [[FAIR Principles]] deposit for all ANR-funded projects.
-- [[Barometre Science Ouverte]] (French Open Science Monitor) tracks open-access rates and [[FAIR Principles]] data compliance across French publicly funded research.
 - [[CNRS Open Science]] is the CNRS institutional open science policy.
 - [[cOAlition S]] is the international funder consortium behind Plan S, requiring immediate open access for all publicly funded research.
 - [[COAR]] (Confederation of Open Access Repositories) is the international association that governs OA repository interoperability standards, including the Next Generation Repositories framework and COAR Notify, positioning repositories as machine-actionable infrastructure for scholarly communication.
@@ -42,7 +41,6 @@ National and European research infrastructure networks, ERICs, data commons, and
 - [[EATRIS]] is the European translational medicine infrastructure focused on biomarker development and clinical trial support.
 - [[ECRIN]] supports multinational academic clinical trials through national partner networks.
 - [[ELIXIR]] is the European life science data infrastructure with 23 national nodes. The French node is [[IFB]] (listed in [[_Actors|Actors]]).
-- [[EMBL]] (European Molecular Biology Laboratory) is an intergovernmental organisation whose EMBL-EBI branch operates [[EGA]], [[EVA]], [[IDR]], [[ENA]], and [[BioImage Archive]], and serves as the hub of [[ELIXIR]].
 - [[EOSC]] provides federated open science services and infrastructure for EU-funded research.
 - [[ESFRI]] is the EU advisory body that produced the ESFRI Roadmap and developed the ERIC legal framework underpinning [[ELIXIR]], [[BBMRI-ERIC]], [[EATRIS]], [[ECRIN]], and [[Euro-BioImaging]].
 - [[Euro-BioImaging]] is the European bioimaging infrastructure. The French national node is [[France BioImaging]] (listed in [[_Actors|Actors]]).
@@ -103,6 +101,8 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 - [[ALBA Network]] is a global initiative promoting equity, diversity, and inclusion in the brain sciences, operating as a division of FENS with [[IBRO]] and SfN as co-founding partners.
 - [[BRIDGE]] (Brain Research International Data Governance & Exchange) is a Wellcome Trust-funded initiative hosted by [[INCF]], building an International Data Governance Framework to enable responsible cross-border sharing of brain and mental health data.
 - [[Human Brain Project]] was the EU Horizon Flagship initiative (2013–2023) that created [[EBRAINS]] and the Julich Brain Atlas (developed at [[INM Jülich]]), and within which development of [[openMINDS]] began.
+- [[EPINOV]] (Improving EPilepsy surgery management and progNOsis using Virtual brain technology) was the ANR PIA3-funded French national RCT (2018–2023) testing personalised Virtual Epileptic Patient (VEP) simulation for drug-resistant focal epilepsy surgery planning, deploying the TVB methodology developed within the [[Human Brain Project]].
+- [[Virtual Brain Twin]] (VBT) is the active Horizon Europe successor to [[EPINOV]], extending personalised whole-brain modelling through [[EBRAINS]] to epilepsy and psychiatric conditions including schizophrenia.
 - [[ARDC]] (Australian Research Data Commons) is Australia's national FAIR data infrastructure, coordinating data services across all research disciplines under the NCRIS programme.
 - [[IBRO]] (International Brain Research Organization) is the global neuroscience coordinating body founded in 1961, running training grants and capacity-building programmes with particular focus on researchers in lower-income countries.
 - [[IRDIRC]] (International Rare Diseases Research Consortium) is the international consortium of funders and research organisations coordinating global rare disease research and data sharing standards.

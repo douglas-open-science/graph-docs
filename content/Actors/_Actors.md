@@ -10,9 +10,6 @@ tags:
 
 This index covers entities with institutional identity: research institutes, multi-institution research collaborations, funded programmes, biobanks, and research facilities. Entities whose primary role is governing, coordinating, or setting norms belong in [[_Governance|Governance]]. Digital systems and data archives belong in [[_Resources|Resources]].
 
-## Global and Training Organisations
-- [[IBRO]] (International Brain Research Organization) is the global association of neuroscience societies, founded in 1961, supporting research and training worldwide through grants, fellowships, and capacity-building programmes, with an explicit equity and Global South mandate.
-
 ## Research Institutes
 - [[Allen Institute for Brain Science]] co-founded [[NWB]] and produces open-access brain atlases and large-scale electrophysiology datasets archived on [[DANDI Archive]].
 - [[AP-HP]] (Assistance Publique — Hôpitaux de Paris) operates [[EDS AP-HP]] and partners with [[Health Data Hub]] on national health data access.
@@ -20,6 +17,7 @@ This index covers entities with institutional identity: research institutes, mul
 - [[Center for Open Neuroscience]] (CON) is a Dartmouth College research center that produces [[DataLad]], co-leads the [[DANDI Archive]], and maintains NeuroDebian; its director serves on the [[BIDS]] Steering Committee and the [[NWB]] technical advisory committee.
 - [[Donders Institute]] (Radboud University) is a European open-data pioneer with a mandatory data sharing policy and the home of the FieldTrip MEG/EEG analysis toolbox.
 - [[DZNE]] (German Centre for Neurodegenerative Diseases) is a Helmholtz Association institute, an active contributor to [[EBRAINS]], and a participant in [[JPND]].
+- [[EMBL]] (European Molecular Biology Laboratory) is the European intergovernmental research organisation with six sites across Europe; EMBL-EBI operates [[EGA]], [[ENA]], [[EVA]], [[IDR]], and the [[BioImage Archive]] as core European life sciences data infrastructure.
 - [[Institut Curie]] is a French comprehensive cancer research centre with major activity in molecular and cellular biology and a participant in French genomics infrastructure.
 - [[Institut de Myologie]] is a French neuromuscular disease research and clinical institute, partner of [[Paris Brain Institute]] and [[AP-HP]].
 - [[Institut Pasteur]] is the French biomedical research institute with activity in neuroscience, genomics, and infectious disease, hosting [[DDBJ]]-aligned sequence resources.

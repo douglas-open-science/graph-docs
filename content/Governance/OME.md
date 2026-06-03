@@ -9,7 +9,7 @@ founded: 2001
 parent_org: University of Dundee (core development team)
 tags:
   - icm/uses
-  - type/consortium
+  - type/working-group
   - domain/bioimaging
 verified: true
 ---
