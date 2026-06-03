@@ -9,7 +9,7 @@ parent_org: Independent network (supported by Kavli Foundation and IBRO)
 verified: true
 last_reviewed: 2026-05-13
 tags:
-  - type/programme
+  - type/network
   - domain/neuroimaging
 
 ---

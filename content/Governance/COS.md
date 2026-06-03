@@ -10,7 +10,7 @@ parent_org: Independent nonprofit (Charlottesville, VA)
 verified: true
 last_reviewed: 2026-06-01
 tags:
-  - type/network
+  - type/working-group
   - domain/reproducibility
 ---
 

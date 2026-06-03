@@ -1,5 +1,5 @@
 ---
-name: Assistance Publique Hopitaux de Paris
+name: Assistance Publique Hôpitaux de Paris
 aliases:
   - AP-HP
 website: https://www.aphp.fr

@@ -7,7 +7,7 @@ founded: 2018
 parent_org: Volunteer-run (founded at University of Oxford)
 verified: true
 tags:
-  - type/programme
+  - type/working-group
   - domain/reproducibility
 
 ---

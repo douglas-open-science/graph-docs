@@ -96,7 +96,6 @@ International bodies that govern technical data standards, interoperability fram
 ## Research alliances and funding frameworks
 Multi-institute alliances, transnational funding programmes, and clinical research consortia.
 
-- [[CURE-ND]] is the alliance for neurodegenerative disease research linking [[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]].
 - [[ABDN]] (African Brain Data Network) is a network of researchers and stakeholders across more than 20 African countries, building FAIR data capacity for African neuroimaging, supported by the Kavli Foundation.
 - [[ALBA Network]] is a global initiative promoting equity, diversity, and inclusion in the brain sciences, operating as a division of FENS with [[IBRO]] and SfN as co-founding partners.
 - [[BRIDGE]] (Brain Research International Data Governance & Exchange) is a Wellcome Trust-funded initiative hosted by [[INCF]], building an International Data Governance Framework to enable responsible cross-border sharing of brain and mental health data.
@@ -108,7 +107,6 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 - [[IRDIRC]] (International Rare Diseases Research Consortium) is the international consortium of funders and research organisations coordinating global rare disease research and data sharing standards.
 - [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration.
 - [[MUDIS4LS]] is an [[IFB]]-coordinated funded project building FAIR digital infrastructure for French life sciences.
-- [[foundingGIDE]] is a funded international project coordinated by [[Euro-BioImaging]], launched in 2024, to lay the technical and governance foundations for a Global Image Data Ecosystem (GIDE) connecting biological and biomedical image data resources across Europe, Australia, and Japan.
 - [[TransCelerate]] is a pharmaceutical industry consortium promoting [[CDISC]] standards and clinical trial data sharing.
 - [[YODA Project]] (Yale Open Data Access) is an independent academic programme that takes independent jurisdiction over access decisions for clinical trial data, removing conflicts of interest between data holders and requesting researchers.
 

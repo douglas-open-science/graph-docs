@@ -40,7 +40,9 @@ This index covers entities with institutional identity: research institutes, mul
 - [[BICAN]] (BRAIN Initiative Cell Atlas Network) is an NIH-funded programme building a comprehensive multi-resolution mammalian brain cell atlas, with data deposited in [[NeMO Archive]] and [[CELLxGENE]].
 - [[Brain-MINDS]] is the Japan AMED-funded brain mapping programme producing an open marmoset atlas, with its SRPBS human fMRI dataset available on [[OpenNeuro]].
 - [[Cam-CAN]] is an open cross-sectional lifespan MRI and MEG dataset of approximately 700 healthy adults aged 18–87, produced by the MRC Cognition and Brain Sciences Unit in Cambridge and available via [[OpenNeuro]].
+- [[CURE-ND]] is a European alliance of four non-profit neurodegenerative disease research institutes ([[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]]), collaborating through joint scientific symposia, a shared early-career researcher programme, and joint advocacy for European brain research investment.
 - [[ENIGMA Consortium]] conducts federated neuroimaging meta-analysis across more than 45 working groups covering neurological and psychiatric diseases.
+- [[foundingGIDE]] is a funded international project coordinated by [[Euro-BioImaging]], launched in 2024, laying the technical and governance foundations for a Global Image Data Ecosystem (GIDE) connecting biological and biomedical image data resources across Europe, Australia, and Japan.
 - [[Genome of Europe]] is a Horizon Europe programme (2024–2028) building a pan-European reference genome cohort from 20+ countries, coordinated through [[BBMRI-ERIC]] national nodes with data deposited via [[EGA]] controlled access.
 - [[Human Connectome Project]] produced a landmark open MRI dataset and developed the [[CIFTI]] surface-volume format.
 - [[IBL]] (International Brain Laboratory) operates a fully open data and code model, with its Brain Wide Map dataset archived on [[DANDI Archive]] in [[NWB]] format.
