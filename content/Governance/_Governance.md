@@ -100,14 +100,11 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 - [[ALBA Network]] is a global initiative promoting equity, diversity, and inclusion in the brain sciences, operating as a division of FENS with [[IBRO]] and SfN as co-founding partners.
 - [[BRIDGE]] (Brain Research International Data Governance & Exchange) is a Wellcome Trust-funded initiative hosted by [[INCF]], building an International Data Governance Framework to enable responsible cross-border sharing of brain and mental health data.
 - [[Human Brain Project]] was the EU Horizon Flagship initiative (2013–2023) that created [[EBRAINS]] and the Julich Brain Atlas (developed at [[INM Jülich]]), and within which development of [[openMINDS]] began.
-- [[EPINOV]] (Improving EPilepsy surgery management and progNOsis using Virtual brain technology) was the ANR PIA3-funded French national RCT (2018–2023) testing personalised Virtual Epileptic Patient (VEP) simulation for drug-resistant focal epilepsy surgery planning, deploying the TVB methodology developed within the [[Human Brain Project]].
-- [[Virtual Brain Twin]] (VBT) is the active Horizon Europe successor to [[EPINOV]], extending personalised whole-brain modelling through [[EBRAINS]] to epilepsy and psychiatric conditions including schizophrenia.
 - [[ARDC]] (Australian Research Data Commons) is Australia's national FAIR data infrastructure, coordinating data services across all research disciplines under the NCRIS programme.
 - [[IBRO]] (International Brain Research Organization) is the global neuroscience coordinating body founded in 1961, running training grants and capacity-building programmes with particular focus on researchers in lower-income countries.
 - [[IRDIRC]] (International Rare Diseases Research Consortium) is the international consortium of funders and research organisations coordinating global rare disease research and data sharing standards.
 - [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration.
 - [[MUDIS4LS]] is an [[IFB]]-coordinated funded project building FAIR digital infrastructure for French life sciences.
-- [[TransCelerate]] is a pharmaceutical industry consortium promoting [[CDISC]] standards and clinical trial data sharing.
 - [[YODA Project]] (Yale Open Data Access) is an independent academic programme that takes independent jurisdiction over access decisions for clinical trial data, removing conflicts of interest between data holders and requesting researchers.
 
 ## Working groups
@@ -115,7 +112,7 @@ Sub-bodies and expert groups operating within larger standards organisations or 
 
 - [[BIDS Steering Group]] is the independent community governance body for the [[BIDS]] specification and the BEP extension process, endorsed by [[INCF]].
 - [[EEG101]] (COST Action CA24148) is a European network launched in 2025 to develop standardised reporting, harmonised datasets, and open-science infrastructure for EEG research, with Working Group 3 led by the [[Paris Brain Institute]].
-- [[ClinGen]] (Clinical Genome Resource) is an NIH NHGRI-funded programme defining the clinical relevance of genes and variants through expert panel curation, submitting curated classifications to [[ClinVar]].
+- [[ClinGen]] (Clinical Genome Resource) is an NIH NHGRI-funded expert-panel consortium defining the clinical relevance of genes and variants through community curation, submitting curated classifications to [[ClinVar]].
 - [[GT-GeDeM]] is the [[RTmfm]] and CNRS working group on microscopy data management.
 - [[INCF]] working groups are community task forces that facilitate development of standards and best practices.
 - [[NWB Working Group]] is the independent community governance body for the [[NWB]] specification and NDX extensions, endorsed by [[INCF]].

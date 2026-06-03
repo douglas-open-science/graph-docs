@@ -15,7 +15,28 @@ See `DATAVIEW.md` for live Dataview queries surfacing unverified nodes, empty Co
 
 ## Open
 
-- [ ]
+### Gap scoping 2026-06-03 — proposed nodes and connections
+
+Scoped against the six inclusion tests. **Framing correction:** the vault maps the *open* neuroscience ecosystem — the standards, repositories, and governance that shape how data is produced, shared, reused, and governed. The preclinical gap named in `index.md` is therefore a gap in open-data *infrastructure* for animal research (how animal neuroscience data is made shareable and reusable), not a gap in animal-research ethics or welfare governance. An initial pass over-reached toward the 3Rs / NC3Rs / EU Directive 2010/63/EU welfare-regulation cluster; those govern the *conduct* of animal research, not data sharing, and fail Test 2 for this vault. They are recorded below as explicitly out of scope so the reasoning is not repeated. [[SPARC SDS]] is in the vault because it is a *data structure*, not because it is animal-research governance — that is the test to apply to any preclinical candidate.
+
+Each in-scope item still needs the standard per-node verification pass before creation (primary sources, Glossary, MOC, perspective, node count).
+
+#### Preclinical open-data infrastructure (the actual gap)
+
+The right fill is preclinical data-sharing infrastructure: standards, repositories, and reporting norms that make animal neuroscience data shareable and reusable, anchored on the existing [[SPARC SDS]] node.
+
+- [ ] **ARRIVE guidelines** (Animal Research: Reporting of In Vivo Experiments) — `type/protocol`, `domain/reproducibility`. The one welfare-adjacent candidate that plausibly clears Test 2 on *open-science* grounds: its purpose is transparent reporting so in vivo experiments can be scrutinised and reproduced, which is reproducibility infrastructure (same logic as [[DORA]] and the reporting-norm neighbourhood). Existing `type/protocol` precedent: [[Open Brain Consent]]. Edges: `relatedTo: [[SPARC SDS]]` plus the broader reproducibility cluster. **Honest caveat — borderline:** it is a reporting checklist with documented inconsistent adherence, and it is general-biomedical rather than neuroscience-specific (Test 5 watch: adding it leans toward the wider EQUATOR reporting-guideline family). Decide whether the reproducibility edge to SPARC SDS is strong enough to justify it before creating. If not, record ARRIVE as plain text in the Reproducibility perspective instead.
+- [ ] **Preclinical/animal BIDS usage** — no new node. BIDS is increasingly applied to non-human data (NHP PET/MR, rodent MRI) via the existing [[BIDS]] node and ad hoc conversion scripts, not a distinct standard. Action: add a sentence to the [[BIDS]] Scope section and/or the Neuroimaging perspective noting cross-species use. Re-evaluate only if a formal BIDS-Animal extension (BEP) is ratified — that *would* be an in-scope open-data standard.
+- [ ] **Non-human neuroimaging archive** — none currently clears Test 3. Dataset series such as PREMISE (NHP PET/MR) have no independent governance and are distributed as datasets, not archives. Re-evaluate if a governed non-human imaging repository (own deposit, persistent identifiers, access process) appears — that would be the strongest single addition to this gap.
+
+#### Out of scope (welfare/ethics governance — do not add)
+
+- [ ] **3Rs principles, NC3Rs, EU Directive 2010/63/EU** — animal-welfare and research-ethics governance. Important in the field but govern the *conduct* of animal research, not open-data sharing or reuse. Fail Test 2 for this vault (primary activity is not governing open infrastructure). Logged here only to prevent the welfare-cluster proposal recurring. NC3Rs would re-enter discussion solely as the producing body of ARRIVE if ARRIVE is created, not as an independent node.
+
+#### Structural holes surfaced while scoping (no new nodes)
+
+- [ ] **NHP / animal electrophysiology via [[NWB]] + [[DANDI Archive]]** — open-data coverage already exists structurally (both are species-agnostic and accept animal neurophysiology) but is invisible in the perspectives, which read as human-centric. This is the clearest quick win for the preclinical gap: a sentence in the Electrophysiology perspective noting NWB/DANDI species-agnosticism surfaces existing coverage at no node cost.
+- [ ] **Karolinska Institutet** — referenced in [[INCF]] prose (host institution) after the dangling wikilink was removed in the 2026-06-03 cleanup. No node (would not pass inclusion independently); logged alongside the existing Sweden perspective trigger (SciLifeLab/Karolinska) so the two are tracked together.
 
 ### Deferred evaluations
 

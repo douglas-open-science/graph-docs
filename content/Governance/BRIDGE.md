@@ -9,7 +9,7 @@ parent_org: University of Texas at Austin (lead), hosted by INCF
 verified: true
 last_reviewed: 2026-05-13
 tags:
-  - type/programme
+  - type/working-group
   - domain/reproducibility
 
 ---
@@ -17,10 +17,15 @@ tags:
 # BRIDGE — Brain Research International Data Governance & Exchange
 
 ## Overview
-BRIDGE is a Wellcome Trust-funded initiative building responsible and sustainable governance frameworks for the cross-border sharing of brain and mental health research data. Launched in November 2023, it is a three-year project (2023–2026) led from the University of Texas at Austin and hosted on INCF infrastructure as a formal INCF Neuroscience Community member. Its long-term goal is to form a global consortium that will develop, operate, and maintain an International Data Governance Framework (IDGF): a set of principles and operational tools that help investigators, institutions, repositories, and funders navigate the varying legal, ethical, and technical landscapes that obstruct international data sharing in neuroscience. Partners include ZHAW (Switzerland), the University of the Witwatersrand (South Africa), IDOR (Brazil), and the University of Oxford (UK).
+BRIDGE is a Wellcome Trust-funded initiative building responsible, sustainable governance frameworks for the cross-border sharing of brain and mental health research data. Launched in November 2023 as a three-year project (2023–2026), it is led from the University of Texas at Austin and hosted on INCF infrastructure as a formal INCF Neuroscience Community member. Its long-term goal is to form a global consortium that will develop, operate, and maintain an International Data Governance Framework (IDGF), a set of principles and operational tools helping investigators, institutions, repositories, and funders navigate the varying legal, ethical, and technical landscapes that obstruct international data sharing in neuroscience. Partners include ZHAW (Switzerland), the University of the Witwatersrand (South Africa), IDOR (Brazil), and the University of Oxford (UK).
 
-## Regional Activities
-BRIDGE organises regional workshops to ensure the IDGF is built on diverse governance realities rather than Global North defaults. The first regional activity was a workshop in Lagos, Nigeria in December 2023. Subsequent activities include a Latin America workshop at IDOR Rio de Janeiro in June 2024, a second Africa Regional Workshop in Marrakesh, Morocco in April 2025, and a second Global Workshop in Johannesburg, South Africa in December 2025. An ambassador programme brings in legal, technology, ethics, and lived-experience experts from Kenya, Nigeria, South Africa, and beyond to embed diverse perspectives in the governance framework. The project is in active collaboration with the African Brain Data Network.
+## Regional activities
+BRIDGE organises regional workshops so the IDGF is built on diverse governance realities rather than Global North defaults. An ambassador programme brings in legal, technology, ethics, and lived-experience experts from Kenya, Nigeria, South Africa, and beyond to embed those perspectives in the framework, and the project collaborates actively with the African Brain Data Network. Workshops to date:
+
+- **December 2023** — first regional workshop, Lagos, Nigeria
+- **June 2024** — Latin America workshop, IDOR Rio de Janeiro
+- **April 2025** — second Africa regional workshop, Marrakesh, Morocco
+- **December 2025** — second global workshop, Johannesburg, South Africa
 
 ## Connections
 - isPartOf: [[INCF]] (Neuroscience Community)

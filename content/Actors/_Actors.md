@@ -10,7 +10,7 @@ tags:
 
 This index covers entities with institutional identity: research institutes, multi-institution research collaborations, funded programmes, biobanks, and research facilities. Entities whose primary role is governing, coordinating, or setting norms belong in [[_Governance|Governance]]. Digital systems and data archives belong in [[_Resources|Resources]].
 
-## Research Institutes
+## Research institutes
 - [[Allen Institute for Brain Science]] co-founded [[NWB]] and produces open-access brain atlases and large-scale electrophysiology datasets archived on [[DANDI Archive]].
 - [[AP-HP]] (Assistance Publique — Hôpitaux de Paris) operates [[EDS AP-HP]] and partners with [[Health Data Hub]] on national health data access.
 - [[CEA]] (Commissariat à l'Énergie Atomique et aux Énergies Alternatives) is a French national research organisation with major neuroscience and neuroimaging activity, operating NeuroSpin and contributing to [[CATI]].
@@ -34,7 +34,7 @@ This index covers entities with institutional identity: research institutes, mul
 - [[UK DRI]] (UK Dementia Research Institute) is a multi-site UK research institute funded by MRC, Alzheimer's Society, and Alzheimer's Research UK, with a formal FAIR-aligned data sharing policy.
 - [[Vrije Universiteit Amsterdam]] operates a formal university-wide Open Science Programme since 2022, committing to exclusive open access and FAIR-aligned research data management across all faculties.
 
-## Consortia and Cohort Projects
+## Consortia and cohort projects
 - [[ABCD Study]] is a longitudinal multisite study of brain development in approximately 10,000 children at 21 US sites, the largest paediatric neuroimaging study as of 2024, with data distributed via [[NIMH Data Archive]] and [[dbGaP]].
 - [[ADNI]] (Alzheimer's Disease Neuroimaging Initiative) is a multisite open clinical neuroimaging cohort covering the full Alzheimer's disease spectrum, with data accessible via [[LONI IDA]].
 - [[BICAN]] (BRAIN Initiative Cell Atlas Network) is an NIH-funded programme building a comprehensive multi-resolution mammalian brain cell atlas, with data deposited in [[NeMO Archive]] and [[CELLxGENE]].
@@ -42,6 +42,7 @@ This index covers entities with institutional identity: research institutes, mul
 - [[Cam-CAN]] is an open cross-sectional lifespan MRI and MEG dataset of approximately 700 healthy adults aged 18–87, produced by the MRC Cognition and Brain Sciences Unit in Cambridge and available via [[OpenNeuro]].
 - [[CURE-ND]] is a European alliance of four non-profit neurodegenerative disease research institutes ([[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]]), collaborating through joint scientific symposia, a shared early-career researcher programme, and joint advocacy for European brain research investment.
 - [[ENIGMA Consortium]] conducts federated neuroimaging meta-analysis across more than 45 working groups covering neurological and psychiatric diseases.
+- [[EPINOV]] (Improving EPilepsy surgery management and progNOsis using Virtual brain technology) was the ANR PIA3-funded French national RCT (2018–2023) testing personalised Virtual Epileptic Patient (VEP) simulation for drug-resistant focal epilepsy surgery planning, deploying the TVB methodology developed within the [[Human Brain Project]].
 - [[foundingGIDE]] is a funded international project coordinated by [[Euro-BioImaging]], launched in 2024, laying the technical and governance foundations for a Global Image Data Ecosystem (GIDE) connecting biological and biomedical image data resources across Europe, Australia, and Japan.
 - [[Genome of Europe]] is a Horizon Europe programme (2024–2028) building a pan-European reference genome cohort from 20+ countries, coordinated through [[BBMRI-ERIC]] national nodes with data deposited via [[EGA]] controlled access.
 - [[Human Connectome Project]] produced a landmark open MRI dataset and developed the [[CIFTI]] surface-volume format.
@@ -54,9 +55,11 @@ This index covers entities with institutional identity: research institutes, mul
 - [[NKI-RS]] is a community-ascertained open-science lifespan neuroimaging sample (ages 6–85), continuously expanding with approximately 1,400 participants as of 2024, distributed via [[OpenNeuro]].
 - [[PPMI]] (Parkinson's Precision Medicine Initiative) is a longitudinal multisite Parkinson's disease biomarker study operating across approximately 50 clinical sites, with data distributed via [[LONI IDA]].
 - [[Rotterdam Study]] is a Dutch population cohort and biobank established in 1990, enrolling approximately 15,000 participants as of 2024 with extensive neuroimaging and genomics components.
+- [[TransCelerate]] is a non-profit consortium of 20+ major pharmaceutical companies collaborating on shared clinical research challenges, promoting [[CDISC]] data standards and cross-sponsor trial infrastructure.
 - [[UK Biobank]] provides data from 500,000 participants including brain MRI for 50,000+, genomics, and linked NHS records, accessible via the Research Analysis Platform.
+- [[Virtual Brain Twin]] (VBT) is the active Horizon Europe successor to [[EPINOV]], extending personalised whole-brain modelling through [[EBRAINS]] to epilepsy and psychiatric conditions including schizophrenia.
 
-## Research Facilities and Platform Networks
+## Research facilities and platform networks
 Physical and compute service providers with institutional identity, from single-institution core platforms to national facility networks. See also [[_Governance|Governance]] for the coordinating networks ([[INBS]], [[ELIXIR]], [[Euro-BioImaging]]) that federate these facilities.
 
 ### National platform networks

@@ -60,8 +60,6 @@ The field changes continuously, and so do its standards, tools and actors. Contr
 ## Know biases
 The vault currently has greater depth in the French and European context than elsewhere, reflecting both the maintainer's position at the [[Paris Brain Institute]] as well as the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure in Western Europe. If you have content to make this graph (and the field) more inclusive, please get in touch via the repository or by email.
 
-The vault also under-represents preclinical and animal neuroscience, which constitutes a large proportion of experimental neuroscience research. Data sharing practices for animal studies are governed by different frameworks (ARRIVE reporting guidelines, 3Rs principles, the SPARC programme) and use standards that are largely distinct from those for human data. [[SPARC SDS]] is the one preclinical data standard currently covered. This is an active and growing area of open data practice that warrants further expansion. 
-
 ## Citing
 Please cite this work as:
 Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900. Open Neuroscience Graph is also registered in [[FAIRsharing]] (https://fairsharing.org/8243), [[bio.tools]] (https://bio.tools/open_neuroscience_graph), and via w3id (https://w3id.org/openneuroscience/graph).
