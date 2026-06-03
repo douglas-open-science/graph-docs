@@ -24,8 +24,8 @@ openMINDS is organised into domain-specific schema collections. The core collect
 
 ## Connections
 - implements: [[UBERON]]
-- implements: [[BIDS]]
-- implements: [[NWB]]
+- relatedTo: [[BIDS]] (openMINDS provides metadata schemas for describing datasets organised according to BIDS conventions)
+- relatedTo: [[NWB]] (openMINDS provides metadata schemas for describing neurophysiology datasets stored in NWB format)
 - producedBy: [[Human Brain Project]]
 
 ## Resources

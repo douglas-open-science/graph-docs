@@ -39,7 +39,7 @@ Following trial completion, EPINOV published an open dataset of 30 Virtual Epile
 ## Connections
 - relatedTo: [[ANR Open Science Policy]] (EPINOV was ANR/PIA3-funded and subject to ANR open science requirements)
 - registeredIn: [[ClinicalTrials.gov]]
-- registeredIn: [[EBRAINS]] (VEP open dataset of 30 personalised models)
+- registeredIn: [[EBRAINS]] (VEP open dataset of 30 personalised models deposited with a persistent identifier via the EBRAINS Knowledge Graph)
 - relatedTo: [[Human Brain Project]] (TVB simulation framework underpinning the VEP methodology)
 - relatedTo: [[Virtual Brain Twin]] (direct successor project)
 

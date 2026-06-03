@@ -43,7 +43,7 @@ ICM operates 12 core [technological platforms](https://parisbraininstitute.org/p
 - [[iCRIN]] is the translational clinical research programme, organised around 13 disease-area themes and backed operationally by [[CIC Neurosciences]].
 
 ## Connections
-- governedBy: [[Sorbonne Universite]]
+- governedBy: [[Sorbonne Universite]] (ICM has four co-governing bodies: Sorbonne Université, CNRS, Inserm, and AP-HP; CNRS and Inserm have no vault nodes and so cannot appear as wikilinks here)
 - governedBy: [[AP-HP]]
 - isPartOf: [[NeurATRIS]]
 - relatedTo: [[EBRAINS]]

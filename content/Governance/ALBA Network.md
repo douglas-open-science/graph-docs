@@ -21,7 +21,7 @@ The ALBA Network is a global initiative promoting equity, diversity, and inclusi
 
 ## Connections
 - relatedTo: [[IBRO]]
-- recommendedBy: [[EEG101]]
+- relatedTo: [[EEG101]] (EEG101 Working Group 3 references ALBA Network principles for equity and inclusion in EEG science)
 <!-- FENS and SfN are intentionally not vault nodes: as general neuroscience societies their connection to open science infrastructure is associative rather than operational. Their relationship to ALBA is captured in parent_org and Overview prose. -->
 
 ## Resources

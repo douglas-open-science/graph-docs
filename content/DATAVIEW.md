@@ -85,6 +85,7 @@ WHERE last_reviewed AND date(last_reviewed) < date(today) - dur(365 days)
 
 ---
 
+
 ## Adapting queries
 
 To run a query for a specific directory, change `FROM ""` to `FROM "Platforms"` (or whichever directory). To filter by tag, use `FROM #domain/neuroimaging`. To add a field to the output table, add it to the `TABLE` line. To change sort order, swap `ASC` for `DESC`.
@@ -109,9 +110,6 @@ GROUP BY true
 ---
 
 ## Maintenance queries
-
-
-
 
 ### Unverified nodes
 

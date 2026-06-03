@@ -27,12 +27,12 @@ Inserm is the French national biomedical research institute. Its open science po
 - Inserm is a DORA signatory since 2018 and has co-chaired the French CoARA chapter since 2024.
 
 ## DSO Tools and Services
-- HAL-Inserm (https://hal.inserm.fr) is Inserm's institutional portal on the national [[HAL]] archive and the mandatory deposit destination.
-- InsermBiblio (https://insermbiblio.inserm.fr) is Inserm's digital library providing full-text access to journals and bibliographic tools.
-- MeSH bilingue (https://mesh.inserm.fr) is Inserm's French translation of the NLM [[MeSH]] thesaurus, updated annually.
-- Service Open Science (SOS) (https://sos.inserm.fr) is a platform to inform and support researchers in open science practices.
-- iPubli (https://www.ipubli.inserm.fr) is Inserm's editorial production platform for open access publications.
-- DMP templates on [[OPIDoR]] (https://dmp.opidor.fr) are Inserm-specific templates aligned with [[ANR Open Science Policy]] requirements.
+- [HAL-Inserm](https://hal.inserm.fr) is Inserm's institutional portal on the national [[HAL]] archive and the mandatory deposit destination.
+- [InsermBiblio](https://insermbiblio.inserm.fr) is Inserm's digital library providing full-text access to journals and bibliographic tools.
+- [MeSH bilingue](https://mesh.inserm.fr) is Inserm's French translation of the NLM [[MeSH]] thesaurus, updated annually.
+- [Service Open Science (SOS)](https://sos.inserm.fr) is a platform to inform and support researchers in open science practices.
+- [iPubli](https://www.ipubli.inserm.fr) is Inserm's editorial production platform for open access publications.
+- DMP templates on [[OPIDoR]] are Inserm-specific templates aligned with [[ANR Open Science Policy]] requirements.
 
 ## Connections
 - implements: [[Ouvrir la Science]]

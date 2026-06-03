@@ -33,7 +33,9 @@ The sections below define how to create, edit, and verify nodes so the graph sta
 Before creating a node, verify that the entity clears the tests below. The vault maps the open neuroscience ecosystem: the standards, resources, governance bodies, and research actors that shape how neuroscience data is produced, shared, reused, and governed. An entity that does not contribute to that ecosystem does not belong here, regardless of how prominent it is in the field.
 
 ### Test 1: domain scope
-The entity must plausibly carry at least one `domain/` tag from the controlled vocabulary. Those tags define what "neuroscience" means for this vault:
+The entity must plausibly carry at least one `domain/` tag from the controlled vocabulary, or be a cross-domain governance entity exempt from the domain tag requirement (see [Tags: controlled vocabulary](#tags-controlled-vocabulary)).
+
+The domain tags define what "neuroscience" means for this vault:
 
 | Tag | Covers |
 |---|---|
@@ -281,7 +283,7 @@ last_reviewed:          # ISO date YYYY-MM-DD; set alongside verified: true
 
 ### Tags: controlled vocabulary
 
-Every content node carries at least one tag from each prefix.
+Every content node carries a `type/` tag. A `domain/` tag is required for all **data-facing entities** — repositories, tools, standards, research actors, and governance bodies that operate or produce data in specific research domains. It is **not required** for **cross-domain governance entities** whose primary function is regulatory, normative, or cross-domain coordination: specifically `type/authority`, `type/policy`, `type/principles`, and `type/network` or `type/working-group` nodes that are entirely domain-agnostic (e.g. EOSC, RDA, INCF, ESFRI, GDPR, FAIR Principles). These entities govern or coordinate across all domains without themselves handling domain-specific data or infrastructure.
 
 **`type/` — entity type (see [Type System](#type-system) for full definitions)**
 
@@ -538,7 +540,7 @@ aliases: [BIDS]
 website: "https://bids.neuroimaging.io"
 status: active
 founded: 2016
-parent_org: "INCF"
+parent_org: "BIDS Steering Group"
 tags:
   - type/datamodel
   - domain/neuroimaging

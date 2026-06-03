@@ -9,8 +9,6 @@ founded: 2016
 verified: true
 tags:
   - type/principles
-
-
 ---
 
 # FAIR Principles

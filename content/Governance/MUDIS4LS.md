@@ -36,7 +36,7 @@ Builds on and extends the NNCR: mutualized HPC and cloud resources across IFB's 
 Five case studies demonstrate the framework across different communities: IS1 covers multi-omics and imaging integration (most relevant to neuroscience); IS2 covers marine ecology (EMBRC France); IS3 addresses health data interfacing with the [[Health Data Hub]] ecosystem; IS4 covers microbial research; and IS5 covers agriculture.
 
 ## Connections
-- operatedBy: [[IFB]]
+- isPartOf: [[IFB]]
 - isPartOf: [[INBS]]
 - relatedTo: [[France BioImaging]] (data-producing infrastructure contributing to MUDIS4LS imaging pilots)
 - relatedTo: [[France Life Imaging]] (data-producing infrastructure contributing to MUDIS4LS imaging pilots)

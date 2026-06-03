@@ -8,7 +8,6 @@ tags:
   - domain/health
 verified: true
 last_reviewed: 2026-06-01
-publish: true
 ---
 
 # ORAD — Organisme Responsable de l'Accès aux Données de Santé

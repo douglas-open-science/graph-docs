@@ -13,7 +13,6 @@ tags:
   - domain/behavior
 verified: true
 last_reviewed: 2026-05-20
-publish: true
 ---
 
 # EMBER — Ecosystem for Multi-modal Brain-behavior Experimentation and Research

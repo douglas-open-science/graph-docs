@@ -17,7 +17,7 @@ tags:
 verified: true
 ---
 
-# Ouvrir la Science - French National Open Science Plan
+# Ouvrir la Science — French National Open Science Plan
 
 ## Overview
 Ouvrir la Science is the French national open science plan (2018, updated 2021-2024). It mandates open access to publications, FAIR research data deposit, open source software publication, and transformed research evaluation. Implemented by [[CoSO]] and enforced through [[ANR Open Science Policy]].

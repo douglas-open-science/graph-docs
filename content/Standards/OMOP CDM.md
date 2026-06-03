@@ -41,7 +41,7 @@ The OMOP CDM organises clinical data into domain tables. Each domain maps source
 | **Specimen** | SPECIMEN | Biological samples |
 
 ## Connections
-- operatedBy: [[OHDSI]]
+- governedBy: [[OHDSI]]
 - endorsedBy: [[EHDS]]
 - implements: [[SNOMED CT]]
 - implements: [[LOINC]]

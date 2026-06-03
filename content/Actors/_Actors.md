@@ -26,7 +26,7 @@ This index covers entities with institutional identity: research institutes, mul
 - [[MPI CBS]] (Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig) produces large open neuroimaging datasets including the MPI-Leipzig Mind-Brain-Body dataset, available in [[BIDS]] format on [[OpenNeuro]].
 - [[Mount Sinai Neuroscience]] (Friedman Brain Institute) is the lead site for the CommonMind Consortium and PsychENCODE and a major contributor to [[Synapse AMP-AD]].
 - [[Ontario Brain Institute]] operates the FAIR neuroinformatics platform [[Brain-CODE]] and is a founding sponsor of [[CONP]].
-- [[Paris Brain Institute]] is a French non-profit neuroscience institute at Pitié-Salpêtrière, combining fundamental research, clinical neurology, and translational science across five scientific axes and ten shared core platforms.
+- [[Paris Brain Institute]] is a French non-profit neuroscience institute at Pitié-Salpêtrière, combining fundamental research, clinical neurology, and translational science across five scientific axes and twelve shared core platforms.
 - [[RIKEN CBS]] (RIKEN Center for Brain Science) is a dedicated Japanese neuroscience institute, lead institution for [[Brain-MINDS]], and operator of the Brain/MINDS data portal.
 - [[Sorbonne Universite]] is a French research university hosting [[Paris Brain Institute]] and contributing to French health data and open science infrastructure.
 - [[The Florey]] (Melbourne) participates in ENIGMA-Epilepsy and operates within the [[ARDC]] ecosystem.

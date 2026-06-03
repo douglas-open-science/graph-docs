@@ -12,9 +12,7 @@ tags:
   - domain/multimodal
 verified: true
 last_reviewed: 2026-05-20
-publish: true
 ---
-
 # Center for Open Neuroscience — CON
 
 ## Overview

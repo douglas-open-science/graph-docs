@@ -4,14 +4,11 @@ aliases: [IRDiRC]
 website: "https://irdirc.org"
 status: active
 founded: 2011
-parent_org:
-  - European Commission
-  - National Institutes of Health
+parent_org: European Commission / National Institutes of Health
 tags:
   - type/network
   - domain/clinical
 verified: true
-publish: true
 ---
 
 # IRDiRC — International Rare Diseases Research Consortium
@@ -21,7 +18,9 @@ IRDiRC is an international coordinating consortium of research funders, patient 
 
 ## Connections
 - relatedTo: [[Orphanet]] (promotes use of ORPHAcodes as a standard rare disease coding system)
-- relatedTo: [[GA4GH]], [[BBMRI-ERIC]]
+- relatedTo: [[GA4GH]] (promotes adoption of Phenopackets for structured phenotype-genotype descriptions in rare disease research)
+- relatedTo: [[BBMRI-ERIC]] (coordinates with European biobanking infrastructure on rare disease data standards)
+- relatedTo: [[BNDMR]] (coordinates with French national rare disease registry)
 
 ## Resources
 - https://irdirc.org

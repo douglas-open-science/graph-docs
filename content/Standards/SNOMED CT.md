@@ -1,5 +1,5 @@
 ---
-name: SNOMED International Clinical Terms
+name: Systematized Nomenclature of Medicine Clinical Terms
 aliases:
   - SNOMED CT
   - SNOMED

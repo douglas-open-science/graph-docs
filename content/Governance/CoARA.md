@@ -9,7 +9,6 @@ tags:
   - type/principles
   - domain/reproducibility
 verified: true
-publish: true
 ---
 
 # CoARA — Coalition for Advancing Research Assessment
