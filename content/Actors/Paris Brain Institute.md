@@ -24,20 +24,20 @@ The Paris Brain Institute (Institut du Cerveau, ICM) is a non-profit neuroscienc
 
 ICM operates 12 core [technological platforms](https://parisbraininstitute.org/presentation-technology-platforms) shared across its research teams and open to external academic and industrial collaborators:
 
-- CENIR (Centre de NeuroImagerie de Recherche) provides multimodal human neuroimaging, operating a 7T MRI, two 3T MRI scanners, a simultaneous PET-MRI, a 306-channel MEG system, high-density EEG, and TMS. It is the primary neuroimaging node for multisite cohort studies managed by [[CATI]], with open datasets deposited on [[OpenNeuro]], and is part of the [[France Life Imaging]] national network.
-- CATI is a national neuroimaging data management centre for multisite cohort studies (see the separate [[CATI]] node).
-- ICM.Quant provides quantitative microscopy (widefield, confocal, STED, light-sheet, TEM).
-- HISTOMICS covers histology, neuropathology, and spatial transcriptomics (10x Visium, Xenium, NanoString GeoMx).
-- iGENSEQ provides next-generation sequencing (whole-genome, whole-exome, bulk and single-cell RNA-seq, ChIP-seq, ATAC-seq, long-read), part of the [[France Génomique]] national network, with sequencing data from publications deposited in [[NCBI GEO]].
-- Banque ADN et Cellules is a neurological-disease biological resource centre banking DNA, RNA, cells, CSF, plasma, and iPSCs, operating under the [[Code de la Sante Publique]] biobank framework, ISO 20387 certified, and a contributing node of the [[BBMRI-ERIC]] European biobank network.
-- ICV handles cell engineering and vectorology (iPSC generation; AAV, lentivirus, and adenovirus vector production).
-- ePHYS provides preclinical electrophysiology (patch-clamp, MEA, Neuropixels in vivo recording, video-EEG).
-- PRISME covers behavioural phenotyping and cognitive assessment.
-- The Data Analysis Core (DAC) provides bioinformatics, data management, and statistical analysis, implementing [[FAIR Principles]] across ICM workflows. It is ICM's primary interface with national open science infrastructure as a member of [[IFB]] and a participant in the [[MUDIS4LS]] initiative, and it participates in [[GT-GeDeM]], [[INCF]], and [[GFRN]] working groups.
-- The RnD Unit handles custom scientific instrumentation design and fabrication (F.P.Journe Charity Fund).
-- A proteomics platform.
+- [CENIR](https://parisbraininstitute.org/cenir-neuroimaging-platform) (Centre de NeuroImagerie de Recherche) provides multimodal human neuroimaging, operating a 7T MRI, two 3T MRI scanners, a simultaneous PET-MRI, a 306-channel MEG system, high-density EEG, and TMS. It is a  neuroimaging node for multisite cohort studies managed by [[CATI]], with open datasets deposited on [[OpenNeuro]], and is part of the [[France Life Imaging]] national network.
+- [iGenSeq](https://parisbraininstitute.org/igenseq-genome-sequencing-platform) provides next-generation sequencing (whole-genome, whole-exome, bulk and single-cell RNA-seq, ChIP-seq, ATAC-seq, long-read), is part of the [[France Génomique]] national network.
+- [ICM.Quant](https://parisbraininstitute.org/microscopic-imaging-platform-icmquant) provides quantitative cellular and molecular microscopy (widefield, confocal, STED, light-sheet, TEM).
+- [HISTOMICS](https://parisbraininstitute.org/histological-platform-histomics) covers histology, neuropathology, and spatial transcriptomics (10x Visium, Xenium, NanoString GeoMx).
+- [ePHYS](https://parisbraininstitute.org/electrophysiology-platform-ephys) provides preclinical electrophysiology (patch-clamp, MEA, Neuropixels in vivo recording, video-EEG).
+- [ICV](https://parisbraininstitute.org/plateforme-dingenierie-cellulaire-et-vectorologie) handles cell engineering and vectorology (iPSC generation; AAV, lentivirus, and adenovirus vector production).
+- [PhénoParc](https://parisbraininstitute.org/preclinical-exploration-platform-phenoparc) is the preclinical exploration platform, providing in vivo rodent models, behavioural testing, and small-animal phenotyping.
+- [PRISME](https://parisbraininstitute.org/prisme-platform-dedicated-study-human-cognition-and-behaviour) covers behavioural phenotyping and the study of human cognition and behaviour.
+- [Banque ADN et Cellules](https://parisbraininstitute.org/biological-resource-platform-dna-cell-bank) is a neurological-disease biological resource centre banking DNA, RNA, cells, CSF, plasma, and iPSCs, operating under the [[Code de la Sante Publique]] biobank framework, ISO 20387 certified, and a contributing node of the [[BBMRI-ERIC]] European biobank network.
+- The [Data Analysis Core (DAC)](https://parisbraininstitute.org/biomedical-informatics-platform-data-analysis-core) provides bioinformatics, data management, and statistical analysis, implementing [[FAIR Principles]] across ICM workflows. It is ICM's primary interface with national open science infrastructure as a member of [[IFB]] and a participant in the [[MUDIS4LS]] initiative, and it participates in [[GT-GeDeM]], [[INCF]], and [[GFRN]] working groups.
+- The [RnD Unit](https://parisbraininstitute.org/rnd-unit-fpjourne-charity-fund-platform) (F.P.Journe Charity Fund) handles custom scientific instrumentation design and fabrication.
+- The [Proteomics Core Facility](https://parisbraininstitute.org/paris-brain-institute-proteomics-core-facility) provides advanced protein analysis, covering recombinant protein production, multiplexed immunodetection, and sample preparation for mass spectrometry, with MALDI and LC-MS/MS access through a collaboration with ESPCI Paris and the ICAN omics platforms.
 
-These platforms are labelled and funded through [[IBiSA]]. The DAC, iGENSEQ, CENIR, and Banque ADN et Cellules together form ICM's data production and analysis chain, from sample banking and sequencing or imaging through to FAIR data management and deposit.
+Of these, [iGenSeq](https://parisbraininstitute.org/igenseq-genome-sequencing-platform) (since 2021) and [ICM.Quant](https://parisbraininstitute.org/microscopic-imaging-platform-icmquant) (through the LUMIC network) carry the [[IBiSA]] national platform label.
 
 ### Clinical Research Infrastructure
 
@@ -52,7 +52,7 @@ ICM's translational clinical research is organised through iCRIN (Infrastructure
 - isPartOf: [[IFB]] (via the Data Analysis Core)
 - isPartOf: [[MUDIS4LS]] (via the Data Analysis Core)
 - relatedTo: [[BBMRI-ERIC]] (the ICM biobank is a contributing node)
-- endorsedBy: [[IBiSA]] (core platforms carry the IBiSA national platform label)
+- endorsedBy: [[IBiSA]] (the iGenSeq and ICM.Quant platforms carry the IBiSA national platform label)
 - relatedTo: [[CATI]] (hosts a CATI node managing ICM multisite cohort neuroimaging data)
 - relatedTo: [[CIC Neurosciences]] (co-located Inserm/AP-HP clinical trials platform supporting ICM translational research)
 - relatedTo: [[EBRAINS]]
