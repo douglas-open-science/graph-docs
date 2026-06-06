@@ -9,8 +9,8 @@ parent_org: Consortium for Advancement of MRI Education and Research in Africa (
 tags:
   - type/repository
   - domain/neuroimaging
-verified: false
-last_reviewed:
+verified: true
+last_reviewed: 2026-06-06
 ---
 
 # AfNiA — African Neuroimaging Archive

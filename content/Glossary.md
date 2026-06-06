@@ -137,6 +137,11 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Clinical Biospecimen Imaging and Genetic Repository | [[C-BIG]] |
 | Clinical Data Interchange Standards Consortium | [[CDISC]] |
 | Clinical Genome Resource | [[ClinGen]] |
+| CNEURO | [[CNEURO\|Centro de Neurociencias de Cuba]] |
+| Centro de Neurociencias de Cuba | [[CNEURO]] |
+| Cuban Neuroscience Center | [[CNEURO]] |
+| Cuban Human Brain Mapping Project | [[CNEURO]] |
+| CHBMP | [[CNEURO\|Cuban Human Brain Mapping Project]] |
 | CNIL | [[CNIL\|Commission Nationale de l'Informatique et des Libertés]] |
 | Commission Nationale de l'Informatique et des Libertés | [[CNIL]] |
 | French Data Protection Authority | [[CNIL]] |

@@ -64,13 +64,13 @@ The right fill is preclinical data-sharing infrastructure: standards, repositori
 **Proposed additions at a glance** (detail and triage below; all need the standard verification pass before creation):
 
 *Proposed nodes:*
-- [ ] **CHBMP** — `type/dataset` (Cuban Human Brain Mapping Project). Open multimodal EEG+MRI+cognition dataset, 282 participants. Edges: `relatedTo: [[MNI]]`, `relatedTo: [[INCF]]`. **Strongest candidate; verify and likely create first.**
-- [ ] **CNEURO** — `type/institute` (Centro de Neurociencias de Cuba). Producer/coordinator of CHBMP and the qEEGt toolbox. Create alongside or instead of CHBMP depending on chosen node shape (dataset vs actor vs both).
+- [x] ~~**CHBMP** — `type/dataset`~~ → **resolved 2026-06: created [[CNEURO]] (`type/institute`) instead.** CHBMP is a dataset, so under the Option B "Datasets vs nodes" policy set later the same session it does not get its own node; it is folded into the CNEURO node as the institute's flagship open dataset. Verification confirmed CHBMP open on a dedicated [[LORIS]] instance in the [[MNI]] ecosystem, distributed via [[CONP]]/[[DataLad]] (Sci Data 2021, doi:10.1038/s41597-021-00829-7). CNEURO carries `relatedTo: [[MNI]]` and `relatedTo: [[CONP]]`.
+- [x] ~~**CNEURO** — `type/institute`~~ → **created 2026-06.** Centro de Neurociencias de Cuba, under MINSAP; `domain/electrophysiology` + `domain/neuroimaging`.
 - [ ] **IDOR** — `type/institute` (Brazil). Already a deferred item above; audit reinforces it. Resolve via that entry.
 - [ ] **PRBB / PRHADC** (Puerto Rico) — borderline; prefer plain text unless a NACC node is created.
 
 *Proposed perspective:*
-- [ ] **Latin America & Caribbean** section within [[Global South]] (not a standalone perspective). Trigger: create once CHBMP/CNEURO is added, giving the section at least one real anchored node plus IDOR. Houses CNEURO/CHBMP, IDOR, and plain-text mentions of regional health-data authorities (CARPHA, PAHO) and population/representation context.
+- [ ] **Latin America & Caribbean** section within [[Global South]] (not a standalone perspective). [[CNEURO]] now exists as the first anchoring node (created 2026-06), but per the node-now/perspective-later decision the section is deferred until a second substantive Latin American node exists (IDOR remains deferred, failing Test 2). When created, the section houses CNEURO/CHBMP, IDOR, and plain-text mentions of regional health-data authorities (CARPHA, PAHO) and population/representation context.
 
 *Explicitly NOT proposed as nodes:* national health-statistics and surveillance portals (EDUS/CCSS, SIGSA, SINAVE, MINSAP Anuario, CARPHA HSDI, PAHO PLISA), R&E networks (RedCLARA, C@ribNET), and standalone clinical registries with no open deposit (Barbados Stroke Registry, Jamaica Sickle Cell cohort). Reasoning below.
 

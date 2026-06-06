@@ -9,8 +9,8 @@ parent_org: Independent consortium (coordinated from Montreal Neurological Insti
 tags:
   - type/network
   - domain/neuroimaging
-verified: false
-last_reviewed:
+verified: true
+last_reviewed: 2026-06-06
 ---
 
 # CAMERA — Consortium for Advancement of MRI Education and Research in Africa
@@ -27,4 +27,5 @@ CAMERA coordinates several programmes that together build the African neuroimagi
 
 ## Resources
 - https://www.camera-mri.org
+- https://doi.org/10.1002/nbm.4846 (Anazodo et al. 2023, NMR in Biomedicine — framework for advancing sustainable MRI access in Africa)
 - https://doi.org/10.1038/s41467-024-46567-3 (Anazodo et al. 2024, Nature Communications — the future of MRI in Africa)
