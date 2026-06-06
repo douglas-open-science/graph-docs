@@ -44,7 +44,7 @@ The right fill is preclinical data-sharing infrastructure: standards, repositori
 - [ ] **B1MGplus.** Coordination project (2025–2028) supporting transition from GDI pilot to operational services. Fails Test 2: primary output is governance documents for the future Genome EDIC. Create a vault node when the Genome EDIC is formally established as an operational federated consortium (analogous to [[BBMRI-ERIC]] or [[ELIXIR]]).
 - [ ] **Connectomics section in Neuroimaging perspective.** Removed because named datasets (MICrONS, FlyWire, H01) and tools (CAVE) have no vault connections. Re-add when at least one connectomics infrastructure or archive node passes the inclusion tests. MICrONS is the strongest near-term candidate (`producedBy: [[Allen Institute for Brain Science]]`).
 - [ ] **Computational perspective.** Trigger condition met (OpenSourceBrain added). Perspective created. Trigger for next expansion: NEURON, NEST, or NetPyNE added as a simulation engine node.
-- [ ] **Global South.md** — perspective intentionally sparse; IDOR is the most natural next addition.
+- [ ] **Global South.md** — perspective intentionally sparse; IDOR is the most natural next addition. See the Global South audit intake below (2026-06-03) for a structured candidate list.
 - [ ] **Reflect on HPC infrastructure as a node category.** FENIX is the strongest candidate; national providers (GENCI, HLRS, CSC, CINECA) follow by the same logic. Decision needed before any HPC node is added.
 - [ ] **PsychoPy** — evaluate as potential node following OpenSesame/JATOS precedent. Re-evaluate if JATOS integration becomes the primary deployment path, or if a second open-source experiment builder with a vault-node connection clears the category-precedent concern.
 - [ ] **Geographic perspective foothold nodes — expansion triggers.**
@@ -58,6 +58,33 @@ The right fill is preclinical data-sharing infrastructure: standards, repositori
 - [ ] **Helmholtz Metadata Collaboration (HMC)** — Borderline `type/working-group`. Re-evaluate if HMC produces a publicly adopted metadata schema referenced by vault-domain nodes.
 - [ ] **German Biobank Node (GBN)** — Germany's [[BBMRI-ERIC]] national node. Re-evaluate if GBN develops neuroscience-specific infrastructure or if the vault adopts a policy for BBMRI national nodes.
 - [ ] **IDOR** (Instituto D'Or de Pesquisa e Ensino, Brazil) — Fails Test 2. Re-evaluate if BRIDGE produces an open regional data framework or neuroimaging infrastructure opens to external researchers.
+
+### Global South audit intake (2026-06-03)
+
+**Proposed additions at a glance** (detail and triage below; all need the standard verification pass before creation):
+
+*Proposed nodes:*
+- [ ] **CHBMP** — `type/dataset` (Cuban Human Brain Mapping Project). Open multimodal EEG+MRI+cognition dataset, 282 participants. Edges: `relatedTo: [[MNI]]`, `relatedTo: [[INCF]]`. **Strongest candidate; verify and likely create first.**
+- [ ] **CNEURO** — `type/institute` (Centro de Neurociencias de Cuba). Producer/coordinator of CHBMP and the qEEGt toolbox. Create alongside or instead of CHBMP depending on chosen node shape (dataset vs actor vs both).
+- [ ] **IDOR** — `type/institute` (Brazil). Already a deferred item above; audit reinforces it. Resolve via that entry.
+- [ ] **PRBB / PRHADC** (Puerto Rico) — borderline; prefer plain text unless a NACC node is created.
+
+*Proposed perspective:*
+- [ ] **Latin America & Caribbean** section within [[Global South]] (not a standalone perspective). Trigger: create once CHBMP/CNEURO is added, giving the section at least one real anchored node plus IDOR. Houses CNEURO/CHBMP, IDOR, and plain-text mentions of regional health-data authorities (CARPHA, PAHO) and population/representation context.
+
+*Explicitly NOT proposed as nodes:* national health-statistics and surveillance portals (EDUS/CCSS, SIGSA, SINAVE, MINSAP Anuario, CARPHA HSDI, PAHO PLISA), R&E networks (RedCLARA, C@ribNET), and standalone clinical registries with no open deposit (Barbados Stroke Registry, Jamaica Sickle Cell cohort). Reasoning below.
+
+---
+
+Source: a community landscape audit of Central America and the Caribbean (v1.0 draft, Jan 2025, prepared for OpenNeuroscience.org), companion to an unseen South America audit (v1.0). The audit is well-built and directionally sound; its flagship case (Cuba/CNEURO) was independently spot-checked and is in fact *stronger* than the audit stated. Validation caveats: it is a self-described non-exhaustive v1.0 draft, several access points are explicitly untested, and the companion South America audit has not been seen. Most of its 30+ entities are national health-statistics portals and clinical registries that **fail Test 2** for this vault (they are health-data infrastructure, not open *neuroscience* data infrastructure) and should NOT become nodes. The small number of real candidates below are triaged against the inclusion tests. Adding any of them likely warrants a Latin America / Caribbean section in [[Global South]] and possibly cross-links from the existing geographic-perspective structure.
+
+- [ ] **CHBMP / CNEURO** (Cuban Human Brain Mapping Project / Centro de Neurociencias de Cuba) — **the strongest candidate to emerge from the audit; verify and likely create.** CHBMP is a genuinely open, published multimodal dataset (282 participants, high-density EEG + MRI + cognition; *Scientific Data* 2021, doi:10.1038/s41597-021-00829-7), coordinated by CNEURO under MINSAP. Clears the hard tests: real typed edges exist beyond mere regional presence — the qEEGt toolbox developed at CNEURO is integrated into [[CBRAIN]]-equivalent infrastructure and the MNI Neuroinformatics Ecosystem (edge to [[MNI]]), and CNEURO connects to the Global Brain Consortium and [[INCF]]. Decide node shape: a dataset node (CHBMP) vs an actor node (CNEURO) vs both. A dataset node anchored on the *Scientific Data* paper with edges to [[MNI]] and a Latin-American-population framing is the cleanest first step. This is also a high-value example for the article's geographic-representation point (a real open dataset from a middle-income country).
+- [ ] **IDOR** — already tracked above as a deferred item; the audit reinforces it as the strongest South American actor and a [[BRIDGE]] partner. Resolve via the existing IDOR entry, not separately.
+- [ ] **Puerto Rico Biobank (PRBB) / PRHADC** — borderline. PRBB holds genetic/health data from an admixed Caribbean population; PRHADC shares Alzheimer's data via [[NIMH Data Archive]]-adjacent NACC/NIA infrastructure. Test 3 edge candidate: NACC (not yet a vault node). Likely better recorded as plain text in a Global South Latin America section unless a NACC node is created. NIH-connected (US territory) so less of a representation-gap fill than CNEURO.
+- [ ] **Long-running Caribbean clinical cohorts (Barbados National Stroke Registry; Jamaica Sickle Cell Unit cohort)** — scientifically valuable, but as clinical registries with no open deposit and no edges to vault nodes they fail Test 3 as written. Do NOT add as nodes now. Re-evaluate only if either deposits open data into a vault-connected repository ([[OpenNeuro]], [[DANDI Archive]], etc.).
+- [ ] **Out of scope (do not add):** national health-statistics systems and EHR/surveillance portals (EDUS/CCSS, SIGSA, SINAVE, MINSAP Anuario, CARPHA HSDI, PAHO PLISA, etc.) and R&E network infrastructure (RedCLARA, C@ribNET). These are health-data or connectivity infrastructure, not open-neuroscience data infrastructure (Test 2). CARPHA and PAHO may be worth a single plain-text mention in the perspective as regional health-data authorities, not nodes.
+- [ ] **Frameworks already partly covered:** [[UNESCO Open Science Recommendation]], [[RDA]], [[GA4GH]], [[FAIR Principles]] are existing nodes the audit flags for Global South relevance; no new nodes, but their Global South relevance could be surfaced in the perspective prose.
+- [ ] **Verification debt before any creation:** confirm CHBMP's current open-access status and exact repository/DOI; confirm the CNEURO→MNI/CBRAIN integration is current; obtain and reconcile the companion South America audit so Latin America is handled as one coherent expansion rather than piecemeal.
 
 
 ## Completed

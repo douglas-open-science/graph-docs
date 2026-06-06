@@ -31,6 +31,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | ABDN | [[ABDN\|African Brain Data Network]] |
 | AD Knowledge Portal | [[Synapse AMP-AD]] |
 | ADNI | [[ADNI\|Alzheimer's Disease Neuroimaging Initiative]] |
+| AfNiA | [[AfNiA\|African Neuroimaging Archive]] |
+| African Neuroimaging Archive | [[AfNiA]] |
 | ADO | [[ADO\|Alzheimer's Disease Ontology]] |
 | Adolescent Brain Cognitive Development Study | [[ABCD Study]] |
 | African Brain Data Network | [[ABDN]] |
@@ -64,8 +66,6 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Australian Research Data Commons | [[ARDC]] |
 | Austrian NeuroCloud | [[ANC]] |
 | BAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
-| Banque ADN et Cellules | [[Banque ADN et Cellules\|Banque ADN et Cellules ICM]] |
-| Banque ADN ICM | [[Banque ADN et Cellules]] |
 | Baromètre Français de la Science Ouverte | [[Barometre Science Ouverte]] |
 | Base Nationale de Données Maladies Rares | [[BNDMR]] |
 | BBMRI | [[BBMRI-ERIC\|Biobanking and Biomolecular Resources Research Infrastructure]] |
@@ -104,6 +104,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | C-BIG | [[C-BIG\|Clinical Biospecimen Imaging and Genetic Repository]] |
 | C-BIGR | [[C-BIG\|Clinical Biospecimen Imaging and Genetic Repository]] |
 | CA24148 | [[EEG101\|EEG101 COST Action]] |
+| CAMERA | [[CAMERA\|Consortium for Advancement of MRI Education and Research in Africa]] |
+| Consortium for Advancement of MRI Education and Research in Africa | [[CAMERA]] |
 | Cam-CAN | [[Cam-CAN\|Cambridge Centre for Ageing and Neuroscience]] |
 | CamCAN | [[Cam-CAN]] |
 | Cambridge Centre for Ageing and Neuroscience | [[Cam-CAN]] |
@@ -116,13 +118,11 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | CEA | [[CEA\|Commissariat à l'énergie atomique et aux énergies alternatives]] |
 | CELLxGENE | [[CELLxGENE\|CZ CELLxGENE Discover]] |
 | CellxGene | [[CELLxGENE]] |
-| CENIR | [[CENIR\|Centre de NeuroImagerie de Recherche]] |
 | Center for Global Clinical Research Data | [[VIVLI]] |
 | Center for Open Neuroscience | [[Center for Open Neuroscience]] |
 | Center for Open Science | [[OSF\|Open Science Framework]] |
 | Centre d'Acquisition et de Traitement des Images | [[CATI]] |
 | Centre d'Investigation Clinique Neurosciences | [[CIC Neurosciences]] |
-| Centre de NeuroImagerie de Recherche | [[CENIR]] |
 | ChEBI | [[ChEBI\|Chemical Entities of Biological Interest]] |
 | Chemical Entities of Biological Interest | [[ChEBI]] |
 | CIC-1422 | [[CIC Neurosciences]] |
@@ -174,7 +174,6 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | CTG | [[ClinicalTrials.gov]] |
 | CURE-ND | [[CURE-ND\|Catalysing a United Response in Europe to Neurodegenerative Diseases]] |
 | CZ CELLxGENE | [[CELLxGENE]] |
-| DAC | [[DAC\|Data Analysis Core]] |
 | DANS | [[DANS\|Data Archiving and Networked Services]] |
 | DANS-KNAW | [[DANS]] |
 | DANDI | [[DANDI Archive]] |
@@ -185,7 +184,6 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | DMPTool | [[DMPTool]] |
 | DMP Tool | [[DMPTool]] |
 | Data Archiving and Networked Services | [[DANS]] |
-| Data Analysis Core | [[DAC]] |
 | Data Catalog Vocabulary | [[DCAT]] |
 | Data Stewardship Wizard | [[Data Stewardship Wizard]] |
 | DSW | [[Data Stewardship Wizard]] |
@@ -364,23 +362,15 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | IBL | [[IBL\|International Brain Laboratory]] |
 | IBRO | [[IBRO\|International Brain Research Organization]] |
 | ICM | [[Paris Brain Institute]] |
-| ICM Biobank | [[Banque ADN et Cellules]] |
-| ICM Data Analysis Core | [[DAC]] |
-| ICM Genomics and Sequencing Platform | [[iGENSEQ]] |
-| ICM Neuroimaging Centre | [[CENIR]] |
-| iCRIN | [[iCRIN\|Infrastructure for Clinical Research in Neurosciences]] |
 | IDA | [[LONI IDA\|LONI Image and Data Archive]] |
 | IDR | [[IDR\|Image Data Resource]] |
 | IFB | [[IFB\|Institut Français de Bioinformatique]] |
-| iGenSeq | [[iGENSEQ]] |
-| iGENSEQ | [[iGENSEQ\|ICM Genomics and Sequencing Platform]] |
 | IHE | [[IHE\|Integrating the Healthcare Enterprise]] |
 | IHU-A-ICM | [[Institut de Myologie]] |
 | Image Data Resource | [[IDR]] |
 | Improving EPilepsy surgery management and progNOsis using Virtual brain technology | [[EPINOV]] |
 | Informatics for Integrating Biology and the Bedside | [[i2b2]] |
 | Infrastructure de Recherche Translationnelle pour les Biothérapies en Neurosciences | [[NeurATRIS]] |
-| Infrastructure for Clinical Research in Neurosciences | [[iCRIN]] |
 | Infrastructures en Biologie Santé et Agronomie | [[IBiSA]] |
 | Infrastructures Nationales en Biologie Santé | [[INBS]] |
 | INBS | [[INBS\|Infrastructures Nationales en Biologie Santé]] |

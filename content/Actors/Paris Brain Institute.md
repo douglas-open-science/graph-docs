@@ -18,39 +18,47 @@ tags:
 # Paris Brain Institute
 
 ## Overview
-The Paris Brain Institute (Institut du Cerveau, ICM) is a non-profit neuroscience research foundation established in 2010 at Pitié-Salpêtrière University Hospital in Paris. Co-governed by Sorbonne Université, CNRS, Inserm, and AP-HP, it brings together more than 800 researchers and clinicians on a single site combining fundamental research, clinical neurology, and translational science. Research is organised around five scientific axes: neurodegenerative diseases, glial disorders and repair, neuronal excitability, cognition and emotion, and clinical translation. The institute operates 10 core technological platforms shared across research teams. Originally named Institut du Cerveau et de la Moelle Épinière, it was renamed Paris Brain Institute in 2020.
+The Paris Brain Institute (Institut du Cerveau, ICM) is a non-profit neuroscience research foundation established in 2010 at Pitié-Salpêtrière University Hospital in Paris. Co-governed by Sorbonne Université, CNRS, Inserm, and AP-HP, it brings together more than 800 researchers and clinicians on a single site combining fundamental research, clinical neurology, and translational science. Research is organised around five scientific axes: neurodegenerative diseases, glial disorders and repair, neuronal excitability, cognition and emotion, and clinical translation. The institute operates 12 core technological platforms shared across research teams. Originally named Institut du Cerveau et de la Moelle Épinière, it was renamed Paris Brain Institute in 2020.
 
 ## Core Facilities
 
-ICM operates 12 core [technological platforms](https://parisbraininstitute.org/presentation-technology-platforms):
+ICM operates 12 core [technological platforms](https://parisbraininstitute.org/presentation-technology-platforms) shared across its research teams and open to external academic and industrial collaborators:
 
-- [[CENIR]] provides multimodal human neuroimaging (MRI 3T/7T, PET-MRI, MEG, EEG, TMS, stereotaxy).
-- [[CATI]] is a national neuroimaging data management centre for multisite cohort studies.
+- CENIR (Centre de NeuroImagerie de Recherche) provides multimodal human neuroimaging, operating a 7T MRI, two 3T MRI scanners, a simultaneous PET-MRI, a 306-channel MEG system, high-density EEG, and TMS. It is the primary neuroimaging node for multisite cohort studies managed by [[CATI]], with open datasets deposited on [[OpenNeuro]], and is part of the [[France Life Imaging]] national network.
+- CATI is a national neuroimaging data management centre for multisite cohort studies (see the separate [[CATI]] node).
 - ICM.Quant provides quantitative microscopy (widefield, confocal, STED, light-sheet, TEM).
 - HISTOMICS covers histology, neuropathology, and spatial transcriptomics (10x Visium, Xenium, NanoString GeoMx).
-- [[iGENSEQ]] provides next-generation sequencing (WGS, WES, bulk and single-cell RNA-seq, ddPCR).
-- [[Banque ADN et Cellules]] is a neurological disease biobank (DNA, RNA, cells, CSF, plasma).
+- iGENSEQ provides next-generation sequencing (whole-genome, whole-exome, bulk and single-cell RNA-seq, ChIP-seq, ATAC-seq, long-read), part of the [[France Génomique]] national network, with sequencing data from publications deposited in [[NCBI GEO]].
+- Banque ADN et Cellules is a neurological-disease biological resource centre banking DNA, RNA, cells, CSF, plasma, and iPSCs, operating under the [[Code de la Sante Publique]] biobank framework, ISO 20387 certified, and a contributing node of the [[BBMRI-ERIC]] European biobank network.
 - ICV handles cell engineering and vectorology (iPSC generation; AAV, lentivirus, and adenovirus vector production).
 - ePHYS provides preclinical electrophysiology (patch-clamp, MEA, Neuropixels in vivo recording, video-EEG).
 - PRISME covers behavioural phenotyping and cognitive assessment.
-- [[DAC]] provides bioinformatics, data management, and statistical analysis.
+- The Data Analysis Core (DAC) provides bioinformatics, data management, and statistical analysis, implementing [[FAIR Principles]] across ICM workflows. It is ICM's primary interface with national open science infrastructure as a member of [[IFB]] and a participant in the [[MUDIS4LS]] initiative, and it participates in [[GT-GeDeM]], [[INCF]], and [[GFRN]] working groups.
 - The RnD Unit handles custom scientific instrumentation design and fabrication (F.P.Journe Charity Fund).
-- A proteomics platform
+- A proteomics platform.
+
+These platforms are labelled and funded through [[IBiSA]]. The DAC, iGENSEQ, CENIR, and Banque ADN et Cellules together form ICM's data production and analysis chain, from sample banking and sequencing or imaging through to FAIR data management and deposit.
 
 ### Clinical Research Infrastructure
 
-- [[CIC Neurosciences]] (Inserm CIC-1422) is the Inserm and [[AP-HP]] clinical trial platform at Pitié-Salpêtrière, running approximately 80 studies per year and operating as an [[ECRIN]] node via [[F-CRIN]].
-- [[iCRIN]] is the translational clinical research programme, organised around 13 disease-area themes and backed operationally by [[CIC Neurosciences]].
+ICM's translational clinical research is organised through iCRIN (Infrastructure for Clinical Research in Neurosciences), a programme launched in 2019 around 13 disease-area themes that bridges ICM research teams with the [[AP-HP]] DMU Neurosciences clinical services at Pitié-Salpêtrière. iCRIN builds cohorts, develops biomarkers, and designs proof-of-concept studies, drawing on ICM's CENIR, Banque ADN et Cellules, and DAC platforms and using the co-located [[CIC Neurosciences]] (Inserm CIC-1422) as its operational backbone for trial conduct and regulatory support.
 
 ## Connections
 - governedBy: [[Sorbonne Universite]] (ICM has four co-governing bodies: Sorbonne Université, CNRS, Inserm, and AP-HP; CNRS and Inserm have no vault nodes and so cannot appear as wikilinks here)
 - governedBy: [[AP-HP]]
 - isPartOf: [[NeurATRIS]]
+- isPartOf: [[France Life Imaging]] (via the CENIR neuroimaging platform)
+- isPartOf: [[France Génomique]] (via the iGENSEQ sequencing platform)
+- isPartOf: [[IFB]] (via the Data Analysis Core)
+- isPartOf: [[MUDIS4LS]] (via the Data Analysis Core)
+- relatedTo: [[BBMRI-ERIC]] (the ICM biobank is a contributing node)
+- endorsedBy: [[IBiSA]] (core platforms carry the IBiSA national platform label)
+- relatedTo: [[CATI]] (hosts a CATI node managing ICM multisite cohort neuroimaging data)
+- relatedTo: [[CIC Neurosciences]] (co-located Inserm/AP-HP clinical trials platform supporting ICM translational research)
 - relatedTo: [[EBRAINS]]
-- relatedTo: [[France Life Imaging]]
 - relatedTo: [[France BioImaging]]
-- relatedTo: [[IFB]]
 - relatedTo: [[OPIDoR]] (Paris Brain Institute researchers use OPIDoR for data management planning)
+- registeredIn: [[NCBI GEO]] (ICM sequencing data from publications is deposited here)
 - memberOf: [[CURE-ND]]
 - isPartOf: [[EEG101]]
 

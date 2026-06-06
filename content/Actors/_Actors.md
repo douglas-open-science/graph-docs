@@ -47,7 +47,6 @@ This index covers entities with institutional identity: research institutes, mul
 - [[Genome of Europe]] is a Horizon Europe programme (2024–2028) building a pan-European reference genome cohort from 20+ countries, coordinated through [[BBMRI-ERIC]] national nodes with data deposited via [[EGA]] controlled access.
 - [[Human Connectome Project]] produced a landmark open MRI dataset and developed the [[CIFTI]] surface-volume format.
 - [[IBL]] (International Brain Laboratory) operates a fully open data and code model, with its Brain Wide Map dataset archived on [[DANDI Archive]] in [[NWB]] format.
-- [[iCRIN]] is the ICM programme for infrastructure and clinical research in neurosciences, coordinating clinical trial capacity across ICM hospital departments.
 - [[Lifelines]] is a three-generation Dutch population cohort and biobank enrolling approximately 167,000 participants, a founding partner of BBMRI-NL, with genomics data via [[EGA]].
 - [[Mission Lucidity]] is a Belgian neurotechnology research consortium (imec, KU Leuven, VIB, UZ Leuven) focused on decoding neurodegenerative diseases.
 - [[Netherlands Brain Bank]] (NBB) is an independent non-profit Dutch brain tissue biobank established in 1985, distributing postmortem brain tissue and neuropathological records to researchers worldwide under an open access policy.
@@ -73,9 +72,5 @@ Physical and compute service providers with institutional identity, from single-
 - [[NeurATRIS]] is the French national translational neuroscience infrastructure and the French node of [[EATRIS]], providing direct translational research services.
 
 ### Core technology platforms
-- [[Banque ADN et Cellules]] is the ICM biological resources centre for nervous system samples, providing DNA, RNA, cell lines, and biological fluids to researchers.
 - [[CATI]] (Centre d'Acquisition et de Traitement des Images) is the neuroimaging data management node of [[France Life Imaging]], providing multisite MRI quality control and data management.
-- [[CENIR]] (Centre de Neuroimagerie de Recherche) is the ICM-APHP shared MRI/PET/EEG facility providing human neuroimaging for research studies.
 - [[CIC Neurosciences]] is the INSERM-APHP Clinical Investigation Centre for Neurosciences at Pitié-Salpêtrière.
-- [[DAC]] (Data Analysis Core) is the ICM bioinformatics and biostatistics core platform providing analysis support across ICM research teams.
-- [[iGENSEQ]] is the ICM next-generation sequencing platform providing high-throughput sequencing services for neuroscience research projects.

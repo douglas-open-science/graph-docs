@@ -13,7 +13,6 @@ tags:
   - icm/participates
   - type/facility
   - domain/clinical
-  - domain/multimodal
 verified: true
 ---
 
@@ -25,16 +24,15 @@ The Centre d'Investigation Clinique Neurosciences (CIC-1422) is a dedicated clin
 CICs (Centres d'Investigation Clinique) are a national network created in 1992 by Inserm and the French Ministry of Health (DGOS) to bridge fundamental research and clinical application within university hospitals. The Pitié-Salpêtrière CIC Neurosciences is the neurology-specialist node of this network, one of ~30 CICs across France, and the French local partner of [[ECRIN]] (European Clinical Research Infrastructure Network) via [[F-CRIN]].
 
 ## Role and Activities
-The CIC-1422 supports approximately 80 clinical studies per year, approximately half of which are therapeutic trials (Phase I/II/III). It provides regulatory and ethics support including preparation of CTA (Clinical Trial Authorisation) files for ANSM, CPP ethics submissions, and CTIS coordination. It acts as the interface between academic [[Paris Brain Institute|ICM]] researchers (as investigators) and pharmaceutical or biotech sponsors. The CIC provides access to the Pitié-Salpêtrière neurology ward and [[Paris Brain Institute|ICM]] cohort populations for patient recruitment. It works with [[NeurATRIS]] on Phase I/II trial endpoints for neurological biotherapies. Clinical trial data is captured via [[REDCap]] and [[CleanWEB]] and structured to [[CDISC]] standards for regulatory submissions.
+The CIC-1422 supports approximately 80 clinical studies per year, approximately half of which are therapeutic trials (Phase I/II/III). It provides regulatory and ethics support including preparation of CTA (Clinical Trial Authorisation) files for ANSM, CPP ethics submissions, and CTIS coordination. It acts as the interface between academic [[Paris Brain Institute|ICM]] researchers (as investigators) and pharmaceutical or biotech sponsors. The CIC provides access to the Pitié-Salpêtrière neurology ward and [[Paris Brain Institute|ICM]] cohort populations for patient recruitment. It is the operational backbone for ICM's iCRIN translational research programme. It works with [[NeurATRIS]] on Phase I/II trial endpoints for neurological biotherapies. Clinical trial data is captured via [[REDCap]] and [[CleanWEB]] and structured to [[CDISC]] standards for regulatory submissions.
 
 ## Governance and Network
 The CIC-1422 is under dual supervision by Inserm (scientific governance) and AP-HP (operational and financial). It is part of [[F-CRIN]], the French national partner of [[ECRIN]], with CIC-1422 as one of F-CRIN's neuroscience nodes.
 
 ## Connections
-- operatedBy: [[Paris Brain Institute]]
-- relatedTo: [[AP-HP]] (co-governing partner of CIC-1422; patients recruited from AP-HP neurology services at Pitié-Salpêtrière)
+- governedBy: [[AP-HP]] (CIC-1422 is co-governed by Inserm and AP-HP; Inserm has no vault node and so cannot appear as a wikilink here)
+- relatedTo: [[Paris Brain Institute]] (CIC-1422 is co-located in the ICM building and supports ICM translational research, including the iCRIN programme, as its operational trials backbone)
 - relatedTo: [[NeurATRIS]] (CIC-1422 supports NeurATRIS Phase I/II trial endpoints for neurological biotherapies)
-- relatedTo: [[iCRIN]] (iCRIN uses CIC-1422 as its operational backbone for trial conduct and regulatory support)
 - isPartOf: [[F-CRIN]]
 - isPartOf: [[ECRIN]]
 - implements: [[REDCap]]

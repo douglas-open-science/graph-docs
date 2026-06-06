@@ -44,6 +44,7 @@ Cross-domain tools for data management planning, persistent identification, and 
 Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related modalities.
 
 - [[ANC]] (Austrian NeuroCloud) is a FAIR-enabling open repository for neurocognitive research data at the University of Salzburg, [[BIDS]]- and [[HED]]-compliant, registered on [[re3data]], and the first official European [[Neurobagel]] federated search node.
+- [[AfNiA]] (African Neuroimaging Archive) is a [[CAMERA]] initiative building an open archive of annotated brain MRI from across Africa, beginning in Nigeria, currently in development with its first datasets publicly released.
 - [[C-BIG]] is the Montreal Neurological Institute's open science repository for clinical, neuroimaging, genomic, and biospecimen data, built on [[LORIS]] and part of [[TOSI]].
 - [[EBRAINS]] is the EU brain research infrastructure supporting [[BIDS]], [[NWB]], and [[openMINDS]], with brain atlas services and simulation environments.
 - [[NEMAR]] is an open-access EEG, MEG, and iEEG data portal that automatically mirrors datasets from [[OpenNeuro]] and adds HPC processing via the Neuroscience Gateway.
