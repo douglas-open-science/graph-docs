@@ -262,8 +262,8 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     .force("center", forceCenter().strength(centerForce))
     .force("link", forceLink(graphData.links).distance(linkDistance))
     .force("collide", forceCollide<NodeData>((n) => nodeRadius(n)).iterations(3))
-    .force("x", forceX(0).strength(0.12))   // gravity — keeps disconnected nodes centred and pulls clusters inward
-    .force("y", forceY(0).strength(0.12))
+    .force("x", forceX(0).strength(0.02))   // gravity — keeps disconnected nodes centred and pulls clusters inward
+    .force("y", forceY(0).strength(0.02))
 
   const radius = (Math.min(width, height) / 2) * 0.8
   if (enableRadial) simulation.force("radial", forceRadial(radius).strength(0.2))
