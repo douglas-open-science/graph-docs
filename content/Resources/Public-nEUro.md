@@ -23,6 +23,7 @@ Public-nEUro is a European open-access repository for human brain imaging data, 
 Deposit of fully anonymised data is free. Additional services including curation support and multi-year data administration carry fees. Embargo is supported on request. Funding runs through 2027.
 
 ## Connections
+- producedBy: [[NRU Copenhagen]] (NRU developed and operates Public-nEUro)
 - requires: [[BIDS]]
 - relatedTo: [[OpenNeuro]] (companion repository for fully open CC0 data; GDPR-restricted data routes here instead)
 - implements: [[GDPR]]

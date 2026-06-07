@@ -93,6 +93,8 @@ International bodies that govern technical data standards, interoperability fram
 - [[ReproNim]] develops shared reproducibility infrastructure including [[NIDM]], ReproIn, and [[DataLad]], funded by NIH.
 - [[The Turing Way]] is a community-led open handbook covering reproducible research, project design, collaboration, and research ethics, originally developed at the Alan Turing Institute.
 
+- [[SNSF Open Science Policy]] is the Swiss National Science Foundation's open science mandate, requiring data management plans and FAIR-aligned open data sharing from 2017 and immediate open access to publications from 2020; the SNSF is a [[cOAlition S]] Plan S signatory.
+
 ## Research alliances and funding frameworks
 Multi-institute alliances, transnational funding programmes, and clinical research consortia.
 
@@ -107,6 +109,8 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 - [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration.
 - [[MUDIS4LS]] is an [[IFB]]-coordinated funded project building FAIR digital infrastructure for French life sciences.
 - [[YODA Project]] (Yale Open Data Access) is an independent academic programme that takes independent jurisdiction over access decisions for clinical trial data, removing conflicts of interest between data holders and requesting researchers.
+
+- [[SPHN]] (Swiss Personalized Health Network) is a national Swiss data infrastructure initiative making clinical health data from six university hospitals interoperable for research, with 700,000+ consented patients, aligned with [[HL7 FHIR]] and the [[EHDS]], and operating the Swiss node of the Federated European Genome-phenome Archive via [[SIB]].
 
 ## Working groups
 Sub-bodies and expert groups operating within larger standards organisations or infrastructures.

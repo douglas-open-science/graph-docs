@@ -88,6 +88,8 @@ Tools and platforms for managing, harmonising, and federating neuroscience datas
 - [[Data Stewardship Wizard]] (DSW) is an open-source ELIXIR-developed tool for structured DMP creation using knowledge models, with DSW@IFB as the French life sciences instance operated by [[IFB]].
 - [[FAIR-Checker]] is an IFB-developed online tool for assessing the FAIRness of web-accessible research resources, registered as an ELIXIR service and processing ~115,000 evaluations per month.
 - [[Madbot]] (Metadata And Data Brokering Online Tool) is an IFB-developed web application for FAIR-compliant metadata management and automated data submission to open repositories.
+- [[Bonsai]] is an open-source event-based data acquisition and experimental control framework for neuroscience, developed at the Champalimaud Centre for the Unknown, natively integrating Neuropixels probes and outputting data for deposit to [[DANDI Archive]] in [[NWB]] format.
+- [[SND]] (Swedish National Data Service) is Sweden's national research data repository funded by the Swedish Research Council and nine universities, providing data discovery, DOI assignment, deposit, and long-term preservation services across all research disciplines.
 - [[DataLad]] is a distributed data management system providing version control and provenance tracking for large research datasets.
 - [[JATOS]] (Just Another Tool for Online Studies) is an open-source server platform for hosting and managing online behavioural studies, with direct export to [[OSF]].
 - [[OpenSesame]] is an open-source graphical experiment builder for cognitive neuroscience, with an OSWeb component for deploying studies online via [[JATOS]].

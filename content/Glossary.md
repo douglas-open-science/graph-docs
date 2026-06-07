@@ -69,6 +69,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Baromètre Français de la Science Ouverte | [[Barometre Science Ouverte]] |
 | Base Nationale de Données Maladies Rares | [[BNDMR]] |
 | BBMRI | [[BBMRI-ERIC\|Biobanking and Biomolecular Resources Research Infrastructure]] |
+| Blue Brain Project | [[Open Brain Institute\|Open Brain Institute (OBI / Blue Brain Project legacy)]] |
+| BBP | [[Open Brain Institute\|Open Brain Institute]] |
+| Bgee | [[SIB\|SIB Swiss Institute of Bioinformatics]] |
 | BfDI | [[BfDI\|Bundesbeauftragter für den Datenschutz und die Informationsfreiheit]] |
 | Bundesbeauftragter für den Datenschutz und die Informationsfreiheit | [[BfDI]] |
 | BBMRI-ERIC | [[BBMRI-ERIC\|Biobanking and Biomolecular Resources Research Infrastructure]] |
@@ -96,6 +99,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | BrainCODE | [[Brain-CODE]] |
 | BrainLife | [[BrainLife.io]] |
 | BrainLife.io | [[BrainLife.io]] |
+| Bonsai | [[Bonsai\|Bonsai (open-source neuroscience acquisition framework)]] |
+| Bonsai framework | [[Bonsai]] |
 | BrainVision | [[BrainVision\|BrainVision Data Format]] |
 | BrainVision Core Data Format | [[BrainVision]] |
 | BrainVision Data Format | [[BrainVision]] |
@@ -201,6 +206,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | DCCN | [[Donders Institute]] |
 | dbGaP | [[dbGaP\|Database of Genotypes and Phenotypes]] |
 | dbSNP | [[dbSNP\|NCBI Database of Single Nucleotide Polymorphisms]] |
+| deCODE genetics | [[deCODE genetics]] |
+| deCODE | [[deCODE genetics]] |
 | DDBJ | [[DDBJ\|DNA Data Bank of Japan]] |
 | de.NBI | [[de.NBI\|German Network for Bioinformatics Infrastructure]] |
 | deNBI | [[de.NBI]] |
@@ -220,7 +227,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | DORA | [[DORA\|San Francisco Declaration on Research Assessment]] |
 | DORANum | [[OPIDoR]] |
 | DMP | Data management plan. Tools: [[OPIDoR]] (France/ANR), [[DMPTool]] (US), [[DMP Online]] (UK), [[Data Stewardship Wizard]] (life sciences/ELIXIR). |
+| Dementias Platform UK | [[DPUK\|Dementias Platform UK]] |
 | DMP OPIDoR | [[OPIDoR]] |
+| DPUK | [[DPUK\|Dementias Platform UK]] |
 | Dublin Core | [[Dublin Core\|Dublin Core Metadata Initiative]] |
 | Dublin Core Metadata Initiative | [[Dublin Core]] |
 | DZNE | [[DZNE\|German Centre for Neurodegenerative Diseases]] |
@@ -305,6 +314,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | FLI | [[France Life Imaging]] |
 | FNSO | [[Ouvrir la Science\|Plan National pour la Science Ouverte]] |
 | foundingGIDE | [[foundingGIDE\|Global Image Data Ecosystem]] |
+| FinnGen | [[FinnGen]] |
+| Flanders Institute for Biotechnology | [[VIB\|VIB]] |
 | FDPIC | [[FDPIC\|Federal Data Protection and Information Commissioner]] |
 | Federal Commissioner for Data Protection and Freedom of Information | [[BfDI]] |
 | Federal Data Protection and Information Commissioner | [[FDPIC]] |
@@ -355,6 +366,10 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | HED | [[HED\|Hierarchical Event Descriptors]] |
 | Hierarchical Event Descriptors | [[HED]] |
 | Huma-Num | [[Huma-Num]] |
+| Human Protein Atlas | [[Human Protein Atlas]] |
+| Human Technopole | [[Human Technopole]] |
+| HPA | [[Human Protein Atlas\|Human Protein Atlas]] |
+| HT | [[Human Technopole\|Human Technopole]] |
 | Human Brain Project | [[Human Brain Project]] |
 | Human Connectome Project | [[Human Connectome Project]] |
 | Human Phenotype Ontology | [[HPO]] |
@@ -362,6 +377,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | HL7 FHIR | [[HL7 FHIR\|Fast Healthcare Interoperability Resources]] |
 | HPO | [[HPO\|Human Phenotype Ontology]] |
 | htslib formats | [[SAM-BAM-CRAM]] |
+| Kavli Institute for Systems Neuroscience | [[KISN\|Kavli Institute for Systems Neuroscience]] |
+| KISN | [[KISN\|Kavli Institute for Systems Neuroscience]] |
+| KTH | [[SciLifeLab\|SciLifeLab (Science for Life Laboratory)]] |
 | i2b2 | [[i2b2\|Informatics for Integrating Biology and the Bedside]] |
 | IBiSA | [[IBiSA\|Infrastructures en Biologie Santé et Agronomie]] |
 | IBL | [[IBL\|International Brain Laboratory]] |
@@ -458,6 +476,18 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | National Health Data System | [[SNDS]] |
 | National Research Data Infrastructure for Neuroscience | [[NFDI Neuroscience]] |
 | NBO | [[NBO\|Neurobehavior Ontology]] |
+| NRU | [[NRU Copenhagen\|Neurobiology Research Unit, Copenhagen]] |
+| NRU Copenhagen | [[NRU Copenhagen]] |
+| Neurobiology Research Unit | [[NRU Copenhagen]] |
+| OpenNeuroPET | [[NRU Copenhagen\|Neurobiology Research Unit, Copenhagen]] |
+| NBIS | [[SciLifeLab\|SciLifeLab (NBIS / ELIXIR-SE)]] |
+| NERF | [[NERF\|Neuro-Electronics Research Flanders]] |
+| Neuro-Electronics Research Flanders | [[NERF]] |
+| Netherlands Institute for Neuroscience | [[Netherlands Institute for Neuroscience]] |
+| NIN | [[Netherlands Institute for Neuroscience\|Netherlands Institute for Neuroscience (NIN)]] |
+| NORBRAIN | [[NORBRAIN\|Norwegian Brain Initiative]] |
+| Norwegian Brain Initiative | [[NORBRAIN]] |
+| EBRAINS Norway | [[NORBRAIN]] |
 | NBB | [[Netherlands Brain Bank]] |
 | NCBI ClinVar | [[ClinVar]] |
 | NCBI Database of Single Nucleotide Polymorphisms | [[dbSNP]] |
@@ -522,6 +552,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | OASIS | [[OASIS\|Open Access Series of Imaging Studies]] |
 | OASIS Brains | [[OASIS]] |
 | OASIS-3 | [[OASIS]] |
+| OBI | [[Open Brain Institute\|Open Brain Institute]] |
+| Open Brain Institute | [[Open Brain Institute]] |
 | OBC | [[Open Brain Consent]] |
 | OBO | [[OBO Foundry\|Open Biological and Biomedical Ontology Foundry]] |
 | OBO Foundry | [[OBO Foundry\|Open Biological and Biomedical Ontology Foundry]] |
@@ -632,6 +664,23 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | RTmfm | [[RTmfm\|Réseau Thématique de Microscopie Fonctionnelle Multi-échelles]] |
 | RxNorm | [[RxNorm]] |
 | Sage Bionetworks | [[Synapse AMP-AD]] |
+| Sainsbury Wellcome Centre | [[Sainsbury Wellcome Centre]] |
+| SWC (Sainsbury Wellcome Centre) | [[Sainsbury Wellcome Centre]] |
+| SciLifeLab | [[SciLifeLab\|SciLifeLab (Science for Life Laboratory)]] |
+| Science for Life Laboratory | [[SciLifeLab]] |
+| SIB | [[SIB\|SIB Swiss Institute of Bioinformatics]] |
+| SIB Swiss Institute of Bioinformatics | [[SIB]] |
+| Spinoza Centre for Neuroimaging | [[Spinoza Centre for Neuroimaging]] |
+| Spinoza Centre | [[Spinoza Centre for Neuroimaging]] |
+| SPHN | [[SPHN\|Swiss Personalized Health Network]] |
+| Swiss Personalized Health Network | [[SPHN]] |
+| Swiss FEGA | [[SPHN\|Swiss Personalized Health Network]] |
+| SND | [[SND\|Swedish National Data Service]] |
+| Swedish National Data Service | [[SND]] |
+| SNSF | [[SNSF Open Science Policy\|Swiss National Science Foundation Open Science Policy]] |
+| Swiss National Science Foundation | [[SNSF Open Science Policy]] |
+| SNSF Open Science Policy | [[SNSF Open Science Policy]] |
+| Scandinavia | [[Scandinavia\|Scandinavia and Nordic Countries]] |
 | SAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
 | SAM-BAM-CRAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
 | San Francisco Declaration on Research Assessment | [[DORA]] |
@@ -689,11 +738,15 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Virtual Epileptic Patient | [[EPINOV]] |
 | VIVLI | [[VIVLI\|Center for Global Clinical Research Data]] |
 | Vocabulary | [[Vocabulary]] |
+| VIB | [[VIB\|VIB (Flanders Institute for Biotechnology)]] |
 | Vrije Universiteit | [[Vrije Universiteit Amsterdam]] |
 | Vrije Universiteit Amsterdam | [[Vrije Universiteit Amsterdam]] |
 | VRS | [[VRS\|Variation Representation Specification]] |
 | VU | [[Vrije Universiteit Amsterdam]] |
 | VU Amsterdam | [[Vrije Universiteit Amsterdam]] |
+| Wellcome Sanger Institute | [[Wellcome Sanger Institute]] |
+| Sanger | [[Wellcome Sanger Institute]] |
+| WSI | [[Wellcome Sanger Institute]] |
 | W3C DCAT | [[DCAT\|Data Catalog Vocabulary]] |
 | W3C PROV Ontology | [[PROV-O]] |
 | W3C Provenance Ontology | [[PROV-O]] |

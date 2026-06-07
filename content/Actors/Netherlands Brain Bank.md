@@ -28,6 +28,7 @@ The Netherlands Brain Bank (NBB) is an independent non-profit organisation estab
 Researchers apply for tissue and data via the NBB website or through the e-NBB portal. All requests are subject to a material transfer agreement reviewed by the NBB ethics committee. Anonymised clinical and neuropathological records accompany each tissue request. Genomics data via the NND are available to registered researchers under separate access conditions set for each dataset.
 
 ## Connections
+- operatedBy: [[Netherlands Institute for Neuroscience]] (NIN hosts the NBB and provides its governance and laboratory infrastructure)
 - relatedTo: [[Donders Institute]] (tissue source for neuroscience research at Dutch academic institutions)
 
 ## Resources

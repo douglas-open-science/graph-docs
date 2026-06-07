@@ -29,6 +29,10 @@ Open science infrastructure and policy by country or region.
 - [[Japan]]: the national brain mapping programme and genomic data infrastructure.
 - [[Netherlands]]: the formulation of the FAIR Principles and the early institutional open data policies that shaped the field.
 - [[North America]]: NIH BRAIN Initiative-funded open data platforms and the Canadian federated open neuroscience infrastructure.
+- [[Belgium]]: Belgian life sciences infrastructure (VIB/ELIXIR-BE), NERF and the Neuropixels electrophysiology hardware ecosystem, and the Mission Lucidity neurodegenerative disease consortium.
+- [[Scandinavia]]: Nordic neuroscience infrastructure spanning Norway (NORBRAIN/KISN), Sweden (SciLifeLab/HPA), Finland (FinnGen), Denmark (NRU Copenhagen/Public-nEUro), and Iceland (deCODE).
+- [[Sweden]]: SciLifeLab national life science infrastructure, the Human Protein Atlas, the Swedish National Data Service (SND), and Swedish open science policy.
+- [[Switzerland]]: Swiss simulation neuroscience (Blue Brain Project / Open Brain Institute), ELIXIR-CH (SIB), and the Swiss Personalized Health Network.
 - [[United Kingdom]]: UK open access policy, NHS-linked health data infrastructure, and the neurodegenerative disease research network.
 
 ## Data modalities

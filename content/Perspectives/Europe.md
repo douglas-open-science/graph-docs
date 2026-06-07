@@ -43,4 +43,6 @@ The core of European life sciences infrastructure is organised through the [[ESF
 
 [[CURE-ND]] links [[Paris Brain Institute]], [[DZNE]], [[Mission Lucidity]], and [[UK DRI]] for joint neurodegenerative disease research. [[JPND]] coordinates EU Member States for transnational neurodegenerative disease research funding. [[EEG101]] (COST Action CA24148) is a COST-funded European network launched in 2025 to standardise EEG methodology and build open-science infrastructure for EEG research across Europe and beyond.
 
+For country-specific open science policy, infrastructure, and neuroscience actors, see the dedicated perspective pages: [[France]], [[Germany]], [[Netherlands]], [[United Kingdom]], [[Switzerland]], [[Belgium]], [[Sweden]], and [[Scandinavia]].
+
 For the interoperability standards connecting national health data platforms and clinical data warehouses across the EU, see [[Health]].
