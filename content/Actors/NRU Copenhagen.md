@@ -17,7 +17,7 @@ last_reviewed: 2026-06-06
 # NRU Copenhagen — Neurobiology Research Unit
 
 ## Overview
-The Neurobiology Research Unit (NRU) is a neuroimaging research unit at Copenhagen University Hospital (Rigshospitalet), founded in 1994 and focused on in vivo brain imaging with a strong emphasis on PET neurochemistry and its relationship to psychiatric and neurological conditions. NRU is the originating institution of [[Public-nEUro]], the GDPR-compliant European open-access brain imaging repository funded by the Novo Nordisk Foundation, and of the OpenNeuroPET initiative, which produced the PET extension to [[BIDS]] (the PET BEP009) and the open-source PET2BIDS conversion tool. NRU is therefore the primary driver of open PET neuroimaging data sharing infrastructure in Europe and has established Denmark as the institutional home of the only GDPR-compliant open human brain imaging repository operating within the EU at scale.
+The Neurobiology Research Unit (NRU) is a neuroimaging research unit at Copenhagen University Hospital (Rigshospitalet), founded in 1994 and focused on in vivo brain imaging with an emphasis on PET neurochemistry and its relationship to psychiatric and neurological conditions. NRU originated [[Public-nEUro]], the GDPR-compliant European open-access brain imaging repository funded by the Novo Nordisk Foundation, and the OpenNeuroPET initiative, which produced the PET extension to [[BIDS]] (BEP009) and the open-source PET2BIDS conversion tool.
 
 ## Connections
 - relatedTo: [[Public-nEUro]] (NRU originated and operates the Public-nEUro repository)

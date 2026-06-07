@@ -23,7 +23,6 @@ The Sainsbury Wellcome Centre is a dedicated systems neuroscience research insti
 - relatedTo: [[NWB]] (BrainGlobe pipelines used in NWB-compatible workflows; SWC co-hosted NeuroDataShare 2023)
 - relatedTo: [[BIDS]] (BrainGlobe data organisation conventions compatible with BIDS)
 - relatedTo: [[DANDI Archive]] (SWC lab datasets deposited to DANDI; BrainGlobe is used as a downstream analysis tool for DANDI electrophysiology data)
-- relatedTo: [[OpenSourceBrain]] (computational model sharing community overlapping with BrainGlobe user base)
 - relatedTo: [[KISN]] (BrainGlobe named partner; shared electrophysiology tool ecosystem)
 
 ## Resources

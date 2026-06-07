@@ -19,9 +19,6 @@ last_reviewed: 2026-06-06
 ## Overview
 Dementias Platform UK is an MRC-funded platform providing researchers with secure access to data from over 3 million participants drawn from more than 42 longitudinal cohort studies, operated from the University of Oxford. It is the primary UK infrastructure for neurodegenerative disease cohort data aggregation, connecting datasets spanning brain imaging, genomics, cognitive testing, and linked health records within a Trusted Research Environment that allows analysis without data leaving a secure enclave. The Data Portal uses FAIR-aligned principles and OMOP CDM-compatible harmonisation so that cohort data can be queried and pooled across studies.
 
-## Services
-The DPUK Data Portal provides a standardised application and access workflow for approved researchers. Cohort datasets are harmonised to common variable definitions and a subset are linked to NHS records via HDR UK infrastructure. A training and capacity-building strand supports researcher engagement with clinical cohort data reuse across the UK dementia research community.
-
 ## Connections
 - implements: [[OMOP CDM]] (data harmonisation across cohort studies)
 - relatedTo: [[HDR UK]] (NHS record linkage and health data infrastructure)

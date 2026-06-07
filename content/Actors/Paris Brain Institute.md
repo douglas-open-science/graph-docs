@@ -44,7 +44,7 @@ Of these, [iGenSeq](https://parisbraininstitute.org/igenseq-genome-sequencing-pl
 ICM's translational clinical research is organised through iCRIN (Infrastructure for Clinical Research in Neurosciences), a programme launched in 2019 around 13 disease-area themes that bridges ICM research teams with the [[AP-HP]] DMU Neurosciences clinical services at Pitié-Salpêtrière. iCRIN builds cohorts, develops biomarkers, and designs proof-of-concept studies, drawing on ICM's CENIR, Banque ADN et Cellules, and DAC platforms and using the co-located [[CIC Neurosciences]] (Inserm CIC-1422) as its operational backbone for trial conduct and regulatory support.
 
 ## Connections
-- governedBy: [[Sorbonne Universite]] (ICM has four co-governing bodies: Sorbonne Université, CNRS, Inserm, and AP-HP; CNRS and Inserm have no vault nodes and so cannot appear as wikilinks here)
+- governedBy: [[Sorbonne Universite]] (ICM has four co-governing bodies: Sorbonne Université, CNRS, Inserm, and AP-HP)
 - governedBy: [[AP-HP]]
 - isPartOf: [[NeurATRIS]]
 - isPartOf: [[France Life Imaging]] (via the CENIR neuroimaging platform)
@@ -57,7 +57,6 @@ ICM's translational clinical research is organised through iCRIN (Infrastructure
 - relatedTo: [[CIC Neurosciences]] (co-located Inserm/AP-HP clinical trials platform supporting ICM translational research)
 - relatedTo: [[EBRAINS]]
 - relatedTo: [[France BioImaging]]
-- relatedTo: [[OPIDoR]] (Paris Brain Institute researchers use OPIDoR for data management planning)
 - registeredIn: [[NCBI GEO]] (ICM sequencing data from publications is deposited here)
 - memberOf: [[CURE-ND]]
 - isPartOf: [[EEG101]]

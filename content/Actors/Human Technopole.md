@@ -18,13 +18,12 @@ last_reviewed: 2026-06-06
 # Human Technopole
 
 ## Overview
-Human Technopole is an Italian government-funded life sciences research institute established in 2018 on the former Expo 2015 site at the MIND Milano Innovation District, with a mission to advance human health research through large-scale genomics, structural biology, computational biology, and data science. Its Neurogenomics Research Centre conducts single-cell brain atlas work and deposits data to CELLxGENE and NeMO Archive as a Human Cell Atlas member. From 2024 onwards, the institute operates five National Facilities open to Italian researchers on a competitive access basis: Genomics, Advanced Light Imaging, Genome Engineering, Structural Biology, and Data Handling. The Data Handling facility provides FAIR data management infrastructure for the Italian life sciences research community, positioning Human Technopole as Italy's emerging national bioscience infrastructure hub.
+Human Technopole is an Italian government-funded life sciences research institute established in 2018 on the former Expo 2015 site at the MIND Milano Innovation District. Its Neurogenomics Research Centre conducts single-cell brain atlas work and deposits data to CELLxGENE and NeMO Archive as a Human Cell Atlas member. From 2024 the institute operates five National Facilities open to Italian researchers on a competitive access basis: Genomics, Advanced Light Imaging, Genome Engineering, Structural Biology, and Data Handling.
 
 ## Connections
 - registeredIn: [[CELLxGENE]] (single-cell brain transcriptomics datasets from the Neurogenomics Research Centre)
 - relatedTo: [[NeMO Archive]] (brain multi-omics data deposited as part of Human Cell Atlas contributions)
 - implements: [[AnnData]] (primary single-cell data format used in Neurogenomics Research Centre pipelines)
-- relatedTo: [[EGA]] (controlled-access genomic data from national facility programmes)
 
 ## Resources
 - https://humantechnopole.it
