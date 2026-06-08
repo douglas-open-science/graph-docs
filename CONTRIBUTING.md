@@ -246,6 +246,12 @@ last_reviewed:          # ISO date YYYY-MM-DD; set alongside verified: true
 <!-- Single prose paragraph, 3–6 sentences.
      Cover: what the entity is, who runs it, founding context,
      core purpose, and why it matters for open neuroscience.
+     State the open-neuroscience relevance explicitly and early (first
+     two sentences), not buried at the end or left implicit. The reader
+     should know why this entity is in scope before the detail arrives.
+     Do this WITHOUT meta-language about the vault itself: write about the
+     entity's role in the open neuroscience ecosystem, never "this node",
+     "this vault", "included here because", "tracked as", or similar.
      No bullet points. No blank lines splitting the paragraph. -->
 
 ## [Optional descriptive section]
@@ -463,6 +469,8 @@ Wikilinks in the Overview and descriptive sections are permitted only when the t
 - [ ] Overview is a single prose paragraph (no blank line splitting it)
 - [ ] Overview contains no bullet lists
 - [ ] Overview is 3–6 sentences covering: what, who, founding context, core purpose, and relevance to open neuroscience
+- [ ] Open-neuroscience relevance is stated explicitly and early (within the first two sentences), not buried late or left implicit for the reader to infer
+- [ ] Relevance is conveyed through the entity's role in the ecosystem, with no meta-language about the vault itself ("this node", "this vault", "included because", "tracked as", "belongs in the graph")
 
 **Bullet lists**
 - [ ] Every bullet item is a complete sentence

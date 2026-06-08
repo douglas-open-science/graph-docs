@@ -18,7 +18,7 @@ last_reviewed: 2026-06-01
 # Sorbonne Université
 
 ## Overview
-Sorbonne Université is one of France's largest research-intensive universities, formed in 2018 through the merger of Paris-Sorbonne (Paris IV) and Pierre et Marie Curie University (UPMC / Paris VI), with 55,000+ students and 6,000+ researchers as of 2024. It is a founding and governing member of [[Paris Brain Institute]], alongside [[CNRS Open Science]], [[Inserm Open Science]], and [[AP-HP]], hosting the Faculty of Medicine at Pitié-Salpêtrière and the Faculty of Science and Engineering. It holds a formalised open science policy commitment structured across open access, research assessment reform, data management, and research integrity.
+Sorbonne Université is one of France's largest research-intensive universities, formed in 2018 through the merger of Paris-Sorbonne (Paris IV) and Pierre et Marie Curie University (UPMC / Paris VI), with 55,000+ students and 6,000+ researchers as of 2024. It holds a formalised open science policy commitment structured across open access, research assessment reform, data management, and research integrity.
 
 ## Open Science Policy
 
@@ -42,7 +42,7 @@ Sorbonne Université aligns with the [[ECoC]] (ALLEA European Code of Conduct fo
 
 ## Governance and research structures
 
-Sorbonne Université is one of the five founding and supervising institutions of [[Paris Brain Institute]], contributing academic staff positions, doctoral programme infrastructure, and the clinical research context through the Faculty of Medicine at Pitié-Salpêtrière. [[Institut de Myologie]], housed at Pitié-Salpêtrière, is a joint Inserm unit specialising in neuromuscular diseases and one of Sorbonne's principal neuroscience-adjacent research structures. Clinical research is organised through the APHP.Sorbonne Université partnership with [[AP-HP]]. Multiple joint CNRS/Inserm UMR research units are hosted across Sorbonne campuses, spanning neuroscience, genetics, and translational medicine.
+Sorbonne Université contributes academic staff positions, doctoral programme infrastructure, and clinical research context through its Faculty of Medicine at Pitié-Salpêtrière. [[Institut de Myologie]], housed at Pitié-Salpêtrière, is a joint Inserm unit specialising in neuromuscular diseases and one of Sorbonne's principal neuroscience-adjacent research structures. Clinical research is organised through the APHP.Sorbonne Université partnership with [[AP-HP]]. Multiple joint CNRS/Inserm UMR research units are hosted across Sorbonne campuses, spanning neuroscience, genetics, and translational medicine, each operating under the open science policies of its supervising bodies ([[CNRS Open Science]] and [[Inserm Open Science]]).
 
 ## Connections
 - relatedTo: [[DORA]] (Sorbonne Université signed DORA in April 2022)
