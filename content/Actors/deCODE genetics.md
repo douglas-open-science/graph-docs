@@ -17,10 +17,10 @@ last_reviewed: 2026-06-06
 # deCODE genetics
 
 ## Overview
-deCODE genetics is a genomics research institute and biopharmaceutical company based in Reykjavík, Iceland, founded in 1996 and acquired by Amgen in 2012. As an Amgen subsidiary, it operates with its own wet laboratory, bioinformatics team, and an ongoing programme of peer-reviewed publication. deCODE has whole-genome sequenced over 60% of the Icelandic adult population, one of the highest per-capita genomic coverage rates globally, exploiting a population structure arising from Iceland's historical demographic isolation. Its neurological and psychiatric genetics output includes findings on the genetics of Alzheimer's disease, schizophrenia, autism spectrum conditions, and depression. GWAS summary statistics are released openly following publication. Variant-level data are deposited to EVA and dbSNP, and deCODE contributed to the normative framework of the 1+MG initiative.
+deCODE genetics is a genomics research institute in Reykjavík, Iceland, founded in 1996 and now an Amgen subsidiary, that releases GWAS summary statistics openly for neurological and psychiatric phenotypes derived from a whole-genome sequenced cohort covering over 60% of the Icelandic adult population. Variant-level data are deposited to EVA and dbSNP, and deCODE contributed to the normative framework of the 1+MG initiative. As an Amgen subsidiary, it operates with its own wet laboratory and bioinformatics team. Individual-level data are controlled-access via Amgen and are not available through open repositories.
 
 ## Notable datasets
-GWAS summary statistics are downloadable from the deCODE website and, for some studies, from European archives. Individual-level data are controlled-access via Amgen and are not available through open repositories.
+GWAS summary statistics are downloadable from the deCODE website and, for some studies, from European archives.
 
 ## Connections
 - registeredIn: [[EVA]] (open-access Icelandic variant data deposited to the European Variation Archive)

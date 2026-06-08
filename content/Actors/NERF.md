@@ -16,7 +16,7 @@ last_reviewed: 2026-06-06
 # NERF — Neuro-Electronics Research Flanders
 
 ## Overview
-Neuro-Electronics Research Flanders is an independent academic research centre founded in 2011 in Leuven as a collaboration between imec, KU Leuven, and VIB. NERF studies neuronal circuit architecture and function using electrophysiology, imaging, and optogenetics. It co-developed the Neuropixels probe series with imec, HHMI Janelia Research Campus, the Allen Institute for Brain Science, and UCL: high-density silicon electrophysiology probes now used in over 400 labs globally. Datasets collected with Neuropixels probes are deposited to DANDI Archive in NWB format, and NERF has also co-developed the open-source functional ultrasound platform OpenfUS.
+Neuro-Electronics Research Flanders is an independent academic research centre in Leuven, founded in 2011 by imec, KU Leuven, and VIB, best known for co-developing the Neuropixels probe series: high-density silicon electrophysiology probes now used in over 400 labs globally whose datasets are deposited to DANDI Archive in NWB format. NERF studies neuronal circuit architecture and function using electrophysiology, imaging, and optogenetics, and has also co-developed the open-source functional ultrasound platform OpenfUS.
 
 ## Connections
 - relatedTo: [[DANDI Archive]] (Neuropixels probe data from NERF and partner labs deposited in NWB format)

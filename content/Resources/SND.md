@@ -17,7 +17,7 @@ last_reviewed: 2026-06-06
 # SND — Swedish National Data Service
 
 ## Overview
-The Swedish National Data Service is Sweden's national research data infrastructure for discovery, deposit, and long-term preservation of research data across all disciplines, funded by the Swedish Research Council (VR) and operated as a consortium of nine major Swedish universities. SND provides data discovery through a national catalogue with DOI assignment, secure long-term storage, and a Life Sciences Data Station serving biomedical and neuroscience researchers. It operates within the SciLifeLab national infrastructure ecosystem for life sciences and is aligned with the Swedish Research Council's FAIR data mandate and with EOSC services.
+The Swedish National Data Service is Sweden's national repository for research data deposit, discovery, and long-term preservation, providing DOI assignment and a Life Sciences Data Station through which neuroscience datasets from Swedish labs are made openly findable and accessible. It is funded by the Swedish Research Council and operated as a consortium of nine major Swedish universities, aligned with Sweden's FAIR data mandate and the EOSC metadata catalogue.
 
 ## Connections
 - relatedTo: [[DANS]] (directly analogous national research data repository role in the Netherlands)

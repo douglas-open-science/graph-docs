@@ -18,7 +18,7 @@ last_reviewed: 2026-06-06
 # SIB — Swiss Institute of Bioinformatics
 
 ## Overview
-The SIB Swiss Institute of Bioinformatics is a Swiss non-profit federation of approximately 65 bioinformatics research and service groups across 19 national partner institutions, founded in 1998. It is Switzerland's ELIXIR node (ELIXIR-CH) and operates multiple ELIXIR Core Data Resources of direct relevance to neuroscience: Bgee (gene expression across species and tissues, including an extensive brain expression component), Cellosaurus (cell line knowledge resource), STRING (protein interaction networks), and UniProt (protein knowledgebase). SIB also coordinates the Swiss Personalized Health Network (SPHN) in collaboration with the Swiss Academy of Medical Sciences and operates BioMedIT, Switzerland's national Trusted Research Environment for sensitive health data, including the Swiss node of the Federated European Genome-phenome Archive.
+The SIB Swiss Institute of Bioinformatics is Switzerland's ELIXIR node (ELIXIR-CH) and operates several ELIXIR Core Data Resources directly relevant to neuroscience, most notably Bgee, a cross-species gene expression database with an extensive brain component. It is a non-profit federation of approximately 65 bioinformatics research and service groups across 19 national institutions, founded in 1998. SIB also coordinates the Swiss Personalized Health Network (SPHN) and operates BioMedIT, Switzerland's national Trusted Research Environment for sensitive health data, including the Swiss node of the Federated European Genome-phenome Archive.
 
 ## Connections
 - nationalNodeOf: [[ELIXIR]] (SIB is ELIXIR-CH, Switzerland's designated ELIXIR node)

@@ -17,7 +17,7 @@ last_reviewed: 2026-06-06
 # SPHN — Swiss Personalized Health Network
 
 ## Overview
-The Swiss Personalized Health Network is a national data infrastructure initiative launched in 2017 by the Swiss federal government and governed by the Swiss Academy of Medical Sciences in collaboration with SIB Swiss Institute of Bioinformatics. Its purpose is to make clinical health data from Swiss university hospitals interoperable and securely accessible for research, in compliance with Swiss data protection law and aligned with European Health Data Space requirements. SPHN covers consented patients across six university hospital sites (Basel, Bern, Geneva, Lausanne, Zurich adult, and Zurich children's). Data harmonisation uses HL7 FHIR and SNOMED CT as its primary standards. SPHN established the Swiss FEGA node, operated by a consortium including SIB, ETH Zurich, SDSC, Switch, and the Health 2030 Genome Center, which is interoperable with the European GDI infrastructure.
+The Swiss Personalized Health Network is a national Swiss initiative that makes clinical health data from six university hospitals interoperable and securely accessible for research, and operates the Swiss node of the Federated European Genome-phenome Archive (Swiss FEGA), connecting Swiss health data to the European GDI infrastructure. Launched in 2017 by the Swiss federal government and governed by the Swiss Academy of Medical Sciences with SIB, SPHN covers consented patients across hospital sites in Basel, Bern, Geneva, Lausanne, Zurich adult, and Zurich children's. Data harmonisation uses HL7 FHIR and SNOMED CT as its primary standards.
 
 ## Connections
 - implements: [[HL7 FHIR]] (primary standard for clinical data harmonisation across hospital sites)
