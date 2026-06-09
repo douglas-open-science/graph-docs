@@ -357,6 +357,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | HBP | [[Human Brain Project]] |
 | HCP | [[Human Connectome Project]] |
 | HDH | [[Health Data Hub]] |
+| HealthDCAT-AP | [[DCAT\|DCAT (HealthDCAT-AP health-sector application profile)]] |
+| Health DCAT-AP | [[DCAT\|DCAT]] |
 | HDR UK | [[HDR UK\|Health Data Research UK]] |
 | Health-RI | [[Health-RI]] |
 | Stichting Health-RI | [[Health-RI]] |
