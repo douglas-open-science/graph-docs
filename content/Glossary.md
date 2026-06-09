@@ -350,8 +350,6 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Global Alliance for Genomics and Health | [[GA4GH]] |
 | Global Federation of Reproducibility Networks | [[GFRN]] |
 | GO | [[GO\|Gene Ontology]] |
-| Groupe de Travail Gestion des Données en Microscopie | [[GT-GeDeM]] |
-| GT-GeDeM | [[GT-GeDeM\|Groupe de Travail Gestion des Données en Microscopie]] |
 | h5ad | [[AnnData\|Annotated Data (h5ad format)]] |
 | HAL | [[HAL\|Hyper Articles en Ligne]] |
 | HAL-CNRS | [[HAL]] |
@@ -651,7 +649,6 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Research Electronic Data Capture | [[REDCap]] |
 | Research Organization Registry | [[ROR]] |
 | Research Resource Identifiers | [[RRID]] |
-| Réseau Thématique de Microscopie Fonctionnelle Multi-échelles | [[RTmfm]] |
 | RGPD | [[GDPR]] |
 | RIKEN | [[RIKEN CBS\|RIKEN Center for Brain Science]] |
 | RIKEN Brain Science Institute | [[RIKEN CBS]] |
@@ -661,7 +658,6 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | ROR | [[ROR\|Research Organization Registry]] |
 | RRID | [[RRID\|Research Resource Identifiers]] |
 | Rotterdam Study | [[Rotterdam Study]] |
-| RTmfm | [[RTmfm\|Réseau Thématique de Microscopie Fonctionnelle Multi-échelles]] |
 | RxNorm | [[RxNorm]] |
 | Sage Bionetworks | [[Synapse AMP-AD]] |
 | Sainsbury Wellcome Centre | [[Sainsbury Wellcome Centre]] |

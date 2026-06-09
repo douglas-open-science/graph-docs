@@ -31,4 +31,4 @@ All datasets are freely and publicly accessible without registration or a data u
 - https://docs.dandiarchive.org (documentation)
 - https://github.com/dandi/dandi-archive (source code)
 - https://www.dandiarchive.org/handbook/ (submission handbook)
-- https://scicrunch.org/resolver/SCR_017571 ([[RRID]]: SCR_017571)
+- https://scicrunch.org/resolver/SCR_017571 (RRID: SCR_017571)

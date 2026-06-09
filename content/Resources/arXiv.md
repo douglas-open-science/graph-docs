@@ -23,13 +23,11 @@ arXiv is an open-access preprint repository established in 1991 at Los Alamos Na
 Submissions are moderated by volunteer subject-matter experts who check for scientific relevance and appropriate scope, but manuscripts are not peer reviewed. Articles are typically posted within one to two business days, with each submission and revision receiving a persistent arXiv identifier and, since 2022, a DOI. arXiv receives approximately 24,000 new submissions per month as of 2025.
 
 ## Open Science Role
-All arXiv content is freely accessible without registration or cost. Authors choose a licence at submission from options including CC BY, CC BY-SA, CC BY-NC-SA, and CC0. arXiv integrates [[ORCID]] for author attribution and assigns DOIs via [[DataCite]].
+All arXiv content is freely accessible without registration or cost. Authors choose a licence at submission from options including CC BY, CC BY-SA, CC BY-NC-SA, and CC0. arXiv integrates ORCID for author attribution and assigns DOIs via DataCite.
 
 ## Connections
 - relatedTo: [[bioRxiv]] (bioRxiv and medRxiv extended the arXiv preprint model to life and clinical sciences)
 - relatedTo: [[medRxiv]] (medRxiv extended the arXiv preprint model to clinical medicine and epidemiology)
-- implements: [[ORCID]]
-- implements: [[DataCite]]
 
 ## Resources
 - https://arxiv.org

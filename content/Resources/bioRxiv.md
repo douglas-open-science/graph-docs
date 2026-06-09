@@ -22,12 +22,10 @@ bioRxiv is a free and not-for-profit preprint server for the biological sciences
 Submissions are screened for scientific soundness and ethical compliance but are not peer reviewed. A basic screening checks for offensive content, non-scientific material, and known errors before posting, which typically occurs within 24–48 hours. Authors can submit to a journal directly from bioRxiv via affiliate journal submission systems, and many publishers accept bioRxiv DOIs as submission identifiers.
 
 ## Open Science Role
-bioRxiv is a Plan S compliant deposit route under the Rights Retention Strategy, since depositing the accepted manuscript version satisfies the [[cOAlition S]] immediate open access requirement. It integrates [[ORCID]] for author attribution. Preprint DOIs are assigned by [[DataCite]].
+bioRxiv is a Plan S compliant deposit route under the Rights Retention Strategy, since depositing the accepted manuscript version satisfies the [[cOAlition S]] immediate open access requirement. It integrates ORCID for author attribution. Preprint DOIs are assigned by DataCite.
 
 ## Connections
 - extends: [[arXiv]]
-- implements: [[ORCID]]
-- implements: [[DataCite]]
 - endorsedBy: [[cOAlition S]]
 
 ## Resources

@@ -16,7 +16,7 @@ verified: true
 # Zenodo
 
 ## Overview
-Zenodo is a general-purpose open research repository operated by CERN in partnership with [[OpenAIRE]], hosted at CERN's data centre in Geneva. Launched in 2013 and funded through successive EU Framework Programmes, it accepts any research output (datasets, software, publications, posters, presentations, and more) up to 50 GB per deposit, assigns DOIs via [[DataCite]], and provides long-term preservation backed by CERN infrastructure. Zenodo is the recommended deposit route for Horizon Europe open-access mandates and is explicitly endorsed by [[ANR Open Science Policy]], [[CNRS Open Science]], and [[Inserm Open Science]] as a compliant repository for French publicly funded research.
+Zenodo is a general-purpose open research repository operated by CERN in partnership with [[OpenAIRE]], hosted at CERN's data centre in Geneva. Launched in 2013 and funded through successive EU Framework Programmes, it accepts any research output (datasets, software, publications, posters, presentations, and more) up to 50 GB per deposit, assigns DOIs via DataCite, and provides long-term preservation backed by CERN infrastructure. Zenodo is the recommended deposit route for Horizon Europe open-access mandates and is explicitly endorsed by [[ANR Open Science Policy]], [[CNRS Open Science]], and [[Inserm Open Science]] as a compliant repository for French publicly funded research.
 
 ## Scope and Use
 Zenodo is domain-agnostic and discipline-neutral, making it particularly useful for research outputs that don't fit the scope of a specialised repository, such as software releases, supplementary datasets, preprints, and grey literature. It is widely used in neuroscience for code, small datasets, and analysis pipelines associated with publications. All deposits are versioned, allowing updates while preserving the original DOI record. Communities can be created within Zenodo to group related deposits, and the platform integrates directly with GitHub for automated software archiving with DOI assignment on each release.
@@ -34,4 +34,4 @@ Zenodo sits at the intersection of French and European open science mandates. It
 - https://about.zenodo.org (policies, principles, infrastructure)
 - https://developers.zenodo.org (REST API documentation)
 - https://zenodo.org/help (help and documentation)
-- https://scicrunch.org/resolver/SCR_004129 ([[RRID]]: SCR_004129)
+- https://scicrunch.org/resolver/SCR_004129 (RRID: SCR_004129)

@@ -63,4 +63,4 @@ REDCap exports to [[CDISC]] ODM (Operational Data Model) XML, complementing SDTM
 - https://redcap.vanderbilt.edu (Vanderbilt REDCap home)
 - https://projectredcap.org/resources/videos/ (training videos)
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC7254481/ (Harris et al. 2019, consortium model paper)
-- https://scicrunch.org/resolver/SCR_003445 ([[RRID]]: SCR_003445)
+- https://scicrunch.org/resolver/SCR_003445 (RRID: SCR_003445)

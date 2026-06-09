@@ -23,4 +23,4 @@ FAIRsharing is a curated registry of data standards, databases and repositories,
 ## Resources
 - https://fairsharing.org
 - https://doi.org/10.1038/s41587-019-0080-8
-- https://scicrunch.org/resolver/SCR_004177 ([[RRID]]: SCR_004177)
+- https://scicrunch.org/resolver/SCR_004177 (RRID: SCR_004177)

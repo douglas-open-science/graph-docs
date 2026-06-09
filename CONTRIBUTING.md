@@ -430,6 +430,19 @@ The most common error is writing the predicate from the wrong node. Writing `gov
 ### Wikilinks in body prose
 Wikilinks in the Overview and descriptive sections are permitted only when the target is a direct dependency or governance relationship intrinsic to explaining the node. A link in body prose that could be removed without making the sentence less accurate is a weak link and should be removed.
 
+### Universal identifier and metadata infrastructure
+Identifier and metadata systems that nearly every entity is assigned by, rather than has a selective relationship with, must not be wikilinked. This covers [[ROR]], [[RRID]], [[ORCID]], [[DataCite]] DOIs, and similar. Almost every institute has a ROR ID, almost every facility and tool has an RRID, almost every dataset has a DOI. "Is identified by" is a universal property, not a relationship, and wikilinking it would make these systems accumulate an inbound edge from nearly every node, producing uninformative hub nodes that distort the graph (the same outsized-weight problem the vault avoids elsewhere).
+
+The rule:
+- A node's *own* identifier (its ROR ID, its RRID, its DOI) is cited as **plain text** in the `## Resources` section, with the resolver URL: `https://ror.org/050gn5214 (ROR ID: 050gn5214)`, `https://scicrunch.org/resolver/SCR_026379 (RRID: SCR_026379)`. The identifier is recorded as a property, never as a `[[wikilink]]`.
+- An edge to one of these systems is warranted **only** for a selective, operational relationship: a body that *operates* it (RRID `operatedBy` [[NIF]]), a schema that *implements* it (DataCite's metadata schema implements [[ROR]] and [[ORCID]]), or a resource that *functionally depends* on it. These are design decisions true of some nodes, not all, so they carry information.
+- **Minting DataCite DOIs and collecting ORCID iDs is universal repository behaviour, not a selective edge.** Almost every repository and preprint server assigns DataCite DOIs and integrates ORCID, so `implements: [[DataCite]]` or `implements: [[ORCID]]` on a repository node is the same hub-distortion as a wikilinked RRID citation. Do not add these edges to repository, preprint, or tool nodes. State the fact in prose without the wikilink ("assigns DOIs via DataCite, integrates ORCID for author attribution"). The one place these edges belong is [[DataCite]]'s own node, whose *schema* selectively incorporates ROR and ORCID.
+- The same logic applies to compliance-type targets like [[FAIR Principles]]: nearly everything "complies with FAIR", so reserve the edge for nodes that *build on or implement* it, not those that merely adhere.
+
+**The consistency test.** Before adding an edge to shared infrastructure, ask: if this edge were applied *consistently* to every node of the same kind, how many would carry it? If the answer is "nearly all of them", the edge is a universal property, not a relationship, and it does not belong in the graph. An uneven scattering of such edges across some repositories but not others is an editing artifact, not a signal; the consistent states are either "on nearly every node" (noise) or "on none" (correct). Choose none, and record the property in prose or frontmatter instead.
+
+In short: identified-by is plain text, operates / implements / depends-on is an edge — but only when the operational relationship is selective rather than shared by the node's whole type.
+
 ---
 
 ## Pre-Edit Gate
@@ -504,6 +517,7 @@ Bullets are appropriate when items are parallel and independently meaningful (a 
 - [ ] No link exists solely because the two nodes share a domain or are associated through a common third node
 - [ ] No comparison or analogy expressed as a wikilink
 - [ ] Every Connections line uses a relationship label and contains a wikilink
+- [ ] Universal identifiers (ROR, RRID, ORCID, DOIs) are cited as plain text, never wikilinked; an edge to these systems exists only for a selective operational relationship (operates / implements / depends-on), not for "is identified by"
 
 ### Perspective
 

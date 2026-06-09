@@ -26,4 +26,4 @@ XNAT is an open-source imaging informatics platform for managing, organising, an
 - https://wiki.xnat.org (XNAT documentation)
 - https://github.com/NrgXnat/xnat-docker-compose (Docker deployment)
 - https://www.xnat.org/about/publications.html (XNAT publications)
-- https://scicrunch.org/resolver/SCR_003048 ([[RRID]]: SCR_003048)
+- https://scicrunch.org/resolver/SCR_003048 (RRID: SCR_003048)

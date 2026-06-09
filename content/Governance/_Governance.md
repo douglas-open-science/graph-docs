@@ -118,9 +118,7 @@ Sub-bodies and expert groups operating within larger standards organisations or 
 - [[BIDS Steering Group]] is the independent community governance body for the [[BIDS]] specification and the BEP extension process, endorsed by [[INCF]].
 - [[EEG101]] (COST Action CA24148) is a European network launched in 2025 to develop standardised reporting, harmonised datasets, and open-science infrastructure for EEG research, with Working Group 3 led by the [[Paris Brain Institute]].
 - [[ClinGen]] (Clinical Genome Resource) is an NIH NHGRI-funded expert-panel consortium defining the clinical relevance of genes and variants through community curation, submitting curated classifications to [[ClinVar]].
-- [[GT-GeDeM]] is the [[RTmfm]] and CNRS working group on microscopy data management.
 - [[INCF]] working groups are community task forces that facilitate development of standards and best practices.
 - [[NWB Working Group]] is the independent community governance body for the [[NWB]] specification and NDX extensions, endorsed by [[INCF]].
 - [[OHDSI Clinical Trials Working Group]] is developing conventions for converting CDISC SDTM data to [[OMOP CDM]].
 - [[QUAREP-LiMi]] is the Quality Assessment and Reproducibility initiative for light microscopy, with 590+ members working toward ISO standards.
-- [[RTmfm]] is the CNRS thematic network for functional multi-scale microscopy and the parent body of [[GT-GeDeM]].

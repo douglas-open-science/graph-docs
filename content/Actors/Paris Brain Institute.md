@@ -64,5 +64,5 @@ ICM's translational clinical research is organised through iCRIN (Infrastructure
 - https://parisbraininstitute.org/media/410/download (Data Policy)
 - https://parisbraininstitute.org/media/2655/download (Ethics and Professional Conduct Charter)
 - https://parisbraininstitute.org/our-commitments (commitments overview)
-- https://ror.org/050gn5214 ([[ROR]] ID: ROR:050gn5214)
-- https://scicrunch.org/resolver/SCR_026379 ([[RRID]]: SCR_026379)
+- https://ror.org/050gn5214 (ROR ID: 050gn5214)
+- https://scicrunch.org/resolver/SCR_026379 (RRID: SCR_026379)

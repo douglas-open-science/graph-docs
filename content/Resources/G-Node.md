@@ -30,4 +30,4 @@ G-Node is a German national neuroinformatics repository and data infrastructure 
 - https://nixpy.readthedocs.io (NIX format documentation)
 - https://www.incf.org/network/nodes/germany (INCF Germany node page)
 - https://pubmed.ncbi.nlm.nih.gov/18653312/ (Herz et al. 2008, original G-Node description)
-- https://scicrunch.org/resolver/SCR_007279 ([[RRID]]: SCR_007279)
+- https://scicrunch.org/resolver/SCR_007279 (RRID: SCR_007279)

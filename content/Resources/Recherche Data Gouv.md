@@ -36,6 +36,7 @@ Metadata is harvested by [[EOSC]] via DCAT-AP, making French research datasets d
 ## Connections
 - isPartOf: [[data.gouv.fr]]
 - nationalNodeOf: [[IFB]]
+- implements: [[DCAT]] (catalogue metadata is published as DCAT / DCAT-AP for EOSC harvesting)
 - relatedTo: [[OPIDoR]] (DMP OPIDoR links directly to Recherche Data Gouv as the recommended deposit destination)
 - relatedTo: [[Huma-Num]] (Nakala humanities data node is operated by Huma-Num within Recherche Data Gouv)
 

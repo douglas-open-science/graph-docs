@@ -111,6 +111,16 @@ GROUP BY true
 
 ## Maintenance queries
 
+### Nodes with wikilinked identifiers
+
+```dataview
+LIST
+WHERE contains(file.outlinks, link("ROR"))
+   OR contains(file.outlinks, link("RRID"))
+   OR contains(file.outlinks, link("ORCID"))
+   OR contains(file.outlinks, link("DataCite"))
+```
+
 ### Unverified nodes
 
 Nodes where `verified` is absent or `false`. Review against primary sources before setting `verified: true`.

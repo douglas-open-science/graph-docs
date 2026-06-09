@@ -26,4 +26,4 @@ OSF (Open Science Framework) is a free, open-source research workflow platform o
 - https://osf.io
 - https://osf.io/registries (OSF Registries — pre-registration)
 - https://www.cos.io (Center for Open Science)
-- https://scicrunch.org/resolver/SCR_003238 ([[RRID]]: SCR_003238)
+- https://scicrunch.org/resolver/SCR_003238 (RRID: SCR_003238)
