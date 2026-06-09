@@ -1,17 +1,17 @@
 ---
-name: "arXiv"
-aliases: [arXiv.org]
-description: "Open-access preprint repository for physics, mathematics, computer science, quantitative biology, and related fields, founded in 1991."
-website: "https://arxiv.org"
+name: arXiv
+aliases:
+  - arXiv.org
+description: Open-access preprint repository for physics, mathematics, computer science, quantitative biology, and related fields, founded in 1991.
+website: https://arxiv.org
 status: active
 founded: 1991
-parent_org: "Cornell University"
+parent_org: Cornell University
 tags:
   - type/repository
   - domain/multimodal
 verified: true
 last_reviewed: 2026-05-13
-publish: false
 ---
 
 # arXiv

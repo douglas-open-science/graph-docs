@@ -34,17 +34,7 @@ Nothing is currently blocked only by effort. The substantive growth threads (geo
 The one piece of standing housekeeping, not gated on anything:
 
 - **TODO — Node count maintenance.** `index.md` states **303** (recounted directly 2026-06: Actors 71 + Standards 56 + Resources 90 + Governance 86). Recount and update whenever nodes are added or removed; the count drifts silently during multi-node sessions, and has been materially wrong before (a 278 figure this session proved 25 too low once the European gap-scoping nodes were counted). Counting the four directories directly is the only reliable method. (Maintainer now tracks the live count via DataView; the hardcoded index.md number is optional.)
-- **TODO — Universal-identifier wikilink sweep.** Identifier/metadata hubs ([[ROR]], [[RRID]], [[ORCID]], [[DataCite]] DOIs) must be cited as plain text, never wikilinked, so they do not accumulate an inbound edge from nearly every node (rule codified in CONTRIBUTING.md Link Discipline + pre-edit gate; [[Paris Brain Institute]] fixed as the canonical example). The leak is mainly in `## Resources` identifier citations (e.g. `[[RRID]]: SCR_xxxxx`), present across many nodes. **Both [[ROR]] and [[RRID]] are kept as nodes** — their remaining edges are legitimate and selective (RRID `operatedBy` [[NIF]]; DataCite schema `implements` ROR/ORCID; peer interlinks). Run the DataView query below to enumerate every node linking a hub, then triage: remove the wikilink where it is an "identified-by" citation, keep it where it is a real operates/implements/depends edge.
-
-  ```dataview
-  LIST
-  WHERE contains(file.outlinks, link("ROR"))
-     OR contains(file.outlinks, link("RRID"))
-     OR contains(file.outlinks, link("ORCID"))
-     OR contains(file.outlinks, link("DataCite"))
-  ```
-
-  Known-legitimate (keep): [[NIF]] (operates RRID), [[DataCite]] / [[ROR]] / [[ORCID]] (peer interlinks). Everything else linking a hub via a Resources citation should be converted to plain text, following the [[Paris Brain Institute]] pattern: `https://ror.org/<id> (ROR ID: <id>)` and `https://scicrunch.org/resolver/SCR_xxxxx (RRID: SCR_xxxxx)`.
+- **DEFERRED — `publish:` frontmatter cleanup.** The `publish:` field was removed from the vault convention (Quartz publishes all of `content/`), but some nodes may still carry it (e.g. Figshare had `publish: false`). Maintainer to run `LIST WHERE publish != null` in DataView and strip the field from any node it returns.
 
 ---
 
@@ -58,6 +48,8 @@ The one piece of standing housekeeping, not gated on anything:
 - **DEFERRED — OSTrails.** Fails Test 5 (opens the Horizon Europe RDM project category). Reopen if a neuroscience-specific pilot matures or ANR formally adopts its maDMP tooling.
 - **DEFERRED — Helmholtz Metadata Collaboration (HMC).** Borderline `type/working-group`. Reopen if HMC produces a publicly adopted metadata schema referenced by vault-domain nodes.
 - **DEFERRED — German Biobank Node (GBN).** Germany's [[BBMRI-ERIC]] national node. Reopen if GBN develops neuroscience-specific infrastructure, or if the vault adopts a policy for BBMRI national nodes.
+- **DEFERRED — SURF (Netherlands).** The Dutch national education/research IT cooperative; operates the Snellius supercomputer. National compute/IT infrastructure, so gated behind the HPC-as-a-node-category decision (see Open policy questions). Resolve together with FENIX, GENCI, CSC, and the other national HPC providers, not piecemeal.
+- **DEFERRED — Research Data Netherlands (RDNL).** Coordinating consortium of [[DANS]], 4TU.ResearchData, SURF, and [[Health-RI]] for data-steward training. Borderline `type/network`; its function is training coordination rather than operating data infrastructure. Reopen if RDNL produces a durable shared infrastructure or standard with edges to vault-domain nodes; otherwise its substance is already carried by its member nodes ([[DANS]], [[Health-RI]]). 4TU.ResearchData (engineering-focused repository, thin neuroscience relevance) and ODISSEI (social-science data infrastructure, out of scope) were evaluated in the same pass and declined.
 - **DEFERRED — IDOR** (Instituto D'Or de Pesquisa e Ensino, Brazil). Fails Test 2. Reopen if [[BRIDGE]] produces an open regional data framework, or IDOR neuroimaging infrastructure opens to external researchers. The strongest South American actor and a BRIDGE partner; would also anchor a Latin America perspective section.
 - **DEFERRED — PRBB / PRHADC** (Puerto Rico). Borderline. PRHADC shares Alzheimer's data via NACC/NIA infrastructure (NACC is not a vault node). Prefer plain text in a future Latin America section unless a NACC node is created. NIH-connected (US territory), so a weaker representation-gap fill than CNEURO.
 - **DEFERRED — Connectomics infrastructure.** The Neuroimaging-perspective connectomics section was removed because named datasets (MICrONS, FlyWire, H01) and tools (CAVE) had no vault connections. Re-add when one connectomics infrastructure/archive node passes the tests. MICrONS is the strongest near-term candidate (`producedBy: [[Allen Institute for Brain Science]]`).
@@ -154,11 +146,17 @@ Assembled and acted on this period. Anchored the Africa section of [[Global Sout
 - **Directionality fix**: moved the DCAT–Recherche Data Gouv relationship from a downward prose example in [[DCAT]] to an upward `implements: [[DCAT]]` edge in [[Recherche Data Gouv]].
 - **EU Open Data Portal** evaluated and declined (see Deferred → Declined).
 
-#### Node count (superseded)
-- Late in the session a direct recount gave the true total as **303** (Actors 71 + Standards 56 + Resources 90 + Governance 86); `index.md` corrected from a stale 300. The earlier 278 figure below was an undercount. (After the RTmfm/GT-GeDeM removal the figure is 301; maintainer tracks the live count via DataView rather than the hardcoded number.)
+#### Netherlands verification and gap pass (pre-trip)
+- **[[Health-RI]]** created (`type/network`, health/clinical) and verified — the Dutch national integrated health-data infrastructure (founded 2021), operating the National Health Data Catalogue and building the Dutch Health Data Access Body under the [[EHDS]]; umbrella over BBMRI-NL, ELIXIR-NL, EATRIS-NL. Edges to [[EHDS]], [[BBMRI-ERIC]], [[EOSC]], [[FAIR Principles]]. Added to the [[Netherlands]] perspective and Governance MOC.
+- **Stale fact corrected** in the [[Netherlands]] perspective: ELIXIR-NL was described as "operated by DTL"; DTL has merged into [[Health-RI]], so the line was rewritten.
+- **Existing Dutch nodes verified** (read and checked, all `verified: true` and accurate): [[Donders Institute]], [[Netherlands Institute for Neuroscience]], [[Spinoza Centre for Neuroimaging]], [[Vrije Universiteit Amsterdam]], [[Radboud Data Repository]], [[DANS]], [[Rotterdam Study]], [[Lifelines]], [[Netherlands Brain Bank]].
+- **Gaps evaluated**: SURF and RDNL deferred (see Deferred → Node candidates); 4TU.ResearchData and ODISSEI declined (out of scope).
+
+#### Universal-identifier wikilink sweep (completed)
+- Swept all 32 nodes returned by the hub-link DataView query. Converted `[[RRID]]`/`[[ROR]]` Resources self-citations to plain text across ~20 repository/tool nodes (Paris Brain Institute, FAIRsharing, OpenNeuro, BIDS, BrainLife.io, DANDI, DataLad, Zenodo, OSF, G-Node, NEMAR, LORIS, NeMO Archive, NeuroVault, NITRC, OMERO, REDCap, XNAT, NIF). Removed near-universal `implements: [[DataCite]]`/`[[ORCID]]` edges from repository/preprint/tool nodes (arXiv, bioRxiv, medRxiv, OpenNeuro, Figshare, DMPTool), keeping the fact in prose. Cleaned the hub-dump prose and a dangling `[[Preprint Servers]]` link in [[ORCID]]. Kept legitimate edges: [[DataCite]] schema `implements` ROR/ORCID, peer interlinks, NIF↔RRID, and the identifier-subject perspectives/Glossary/MOCs. Confirmed complete by DataView (`implements`/Connections hub-links now empty). Rule + consistency test codified in CONTRIBUTING.md.
 
 #### Node count
-- Recounted directly: **278** (Actors 52 + Standards 56 + Resources 87 + Governance 83); `index.md` updated from a stale 281. "Know biases" typo fixed.
+- Direct recount: **303** (Actors 71 + Standards 56 + Resources 90 + Governance 86); `index.md` corrected from a stale 300. The RTmfm/GT-GeDeM removal then brought it to **301**, and Health-RI back to **302**. Maintainer now tracks the live count via DataView rather than the hardcoded `index.md` number, so the hardcoded figure is no longer maintained as authoritative.
 
 ### 2026-06-06 — European country gap scoping (nodes created)
 

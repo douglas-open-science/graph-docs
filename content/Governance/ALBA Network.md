@@ -1,17 +1,17 @@
 ---
-name: "ALBA Network"
-aliases: [ALBA]
-description: "Global initiative promoting equity, diversity, and inclusion in the brain sciences, operating as a division of FENS."
-website: "https://www.alba.network"
+name: ALBA Network
+aliases:
+  - ALBA
+description: Global initiative promoting equity, diversity, and inclusion in the brain sciences, operating as a division of FENS.
+website: https://www.alba.network
 status: active
 founded: 2019
-parent_org: "Federation of European Neuroscience Societies"
+parent_org: Federation of European Neuroscience Societies
 tags:
   - type/programme
   - domain/multimodal
 verified: true
 last_reviewed: 2026-05-13
-publish: false
 ---
 
 # ALBA Network

@@ -20,7 +20,7 @@ The [[FAIR Principles]], published in 2016 and now widely adopted as a reference
 
 ## Research Data Infrastructure
 
-[[DANS]] (Data Archiving and Networked Services), a joint institute of NWO and KNAW, is the national centre of expertise for research data archiving and a certified trusted digital repository, operating discipline-specific Data Stations including one for Life Sciences. For the life sciences, ELIXIR-NL (the Dutch node of [[ELIXIR]], operated by DTL, the Dutch Techcentre for Life Sciences) provides bioinformatics computing services, training, and FAIR data support. The Netherlands also participates in [[BBMRI-ERIC]] through BBMRI-NL, the national biobank network coordinating access to Dutch biobank collections including [[Lifelines]] and [[Rotterdam Study]].
+[[DANS]] (Data Archiving and Networked Services), a joint institute of NWO and KNAW, is the national centre of expertise for research data archiving and a certified trusted digital repository, operating discipline-specific Data Stations including one for Life Sciences. [[Health-RI]] is the national integrated health-data infrastructure, established in 2021 to make health and life-science data across the Netherlands findable and reusable, operating the National Health Data Catalogue and building the Dutch Health Data Access Body under the [[EHDS]]. It acts as the umbrella over BBMRI-NL (the Dutch [[BBMRI-ERIC]] node), ELIXIR-NL, and EATRIS-NL. ELIXIR-NL, the Dutch node of [[ELIXIR]], provides bioinformatics computing services, training, and FAIR data support. The Netherlands participates in [[BBMRI-ERIC]] through BBMRI-NL, the national biobank network coordinating access to Dutch biobank collections including [[Lifelines]] and [[Rotterdam Study]].
 
 ## Neuroscience Institutes
 

@@ -111,6 +111,11 @@ GROUP BY true
 
 ## Maintenance queries
 
+
+```dataview
+LIST WHERE publish = false
+```
+
 ### Nodes with wikilinked identifiers
 
 ```dataview

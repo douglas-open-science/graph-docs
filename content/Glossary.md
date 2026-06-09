@@ -358,6 +358,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | HCP | [[Human Connectome Project]] |
 | HDH | [[Health Data Hub]] |
 | HDR UK | [[HDR UK\|Health Data Research UK]] |
+| Health-RI | [[Health-RI]] |
+| Stichting Health-RI | [[Health-RI]] |
+| HRI | [[Health-RI]] |
 | Health Data Hub | [[Health Data Hub]] |
 | Health Data Research UK | [[HDR UK]] |
 | HealthData@EU | [[EHDS\|European Health Data Space Regulation]] |

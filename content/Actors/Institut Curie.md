@@ -31,7 +31,6 @@ PICT-IBiSA (Plateforme d'Imagerie Cellulaire et Tissulaire) provides 40+ microsc
 - nationalNodeOf: [[France BioImaging]]
 - nationalNodeOf: [[Euro-BioImaging]]
 - relatedTo: [[QUAREP-LiMi]] (participates in QC and metadata working groups for microscopy)
-- relatedTo: [[GT-GeDeM]] (bioimaging data management working group)
 
 ## Resources
 - https://www.institut-curie.org

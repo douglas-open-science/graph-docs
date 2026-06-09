@@ -1,17 +1,17 @@
 ---
-name: "Figshare"
-aliases: [figshare]
-description: "General-purpose open research repository for all file types and output formats, operated by Digital Science."
-website: "https://figshare.com"
+name: Figshare
+aliases:
+  - figshare
+description: General-purpose open research repository for all file types and output formats, operated by Digital Science.
+website: https://figshare.com
 status: active
 founded: 2011
-parent_org: "Digital Science"
+parent_org: Digital Science
 tags:
   - type/repository
   - domain/multimodal
 verified: true
 last_reviewed: 2026-05-13
-publish: false
 ---
 
 # Figshare
