@@ -205,6 +205,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | DCAT | [[DCAT\|Data Catalog Vocabulary]] |
 | DCCN | [[Donders Institute]] |
 | dbGaP | [[dbGaP\|Database of Genotypes and Phenotypes]] |
+| DOAJ | [[DOAJ\|Directory of Open Access Journals]] |
+| Directory of Open Access Journals | [[DOAJ]] |
 | dbSNP | [[dbSNP\|NCBI Database of Single Nucleotide Polymorphisms]] |
 | deCODE genetics | [[deCODE genetics]] |
 | deCODE | [[deCODE genetics]] |

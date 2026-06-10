@@ -52,6 +52,7 @@ Cross-cutting open science practices and domain-specific research contexts.
 
 - [[Clinical Trials]]: regulatory data standards, mandatory trial registration, and individual patient data sharing for clinical research.
 - [[Data Description and Discoverability]]: metadata vocabularies, ontologies, and persistent identifiers for findable and interoperable research data.
+- [[Open access publishing]]: the routes, licences, policies, and infrastructure for making publications openly available, from Plan S and research-assessment reform to repositories and journal vetting.
 - [[Health]]: the regulatory constraints on health data, the access models used in practice, and the interoperability standards that enable secondary use for research.
 - [[Preclinical and animal research]]: the shared and distinct open-data infrastructure for animal neuroscience, the major open animal datasets, and the coverage gaps that remain.
 - [[Rare Disease and Phenotyping]]: phenotyping standards and variant curation infrastructure for rare neurological disease research.
