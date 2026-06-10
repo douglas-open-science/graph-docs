@@ -18,7 +18,7 @@ verified: true
 # NeurATRIS
 
 ## Overview
-NeurATRIS (Infrastructure de Recherche Translationnelle pour les Biothérapies en Neurosciences) is the French national translational research infrastructure for neuroscience, coordinated by [[CEA]]. Founded in 2012 under the Investissements d'Avenir programme, it is designed to accelerate the translation of basic neuroscience discoveries into medical innovations for neurological and neurodegenerative diseases. It is the French component of [[EATRIS]]-ERIC.
+NeurATRIS (Infrastructure de Recherche Translationnelle pour les Biothérapies en Neurosciences) is a French national translational research infrastructure for neuroscience, coordinated by [[CEA]]. Founded in 2012 under the Investissements d'Avenir programme, it is designed to accelerate the translation of basic neuroscience discoveries into medical innovations for neurological and neurodegenerative diseases. It is the French component of [[EATRIS]]-ERIC.
 
 ## Member Nodes
 NeurATRIS federates 6 research centres. CEA Paris-Saclay MIRCen provides preclinical primate models, AAV gene therapy, and PET imaging. CEA Paris-Saclay SHFJ covers radiopharmaceuticals, PET tracers, and pharmacokinetics. The Institut de Myologie / IHU-A-ICM covers neuromuscular disease and biotherapy. Pitié-Salpêtrière provides neuroimaging, clinical neurology, and Phase I/II trials.

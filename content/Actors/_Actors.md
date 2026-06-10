@@ -79,17 +79,17 @@ This index covers entities with institutional identity: research institutes, mul
 Physical and compute service providers with institutional identity, from single-institution core platforms to national facility networks. See also [[_Governance|Governance]] for the coordinating networks ([[INBS]], [[ELIXIR]], [[Euro-BioImaging]]) that federate these facilities.
 
 ### National platform networks
-- [[France BioImaging]] is the French national cellular imaging infrastructure and the French node of [[Euro-BioImaging]].
+- [[France BioImaging]] is a French national research infrastructure for cellular and subcellular biological imaging and the French node of [[Euro-BioImaging]].
 - [[France Génomique]] is the French national genomics sequencing infrastructure, federating major sequencing platforms under the [[INBS]] umbrella.
-- [[France Life Imaging]] is the French national in vivo imaging infrastructure, with [[CATI]] as its neuroimaging data management node.
+- [[France Life Imaging]] is a French national in vivo imaging infrastructure, with [[CATI]] as a neuroimaging data management node.
 - [[Huma-Num]] is the French national digital humanities infrastructure, operating DARIAH and CLARIN French nodes and providing tools such as Nakala and Isidore for humanities and social sciences researchers.
 - [[IBiSA]] is the GIS that labels and funds technological platforms and biological resource centres in biology, health, and agronomy.
 - [[de.NBI]] (German Network for Bioinformatics Infrastructure) is the German national bioinformatics infrastructure and the German node of [[ELIXIR]] (ELIXIR-DE), providing compute, training, and FAIR data management support across eight service centres.
-- [[Health-RI]] is the Dutch national health data infrastructure connecting biobanks, imaging collections, genomics resources, and clinical registries, hosting ELIXIR-NL and operating the National Health Data Catalogue under the HealthDCAT-AP standard for EHDS alignment.
+- [[Health-RI]] is the Dutch national health data infrastructure connecting biobanks, imaging collections, genomics resources, and clinical registries, hosting the Dutch node of [[ELIXIR]] (ELIXIR-NL) and operating the National Health Data Catalogue.
 - [[IFB]] (Institut Français de Bioinformatique) is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR), providing compute, FAIR tools, and training.
 - [[NeurATRIS]] is the French national translational neuroscience infrastructure and the French node of [[EATRIS]], providing direct translational research services.
 
 ### Core technology platforms
-- [[CATI]] (Centre d'Acquisition et de Traitement des Images) is the neuroimaging data management node of [[France Life Imaging]], providing multisite MRI quality control and data management.
+- [[CATI]] (Centre d'Acquisition et de Traitement des Images) is a neuroimaging data management node of [[France Life Imaging]], providing multisite MRI quality control and data management.
 - [[CIC Neurosciences]] is the INSERM-APHP Clinical Investigation Centre for Neurosciences at Pitié-Salpêtrière.
-- [[Spinoza Centre for Neuroimaging]] is the shared 7T and 3T MRI facility of KNAW, [[Netherlands Institute for Neuroscience]], [[Vrije Universiteit Amsterdam]], and Amsterdam UMC, the only clinically certified 7T MRI facility in the Netherlands and an EATRIS node.
+- [[Spinoza Centre for Neuroimaging]] is the shared 7T and 3T MRI facility of KNAW, [[Netherlands Institute for Neuroscience]], [[Vrije Universiteit Amsterdam]], and Amsterdam UMC.

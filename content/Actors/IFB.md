@@ -19,7 +19,7 @@ verified: true
 # IFB — Institut Français de Bioinformatique (ELIXIR-FR)
 
 ## Overview
-The Institut Français de Bioinformatique is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). Founded in 2012 under the Investissements d'Avenir programme, IFB federates 20 member bioinformatics platforms and 17 contributing platforms and associated teams across France, providing computing resources, data management tools, training, and FAIR data support to the life sciences research community.
+The Institut Français de Bioinformatique is a French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR). Founded in 2012 under the Investissements d'Avenir programme, IFB federates 20 member bioinformatics platforms and 17 contributing platforms and associated teams across France, providing computing resources, data management tools, training, and FAIR data support to the life sciences research community.
 
 ## Key Services and Tools
 

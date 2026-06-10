@@ -17,7 +17,7 @@ tags:
 # UK DRI — UK Dementia Research Institute
 
 ## Overview
-The UK Dementia Research Institute is the UK's leading research institute dedicated to neurodegenerative disease, established in 2017 as the single largest investment in dementia research in UK history (£290M). Funded principally by the Medical Research Council, Alzheimer's Society, and Alzheimer's Research UK, it operates across nine centres hosted at leading UK universities: UCL (Hub), Cambridge, Cardiff, Edinburgh, Imperial College London, King's College London, and the University of Surrey, with additional centres for Care Research & Technology, Vascular Dementia Research, and Parkinson's Research. It has more than 750 researchers.
+The UK Dementia Research Institute is a UK research institute dedicated to neurodegenerative disease, established in 2017 as the single largest investment in dementia research in UK history (£290M). Funded principally by the Medical Research Council, Alzheimer's Society, and Alzheimer's Research UK, it operates across nine centres hosted at leading UK universities: UCL (Hub), Cambridge, Cardiff, Edinburgh, Imperial College London, King's College London, and the University of Surrey, with additional centres for Care Research & Technology, Vascular Dementia Research, and Parkinson's Research. It has more than 750 researchers.
 
 UK DRI is a founding member of the [[CURE-ND]] alliance alongside DZNE, Mission Lucidity, and Paris Brain Institute.
 

@@ -18,7 +18,7 @@ tags:
 # DZNE — German Centre for Neurodegenerative Diseases
 
 ## Overview
-The German Centre for Neurodegenerative Diseases (DZNE) is Germany's national research centre for neurodegenerative diseases, member of the Helmholtz Association. With sites across nine German cities, DZNE investigates all aspects of neurodegeneration from molecular mechanisms to epidemiology and clinical care.
+The German Centre for Neurodegenerative Diseases (DZNE) is a German national research centre for neurodegenerative diseases, member of the Helmholtz Association. With sites across nine German cities, DZNE investigates all aspects of neurodegeneration from molecular mechanisms to epidemiology and clinical care.
 
 DZNE is a founding member of the [[CURE-ND]] alliance.
 

@@ -16,6 +16,6 @@ Japan's open neuroscience ecosystem is anchored by a national brain mapping prog
 
 ## Genomic Data Infrastructure
 
-[[DDBJ]] (DNA Data Bank of Japan) is Japan's member of the INSDC (International Nucleotide Sequence Database Collaboration), synchronising daily with [[ENA]] and [[SRA]] to form the global open nucleotide sequence archive. JGA (Japanese Genotype-phenotype Archive) is Japan's controlled-access repository for sensitive human genomic data, equivalent to [[EGA]] in Europe.
+[[DDBJ]] (DNA Data Bank of Japan) is Japan's member of the INSDC (International Nucleotide Sequence Database Collaboration), synchronising daily with [[ENA]] and GenBank to form the global open nucleotide sequence archive. DDBJ also operates JGA (Japanese Genotype-phenotype Archive), Japan's controlled-access repository for sensitive human genomic and phenotypic data, co-managed with NBDC (National Bioscience Database Center) and equivalent in function to [[EGA]] in Europe.
 
 For open neuroscience data standards and repositories used by Japanese researchers, see [[Neuroimaging]] and [[Genomics]].

@@ -107,7 +107,7 @@ Sequence archives, controlled-access repositories, expression databases, and sin
 - [[ClinVar]] is the NCBI database of clinical variant interpretations and pathogenicity classifications, curated by [[ClinGen]] expert panels.
 - [[dbGaP]] is the NIH controlled-access repository for GWAS and human genotype-phenotype data.
 - [[dbSNP]] is the NCBI reference database for small-scale human genomic variants, assigning stable RefSNP identifiers to over 1.1 billion unique variants as of 2024.
-- [[DDBJ]] is the Japanese national sequence database and INSDC partner that mirrors [[ENA]] and [[SRA]] data.
+- [[DDBJ]] (DNA Data Bank of Japan) is Japan's INSDC member repository for open nucleotide sequences, synchronising daily with [[ENA]] and GenBank, and operates JGA (Japanese Genotype-phenotype Archive), Japan's controlled-access equivalent of [[EGA]] for sensitive human genomic data.
 - [[EGA]] is the [[EMBL]]-EBI and CRG controlled-access repository for sensitive human genomics and phenotypic data.
 - [[ENA]] is the [[EMBL]]-EBI open-access raw sequence archive and INSDC partner.
 - [[EVA]] is the [[EMBL]]-EBI open-access variant archive covering short variants and structural variants.

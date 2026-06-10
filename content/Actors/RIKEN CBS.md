@@ -18,7 +18,7 @@ tags:
 # RIKEN CBS — RIKEN Center for Brain Science
 
 ## Overview
-RIKEN Center for Brain Science (RIKEN CBS) is a national neuroscience research centre in Wakō, Saitama, Japan, established in 2018 through the reorganisation of the former RIKEN Brain Science Institute (founded 1997). It is a dedicated neuroscience institute operating under RIKEN (the national research institute for natural sciences) and funded by MEXT. RIKEN CBS conducts multilevel research from molecular and cellular neuroscience to circuit function, cognition, and neurological and psychiatric disease, with particular strengths in marmoset neuroscience, systems neuroscience, and computational approaches.
+RIKEN Center for Brain Science (RIKEN CBS) is a neuroscience research centre in Wakō, Saitama, Japan, established in 2018 through the reorganisation of the former RIKEN Brain Science Institute (founded 1997). It is a dedicated neuroscience institute operating under RIKEN (the national research institute for natural sciences) and funded by MEXT. RIKEN CBS conducts multilevel research from molecular and cellular neuroscience to circuit function, cognition, and neurological and psychiatric disease, with particular strengths in marmoset neuroscience, systems neuroscience, and computational approaches.
 
 ## Open Science and Data Sharing
 
@@ -31,8 +31,13 @@ RIKEN's institutional data policy, formally titled the Basic Policy on Managemen
 ### AMED Neuroscience Integration Programme
 In 2023, RIKEN CBS was selected as a Core Centre for the AMED Neuroscience Integration Programme (FY2023). This programme uses a CBS-developed repository system to share data with participating Japanese neuroscience institutions, with a focus on integrated brain data platforms and computational brain modelling for Brain/MINDS 2.0.
 
+## Connections
+- operates: [[Brain-MINDS]] (RIKEN CBS manages the Brain/MINDS Data Portal on behalf of the Brain/MINDS Database Council)
+- relatedTo: [[DDBJ]] (Brain-MINDS genomics and transcriptomics data deposited via DDBJ infrastructure)
+- relatedTo: [[OpenNeuro]] (SRPBS Multi-Disorder Neuroimaging Dataset deposited on OpenNeuro as part of Brain/MINDS Beyond)
+- relatedTo: [[INCF]] (RIKEN CBS active in INCF neuroinformatics governance; Japan is an INCF member country)
+
 ## Resources
-- https://cbs.riken.jp/en/ (RIKEN CBS)
 - https://dataportal.brainminds.jp (Brain/MINDS data portal)
 - https://metadb.riken.jp/osp/RIKENGuideline/datapolicye.pdf (RIKEN Data Policy, 2020)
 - https://olsp.riken.jp/en/ (RIKEN Open Life Science Platform)
