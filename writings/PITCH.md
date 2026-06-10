@@ -140,21 +140,22 @@ Every node is a single Markdown file with a YAML frontmatter header and a short 
 
 ```yaml
 ---
-name: OpenNeuro
-aliases: []
-website: https://openneuro.org
+name: Brain Imaging Data Structure
+aliases:
+  - BIDS
+website: https://bids.neuroimaging.io
 status: active
 founded: 2016
-parent_org: Stanford Center for Reproducible Neuroscience
+parent_org: BIDS Steering Group
 tags:
-  - type/repository      # directory + shape + colour
-  - domain/neuroimaging  # research area, used for filtering
+  - type/datamodel       # directory + shape + colour
+  - domain/multimodal    # research area, used for filtering
 verified: true
 last_reviewed: 2026-06-01
 ---
 ```
 
-Below the frontmatter, the body has three sections: **Overview** (a 3–6 sentence plain-language summary), **Connections** (the labelled edges, e.g. `requires: [[BIDS]]`), and **Resources** (the primary-source URLs). The next slides unpack the tags and the connection labels.
+Below the frontmatter, the body has three sections: **Overview** (a 3–6 sentence plain-language summary), **Connections** (the labelled edges, e.g. `governedBy: [[BIDS Steering Group]]`), and **Resources** (the primary-source URLs). The next slides unpack the tags and the connection labels.
 
 ---
 
@@ -245,17 +246,32 @@ graph TD
 
 ## Using it — the researcher
 
-A researcher finishing an fMRI study asks a single practical question: *where and how do I share this data?* The graph answers it as a path. The modality leads to the standard that applies, the standard to the file format it requires and the repository that accepts it, and the repository to the consent framework and the certification that make it trustworthy. One walk crosses four levels — standard, format, repository, and the governance that underpins trust.
+A researcher finishing an fMRI study asks a single practical question: *where and how do I share this data?* The graph answers it as a path. The modality leads to the standard that applies, the standard to the file format it requires and to a repository that accepts it, and the repository to the consent framework and the data-protection regime that make sharing human brain data lawful. For a European researcher whose data cannot be fully anonymised, the path leads to a GDPR-compliant repository rather than a fully open one. One walk crosses standard, format, repository, and the governance that underpins lawful sharing.
 
-*Image: a path threading down through the levels, each arrow annotated with what the step answers: study → (which standard?) BIDS → (which file format?) NIfTI; BIDS → (which repository?) OpenNeuro → (whose consent template?) Open Brain Consent; OpenNeuro → (certified trustworthy?) CoreTrustSeal.*
+*Image: a path threading down through the levels, each arrow annotated with what the step answers: study → (which standard?) BIDS → (which file format?) NIfTI; BIDS → (which GDPR-compliant repository?) Public-nEUro → (whose consent template?) Open Brain Consent; Public-nEUro → (under which data-protection regime?) GDPR.*
 
 ```mermaid
 graph TD
   study([your fMRI study]) -->|which standard?| bids([BIDS])
   bids -->|which file format?| nifti([NIfTI])
-  bids -->|which repository?| on([OpenNeuro])
-  on -->|whose consent template?| obc([Open Brain Consent])
-  on -->|certified trustworthy?| cts([CoreTrustSeal])
+  bids -->|which GDPR-compliant repository?| pn([Public-nEUro])
+  pn -->|whose consent template?| obc([Open Brain Consent])
+  pn -->|under which regime?| gdpr([GDPR])
+```
+
+---
+
+## Using it — staying current
+
+The hard part is not finding a repository, it is finding the *right* one as the rules change. OpenNeuro is the obvious, famous choice, and a French researcher acting on habit would deposit there. But in April 2025 it was removed from the French list of trusted repositories. A researcher who consults the graph is caught at exactly that moment: the OpenNeuro node itself records the status change and links to the [[France]] perspective, which points to the compliant route. A maintained, connected graph corrects a stale instinct that a static list or an old search result would not. This is the practical payoff of curation, the status lives on the node you would actually visit, and the redirect is one click away.
+
+*Image: the interception as a path. The researcher's instinct leads to OpenNeuro; a dashed edge off the OpenNeuro node carries the status flag (removed from FR trusted list, Apr 2025) to the France perspective; the perspective points on to the compliant route, Public-nEUro. The dashed edge marks OpenNeuro as a now-closed branch for this French researcher, not a dead node in general.*
+
+```mermaid
+graph TD
+  you([your French fMRI study]) -->|the obvious repository| on([OpenNeuro])
+  on -.->|node flags: removed from FR trusted list, Apr 2025| fr([France perspective])
+  fr -->|points to the compliant route| pn([Public-nEUro])
 ```
 
 ---
@@ -311,7 +327,7 @@ graph TD
 
 ## What this enables
 
-The four walks cross the same graph in different directions, and several touch the same nodes from different angles — the researcher and the planner both pass through BIDS and OpenNeuro; the steward and the policymaker both start from a policy and descend to concrete tooling. That overlap is the point: one curated structure answers a researcher's "where do I deposit?", a steward's "how do I implement this mandate?", a policymaker's "does the infrastructure exist?", and a planner's "is this standard safe to adopt?".
+The four walks cross the same graph in different directions, and several touch the same nodes from different angles — the researcher and the planner both pass through BIDS; the steward and the policymaker both start from a policy and descend to concrete tooling. That overlap is the point: one curated structure answers a researcher's "where do I deposit?", a steward's "how do I implement this mandate?", a policymaker's "does the infrastructure exist?", and a planner's "is this standard safe to adopt?".
 
 The graph is open. If an entity is missing, a connection is wrong, or a perspective needs updating, contributions via GitLab are welcome. Adding a node or correcting a link takes a text editor and a merge request.
 
