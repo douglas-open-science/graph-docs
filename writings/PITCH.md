@@ -1,0 +1,358 @@
+# openneuroscience.org — short pitch
+
+*Draft for slide deck / talk / site about page. Each section = one slide. Each slide carries one diagram. Diagrams use Mermaid (renders in Obsidian and on the Quartz site with no extension); one slide uses inline SVG to show the site's true node shapes. A short italic note above each diagram describes what it should show, so the same specification can later be rebuilt in Beamer/TikZ.*
+
+**Two kinds of diagram, two conventions.**
+
+- **Relationship diagrams** (most slides) are about the *edges* — what connects to what, and in which direction. Every node is drawn as the same neutral rounded shape, uncoloured, with its name as the label, so the eye reads the connections rather than the boxes. Colour and shape are added later, once the content is settled.
+- **The "entity types" slide** uses inline SVG to show the real thing a site visitor sees: four node *shapes* in four *colours*, one per directory. This is the one place shape and colour carry meaning, and it matches the live site exactly (Okabe-Ito palette, light theme): Actors = circle `#a04880`; Standards = square `#0072b2`; Resources = diamond `#009e73`; Governance = triangle `#d55e00`.
+
+---
+
+## The problem
+
+Open neuroscience has produced an enormous amount of infrastructure: data formats, repositories, consortia, standards bodies, policy mandates, ethical frameworks. Knowing how the pieces relate, and what that means for you, is genuinely hard.
+
+The question is concrete and differs by who is asking. A researcher finishing a study needs to know which format, which repository, which consent framework, and which funder mandate applies, and how they connect. A data steward needs to translate mandates arriving faster than they can be turned into local guidance. A policymaker needs to ground an abstract requirement (FAIR, open access, a data management plan) in the concrete repositories and standards it implicates, and check whether the infrastructure to comply even exists. An infrastructure planner needs orientation before committing to systems, to avoid duplication, dead ends, or isolation from the wider ecosystem.
+
+*Image: the pieces all exist, but how they connect is invisible. Uniform nodes scattered loosely, with a few faint "?" links between pairs that obviously ought to relate — depicting not a shortage of pieces but a landscape whose relationships are hidden.*
+
+```mermaid
+graph TD
+  fmt([format])
+  repo([repository])
+  std([standard])
+  consent([consent])
+  mand([mandate])
+  funder([funder])
+  reg([registry])
+  cons([consortium])
+  fmt -. ? .- repo
+  std -. ? .- repo
+  consent -. ? .- repo
+  mand -. ? .- funder
+  reg -. ? .- cons
+```
+
+---
+
+## The response
+
+The Open Neuroscience Graph is a curated, openly accessible knowledge graph of the global open neuroscience ecosystem. It represents the standards, repositories, tools, governance bodies, and policies that shape the field today, and the connections between them, so that researchers, data stewards, policymakers, and infrastructure planners can see how the pieces fit together in one place.
+
+*Image: the same pieces as the previous slide, now joined by solid labelled edges into a small connected graph — the hidden relationships made explicit and named. The edges are the point.*
+
+```mermaid
+graph TD
+  repo([OpenNeuro])
+  fmt([BIDS])
+  mand([ANR mandate])
+  consent([Open Brain Consent])
+  repo -->|accepts| fmt
+  repo -->|recommendedBy| mand
+  repo -->|implements| consent
+```
+
+---
+
+## Design decision 1 — nodes with edges, not lists
+
+Every entity (a format, a repository, a consortium, a policy) is a node, and every node carries labelled relationships to its neighbours. A repository does not just exist in a list; it implements a standard, accepts a format, endorses a principle. The graph is navigable precisely because the connections are explicit and named. This is also the inclusion bar: a node earns its place only if it generates at least one real connection. A node that floats unconnected tells you nothing about how the field is organised; a node with edges tells you a lot.
+
+*Image: a connected, labelled cluster, with one node off to the side faded and unconnected — making the "edges, or it does not belong" point visually.*
+
+```mermaid
+graph TD
+  repo([OpenNeuro]) -->|accepts| bids([BIDS])
+  repo -->|implements| datalad([DataLad])
+  bids -->|governedBy| sg([BIDS Steering Group])
+  orphan([unconnected entity])
+```
+
+---
+
+## Design decision 2 — edges point upward, toward authority
+
+Every connection is written once, in the more specific or dependent node, pointing toward the standard, authority, or parent it depends on. A repository states that it implements a standard; the standard never lists the repositories that implement it. A facility states that it is governed by an institution; the institution never lists what it governs.
+
+This is a deliberate rule, not a stylistic habit, and it does real work. It keeps each fact in one place, so there is one thing to write and one thing to correct. It stops central, widely-used entities (a format like BIDS, an identifier system, a national authority) from accumulating hundreds of outward edges and turning into unreadable hubs. And it models the field honestly: dependence runs from the specific to the general. The relationships stay visible from both ends, because the graph surfaces reverse links automatically as backlinks — looking at BIDS, you see everything that implements it, without BIDS having had to claim any of it.
+
+*Image: three nodes along the bottom all pointing upward with solid labelled arrows to one node at the top; a single faint dashed arrow back down labelled "backlink (automatic)" shows the reverse view comes for free. The upward direction is the message.*
+
+```mermaid
+graph BT
+  o([OpenNeuro]) -->|accepts| bids([BIDS])
+  n([NEMAR]) -->|accepts| bids
+  d([DANDI]) -->|accepts| bids
+  bids -.->|backlink, automatic| o
+```
+
+---
+
+## Design decision 3 — curated and plain
+
+Two principles keep the graph usable. **Curated, not comprehensive:** inclusion requires demonstrated adoption and a real connection to the rest of the vault, which keeps the graph readable rather than exhaustive. **Plain language throughout:** every entry is written to be read in two minutes by a neuroscientist who is not a data specialist. The goal is orientation, not documentation.
+
+*Image: a small, well-connected core of nodes inside a dashed boundary, with two greyed-out nodes left outside it (an individual dataset, a university with no infrastructure) — conveying what is kept in versus left as plain text.*
+
+```mermaid
+graph TD
+  subgraph kept [in the graph]
+    a([BIDS]) --- b([OpenNeuro])
+    b --- c([INCF])
+  end
+  x([individual dataset])
+  y([university, no infra])
+  b -. left as prose .-> x
+  c -. left as prose .-> y
+```
+
+---
+
+## Inclusion criteria
+
+Not everything relevant to neuroscience belongs in the graph. A node earns its place only if it passes six tests, applied in order.
+
+**1. Domain scope** — operates in a neuroscience data domain. **2. Type-appropriate function** — clears the bar for its kind (a repository holds data; an institute operates open infrastructure, not just research). **3. Edge generation** — produces at least one real, labelable connection. **4. Participation is not enough** — endorsing or belonging does not substitute for tests 1–3. **5. The precedent test** — would adding it commit the vault to every other entity of the same kind? **6. The removal test** — if deleted, would any node be left with a dangling link?
+
+*Image: a vertical decision flow — a candidate entity enters the top and passes through four gates (domain, type, edges, precedent). Passing all four makes it a node; failing any one means it is not included (it may be left as prose, logged as a declined entity, or simply out of scope — the diagram does not distinguish these). This is a flowchart, not an entity graph. Tests 4 and 6 are checks layered on the others, so the diagram shows four sequential gates and the prose lists all six.*
+
+```mermaid
+graph TD
+  start([candidate]) --> t1([in scope?])
+  t1 -->|no| out([not included])
+  t1 -->|yes| t2([existing type?])
+  t2 -->|no| out
+  t2 -->|yes| t3([1+ edge?])
+  t3 -->|no| out
+  t3 -->|yes| t4([precedent ok?])
+  t4 -->|no| out
+  t4 -->|yes| node([node])
+```
+
+---
+
+## What a node is — a plain text file
+
+Every node is a single Markdown file with a YAML frontmatter header and a short body. The frontmatter holds the structured fields: the name and any aliases, the website, status and founding year, the parent organisation, the `type/` and `domain/` tags, and a `verified` flag with the date it was last checked against primary sources. The body is three sections: a plain-language Overview, the Connections (the labelled edges), and the Resources (the primary sources). That is the whole format. Anyone who can edit a text file can read, check, or contribute a node, which is what keeps the graph open and maintainable.
+
+*Image: a single node file shown as annotated source — the YAML frontmatter block at the top with its fields, then the three body headings (Overview, Connections, Resources). This is the one slide that shows a file rather than a graph, since the point is the format itself.*
+
+```yaml
+---
+name: OpenNeuro
+aliases: []
+website: https://openneuro.org
+status: active
+founded: 2016
+parent_org: Stanford Center for Reproducible Neuroscience
+tags:
+  - type/repository      # directory + shape + colour
+  - domain/neuroimaging  # research area, used for filtering
+verified: true
+last_reviewed: 2026-06-01
+---
+```
+
+Below the frontmatter, the body has three sections: **Overview** (a 3–6 sentence plain-language summary), **Connections** (the labelled edges, e.g. `requires: [[BIDS]]`), and **Resources** (the primary-source URLs). The next slides unpack the tags and the connection labels.
+
+---
+
+## Vocabulary 1 — entity types as shapes and colours
+
+This is the one place shape and colour carry meaning. Every node carries a `type/` tag that fixes its directory, its shape in the graph view, and its colour: the **Actors** that do research (circle, pink-purple), the **Standards** that encode data (square, blue), the **Resources** that store and process it (diamond, teal), and the **Governance** that coordinates and regulates it (triangle, vermillion). Shape and colour are redundant channels, so the graph stays readable under colour-vision deficiency. A node may carry a second type when it genuinely plays two roles.
+
+*Image: the legend itself — the four true shapes in their four colours with their directory labels. Inline SVG (not Mermaid) so the shapes are exact, including a real triangle and a true square, exactly as the site renders them.*
+
+<svg viewBox="0 0 760 130" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="15">
+  <!-- Actors: circle, pink-purple -->
+  <circle cx="60" cy="45" r="26" fill="#a04880"/>
+  <text x="60" y="100" text-anchor="middle" font-weight="bold">Actors</text>
+  <text x="60" y="120" text-anchor="middle" fill="#555">circle</text>
+  <!-- Standards: square, blue -->
+  <rect x="222" y="19" width="52" height="52" fill="#0072b2"/>
+  <text x="248" y="100" text-anchor="middle" font-weight="bold">Standards</text>
+  <text x="248" y="120" text-anchor="middle" fill="#555">square</text>
+  <!-- Resources: diamond, teal -->
+  <rect x="410" y="19" width="52" height="52" fill="#009e73" transform="rotate(45 436 45)"/>
+  <text x="436" y="100" text-anchor="middle" font-weight="bold">Resources</text>
+  <text x="436" y="120" text-anchor="middle" fill="#555">diamond</text>
+  <!-- Governance: triangle, vermillion -->
+  <polygon points="624,16 654,72 594,72" fill="#d55e00"/>
+  <text x="624" y="100" text-anchor="middle" font-weight="bold">Governance</text>
+  <text x="624" y="120" text-anchor="middle" fill="#555">triangle</text>
+</svg>
+
+The sixteen types, by directory: **Actors** — institute, consortium, programme, biobank, facility. **Standards** — fileformat, ontology, datamodel, protocol. **Resources** — repository, tool. **Governance** — policy, principles, network, working-group, authority.
+
+---
+
+## Vocabulary 2 — domain tags annotate every node
+
+Each data-facing node also carries a `domain/` tag marking the research area it serves. Governance and regulatory entities that apply across all domains carry no domain tag. Tags are how the graph is filtered: every perspective and every domain view is a query over them.
+
+*Image: a single node with its tags shown as small attached badges (`#type/repository`, `#domain/neuroimaging`) on dotted connectors — illustrating that tags are metadata attached to a node, not edges to other nodes.*
+
+```mermaid
+graph TD
+  repo([OpenNeuro])
+  t1(["#type/repository"]) -.- repo
+  t2(["#domain/neuroimaging"]) -.- repo
+```
+
+The domains: `neuroimaging` · `electrophysiology` · `genomics` · `bioimaging` · `behavior` · `clinical` · `health` · `reproducibility` · `multimodal`.
+
+---
+
+## Vocabulary 3 — predicates label every edge
+
+Connections follow the directionality rule: the dependent node writes the edge, pointing toward the authority or standard. Each edge is labelled from a controlled predicate vocabulary, composited from three sources — **FAIRsharing** for technical data-flow terms (`accepts`, `implements`, `outputs`, `extends`), **schema.org and Dublin Core** for structural terms (`isPartOf`, `memberOf`, `fundedBy`, `requires`), and **custom governance terms** for the governance layer, where no established vocabulary exists (`governedBy`, `endorsedBy`, `operatedBy`, `producedBy`, `nationalNodeOf`, `registeredIn`).
+
+*Image: a worked cluster around one central node, every edge carrying its predicate label, so the predicate vocabulary is seen in use rather than as a table.*
+
+```mermaid
+graph TD
+  on([OpenNeuro]) -->|accepts| bids([BIDS])
+  nidm([NIDM]) -->|extends| bids
+  bids -->|governedBy| sg([BIDS Steering Group])
+  bids -->|endorsedBy| incf([INCF])
+  dandi([DANDI]) -->|fundedBy| brain([NIH BRAIN])
+```
+
+The full predicate list and worked examples are in the vault's [Vocabulary](https://openneuroscience.org/Vocabulary) page.
+
+---
+
+## How it is built and runs
+
+The whole stack is plain text and open tooling, which is what lets a small team maintain it and anyone contribute. It starts with ideas and information, which Claude helps scope into candidate notes. Those notes are written as Markdown with YAML frontmatter in Obsidian, then reviewed and validated by a human in Visual Studio Code, with Claude assisting the curation back-and-forth at that step. Validated changes are committed to GitLab, built into a website by Quartz, served through GitLab Pages, and measured with Matomo analytics. Claude assists at two points only, both before anything is published: scoping (turning ideas into candidate notes) and curation (the reviewed editing in VS Code). The human validation in VS Code is the gate every change passes before it reaches GitLab.
+
+*Image: a vertical pipeline, each arrow annotated with what that step does: Ideas → (scope) Obsidian notes → (draft) VS Code → (commit) GitLab → (build) Quartz → (deploy) GitLab Pages → (measure) Matomo. Claude sits to one side and joins with dashed arrows at two points — "scoping" into the Ideas→Obsidian step and "curation" into VS Code — marking it as an assisting input, not a pipeline stage. VS Code is annotated as the human-validation gate.*
+
+```mermaid
+graph TD
+  ideas([Ideas & information]) -->|scope into notes| obs([Obsidian<br/>Markdown + YAML])
+  obs -->|draft & edit| vsc([VS Code<br/>human validation])
+  vsc -->|commit| gl([GitLab])
+  gl -->|build| quartz([Quartz])
+  quartz -->|deploy| pages([GitLab Pages])
+  pages -->|measure| matomo([Matomo analytics])
+  claude([Claude]) -.->|scoping| ideas
+  claude -.->|curation| vsc
+```
+
+---
+
+## Using it — the researcher
+
+A researcher finishing an fMRI study asks a single practical question: *where and how do I share this data?* The graph answers it as a path. The modality leads to the standard that applies, the standard to the file format it requires and the repository that accepts it, and the repository to the consent framework and the certification that make it trustworthy. One walk crosses four levels — standard, format, repository, and the governance that underpins trust.
+
+*Image: a path threading down through the levels, each arrow annotated with what the step answers: study → (which standard?) BIDS → (which file format?) NIfTI; BIDS → (which repository?) OpenNeuro → (whose consent template?) Open Brain Consent; OpenNeuro → (certified trustworthy?) CoreTrustSeal.*
+
+```mermaid
+graph TD
+  study([your fMRI study]) -->|which standard?| bids([BIDS])
+  bids -->|which file format?| nifti([NIfTI])
+  bids -->|which repository?| on([OpenNeuro])
+  on -->|whose consent template?| obc([Open Brain Consent])
+  on -->|certified trustworthy?| cts([CoreTrustSeal])
+```
+
+---
+
+## Using it — the data steward
+
+A data steward at a French institution has to turn a national mandate into concrete local guidance. The graph lets them walk straight from the policy to the tools their researchers will actually use. The open science plan points to the national repository that fulfils its data-deposit requirement, the repository to the bioinformatics node that supports it locally, the node to the data-management-plan tool researchers must complete, and the repository to the metadata standard that makes deposits interoperable. Policy becomes a concrete checklist.
+
+*Image: a path from policy down to tooling, arrows annotated with the steward's question at each hop: Ouvrir la Science → (where do we deposit?) Recherche Data Gouv → (who supports us?) IFB → (which DMP tool?) OPIDoR; Recherche Data Gouv → (which metadata standard?) DCAT.*
+
+```mermaid
+graph TD
+  pnso([Ouvrir la Science]) -->|where do we deposit?| rdg([Recherche Data Gouv])
+  rdg -->|who supports us locally?| ifb([IFB / ELIXIR-FR])
+  ifb -->|which DMP tool?| opidor([OPIDoR])
+  rdg -->|which metadata standard?| dcat([DCAT])
+```
+
+---
+
+## Using it — the policymaker
+
+A policymaker needs to know whether an abstract regulation has real infrastructure behind it. The graph grounds the regulation in the systems that would carry it. The European Health Data Space points to France's candidate access body, the access body to the national data asset it manages, the asset to the common data model it is being standardised into, and that model to the international network it lets France join. The chain shows, concretely, that the compliance infrastructure already exists.
+
+*Image: a path from regulation down to working infrastructure, arrows annotated with the policymaker's question: EHDS → (who grants access in France?) Health Data Hub → (which data asset?) SNDS; Health Data Hub → (standardised how?) OMOP CDM → (interoperable with whom?) OHDSI.*
+
+```mermaid
+graph TD
+  ehds([EHDS regulation]) -->|who grants access in France?| hdh([Health Data Hub])
+  hdh -->|which data asset?| snds([SNDS])
+  hdh -->|standardised how?| omop([OMOP CDM])
+  omop -->|interoperable with whom?| ohdsi([OHDSI network])
+```
+
+---
+
+## Using it — the infrastructure planner
+
+An infrastructure planner weighing whether to adopt a standard needs to see who governs it and how widely it is already used before committing. The graph shows both at once. From the standard, arrows lead up to the body that governs it and the network that endorses it, out to the repositories that already require it, and on to the versioning tool they run underneath. Adoption and governance are visible in a single view, which is what de-risks the decision.
+
+*Image: a standard at the centre, arrows annotated with the planner's question: BIDS → (who governs it?) BIDS Steering Group; BIDS → (who endorses it?) INCF; BIDS → (who already requires it?) OpenNeuro and DANDI; OpenNeuro → (built on what?) DataLad.*
+
+```mermaid
+graph TD
+  bids([BIDS]) -->|who governs it?| sg([BIDS Steering Group])
+  bids -->|who endorses it?| incf([INCF])
+  bids -->|who already requires it?| on([OpenNeuro])
+  bids -->|also required by?| dandi([DANDI])
+  on -->|built on what?| datalad([DataLad])
+```
+
+---
+
+## What this enables
+
+The four walks cross the same graph in different directions, and several touch the same nodes from different angles — the researcher and the planner both pass through BIDS and OpenNeuro; the steward and the policymaker both start from a policy and descend to concrete tooling. That overlap is the point: one curated structure answers a researcher's "where do I deposit?", a steward's "how do I implement this mandate?", a policymaker's "does the infrastructure exist?", and a planner's "is this standard safe to adopt?".
+
+The graph is open. If an entity is missing, a connection is wrong, or a perspective needs updating, contributions via GitLab are welcome. Adding a node or correcting a link takes a text editor and a merge request.
+
+---
+
+## Where it lives
+
+- Site: [openneuroscience.org](https://openneuroscience.org)
+- Repository: [gitlab.com/icm-institute/dac/opensciencegraph](https://gitlab.com/icm-institute/dac/opensciencegraph)
+- DOI: [10.5281/zenodo.20181900](https://doi.org/10.5281/zenodo.20181900)
+
+Currently 303 nodes across Actors, Standards, Resources, and Governance, with geographic and thematic Perspectives. Greater depth in European and French context; contributions expanding coverage elsewhere are welcome.
+
+*No diagram — closing reference slide.*
+
+---
+
+*Maintained by the Data Analysis Core, Paris Brain Institute.*
+
+---
+
+## Appendix — full predicate vocabulary
+
+Retained from the prose draft for reference; on a slide this is a backup/appendix table, not a main slide.
+
+| Predicate | Source | Meaning | Example |
+|---|---|---|---|
+| `accepts` | FAIRsharing | Repository or tool accepts data in this format | `OpenNeuro` `accepts: [[BIDS]]` |
+| `implements` | FAIRsharing | Resource uses this standard internally | `Health Data Hub` `implements: [[OMOP CDM]]` |
+| `outputs` | FAIRsharing | Resource delivers data in this format | |
+| `extends` | FAIRsharing | Resource is derived from or is a profile of the target | `NIDM` `extends: [[PROV-O]]` |
+| `recommendedBy` | FAIRsharing (inverse) | This resource is recommended by the target policy or body | `Zenodo` `recommendedBy: [[EC Open Science Policy]]` |
+| `requires` | Dublin Core | Hard technical dependency | |
+| `isPartOf` | schema.org | Structural membership or sub-unit relationship | `IFB` `isPartOf: [[ELIXIR]]` |
+| `memberOf` | schema.org | Formal member retaining full institutional independence | `Rotterdam Study` `memberOf: [[ENIGMA Consortium]]` |
+| `fundedBy` | schema.org | Target is a primary funder | `DANDI Archive` `fundedBy: [[NIH BRAIN Initiative]]` |
+| `governedBy` | custom | Target body owns and controls the specification | `BIDS` `governedBy: [[BIDS Steering Group]]` |
+| `endorsedBy` | custom | Target formally recognises without controlling development | `BIDS` `endorsedBy: [[INCF]]` |
+| `nationalNodeOf` | custom | Formally designated national representative of a network | `de.NBI` `nationalNodeOf: [[ELIXIR]]` |
+| `producedBy` | custom | Target actor created or maintains this resource | `CIFTI` `producedBy: [[Human Connectome Project]]` |
+| `operatedBy` | custom | Target institution directly operates this digital resource | `EDS AP-HP` `operatedBy: [[AP-HP]]` |
+| `registeredIn` | custom | Trials, datasets, or identifiers formally registered, resulting in a persistent identifier | `ADNI` `registeredIn: [[LONI IDA]]` |
+| `correspondsWith` | custom | Jointly maintained concept-level mapping between peer standards (symmetric) | |
+| `relatedTo` | FAIRsharing | Direct relationship exists but no more specific predicate fits. Use sparingly. | |
