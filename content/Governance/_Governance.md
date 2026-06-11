@@ -14,6 +14,7 @@ This index covers entities whose primary activity is governing, standardising, r
 Policy mandates, monitoring, and open science frameworks at all scopes — French national, European, and international.
 
 - [[ANR Open Science Policy]] mandates a Data Management Plan, open access publication, and [[FAIR Principles]] deposit for all ANR-funded projects.
+- [[Barcelona Declaration]] (Barcelona Declaration on Open Research Information) is a 2024 community declaration committing signatories to make research information (bibliographic, citation, funding, and grant metadata) open by default, the research-information counterpart to [[DORA]] and [[CoARA]].
 - [[CNRS Open Science]] is the CNRS institutional open science policy.
 - [[cOAlition S]] is the international funder consortium behind Plan S, requiring immediate open access for all publicly funded research.
 - [[COAR]] (Confederation of Open Access Repositories) is the international association that governs OA repository interoperability standards, including the Next Generation Repositories framework and COAR Notify, positioning repositories as machine-actionable infrastructure for scholarly communication.
@@ -22,6 +23,7 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[CNIL]] (Commission Nationale de l'Informatique et des Libertés) is France's national data protection authority and designated GDPR supervisory authority, whose délibération no. 2020-091 defines the conditions under which cookieless analytics are exempt from consent.
 - [[CoARA]] (Coalition for Advancing Research Assessment) is the European institutional reform agreement signed in 2022 committing signatories to transform research assessment in line with [[DORA]] principles.
 - [[DORA]] (San Francisco Declaration on Research Assessment) calls on funders, institutions, and publishers to end use of the Impact Factor as a surrogate for research quality.
+- [[Leiden Manifesto]] (Leiden Manifesto for Research Metrics) is a 2015 set of ten principles for the responsible use of metrics in research evaluation, from CWTS Leiden; the canonical responsible-metrics document, consistently paired with [[DORA]].
 - [[DFG Open Science]] (Deutsche Forschungsgemeinschaft) requires data management plans and open access to publications and research data for all DFG-funded projects, and coordinates and funds the [[NFDI]] initiative as Germany's primary public research funder.
 - [[ECoC]] (European Code of Conduct for Research Integrity) is ALLEA's voluntary framework for research integrity across all disciplines, formally recognised by the European Commission as the primary standard for Horizon-funded projects.
 - [[EC Open Science Policy]] sets Horizon Europe open-access mandates and Plan S requirements, and provides the policy foundation for [[EOSC]] and [[EHDS]].

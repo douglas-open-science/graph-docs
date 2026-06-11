@@ -66,6 +66,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Australian Research Data Commons | [[ARDC]] |
 | Austrian NeuroCloud | [[ANC]] |
 | BAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
+| Barcelona Declaration | [[Barcelona Declaration\|Barcelona Declaration on Open Research Information]] |
+| Barcelona Declaration on Open Research Information | [[Barcelona Declaration]] |
 | Baromètre Français de la Science Ouverte | [[Barometre Science Ouverte]] |
 | Base Nationale de Données Maladies Rares | [[BNDMR]] |
 | BBMRI | [[BBMRI-ERIC\|Biobanking and Biomolecular Resources Research Infrastructure]] |
@@ -442,6 +444,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Joint Programme Neurodegenerative Disease Research | [[JPND]] |
 | JPND | [[JPND\|Joint Programme Neurodegenerative Disease Research]] |
 | LifeLines | [[Lifelines]] |
+| Leiden Manifesto | [[Leiden Manifesto\|Leiden Manifesto for Research Metrics]] |
+| Leiden Manifesto for Research Metrics | [[Leiden Manifesto]] |
 | Lifelines | [[Lifelines]] |
 | Lifelines Cohort | [[Lifelines]] |
 | LONI IDA | [[LONI IDA\|LONI Image and Data Archive]] |
