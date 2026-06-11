@@ -69,6 +69,7 @@ This index covers entities with institutional identity: research institutes, mul
 - [[Netherlands Brain Bank]] (NBB) is an independent non-profit Dutch brain tissue biobank established in 1985, distributing postmortem brain tissue and neuropathological records to researchers worldwide under an open access policy.
 - [[NIH BRAIN Initiative]] is the primary US funder of open neuroscience data infrastructure, including [[DANDI Archive]] and the [[NWB]] data sharing mandate.
 - [[NKI-RS]] is a community-ascertained open-science lifespan neuroimaging sample (ages 6–85), continuously expanding with approximately 1,400 participants as of 2024, distributed via [[OpenNeuro]].
+- [[Personalized Parkinson Project]] (PPP) is a longitudinal single-centre Parkinson's cohort run by Radboudumc and the [[Donders Institute]], collecting clinical, imaging, molecular, and wearable-sensor data, pseudonymised with the [[PEP]] framework and shared worldwide under a data use agreement.
 - [[PPMI]] (Parkinson's Precision Medicine Initiative) is a longitudinal multisite Parkinson's disease biomarker study operating across approximately 50 clinical sites, with data distributed via [[LONI IDA]].
 - [[Rotterdam Study]] is a Dutch population cohort and biobank established in 1990, enrolling approximately 15,000 participants as of 2024 with extensive neuroimaging and genomics components.
 - [[TransCelerate]] is a non-profit consortium of 20+ major pharmaceutical companies collaborating on shared clinical research challenges, promoting [[CDISC]] data standards and cross-sponsor trial infrastructure.
@@ -88,6 +89,7 @@ Physical and compute service providers with institutional identity, from single-
 - [[Health-RI]] is the Dutch national health data infrastructure connecting biobanks, imaging collections, genomics resources, and clinical registries, hosting the Dutch node of [[ELIXIR]] (ELIXIR-NL) and operating the National Health Data Catalogue.
 - [[IFB]] (Institut Français de Bioinformatique) is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR), providing compute, FAIR tools, and training.
 - [[NeurATRIS]] is the French national translational neuroscience infrastructure and the French node of [[EATRIS]], providing direct translational research services.
+- [[TDCC]] (Thematic Digital Competence Centres) are NWO-funded Dutch national research-data-management networks; the Life Sciences & Health pillar coordinates FAIR-adoption and data-stewardship work alongside [[Health-RI]] and [[DANS]].
 
 ### Core technology platforms
 - [[CATI]] (Centre d'Acquisition et de Traitement des Images) is a neuroimaging data management node of [[France Life Imaging]], providing multisite MRI quality control and data management.

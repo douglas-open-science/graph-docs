@@ -460,6 +460,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Medical Subject Headings | [[MeSH]] |
 | medRxiv | [[medRxiv]] |
 | MeSH | [[MeSH\|Medical Subject Headings]] |
+| MIMIC | [[PhysioNet\|MIMIC critical-care database (PhysioNet)]] |
 | MIS | Minimal Information Specification — a separate SPARC semantic metadata scheme, distinct from [[SPARC SDS]] |
 | Mission Lucidity | [[Mission Lucidity]] |
 | ModelDB | [[ModelDB]] |
@@ -611,18 +612,25 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | OSWeb | [[OpenSesame]] |
 | OSIRIS | [[OSIRIS]] |
 | Ouvrir la Science | [[Ouvrir la Science\|Plan National pour la Science Ouverte]] |
+| Parkinson Op Maat | [[Personalized Parkinson Project]] |
 | Parkinson's Precision Medicine Initiative | [[PPMI]] |
 | Parkinson's Progression Markers Initiative | [[PPMI]] |
 | Paris Brain Institute | [[Paris Brain Institute]] |
 | Pasteur | [[Institut Pasteur]] |
 | PBI | [[Paris Brain Institute]] |
+| PEP | [[PEP\|Polymorphic Encryption and Pseudonymisation]] |
+| Personalized Parkinson Project | [[Personalized Parkinson Project]] |
 | Phenopackets | [[Phenopackets\|GA4GH Phenopacket Schema]] |
+| PhysioBank | [[PhysioNet]] |
+| PhysioNet | [[PhysioNet]] |
 | PICT-IBiSA | [[Institut Curie]] |
 | PID OPIDoR | [[OPIDoR]] |
 | Plan National pour la Science Ouverte | [[Ouvrir la Science]] |
 | Plan S | [[cOAlition S]] |
 | PNSO | [[Ouvrir la Science]] |
+| Polymorphic Encryption and Pseudonymisation | [[PEP]] |
 | PPMI | [[PPMI\|Parkinson's Precision Medicine Initiative]] |
+| PPP | [[Personalized Parkinson Project]] |
 | PROV | [[PROV-O\|W3C PROV Ontology]] |
 | PROV-O | [[PROV-O\|W3C PROV Ontology]] |
 | Protocols.io | [[Protocols.io\|protocols.io]] |
@@ -711,6 +719,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Système National des Données de Santé | [[SNDS]] |
 | Systematized Nomenclature of Medicine Clinical Terms | [[SNOMED CT]] |
 | Tanenbaum Open Science Institute | [[TOSI]] |
+| TDCC | [[TDCC\|Thematic Digital Competence Centres]] |
+| TDCC-LSH | [[TDCC\|Thematic Digital Competence Centres]] |
+| Thematic Digital Competence Centres | [[TDCC]] |
 | TGIR Huma-Num | [[Huma-Num]] |
 | TOP Guidelines | [[TOP Guidelines\|Transparency and Openness Promotion Guidelines]] |
 | Transparency and Openness Promotion Guidelines | [[TOP Guidelines]] |

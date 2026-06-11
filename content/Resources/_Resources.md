@@ -74,6 +74,7 @@ Archives, management platforms, and format tools for biological microscopy data.
 - [[DANDI Archive]] is the open archive for neurophysiology data funded by the [[NIH BRAIN Initiative]], requiring [[NWB]] format for all submissions.
 - [[EMBER Archive]] is the official data archive for the [[NIH BRAIN Initiative]]'s BBQS programme, storing multimodal neurophysiological and behavioural datasets using [[NWB]], [[BIDS]], and DANDI storage infrastructure.
 - [[G-Node]] (German Neuroinformatics Node) is the German national neuroinformatics repository for electrophysiology and neuroimaging data.
+- [[PhysioNet]] is the MIT Laboratory for Computational Physiology open repository for physiological signal and clinical data, hosting [[EDF]] EEG and polysomnography recordings, the WFDB software libraries, the MIMIC critical-care database, and the annual Moody Challenge.
 
 ## Computational models
 - [[ModelDB]] is the primary open repository for published computational neuroscience models, hosted at Yale University, accepting any simulation language with strong support for [[NeuroML]] format.
@@ -93,6 +94,7 @@ Tools and platforms for managing, harmonising, and federating neuroscience datas
 - [[DataLad]] is a distributed data management system providing version control and provenance tracking for large research datasets.
 - [[JATOS]] (Just Another Tool for Online Studies) is an open-source server platform for hosting and managing online behavioural studies, with direct export to [[OSF]].
 - [[OpenSesame]] is an open-source graphical experiment builder for cognitive neuroscience, with an OSWeb component for deploying studies online via [[JATOS]].
+- [[PEP]] (Polymorphic Encryption and Pseudonymisation) is a Radboud University open-source cryptographic framework for privacy-preserving storage and sharing of sensitive medical research data, built for the [[Personalized Parkinson Project]] and designed to meet [[GDPR]] pseudonymisation requirements.
 - [[LORIS]] is an open-source platform for multisite neuroimaging data management, developed at [[MNI]] and used by [[ADNI]], [[CONP]], and [[Ontario Brain Institute]].
 - [[LONI IDA]] (Image and Data Archive) is the USC Stevens Neuroimaging and Informatics Institute controlled-access repository hosting [[ADNI]], PPMI, ABIDE, and other landmark neuroimaging cohorts.
 - [[Neo]] is an open-source Python I/O library for reading electrophysiology data across a wide range of proprietary and open formats, endorsed by [[INCF]].
