@@ -79,13 +79,14 @@ Each connection in the graph carries a predicate drawn from a composite vocabula
 
 | Predicate | Meaning | Example |
 | --------- | ------- | ------- |
-| `accepts` | Repository or tool accepts data deposited in this format or standard | [[OpenNeuro]] `accepts: [[BIDS]]` |
+| `accepts` | Repository or tool accepts data deposited in this format or standard | [[de.NBI]] `accepts: [[NIfTI]]` |
 | `implements` | Resource uses this standard in its internal data handling | [[Health Data Hub]] `implements: [[OMOP CDM]]` |
 | `outputs` | Resource delivers or exports data in this format | |
 | `extends` | Resource extends, derives from, or is a constrained profile of the target | [[NIDM]] `extends: [[PROV-O]]` |
-| `requires` | Hard technical dependency: this resource cannot function without the target | Rare. Most technical dependencies are covered by `implements` or `accepts`. |
+| `requires` | Hard technical dependency: this resource cannot function without, or strictly mandates, the target | [[OpenNeuro]] `requires: [[BIDS]]` |
 | `recommendedBy` | This resource is recommended by the target policy or governance body | [[Zenodo]] `recommendedBy: [[EC Open Science Policy]]` |
 | `endorsedBy` | Target body formally recognises this resource without controlling its development | [[BIDS]] `endorsedBy: [[INCF]]` |
+| `advocates` | This node actively champions a higher-level principle or policy it neither controls nor is bound by | [[INCF]] `advocates: [[FAIR Principles]]` |
 | `governedBy` | Target body controls the development process and owns the specification | [[BIDS]] `governedBy: [[BIDS Steering Group]]` |
 | `producedBy` | Target actor created or maintains this standard, resource, or tool | [[CIFTI]] `producedBy: [[Human Connectome Project]]` |
 | `operatedBy` | Target institution directly operates this digital resource | [[EDS AP-HP]] `operatedBy: [[AP-HP]]` |

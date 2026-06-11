@@ -48,7 +48,7 @@ graph TD
   fmt([BIDS])
   mand([ANR mandate])
   consent([Open Brain Consent])
-  repo -->|accepts| fmt
+  repo -->|requires| fmt
   repo -->|recommendedBy| mand
   repo -->|implements| consent
 ```
@@ -57,13 +57,13 @@ graph TD
 
 ## Design decision 1 — nodes with edges, not lists
 
-Every entity (a format, a repository, a consortium, a policy) is a node, and every node carries labelled relationships to its neighbours. A repository does not just exist in a list; it implements a standard, accepts a format, endorses a principle. The graph is navigable precisely because the connections are explicit and named. This is also the inclusion bar: a node earns its place only if it generates at least one real connection. A node that floats unconnected tells you nothing about how the field is organised; a node with edges tells you a lot.
+Every entity (a format, a repository, a consortium, a policy) is a node, and every node carries labelled relationships to its neighbours. A repository does not just exist in a list; it implements a standard, requires a format, endorses a principle. The graph is navigable precisely because the connections are explicit and named. This is also the inclusion bar: a node earns its place only if it generates at least one real connection. A node that floats unconnected tells you nothing about how the field is organised; a node with edges tells you a lot.
 
 *Image: a connected, labelled cluster, with one node off to the side faded and unconnected — making the "edges, or it does not belong" point visually.*
 
 ```mermaid
-graph TD
-  repo([OpenNeuro]) -->|accepts| bids([BIDS])
+graph BT
+  repo([OpenNeuro]) -->|requires| bids([BIDS])
   repo -->|implements| datalad([DataLad])
   bids -->|governedBy| sg([BIDS Steering Group])
   orphan([unconnected entity])
@@ -81,10 +81,29 @@ This is a deliberate rule, not a stylistic habit, and it does real work. It keep
 
 ```mermaid
 graph BT
-  o([OpenNeuro]) -->|accepts| bids([BIDS])
-  n([NEMAR]) -->|accepts| bids
-  d([DANDI]) -->|accepts| bids
+  o([OpenNeuro]) -->|requires| bids([BIDS])
+  n([NEMAR]) -->|implements| bids
+  d([DANDI]) -->|requires| bids
   bids -.->|backlink, automatic| o
+```
+
+---
+
+## The edges compose — everything climbs to a principle
+
+Because every edge points upward toward what a node depends on, the edges chain: follow them far enough and concrete infrastructure resolves into the principle it ultimately serves. Two repositories sit near the bottom as working archives, and each climbs to the same apex through a different standard. OpenNeuro `requires` BIDS; DANDI `requires` NWB. Each standard is `governedBy` its own body and `endorsedBy` INCF, and INCF `advocates` the FAIR principles. The route to FAIR runs through INCF deliberately: advocating open and FAIR neuroscience is INCF's defining mission, so its `advocates` edge carries real weight, where a direct edge from a steering group would be incidental. The two independent standards converge on the same coordinating body, which converges on the same principle. No node had to know about the apex; the principle emerges from the chain of local, single-step dependencies, and the field's standards turn out to answer to one shared principle through one shared body.
+
+*Image: a tall upward graph converging on a single apex, every arrow pointing up from the dependent node to the one it relies on. Two repositories at the bottom (OpenNeuro and DANDI, Resources) each climb through their own standard: OpenNeuro `requires` BIDS, DANDI `requires` NWB. Each standard fans to its own governance body via `governedBy` (BIDS Steering Group, NWB Working Group) and to INCF via `endorsedBy`; the two standards share INCF, and INCF `advocates` the FAIR principles at the apex. The shared convergence on INCF, then FAIR, is the message: independent standards answer to one principle through one body. Colour by directory once shapes are added (Resources teal, Standards blue, Actors pink-purple, Governance vermillion); for now neutral nodes with labelled edges. Many small upward edges compose into paths from concrete tools to an abstract principle.*
+
+```mermaid
+graph BT
+  on([OpenNeuro]) -->|requires| bids([BIDS])
+  dandi([DANDI]) -->|requires| nwb([NWB])
+  bids -->|governedBy| sgb([BIDS Steering Group])
+  bids -->|endorsedBy| incf([INCF])
+  nwb -->|governedBy| sgn([NWB Working Group])
+  nwb -->|endorsedBy| incf
+  incf -->|advocates| fair([FAIR principles])
 ```
 
 ---
@@ -207,17 +226,29 @@ The domains: `neuroimaging` · `electrophysiology` · `genomics` · `bioimaging`
 
 ## Vocabulary 3 — predicates label every edge
 
-Connections follow the directionality rule: the dependent node writes the edge, pointing toward the authority or standard. Each edge is labelled from a controlled predicate vocabulary, composited from three sources — **FAIRsharing** for technical data-flow terms (`accepts`, `implements`, `outputs`, `extends`), **schema.org and Dublin Core** for structural terms (`isPartOf`, `memberOf`, `fundedBy`, `requires`), and **custom governance terms** for the governance layer, where no established vocabulary exists (`governedBy`, `endorsedBy`, `operatedBy`, `producedBy`, `nationalNodeOf`, `registeredIn`).
+Connections follow the directionality rule: the dependent node writes the edge, pointing toward the authority or standard. Each edge is labelled from a controlled predicate vocabulary, composited from three sources — **FAIRsharing** for technical data-flow terms (`accepts`, `implements`, `outputs`, `extends`), **schema.org and Dublin Core** for structural terms (`isPartOf`, `memberOf`, `fundedBy`, `requires`), and **custom governance terms** for the governance layer, where no established vocabulary exists (`governedBy`, `endorsedBy`, `operatedBy`, `producedBy`, `nationalNodeOf`, `registeredIn`, `advocates`).
 
 *Image: a worked cluster around one central node, every edge carrying its predicate label, so the predicate vocabulary is seen in use rather than as a table.*
 
 ```mermaid
-graph TD
+graph BT
   on([OpenNeuro]) -->|accepts| bids([BIDS])
   nidm([NIDM]) -->|extends| bids
   bids -->|governedBy| sg([BIDS Steering Group])
   bids -->|endorsedBy| incf([INCF])
   dandi([DANDI]) -->|fundedBy| brain([NIH BRAIN])
+```
+
+The vocabulary is not invented from scratch: it draws on three external sources, two of which are themselves nodes in the graph. Technical data-flow and structural predicates come from [[FAIRsharing]], schema.org, and [[Dublin Core]]; the governance-layer predicates are custom, added where no established vocabulary covers the relationship.
+
+*Image: the predicate vocabulary at the centre with three `draws on` edges to its sources — FAIRsharing, schema.org, and Dublin Core — plus a fourth note for the custom governance terms. FAIRsharing and Dublin Core are real vault nodes (Standards, square, blue); schema.org is referenced but not a node. The message is that the controlled vocabulary rests on established standards rather than ad-hoc labels.*
+
+```mermaid
+graph BT
+  voc([predicate vocabulary]) -->|draws on| fs([FAIRsharing])
+  voc -->|draws on| sch([schema.org])
+  voc -->|draws on| dc([Dublin Core])
+  voc -->|extended with| custom([custom governance terms])
 ```
 
 The full predicate list and worked examples are in the vault's [Vocabulary](https://openneuroscience.org/Vocabulary) page.
@@ -226,20 +257,40 @@ The full predicate list and worked examples are in the vault's [Vocabulary](http
 
 ## How it is built and runs
 
-The whole stack is plain text and open tooling, which is what lets a small team maintain it and anyone contribute. It starts with ideas and information, which Claude helps scope into candidate notes. Those notes are written as Markdown with YAML frontmatter in Obsidian, then reviewed and validated by a human in Visual Studio Code, with Claude assisting the curation back-and-forth at that step. Validated changes are committed to GitLab, built into a website by Quartz, served through GitLab Pages, and measured with Matomo analytics. Claude assists at two points only, both before anything is published: scoping (turning ideas into candidate notes) and curation (the reviewed editing in VS Code). The human validation in VS Code is the gate every change passes before it reaches GitLab.
+The whole stack is plain text and open tooling, which is what lets a small team maintain it and anyone contribute. The maintainer writes rough notes as Markdown in Obsidian. Claude reads those notes, scopes and evaluates them, and writes them back as structured nodes — Markdown with YAML frontmatter, the real vault format — and may be triggered to curate further. The maintainer then reviews and curates each node in Visual Studio Code, the human gate every change passes before it is committed. From there the flow is mechanical: validated changes are committed to GitLab, built into a website by Quartz, served through GitLab Pages, and measured with Matomo analytics. Claude assists only before anything is published, transforming raw notes into candidate nodes; the maintainer bookends the process, authoring the notes at the start and validating at the gate.
 
-*Image: a vertical pipeline, each arrow annotated with what that step does: Ideas → (scope) Obsidian notes → (draft) VS Code → (commit) GitLab → (build) Quartz → (deploy) GitLab Pages → (measure) Matomo. Claude sits to one side and joins with dashed arrows at two points — "scoping" into the Ideas→Obsidian step and "curation" into VS Code — marking it as an assisting input, not a pipeline stage. VS Code is annotated as the human-validation gate.*
+Because everything lives in Git, the GitLab–VS Code link runs both ways: any maintainer, on any machine, can clone or pull the vault, so the curation gate is not tied to one person or one location. The change log — the git diff at each commit — is itself a final review surface, showing exactly what changed, line by line, before it is accepted. The project is transferable by design.
+
+*Image: a pipeline. The maintainer writes raw notes (Obsidian markdown); Claude reads them, scopes and evaluates, and writes structured nodes back (Obsidian markdown + YAML — the real vault format), with a dashed `curate` self-step; any maintainer then reviews and curates in VS Code (the gate — labelled "any maintainer" to mark that it is not tied to one person). VS Code and GitLab are linked both ways — commit up, change log (the diff) down — the diff serving as the final review surface and the two-way link signalling the project is transferable across maintainers and machines. From GitLab the flow is linear: Quartz → GitLab Pages → Matomo. The two Obsidian states (raw notes in, structured node out) show Claude's transformation; the maintainer bookends the human role at authoring and at the VS Code gate.*
 
 ```mermaid
 graph TD
-  ideas([Ideas & information]) -->|scope into notes| obs([Obsidian<br/>Markdown + YAML])
-  obs -->|draft & edit| vsc([VS Code<br/>human validation])
+  maint([Maintainer]) -->|writes raw notes| notes([Obsidian<br/>Raw notes])
+  notes -->|scope & evaluate| claude([Claude])
+  claude -->|write nodes| nodes([Obsidian<br/>Structured node])
+  claude -.->|curate| nodes
+  nodes -->|review| vsc([VS Code<br/>any maintainer curates])
   vsc -->|commit| gl([GitLab])
+  gl -.->|change log| vsc
   gl -->|build| quartz([Quartz])
   quartz -->|deploy| pages([GitLab Pages])
   pages -->|measure| matomo([Matomo analytics])
-  claude([Claude]) -.->|scoping| ideas
-  claude -.->|curation| vsc
+```
+
+---
+
+## Built to be found
+
+The graph is not just published, it is registered so machines and people can discover it. The Open Neuroscience Graph carries a [[FAIRsharing]] record, a [[bio.tools]] entry, a permanent w3id identifier, and a Zenodo DOI for citation. Two of these targets are themselves nodes in the graph (FAIRsharing and bio.tools are the registries the vault catalogues), so the graph's own discoverability is modelled with the same `registeredIn` predicate it uses for any dataset or identifier elsewhere. The catalogue describes itself in its own vocabulary.
+
+*Image: the Open Neuroscience Graph at the centre with four upward `registeredIn` edges fanning to its registrations — FAIRsharing, bio.tools, w3id, and the Zenodo DOI. Neutral nodes with labelled edges; FAIRsharing and bio.tools can later carry the Resources (diamond, teal) shape since they are real vault nodes, while w3id and Zenodo are external identifier services. The message is that the graph applies its own discoverability vocabulary to itself.*
+
+```mermaid
+graph TD
+  ong([Open Neuroscience Graph]) -->|registeredIn| fs([FAIRsharing])
+  ong -->|registeredIn| bt([bio.tools])
+  ong -->|registeredIn| w3([w3id])
+  ong -->|registeredIn| zen([Zenodo DOI])
 ```
 
 ---
@@ -253,10 +304,52 @@ A researcher finishing an fMRI study asks a single practical question: *where an
 ```mermaid
 graph TD
   study([your fMRI study]) -->|which standard?| bids([BIDS])
-  bids -->|which file format?| nifti([NIfTI])
-  bids -->|which GDPR-compliant repository?| pn([Public-nEUro])
+  bids -->|file standard?| nifti([NIfTI])
+  bids -->|repository?| pn([Public-nEUro])
   pn -->|whose consent template?| obc([Open Brain Consent])
   pn -->|under which regime?| gdpr([GDPR])
+```
+
+---
+
+## Using it — the researcher, depositing genomic data
+
+The same researcher question — *where do I deposit this?* — has a richer answer in genomics, because the deposit decision genuinely branches. Two things settle it: where in the processing pipeline the data sits (raw reads in FASTQ, aligned reads in SAM-BAM-CRAM, processed variants in VCF, or expression matrices from bulk RNA-seq), and whether it can be openly released or carries re-identification risk and must go to controlled access. The same logic runs in parallel on both sides of the Atlantic, landing in regional archives: raw and aligned reads go to the open INSDC partner archives (ENA in Europe, SRA in the US) or to controlled-access archives (EGA, dbGaP) when human data cannot be openly shared; variants can often be shared as anonymised summary statistics, going to open variant archives (EVA, dbSNP) or to controlled access when still identifiable; expression matrices go to the open archive GEO (US) or to controlled access (dbGaP, EGA). Two asymmetries are real and worth seeing, not hiding: Japan's DDBJ is the third INSDC partner for raw reads, synchronising daily with ENA and SRA, so an open raw-read deposit in one is mirrored across all three; and Europe has no vault-documented open archive for human expression data, so the European expression route is controlled-access only.
+
+*Image: a three-tier decision tree, top to bottom: geography (Europe, United States) → data type (raw reads / FASTQ, aligned reads / SAM-BAM-CRAM, variants / VCF, expression / bulk RNA-seq) → repository (the named archives). The geography→data-type edges are unlabelled (the region is clear from the branch); the data-type→repository edges carry the access decision, `public` or `controlled`. The first three data types mirror cleanly: Europe routes to ENA / EGA / EVA, the US to SRA / dbGaP / dbSNP, with controlled-access data of every type converging on the one controlled archive per region (EGA, dbGaP). The fourth type, expression, breaks the mirror honestly: the US has both an open archive (GEO) and controlled (dbGaP), while Europe has only the controlled route (EGA) — the missing EU-open-expression node is a real infrastructure gap, left visible. This is a flowchart — a reading view of the deposit decision — not a directionality-rule entity graph. Japan's DDBJ (raw reads only) is left to prose to keep the mirror clean.*
+
+```mermaid
+graph TD
+  start([Genomic data])
+  start --> eu([Europe])
+  start --> us([United States])
+
+  eu --> eu_raw([Raw reads<br/>FASTQ])
+  eu --> eu_aln([Aligned reads<br/>SAM-BAM-CRAM])
+  eu --> eu_var([Variants<br/>VCF])
+  eu --> eu_exp([Expression<br/>bulk RNA-seq])
+
+  us --> us_raw([Raw reads<br/>FASTQ])
+  us --> us_aln([Aligned reads<br/>SAM-BAM-CRAM])
+  us --> us_var([Variants<br/>VCF])
+  us --> us_exp([Expression<br/>bulk RNA-seq])
+
+  eu_raw -->|public| ena([ENA])
+  eu_raw -->|controlled| ega([EGA])
+  eu_aln -->|public| ena
+  eu_aln -->|controlled| ega
+  eu_var -->|public| eva([EVA])
+  eu_var -->|controlled| ega
+  eu_exp -->|controlled| ega
+
+  us_raw -->|public| sra([SRA])
+  us_raw -->|controlled| dbgap([dbGaP])
+  us_aln -->|public| sra
+  us_aln -->|controlled| dbgap
+  us_var -->|public| dbsnp([dbSNP])
+  us_var -->|controlled| dbgap
+  us_exp -->|public| geo([NCBI GEO])
+  us_exp -->|controlled| dbgap
 ```
 
 ---
@@ -312,13 +405,13 @@ graph TD
 
 An infrastructure planner weighing whether to adopt a standard needs to see who governs it and how widely it is already used before committing. The graph shows both at once. From the standard, arrows lead up to the body that governs it and the network that endorses it, out to the repositories that already require it, and on to the versioning tool they run underneath. Adoption and governance are visible in a single view, which is what de-risks the decision.
 
-*Image: a standard at the centre, arrows annotated with the planner's question: BIDS → (who governs it?) BIDS Steering Group; BIDS → (who endorses it?) INCF; BIDS → (who already requires it?) OpenNeuro and DANDI; OpenNeuro → (built on what?) DataLad.*
+*Image: a standard at the centre, arrows annotated with the planner's question: BIDS → (who governs it?) BIDS Steering Group; BIDS → (who endorses it?) INCF; BIDS → (who requires it?) OpenNeuro and DANDI; OpenNeuro → (built on what?) DataLad.*
 
 ```mermaid
 graph TD
   bids([BIDS]) -->|who governs it?| sg([BIDS Steering Group])
   bids -->|who endorses it?| incf([INCF])
-  bids -->|who already requires it?| on([OpenNeuro])
+  bids -->|who requires it?| on([OpenNeuro])
   bids -->|also required by?| dandi([DANDI])
   on -->|built on what?| datalad([DataLad])
 ```
@@ -355,17 +448,18 @@ Retained from the prose draft for reference; on a slide this is a backup/appendi
 
 | Predicate | Source | Meaning | Example |
 |---|---|---|---|
-| `accepts` | FAIRsharing | Repository or tool accepts data in this format | `OpenNeuro` `accepts: [[BIDS]]` |
+| `accepts` | FAIRsharing | Repository or tool accepts data in this format | `de.NBI` `accepts: [[NIfTI]]` |
 | `implements` | FAIRsharing | Resource uses this standard internally | `Health Data Hub` `implements: [[OMOP CDM]]` |
 | `outputs` | FAIRsharing | Resource delivers data in this format | |
 | `extends` | FAIRsharing | Resource is derived from or is a profile of the target | `NIDM` `extends: [[PROV-O]]` |
 | `recommendedBy` | FAIRsharing (inverse) | This resource is recommended by the target policy or body | `Zenodo` `recommendedBy: [[EC Open Science Policy]]` |
-| `requires` | Dublin Core | Hard technical dependency | |
+| `requires` | Dublin Core | Hard technical dependency | `OpenNeuro` `requires: [[BIDS]]` |
 | `isPartOf` | schema.org | Structural membership or sub-unit relationship | `IFB` `isPartOf: [[ELIXIR]]` |
 | `memberOf` | schema.org | Formal member retaining full institutional independence | `Rotterdam Study` `memberOf: [[ENIGMA Consortium]]` |
 | `fundedBy` | schema.org | Target is a primary funder | `DANDI Archive` `fundedBy: [[NIH BRAIN Initiative]]` |
 | `governedBy` | custom | Target body owns and controls the specification | `BIDS` `governedBy: [[BIDS Steering Group]]` |
 | `endorsedBy` | custom | Target formally recognises without controlling development | `BIDS` `endorsedBy: [[INCF]]` |
+| `advocates` | custom | Node actively champions a higher-level principle or policy it neither controls nor is bound by | `INCF` `advocates: [[FAIR principles]]` |
 | `nationalNodeOf` | custom | Formally designated national representative of a network | `de.NBI` `nationalNodeOf: [[ELIXIR]]` |
 | `producedBy` | custom | Target actor created or maintains this resource | `CIFTI` `producedBy: [[Human Connectome Project]]` |
 | `operatedBy` | custom | Target institution directly operates this digital resource | `EDS AP-HP` `operatedBy: [[AP-HP]]` |
