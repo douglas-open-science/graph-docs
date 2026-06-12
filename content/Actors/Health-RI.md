@@ -42,4 +42,3 @@ Health-RI is the primary national vehicle for preparing the Netherlands for the 
 - https://www.health-ri.nl/en/about/organisation/fair-data (FAIR data approach)
 - https://www.healthdata.nl/en/data-catalogue/about-catalogue (National Health Data Catalogue)
 - https://eosc.eu/members/stichting-health-ri-hri (EOSC Association profile)
-</content>

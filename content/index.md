@@ -11,7 +11,7 @@ tags:
 ---
 # Open Neuroscience Graph
 
-Open neuroscience is a global effort built on a dense network of standards, repositories, tools, institutes, consortia, working groups, and policies. This graph maps this landscape with over 300 nodes with explanations in plain language, connected by controlled relationships: a repository `accepts` a file format, a working group `governs` a specification, a standard is `endorsed` by a coordinating body. The aim is that researchers, data stewards, developers, and policymakers can see how the pieces fit together.
+Open neuroscience is a global effort built on a dense network of standards, repositories, tools, institutes, consortia, working groups, and policies. This graph maps that landscape in over 300 nodes, each explained in plain language and connected by controlled relationships: a repository `accepts` a file format, a working group `governs` a specification, a coordinating body `endorses` a standard. The aim is that researchers, data stewards, developers, and policymakers can see how the pieces fit together, and what to adopt to make their research data open, interoperable, and compliant with the rules that apply.
 
 <div class="hero-graph-outer">
 <div class="hero-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.3,"centerForce":0.7,"linkDistance":50,"fontSize":1,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.7,"removeTags":[]}'></div>
@@ -48,9 +48,9 @@ Each node sits inside a set of widgets that surround the content and let you mov
 The Perspectives are overview pages that summarise a topic with links to the relevant nodes. They are a good starting point, and perhaps all you need. A few examples:
 
 - [[Sharing your data]] covers the steps to deposit a dataset, from consent and formatting to repository selection and registration. Useful for a researcher with data to share.
-- [[France]] describes one country's open science policy, research infrastructure, and health data governance. Useful for a data steward or research support officer working at a national level.
-- [[Neuroimaging]] covers one data modality: its standards, repositories, and main open cohort datasets, with links to each node.
-- [[Reproducibility]] covers a cross-cutting topic, from pre-registration and protocol sharing to computational provenance. Useful for questions about open science practice rather than a specific region or data type.
+- [[France]] and [[Europe]] describe open science policy, research infrastructure, and health data governance at the national and regional level. Useful for a data steward or research support officer working across those scales.
+- [[Neuroimaging]] and [[Health]] each cover one data type: their standards, repositories, and main open datasets, with links to each node. Useful for getting oriented within a modality.
+- [[Reproducibility]] and [[Open access publishing]] cover cross-cutting themes, from pre-registration, protocol sharing, and computational provenance to the routes, licensing, and policies behind open publishing. Useful for questions about open science practice rather than a specific region or data type.
 
 For wider reference:
 

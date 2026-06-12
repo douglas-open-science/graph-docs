@@ -28,7 +28,7 @@ All Horizon Europe projects are required to make publications open access immedi
 The [[EOSC]] is the operational implementation of EC open science policy.
 
 ### Plan S / cOAlition S
-The EC co-leads [[cOAlition S]] (with national funders including [[ANR Open Science Policy]]), implementing Plan S — the requirement that all publicly funded research be published open access without embargo from 2021. The Rights Retention Strategy (RRS) allows authors to retain rights for immediate open-access deposit even in subscription journals.
+The EC co-leads [[cOAlition S]] (the funder coalition, with national funders including [[ANR Open Science Policy]]) and implements [[Plan S]] — the requirement that all publicly funded research be published open access without embargo from 2021. The Rights Retention Strategy (RRS) allows authors to retain rights for immediate open-access deposit even in subscription journals.
 
 ### EOSC EU Node
 The EOSC EU Node is the European Commission's own contribution to the EOSC ecosystem, providing direct cloud storage and computing resources for EU-funded research data.
@@ -41,7 +41,7 @@ French open science policy ([[Ouvrir la Science]], [[ANR Open Science Policy]]) 
 
 ## Connections
 - implements: [[EOSC]]
-- implements: [[cOAlition S]]
+- implements: [[Plan S]]
 - relatedTo: [[EHDS]] (EC Open Science Policy provides the regulatory framework underpinning EHDS health data rules)
 
 ## Resources

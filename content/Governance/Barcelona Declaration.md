@@ -25,4 +25,3 @@ Research is increasingly evaluated using closed, proprietary information systems
 ## Resources
 - https://barcelona-declaration.org
 - https://eosc.eu/news/eosc-a-signs-barcelona-declaration-on-open-research-information (EOSC-A signature)
-</content>

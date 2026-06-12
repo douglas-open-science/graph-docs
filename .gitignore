@@ -1,4 +1,8 @@
 .obsidian/*
+writings/build/*
+writings/*.sh
+writings/*.py
+writings/*.tex
 node_modules/*
 public/*
 quartz/.quartz-cache/*

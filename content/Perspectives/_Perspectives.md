@@ -6,7 +6,6 @@ description: "Practical guides, geographic and domain perspectives on open neuro
 tags:
   - type/MOC
 ---
-	
 # Perspectives
 
 Curated overviews of the open neuroscience ecosystem, organised by practical workflow, geography, data modality, and research theme.

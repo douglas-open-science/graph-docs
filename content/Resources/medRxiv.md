@@ -22,12 +22,12 @@ medRxiv is a free and not-for-profit preprint server for clinical medicine, epid
 medRxiv covers clinical medicine, epidemiology, health informatics, public health, and health policy. Given the potential for clinical preprints to influence health decisions, submissions carry a prominent disclaimer that the work has not been peer reviewed. Additional screening checks for content presenting premature clinical recommendations. Authors can submit directly to affiliated journals from the medRxiv platform.
 
 ## Open Science Role
-medRxiv is a Plan S compliant open access deposit route under [[cOAlition S]]'s Rights Retention Strategy. It integrates ORCID for author attribution. Preprint DOIs are assigned by DataCite.
+medRxiv is a Plan S compliant open access deposit route under the [[Plan S]] Rights Retention Strategy. It integrates ORCID for author attribution. Preprint DOIs are assigned by DataCite.
 
 ## Connections
 - extends: [[arXiv]]
 - relatedTo: [[bioRxiv]] (medRxiv runs on the same infrastructure as bioRxiv and extends the preprint model to clinical medicine)
-- endorsedBy: [[cOAlition S]]
+- endorsedBy: [[Plan S]]
 
 ## Resources
 - https://www.medrxiv.org

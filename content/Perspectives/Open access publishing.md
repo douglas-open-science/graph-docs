@@ -21,13 +21,13 @@ A related distinction is the manuscript **version**. The author accepted manuscr
 
 ## Licensing
 
-Open access is defined not only by free reading but by reuse rights, expressed through licensing. The Creative Commons licences are the standard, with CC BY (attribution only) the most permissive and the one most open science policies require, since it allows text mining, translation, and redistribution. Retaining copyright is what allows an author to apply such a licence. The [[cOAlition S]] Rights Retention Strategy is built on this: by asserting a CC BY licence on the manuscript at submission, an author keeps the right to deposit it openly even when publishing in a subscription journal, making green open access available regardless of the journal's own policy.
+Open access is defined not only by free reading but by reuse rights, expressed through licensing. The Creative Commons licences are the standard, with CC BY (attribution only) the most permissive and the one most open science policies require, since it allows text mining, translation, and redistribution. Retaining copyright is what allows an author to apply such a licence. The [[Plan S]] Rights Retention Strategy is built on this: by asserting a CC BY licence on the manuscript at submission, an author keeps the right to deposit it openly even when publishing in a subscription journal, making green open access available regardless of the journal's own policy.
 
 ## The policy layer
 
 Open access requirements are set by funders and institutions, increasingly in coordinated form.
 
-- [[cOAlition S]] and its Plan S principles are the most significant coordinated intervention, committing member funders to require immediate open access under an open licence, with no embargo. Its Journal Checker Tool lets a researcher confirm whether a given journal satisfies their funder's requirements.
+- [[Plan S]], launched by the [[cOAlition S]] funder coalition, is the most significant coordinated intervention, committing member funders to require immediate open access under an open licence, with no embargo. Its Journal Checker Tool lets a researcher confirm whether a given journal satisfies their funder's requirements.
 - Research-assessment reform is the necessary companion to these mandates. [[DORA]] argues that journal-level metrics such as the Impact Factor should not stand in for the quality of individual work, and [[CoARA]] operationalises that commitment across European institutions. Without assessment reform, prestige incentives pull researchers back toward closed high-impact journals, so the two agendas are deliberately linked.
 - National and funder mandates implement these principles in each jurisdiction. In France, [[Ouvrir la Science]] mandates open access through [[HAL]], and the [[ANR Open Science Policy]], [[CNRS Open Science]], and [[Inserm Open Science]] set the corresponding institutional requirements. At EU level the [[EC Open Science Policy]] makes immediate open access a Horizon Europe condition.
 
