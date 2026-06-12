@@ -23,7 +23,19 @@ BIDS (Brain Imaging Data Structure) is the community standard for organising and
 BIDS specifies a directory structure that organises files into `sub-`, `ses-`, `task-`, and `run-` folders, with deterministic key-value file naming (e.g. `sub-01_ses-01_task-rest_bold.nii.gz`). Each data file is accompanied by a sidecar JSON metadata file with standardised fields describing acquisition parameters. Dataset-level description files (`dataset_description.json`, `participants.tsv`, `README`, `CHANGES`) sit at the root level. Processed outputs are stored under `derivatives/` with provenance metadata using the BIDS Derivatives convention.
 
 ## Covered Modalities
-The core BIDS specification covers MRI (structural T1w/T2w/FLAIR, functional BOLD, diffusion DWI, perfusion ASL, and quantitative MRI), PET brain imaging with blood input function metadata, and intracranial electrophysiology including EEG, MEG, and iEEG (stereo-EEG and ECoG). The following modalities have been added via accepted BEPs: Microscopy (BEP031, merged in BIDS 1.7.0), Genetics (BEP018), and Motion capture (BEP029). MRS (magnetic resonance spectroscopy, BEP038) is under active development and not yet merged into the specification as of 2025.
+The core BIDS specification covers:
+
+- MRI: structural (T1w/T2w/FLAIR), functional (BOLD), diffusion (DWI), perfusion (ASL), and quantitative MRI.
+- PET: brain imaging with blood input function metadata.
+- Intracranial and surface electrophysiology: EEG, MEG, and iEEG (stereo-EEG and ECoG).
+
+Further modalities have been added via accepted BEPs:
+
+- Microscopy (BEP031, merged in BIDS 1.7.0).
+- Genetics (BEP018).
+- Motion capture (BEP029).
+- Microelectrode electrophysiology (BEP032, "animal electrophysiology"), covering extracellular recordings (`ecephys`: Neuropixels probes, tetrodes, multi-electrode arrays) and intracellular recordings (`icephys`: patch-clamp and sharp-electrode).
+- MRS (magnetic resonance spectroscopy, BEP038) is under active development and not yet merged into the specification as of 2025.
 
 ## BEP Extension Process
 New modalities and data types are added via **BIDS Extension Proposals (BEPs)**, a community-driven RFC-style process where anyone can propose, discuss, and implement extensions. BEPs are tracked on GitHub with open discussion. Accepted BEPs are merged into the official specification, and the [[BIDS Steering Group]] governs the process and ratifies proposals.

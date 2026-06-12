@@ -10,9 +10,9 @@ tags:
 
 Neuroimaging data in open science is organised around a shared standard, a network of repositories, and a growing library of open cohort datasets.
 
-## Standards and harmonisation
+## Standards and formats
 
-[[BIDS]] is the organising standard for neuroimaging datasets, governing file structure and metadata across MRI, PET, and related modalities. Scanner output arrives in [[DICOM]] format. The standard pathway is to extract to [[NIfTI]] using dcm2niix before organising with [[BIDS]]. [[CATI]] handles multisite MRI harmonisation for large cohort studies across French and European sites, ensuring protocol consistency and quality control across heterogeneous acquisition environments.
+[[BIDS]] is the organising standard for neuroimaging datasets, governing file structure and metadata across MRI, PET, and related modalities. It is species-agnostic and is also used for rodent and non-human primate imaging, though the open cohort datasets below are human. Within a BIDS dataset, image data is stored as [[NIfTI]], the open format for volumetric brain images. Scanner output instead arrives as [[DICOM]], a clinical interchange format that is not itself an open-science data standard, so the standard pathway is to convert to [[NIfTI]] using dcm2niix before organising the dataset.
 
 ## Data archives
 
@@ -33,5 +33,9 @@ Neuroimaging has dedicated infrastructure for federated search and analysis that
 - [[Rotterdam Study]] is a population-based cohort integrating neuroimaging with genetics and lifestyle data from over 15,000 participants in the Netherlands.
 
 Large-scale federated meta-analysis across these and other cohorts is coordinated through the [[ENIGMA Consortium]].
+
+## Interoperability across sites
+
+Shared formats organise a single dataset, but analysis across data across sites requires the acquisition itself to be comparable, which vary in scanner vendor, field strength, and sequence parameters. [[CATI]] is an organisation that handles multisite MRI harmonisation for large cohort studies across French and European sites, ensuring protocol consistency and quality control across scanners.
 
 For the reproducibility and provenance tools that apply to neuroimaging workflows, see [[Reproducibility]]. For a step-by-step guide to formatting and depositing a neuroimaging dataset, see [[Sharing your data]].

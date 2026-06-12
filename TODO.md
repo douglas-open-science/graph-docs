@@ -33,8 +33,8 @@ Nothing is currently blocked only by effort. The substantive growth threads (geo
 
 The one piece of standing housekeeping, not gated on anything:
 
-- **TODO — Node count maintenance.** `index.md` states **303** (recounted directly 2026-06: Actors 71 + Standards 56 + Resources 90 + Governance 86). Recount and update whenever nodes are added or removed; the count drifts silently during multi-node sessions, and has been materially wrong before (a 278 figure this session proved 25 too low once the European gap-scoping nodes were counted). Counting the four directories directly is the only reliable method. (Maintainer now tracks the live count via DataView; the hardcoded index.md number is optional.)
-- **DEFERRED — `publish:` frontmatter cleanup.** The `publish:` field was removed from the vault convention (Quartz publishes all of `content/`), but some nodes may still carry it (e.g. Figshare had `publish: false`). Maintainer to run `LIST WHERE publish != null` in DataView and strip the field from any node it returns.
+- **DONE (2026-06-12) — Node count.** Direct mechanical recount (filename glob excluding `_*` MOC files): Actors 75 + Standards 57 + Resources 93 + Governance 87 = **312**. `index.md` uses the soft phrase "over 300 nodes" (the maintainer deliberately moved off a hardcoded exact figure, tracked live via DataView), so no edit is needed; 312 keeps "over 300" accurate. Recount the same way if a precise figure is ever reintroduced.
+- **DONE (2026-06-12) — `publish:` frontmatter cleanup.** The `publish:` field was removed from the vault convention (Quartz publishes all of `content/`); CONTRIBUTING.md and the node template were cleaned in the session-4–7 pass. Maintainer confirmed the vault is clean via DataView (`LIST WHERE publish != null` returns nothing). Closed.
 - European rules on definition of sensitive data outside of health?
 ---
 
@@ -107,8 +107,8 @@ Alphabetical by region; status (done / deferred) and trigger noted per entry.
 
 ### Structural holes (surfaced while scoping; no new nodes)
 
-- **TODO — Surface NHP/animal coverage in perspectives.** [[NWB]] and [[DANDI Archive]] are species-agnostic and accept animal neurophysiology, but the perspectives read as human-centric. A sentence in the Electrophysiology perspective noting this surfaces existing coverage at no node cost. (Largely addressed in earlier edits; confirm and close.)
-- **TODO — Preclinical/animal BIDS usage.** Note cross-species BIDS use (NHP PET/MR, rodent MRI) in the [[BIDS]] Scope section and/or Neuroimaging perspective. No new node unless a formal BIDS-Animal BEP is ratified.
+- **DONE (2026-06-12) — Surface NHP/animal coverage in perspectives.** Confirmed already addressed in [[Electrophysiology]]: it states "Both [[NWB]] and [[DANDI Archive]] are species-agnostic," carries a "Much of the open electrophysiology data... comes from animal models" passage, and cites the [[IBL]] and [[Allen Institute for Brain Science]] mouse Neuropixels datasets. No further edit needed.
+- **DONE (2026-06-12) — Preclinical/animal BIDS usage.** Added cross-species coverage to the [[BIDS]] node and a clause to the [[Neuroimaging]] perspective. Correction logged the same day: an earlier draft wrongly stated no animal-specific BEP had been ratified. In fact **BEP032 (animal/microelectrode electrophysiology)** is a mature extension — it defines `ecephys` (extracellular: Neuropixels, tetrodes, MEAs) and `icephys` (intracellular: patch-clamp, sharp-electrode) datatypes, was initiated by the INCF Working Group on Standardized Data Structures in 2020, and is documented in the BIDS spec (on dev/branch builds; full integration into the stable release was still in progress at the time of checking, per the BEP032tools note that its validator is temporary "until BEP032 is officially included in BIDS"). The BIDS node now lists BEP032 alongside the other extensions and frames non-human use via that modality plus rodent/NHP MRI/PET. Verified against the BIDS specification and INCF sources 2026-06-12.
 
 ### Out of scope (do not add — recorded to prevent recurrence)
 
