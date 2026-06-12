@@ -35,17 +35,17 @@ Open neuroscience is a global effort built on a dense network of standards, repo
 
 Each node sits inside a set of widgets that surround the content and let you move through the graph:
 
-- **Searchbar** does a full-text lookup across every node, the quickest way to jump straight to an entry by name or keyword.
-- **Explorer** on the left is the full directory tree. Clicking a section header opens that directory's overview index, not just the folder beneath it, so the headers double as entry points.
-- **Graph** on this home page is the global graph: every node and its connections at once. Click a node to open it, drag to explore, scroll to zoom, or use the expand button for a full-screen view.
-- **Side-graph** on each node page is a local view, showing just that node and its immediate neighbours. Click a neighbour to navigate to it, or use the expand button for a larger view.
-- **Tags** lists the node's type and domain, each clickable to see every other node that shares it.
-- **Table of Contents** indexes the headings on the current node for quick in-page navigation.
-- **Backlinks** shows which other nodes link to the current one, surfacing the reverse direction of every connection.
+- **Searchbar** does a full-text search across all nodes, and is the quickest way to jump straight to an entry by name or keyword if you know what you are looking for.
+- **Explorer** on the left is the full directory of nodes. Clicking a section header opens that directory's overview page.
+- **Graph** on this home page is the global graph with every node and its connections at once. Click a node to open it, drag to explore, scroll to zoom, or use the expand button for a full-screen view.
+- **Side-graph** on each node page is a local network view, showing direct neighbours. Click a neighbour to navigate to it, or use the expand button for a larger view.
+- **Tags** lists the node's type and domain tags, each clickable to see every other node that shares it.
+- **Table of Contents** provides quick in-page navigation.
+- **Backlinks** shows which other nodes link to the current one.
 
 ## Where to start
 
-The Perspectives are overview pages that summarise a topic and link to the relevant nodes. They are a good starting point. A few examples:
+The Perspectives are overview pages that summarise a topic with links to the relevant nodes. They are a good starting point, and perhaps all you need. A few examples:
 
 - [[Sharing your data]] covers the steps to deposit a dataset, from consent and formatting to repository selection and registration. Useful for a researcher with data to share.
 - [[France]] describes one country's open science policy, research infrastructure, and health data governance. Useful for a data steward or research support officer working at a national level.
@@ -59,7 +59,7 @@ For wider reference:
 - [[Vocabulary]] lists the full set of entity types, domains, and relationship labels.
 
 ## Contributing
-The field changes continuously, and so do its standards, tools and actors. The vault also has greater depth in the French and European context than elsewhere, reflecting both the maintainer's position at the [[Paris Brain Institute]] and the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure in Western Europe. Contributions, corrections, and suggestions are therefore very welcome, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
+The field changes continuously, and so do its standards, tools and actors. Currently, the vault also has greater depth in the French and European context than elsewhere, reflecting my position at the [[Paris Brain Institute]] and the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure.Contributions, corrections, and suggestions are therefore essential, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
 
 ## Citing
-Building and maintaining this resource for you requires time and effort, so please acknowledge this in your work by citing: Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900. Open Neuroscience Graph is also registered in [[FAIRsharing]] (https://fairsharing.org/8243), [[bio.tools]] (https://bio.tools/open_neuroscience_graph), and via w3id (https://w3id.org/openneuroscience/graph).
+Creating and maintaining this resource requires real time and effort, so please acknowledge this in your work by citing: Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900. Open Neuroscience Graph is also registered in [[FAIRsharing]] (https://fairsharing.org/8243), [[bio.tools]] (https://bio.tools/open_neuroscience_graph), and via w3id (https://w3id.org/openneuroscience/graph).
