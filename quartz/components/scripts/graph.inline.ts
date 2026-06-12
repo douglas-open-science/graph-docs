@@ -150,6 +150,14 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     initialZoom = 1.3,
   } = JSON.parse(graph.dataset["cfg"]!) as D3Config
 
+  // Local/side-graphs (depth >= 0: a bounded neighbourhood around the current
+  // node, or the seeded set on tag/perspective pages) show all node labels at
+  // full opacity — the neighbourhood is small and centred, so there is no need
+  // to hover to reveal labels. The global/hero graph (depth -1, whole vault)
+  // keeps the zoom-driven fade so hundreds of labels do not overwhelm the view.
+  // Captured here because `depth` is mutated by the seeding block and BFS below.
+  const labelsAlwaysVisible = depth >= 0
+
   const data: Map<SimpleSlug, ContentDetails> = new Map(
     Object.entries<ContentDetails>(await fetchData)
       .filter(([_, v]) => !v.hideInGraph)
@@ -403,8 +411,12 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     const activeScale = defaultScale * 1.1
     // Mirror the zoom-handler formula so labels return to zoom-based opacity on
     // pointerleave. Tweening to n.label.alpha would freeze labels at 1 after hover.
+    // On local/side-graphs labels stay fully visible (no zoom-based fade) since
+    // the neighbourhood is small and centred — see labelsAlwaysVisible.
     const currentZoomScale = currentTransform.k * opacityScale
-    const restingAlpha = Math.max((currentZoomScale - 1) / 3.75, 0)
+    const restingAlpha = labelsAlwaysVisible
+      ? 1
+      : Math.max((currentZoomScale - 1) / 3.75, 0)
 
     for (const n of nodeRenderData) {
       // Show labels for the hovered node AND all direct neighbours.
@@ -504,7 +516,11 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       interactive: false,
       eventMode: "none",
       text: n.text,
-      alpha: 0,
+      // Local/side-graphs start labels fully visible; the global/hero graph
+      // starts them hidden and reveals via zoom/hover (labelsAlwaysVisible).
+      // renderLabels() is only called on hover, so without this initial value a
+      // local graph would show no labels until the first hover.
+      alpha: labelsAlwaysVisible ? 1 : 0,
       anchor: { x: 0.5, y: 1.2 },
       style: {
         fontSize: fontSize * 15,
@@ -668,9 +684,10 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
         stage.scale.set(transform.k, transform.k)
         stage.position.set(transform.x, transform.y)
 
-        // zoom adjusts opacity of labels too
+        // zoom adjusts opacity of labels too — except on local/side-graphs,
+        // where labels stay fully visible regardless of zoom (labelsAlwaysVisible).
         const scale = transform.k * opacityScale
-        let scaleOpacity = Math.max((scale - 1) / 3.75, 0)
+        let scaleOpacity = labelsAlwaysVisible ? 1 : Math.max((scale - 1) / 3.75, 0)
         const activeNodes = nodeRenderData.filter((n) => n.active).flatMap((n) => n.label)
 
         for (const label of labelsContainer.children) {

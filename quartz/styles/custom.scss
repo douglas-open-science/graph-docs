@@ -167,6 +167,21 @@
     min-height: 0;
   }
 
+  // Regression guard for the global-graph overlay. The overlay
+  // (.global-graph-outer, position: fixed) lives inside the right-sidebar graph
+  // widget. A sticky element with overflow: auto (the rule above) forms a
+  // clipping/stacking context, so the fixed overlay gets trapped inside the
+  // narrow sidebar column and painted behind the article instead of covering
+  // the viewport. When an overlay is active, drop the sidebar's overflow clip
+  // and stacking so the fixed overlay can escape to full-screen. :has() scopes
+  // this to the moment the overlay is open; normal scrolling is unaffected.
+  // (The index.md hero overlay is unaffected — it lives in the article body,
+  // not the sidebar, so it never had this clip.)
+  .page > #quartz-body .sidebar.right:has(.global-graph-outer.active) {
+    overflow: visible;
+    z-index: auto;
+  }
+
   // Stop the right-column widgets from being compressed; let them keep natural
   // height so the column overflows and the sidebar scroll (above) engages.
   // Without this the ToC is squeezed to a sliver at the bottom instead of the
