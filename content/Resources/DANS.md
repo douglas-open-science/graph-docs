@@ -22,13 +22,14 @@ DANS is the Dutch national centre of expertise and repository for research data,
 ## Services
 - The **Data Stations** are discipline-specific repositories where researchers deposit, manage, and share data within environments connected to their own research infrastructures. The Life Sciences Data Station is the relevant entry point for biological and health sciences data.
 - The **Data Vault** is a certified long-term preservation repository holding all datasets entrusted to DANS, including those from the Data Stations and legacy systems.
-- **DataverseNL** is a shared institutional data-publishing service based on the Harvard Dataverse software, operated jointly with participating Dutch research institutions.
+- **DataverseNL** is a shared institutional data-publishing service based on the open-source [[Dataverse]] software, operated jointly with participating Dutch research institutions.
 - **EASY** is an older archiving system for humanities, health sciences, and social sciences datasets that remains accessible for legacy deposits.
 
 ## Access
 All publicly archived datasets are freely accessible without registration. Datasets with restricted access conditions are governed by terms set by the depositing researcher or institution. DANS provides a unified search interface across its Data Stations and the Data Vault.
 
 ## Connections
+- implements: [[Dataverse]] (the DataverseNL publishing service runs on the Dataverse platform)
 - endorsedBy: [[CoreTrustSeal]]
 
 ## Resources

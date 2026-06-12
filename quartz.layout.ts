@@ -42,9 +42,7 @@ export const sharedPageComponents: SharedLayout = {
     copyright: "Stephen Whitmarsh",
     licenseUrl: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md",
     links: {
-      GitLab: "https://gitlab.com/icm-institute/dac/opensciencegraph",
       Contribute: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTE.md",
-      License: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md",
       Privacy: "/Privacy",
     },
   }),
@@ -57,7 +55,12 @@ export const sharedPageComponents: SharedLayout = {
 // removeTags is retained for reference but is a no-op while showTags is false.
 const graphConfig = {
   localGraph: { showTags: false, removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"], initialZoom: 1.3 },
-  globalGraph: { showTags: false, removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"] },
+  // globalGraph drives the expanded full-graph overlay opened by the side-widget
+  // expand button. With ~300 nodes the upstream default (1) zooms in too far on
+  // the centre; 0.35 zooms out so the whole graph fits. The global graph uses
+  // depth -1, so it skips the tag/perspective seeding overrides in
+  // graph.inline.ts that reset initialZoom to 1 — this value is honoured. See QUARTZ.md.
+  globalGraph: { showTags: false, removeTags: ["icm/uses", "icm/participates", "MOC", "type/MOC", "type/perspective"], initialZoom: 0.35 },
 }
 const GraphOnContentPages = ConditionalRender({
   component: Component.Graph(graphConfig),
@@ -85,7 +88,7 @@ export const defaultContentPageLayout: PageLayout = {
   left: [
     Component.MobileOnly(GraphOnContentPages),
     LogoTitle(),
-    Component.Search(),
+    Component.MobileOnly(Component.Search()),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
     Component.Flex({
       components: [
@@ -97,6 +100,7 @@ export const defaultContentPageLayout: PageLayout = {
     }),
   ],
   right: [
+    Component.DesktopOnly(Component.Search()),
     GraphOnContentPages,
     TagListOnContentPages,
     Component.DesktopOnly(Component.TableOfContents()),
@@ -111,7 +115,7 @@ export const defaultListPageLayout: PageLayout = {
   left: [
     Component.MobileOnly(GraphOnContentPages),
     LogoTitle(),
-    Component.Search(),
+    Component.MobileOnly(Component.Search()),
     Component.DesktopOnly(Component.Explorer(explorerConfig)),
     Component.Flex({
       components: [
@@ -123,6 +127,7 @@ export const defaultListPageLayout: PageLayout = {
     }),
   ],
   right: [
+    Component.DesktopOnly(Component.Search()),
     GraphOnContentPages,
     TagListOnContentPages,
     Component.DesktopOnly(Component.TableOfContents()),

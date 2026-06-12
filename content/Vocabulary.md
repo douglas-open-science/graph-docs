@@ -79,22 +79,22 @@ Each connection in the graph carries a predicate drawn from a composite vocabula
 
 | Predicate | Meaning | Example |
 | --------- | ------- | ------- |
-| `accepts` | Repository or tool accepts data deposited in this format or standard | [[de.NBI]] `accepts: [[NIfTI]]` |
-| `implements` | Resource uses this standard in its internal data handling | [[Health Data Hub]] `implements: [[OMOP CDM]]` |
+| `accepts` | Repository or tool accepts data deposited in this format or standard | [[de.NBI]] `accepts:` [[NIfTI]] |
+| `implements` | Resource uses this standard in its internal data handling | [[Health Data Hub]] `implements:` [[OMOP CDM]] |
 | `outputs` | Resource delivers or exports data in this format | |
-| `extends` | Resource extends, derives from, or is a constrained profile of the target | [[NIDM]] `extends: [[PROV-O]]` |
-| `requires` | Hard technical dependency: this resource cannot function without, or strictly mandates, the target | [[OpenNeuro]] `requires: [[BIDS]]` |
-| `recommendedBy` | This resource is recommended by the target policy or governance body | [[Zenodo]] `recommendedBy: [[EC Open Science Policy]]` |
-| `endorsedBy` | Target body formally recognises this resource without controlling its development | [[BIDS]] `endorsedBy: [[INCF]]` |
-| `advocates` | This node actively champions a higher-level principle or policy it neither controls nor is bound by | [[INCF]] `advocates: [[FAIR Principles]]` |
-| `governedBy` | Target body controls the development process and owns the specification | [[BIDS]] `governedBy: [[BIDS Steering Group]]` |
-| `producedBy` | Target actor created or maintains this standard, resource, or tool | [[CIFTI]] `producedBy: [[Human Connectome Project]]` |
-| `operatedBy` | Target institution directly operates this digital resource | [[EDS AP-HP]] `operatedBy: [[AP-HP]]` |
-| `fundedBy` | Target organisation or programme is a primary funder | [[DANDI Archive]] `fundedBy: [[NIH BRAIN Initiative]]` |
-| `isPartOf` | Structural membership or sub-unit relationship | [[IFB]] `isPartOf: [[ELIXIR]]` |
-| `memberOf` | Formal member of a consortium, retaining full institutional independence | [[Rotterdam Study]] `memberOf: [[ENIGMA Consortium]]` |
-| `nationalNodeOf` | Formally designated national representative of a network | [[de.NBI]] `nationalNodeOf: [[ELIXIR]]` |
-| `registeredIn` | Trials, datasets, or identifiers formally registered in the target system | [[ADNI]] `registeredIn: [[LONI IDA]]` |
+| `extends` | Resource extends, derives from, or is a constrained profile of the target | [[NIDM]] `extends:` [[PROV-O]] |
+| `requires` | Hard technical dependency: this resource cannot function without, or strictly mandates, the target | [[OpenNeuro]] `requires:` [[BIDS]] |
+| `recommendedBy` | This resource is recommended by the target policy or governance body | [[Zenodo]] `recommendedBy:` [[EC Open Science Policy]] |
+| `endorsedBy` | Target body formally recognises this resource without controlling its development | [[BIDS]] `endorsedBy:` [[INCF]] |
+| `advocates` | This node actively champions a higher-level principle or policy it neither controls nor is bound by | [[INCF]] `advocates:` [[FAIR Principles]] |
+| `governedBy` | Target body controls the development process and owns the specification | [[BIDS]] `governedBy:` [[BIDS Steering Group]] |
+| `producedBy` | Target actor created or maintains this standard, resource, or tool | [[CIFTI]] `producedBy:` [[Human Connectome Project]] |
+| `operatedBy` | Target institution directly operates this digital resource | [[EDS AP-HP]] `operatedBy:` [[AP-HP]] |
+| `fundedBy` | Target organisation or programme is a primary funder | [[DANDI Archive]] `fundedBy:` [[NIH BRAIN Initiative]] |
+| `isPartOf` | Structural membership or sub-unit relationship | [[IFB]] `isPartOf:` [[ELIXIR]] |
+| `memberOf` | Formal member of a consortium, retaining full institutional independence | [[Rotterdam Study]] `memberOf:` [[ENIGMA Consortium]] |
+| `nationalNodeOf` | Formally designated national representative of a network | [[de.NBI]] `nationalNodeOf:` [[ELIXIR]] |
+| `registeredIn` | Trials, datasets, or identifiers formally registered in the target system | [[ADNI]] `registeredIn:` [[LONI IDA]] |
 | `correspondsWith` | Jointly maintained concept-level mapping between peer standards (symmetric) | |
 | `relatedTo` | A direct relationship exists but no more specific predicate fits. Use sparingly. | |
 

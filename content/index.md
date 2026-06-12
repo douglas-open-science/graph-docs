@@ -11,17 +11,7 @@ tags:
 ---
 # Open Neuroscience Graph
 
-Open neuroscience is a global effort built on a dense and fragmented infrastructure: standards, repositories, tools, consortia, working groups, and policies that overlap, depend on each other, and change continuously. This graph maps the connections between 305 curated entity nodes, from principle to policy to implementation to artefact, so that researchers, data stewards, developers, and policymakers can see how the pieces fit together in one place, with each entry explained in plain language.
-
-## Where to start
-
-The vault is organised across four entity directories ([[_Actors|Actors]], [[_Standards|Standards]], [[_Resources|Resources]], and [[_Governance|Governance]]), each with a curated summary. [[_Perspectives|Perspectives]] offer overviews by geography, data modality, research theme, and practical workflows. The [[Glossary]] provides an A-Z index of all entries, acronyms, and abbreviations.
-
-If you are a researcher planning to share data from a study, [[Sharing your data]] is a step-by-step guide from consent and formatting through to repository selection and deposit registration.
-
-If you are a data steward or research support professional, the [[Study Registration and Data Management]] perspective covers pre-registration and data management planning. The geographic perspectives ([[France]], [[Europe]], [[North America]], and others) map the funder requirements and national infrastructure relevant to your institution.
-
-If you are a policymaker or infrastructure planner, the [[Europe]] perspective maps EU-level policy and infrastructure (EOSC, EHDS, ERICs, and open science mandates) and each national perspective covers country-level implementation. The [[_Governance|Governance]] directory gives a structured overview of coordinating bodies, policies, and working groups.
+Open neuroscience is a global effort built on a dense network of standards, repositories, tools, institutes, consortia, working groups, and policies. This graph maps this landscape with over 300 nodes with explanations in plain language, connected by controlled relationships: a repository `accepts` a file format, a working group `governs` a specification, a standard is `endorsed` by a coordinating body. The aim is that researchers, data stewards, developers, and policymakers can see how the pieces fit together.
 
 <div class="hero-graph-outer">
 <div class="hero-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.3,"centerForce":0.7,"linkDistance":50,"fontSize":1,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.7,"removeTags":[]}'></div>
@@ -37,27 +27,39 @@ If you are a policymaker or infrastructure planner, the [[Europe]] perspective m
 <div class="graph-legend">
 <span><svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>Actors</span>
 <span><svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>Standards</span>
-<span><svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)"/></svg>Resources</span>
+<span><svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-resource)"/></svg>Resources</span>
 <span><svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>Governance</span>
 </div>
 
-## How the graph is wired
-Each node represents an entity in the open science ecosystem, and each connection carries a labelled relationship: a repository `accepts` a file format, a working group `governs` a specification, a standard is `endorsed` by a coordinating body. Click any node to follow its connections. Click any standard to see which repositories implement it. The full vocabulary of entity types, research domains, and relationship labels is in [[Vocabulary]].
+## Overview
 
-| Directory                                                                                                 | Description                                                                    |
-| --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="var(--color-node-actor)"/></svg>[[_Actors\|Actors]]              | Research institutes, consortia, programmes, biobanks, and research facilities. |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="var(--color-node-standard)"/></svg>[[_Standards\|Standards]]     | Data format standards, ontologies, data models, and research protocols.        |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)"/></svg>[[_Resources\|Resources]]     | Digital repositories and tools to manage, share, and access research data.     |
-| <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true"><polygon points="4,0 8,8 0,8" fill="var(--color-node-governance)"/></svg>[[_Governance\|Governance]] | Coordinating networks, policies, principles, and working groups.               |
-| [[_Perspectives\|Perspectives]]                                                                           | Overviews by geography and research or data domain.                            |
+Each node sits inside a set of widgets that surround the content and let you move through the graph:
+
+- **Searchbar** does a full-text lookup across every node, the quickest way to jump straight to an entry by name or keyword.
+- **Explorer** on the left is the full directory tree. Clicking a section header opens that directory's overview index, not just the folder beneath it, so the headers double as entry points.
+- **Graph** on this home page is the global graph: every node and its connections at once. Click a node to open it, drag to explore, scroll to zoom, or use the expand button for a full-screen view.
+- **Side-graph** on each node page is a local view, showing just that node and its immediate neighbours. Click a neighbour to navigate to it, or use the expand button for a larger view.
+- **Tags** lists the node's type and domain, each clickable to see every other node that shares it.
+- **Table of Contents** indexes the headings on the current node for quick in-page navigation.
+- **Backlinks** shows which other nodes link to the current one, surfacing the reverse direction of every connection.
+
+## Where to start
+
+The Perspectives are overview pages that summarise a topic and link to the relevant nodes. They are a good starting point. A few examples:
+
+- [[Sharing your data]] covers the steps to deposit a dataset, from consent and formatting to repository selection and registration. Useful for a researcher with data to share.
+- [[France]] describes one country's open science policy, research infrastructure, and health data governance. Useful for a data steward or research support officer working at a national level.
+- [[Neuroimaging]] covers one data modality: its standards, repositories, and main open cohort datasets, with links to each node.
+- [[Reproducibility]] covers a cross-cutting topic, from pre-registration and protocol sharing to computational provenance. Useful for questions about open science practice rather than a specific region or data type.
+
+For wider reference:
+
+- [[_Perspectives|Perspectives]] directory holds the full set, spanning practical guides, geographic regions, data modalities, and research themes.
+- [[Glossary]] is an A-Z index of every entry, acronym, and alias.
+- [[Vocabulary]] lists the full set of entity types, domains, and relationship labels.
 
 ## Contributing
-The field changes continuously, and so do its standards, tools and actors. Contributions, corrections, and suggestions are therefore very welcome. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md).
-
-## Known biases
-The vault currently has greater depth in the French and European context than elsewhere, reflecting both the maintainer's position at the [[Paris Brain Institute]] as well as the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure in Western Europe. If you have content to make this graph (and the field) more inclusive, please get in touch via the repository or by email.
+The field changes continuously, and so do its standards, tools and actors. The vault also has greater depth in the French and European context than elsewhere, reflecting both the maintainer's position at the [[Paris Brain Institute]] and the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure in Western Europe. Contributions, corrections, and suggestions are therefore very welcome, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
 
 ## Citing
-Please cite this work as:
-Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900. Open Neuroscience Graph is also registered in [[FAIRsharing]] (https://fairsharing.org/8243), [[bio.tools]] (https://bio.tools/open_neuroscience_graph), and via w3id (https://w3id.org/openneuroscience/graph).
+Building and maintaining this resource for you requires time and effort, so please acknowledge this in your work by citing: Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900. Open Neuroscience Graph is also registered in [[FAIRsharing]] (https://fairsharing.org/8243), [[bio.tools]] (https://bio.tools/open_neuroscience_graph), and via w3id (https://w3id.org/openneuroscience/graph).

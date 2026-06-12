@@ -22,7 +22,7 @@ Recherche Data Gouv is the French national multidisciplinary research data repos
 ## What Recherche Data Gouv Provides
 
 ### Repository Features
-Every deposited dataset receives a persistent DOI. Metadata is structured and FAIR-compliant, based on [[DCAT]] / DCAT-AP (EU profile) and [[Dublin Core]]. Datasets can be updated with new versions while preserving access to previous versions, deposited with an embargo period, or set to require access request approval for sensitive but non-health research data. Open licences include CC0, CC-BY, and the Etalab Licence Ouverte.
+The repository runs on the open-source [[Dataverse]] software developed at Harvard. Every deposited dataset receives a persistent DOI. Metadata is structured and FAIR-compliant, based on [[DCAT]] / DCAT-AP (EU profile) and [[Dublin Core]]. Datasets can be updated with new versions while preserving access to previous versions, deposited with an embargo period, or set to require access request approval for sensitive but non-health research data. Open licences include CC0, CC-BY, and the Etalab Licence Ouverte.
 
 ### Disciplinary Nodes
 Recherche Data Gouv operates through disciplinary data nodes (entrepôts disciplinaires) providing domain-specific metadata schemas and workflows. Progedo covers social sciences and humanities data. Nakala ([[Huma-Num]]) hosts humanities and cultural heritage collections. SEANOE covers ocean sciences data (Ifremer). Didomena covers education sciences. The life sciences node, coordinated by [[IFB]] (ELIXIR-FR), provides bioinformatics-specific guidance and FAIR-Checker integration. The disciplinary nodes are aggregated into the Recherche Data Gouv catalogue for unified discoverability and EOSC harvesting.
@@ -35,6 +35,7 @@ Metadata is harvested by [[EOSC]] via DCAT-AP, making French research datasets d
 
 ## Connections
 - isPartOf: [[data.gouv.fr]]
+- implements: [[Dataverse]] (the national repository runs on the Dataverse platform)
 - nationalNodeOf: [[IFB]]
 - implements: [[DCAT]] (catalogue metadata is published as DCAT / DCAT-AP for EOSC harvesting)
 - relatedTo: [[OPIDoR]] (DMP OPIDoR links directly to Recherche Data Gouv as the recommended deposit destination)

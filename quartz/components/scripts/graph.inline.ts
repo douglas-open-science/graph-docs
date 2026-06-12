@@ -84,8 +84,8 @@ const nodeColorMap: Record<string, string> = {
   "type/datamodel":     "--color-node-standard",
   "type/protocol":      "--color-node-standard",
   // Resources — teal
-  "type/repository":    "--color-node-platform",
-  "type/tool":          "--color-node-platform",
+  "type/repository":    "--color-node-resource",
+  "type/tool":          "--color-node-resource",
   // Governance — vermillion
   "type/policy":        "--color-node-governance",
   "type/principles":    "--color-node-governance",

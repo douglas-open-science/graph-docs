@@ -202,6 +202,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | DSW@IFB | [[Data Stewardship Wizard]] |
 | DataCite | [[DataCite]] |
 | DataLad | [[DataLad]] |
+| Dataverse | [[Dataverse]] |
+| Dataverse Project | [[Dataverse]] |
 | data.gouv.fr | [[data.gouv.fr]] |
 | Database of Genotypes and Phenotypes | [[dbGaP]] |
 | DCAT | [[DCAT\|Data Catalog Vocabulary]] |

@@ -31,6 +31,7 @@ Cross-domain tools for data management planning, persistent identification, and 
 - [[Barometre Science Ouverte]] (BSO) is the French Ministry open-access and open data monitoring dashboard, measuring annual open science compliance rates across French publicly funded research and serving as the empirical evidence base for [[Ouvrir la Science]].
 - [[bio.tools]] is the ELIXIR registry of bioinformatics tools, databases, and web services, assigning persistent biotools IDs and using the EDAM ontology to annotate tool function and data types.
 - [[DataCite]] is the international DOI registration agency for research data and software, underpinning [[Zenodo]], [[OpenNeuro]], [[DANDI Archive]], and [[Recherche Data Gouv]].
+- [[Dataverse]] is open-source research data repository software developed at Harvard's IQSS, providing the deposit, curation, and discovery layer on which [[Recherche Data Gouv]] and DataverseNL ([[DANS]]) are built.
 - [[FAIRsharing]] is a curated registry of data standards, repositories, and data policies.
 - [[ORCID]] provides persistent digital identifiers for researchers, embedded across repositories, funders, and publishers.
 - [[OPIDoR]] is the French national RDM tools suite operated by INIST-CNRS, comprising DMP OPIDoR, Cat OPIDoR, DORANum, and JurisDoR.

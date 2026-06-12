@@ -64,9 +64,12 @@ export default ((opts?: Partial<GraphOptions>) => {
   const Graph: QuartzComponent = ({ displayClass, cfg }: QuartzComponentProps) => {
     const localGraph = { ...defaultOptions.localGraph, ...opts?.localGraph }
     const globalGraph = { ...defaultOptions.globalGraph, ...opts?.globalGraph }
-    // Expanded modal config: same neighbourhood as the sidebar (depth 1) but zoomed
-    // in to make use of the larger 80 vh canvas. Depth is intentionally unchanged.
-    const expandedGraph = { ...localGraph, initialZoom: 5 }
+    // Expanded modal config: same neighbourhood as the sidebar (depth 1) but with
+    // a modest zoom-in to make use of the larger 80vh canvas. Depth is intentionally
+    // unchanged. initialZoom was 5 upstream, which over-zoomed the small depth-1
+    // neighbourhood; 1.5 fills the canvas without pushing nodes off-screen. This is
+    // the config the side-widget expand button reads (NOT globalGraph). See QUARTZ.md.
+    const expandedGraph = { ...localGraph, initialZoom: 1.5 }
     return (
       <div class={classNames(displayClass, "graph")}>
         <h3>{i18n(cfg.locale).components.graph.title}</h3>
@@ -114,7 +117,7 @@ export default ((opts?: Partial<GraphOptions>) => {
           </span>
           <span>
             <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true">
-              <polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-platform)" />
+              <polygon points="4,0 8,4 4,8 0,4" fill="var(--color-node-resource)" />
             </svg>
             Resources
           </span>

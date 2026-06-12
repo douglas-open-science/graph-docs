@@ -414,7 +414,7 @@ The most common error is writing the predicate from the wrong node. Writing `gov
 
 | Predicate | Source | Category | Meaning |
 |---|---|---|---|
-| `implements` | FAIRsharing | Technical | Resource uses the target standard internally. Use when `accepts` or `outputs` are not more precise. |
+| `implements` | FAIRsharing | Technical | Resource uses the target standard internally, or is built on and runs on the target platform software. Use when `accepts` or `outputs` are not more precise. The platform-software sense covers a repository deployed on a shared codebase (for example C-BIG on [[LORIS]], or Recherche Data Gouv and DANS on [[Dataverse]]); the substrate must itself be a vault node passing the inclusion tests, and the edge is written from the dependent repository pointing at the platform. |
 | `accepts` | FAIRsharing | Technical | Repository or tool accepts data deposited or submitted in the target format or standard. |
 | `outputs` | FAIRsharing | Technical | Repository or tool delivers or exports data in the target format. |
 | `recommendedBy` | FAIRsharing | Technical | This resource is recommended by the target policy or governance body. Inverse of FAIRsharing's own `recommends` predicate, expressed from the resource's perspective for directional consistency. |

@@ -11,14 +11,14 @@
 // To remap type→colour, edit nodeColorMap. To remap type→shape, edit nodeShapeMap.
 :root {
   --color-node-standard:   #0072b2;   // Okabe-Ito Blue        — 4.8:1 on #faf8f8 ✓
-  --color-node-platform:   #009e73;   // Okabe-Ito Teal        — 3.3:1 on #faf8f8 ✓ (UI)
+  --color-node-resource:   #009e73;   // Okabe-Ito Teal        — 3.3:1 on #faf8f8 ✓ (UI)
   --color-node-governance: #d55e00;   // Okabe-Ito Vermillion  — 3.5:1 on #faf8f8 ✓ (UI)
   --color-node-actor:      #a04880;   // Okabe-Ito Pink-Purple — 5.4:1 on #faf8f8 ✓
 }
 
 [saved-theme="dark"] {
   --color-node-standard:   #66b3e8;   // lighter Blue        — 7.4:1 on #161618 ✓
-  --color-node-platform:   #4bcba5;   // lighter Teal        — 8.3:1 on #161618 ✓
+  --color-node-resource:   #4bcba5;   // lighter Teal        — 8.3:1 on #161618 ✓
   --color-node-governance: #f0a050;   // lighter Vermillion  — 8.1:1 on #161618 ✓
   --color-node-actor:      #d882b8;   // lighter Pink-Purple — 6.9:1 on #161618 ✓
 }
@@ -93,9 +93,138 @@
 // In the left sidebar the search bar should fill the full sidebar width to align
 // with the logo above it. The 14rem max-width in search.scss is appropriate for
 // other contexts but clips the bar here on both desktop and mobile.
-.sidebar.left .search {
+// On desktop the search button now lives in the RIGHT column (above the ToC,
+// via DesktopOnly(Search()) in quartz.layout.ts); on mobile it remains in the
+// left sidebar under the logo (MobileOnly(Search())). Both placements need the
+// cap removed so the button fills its column rather than stopping at 14rem.
+.sidebar.left .search,
+.sidebar.right .search {
   max-width: none;
 }
+
+// ─── Desktop sidebar density ────────────────────────────────────────────────
+// These desktop-only overrides tighten the sidebars so the explorer (left) and
+// the search/graph/Tags/ToC stack (right) use the available height efficiently.
+// They live here (not in base.scss) per the custom.scss-first convention, and
+// are scoped to desktop so the mobile layout — controlled by the wrap rules
+// further down this file — is untouched. Pairs with $topSpacing: 2rem in
+// variables.scss, which raises where both columns begin. See QUARTZ.md.
+// NB: the mobile rules in this file use (max-width: 800px); the desktop
+// negation is (min-width: 801px). `not (max-width: ...)` is NOT valid here
+// and silently no-ops — do not use it.
+//
+// ── SPACING / SIZING TUNING GUIDE ──────────────────────────────────────────
+// Every knob that controls left/right sidebar spacing and sizing, in one place.
+// To adjust the layout, change the named value in the rule indicated.
+//
+//   LEFT COLUMN
+//   • inter-item gap (logo→explorer→toggles) ... .sidebar.left { gap: 0.5rem }
+//   • explorer scroll-window height ............ .explorer-content
+//                                                  { max-height: calc(100vh - 16rem) }
+//                                                  (smaller offset = taller list)
+//   • explorer grows to fill column ............ .explorer { flex: 1 1 auto }
+//
+//   RIGHT COLUMN  (widget order: Search → Graph → Tags → ToC → Backlinks)
+//   • inter-widget gap ......................... .sidebar.right { gap: 0.6rem }
+//   • column scrolls when too tall ............. .sidebar.right
+//                                                  { overflow-y: auto; min-height: 0 }
+//                                                  + .sidebar.right > * { flex-shrink: 0 }
+//   • space ABOVE each widget heading .......... .sidebar.right h3 { margin-top: 0 }
+//                                                  (gap then = column gap alone)
+//   • heading font-size (all 4 uniform) ........ .sidebar.right h3 { font-size: 1rem }
+//   • space around the Tags pill list .......... .sidebar.right .taglist-container .tags
+//                                                  { margin: 0.5rem 0 }  (matches Graph/ToC/Backlinks)
+//   • gap above Backlinks (ToC slack) .......... .sidebar.right .toc { flex: 0 0 auto }
+//                                                  (0 0 auto = no reserved slack below ToC)
+//
+// Spacing model for the right column: the visible gap between two widgets is
+//   [bottom margin of upper widget body] + [column gap 0.6rem] + [heading
+//   margin-top, now 0] + [heading-to-body margin]. With all headings at
+//   margin-top:0 and all widget bodies at a 0.5rem vertical margin, the gaps are
+//   uniform. To loosen/tighten everything at once, change the column gap; to
+//   adjust a single widget, change that widget's body margin.
+// ─────────────────────────────────────────────────────────────────────────────
+@media all and (min-width: 801px) {
+  // Left column: shrink the inter-item gap (logo → explorer → toggles) from the
+  // shared .sidebar gap of 1.2rem so the explorer starts higher.
+  .page > #quartz-body .sidebar.left {
+    gap: 0.5rem;
+  }
+
+  // Right column: tighten the inter-widget gap (search → graph → Tags → ToC →
+  // Backlinks). The column is a height:100vh sticky flex column.
+  .page > #quartz-body .sidebar.right {
+    gap: 0.6rem;
+    // Make the whole column scroll when its stacked widgets exceed the viewport.
+    // On a page with a tall Graph View plus Tags, the ToC and Backlinks are
+    // pushed past the bottom edge and clipped (see screenshot). Two things are
+    // needed together: (1) overflow-y:auto so the column can scroll, and (2)
+    // flex-shrink:0 on the children (below) so they keep their natural height
+    // and the column's content actually exceeds 100vh — otherwise flex shrinks
+    // everything to fit and there is nothing to scroll. min-height:0 lets the
+    // flex/grid child overflow rather than forcing min-content height.
+    overflow-y: auto;
+    min-height: 0;
+  }
+
+  // Stop the right-column widgets from being compressed; let them keep natural
+  // height so the column overflows and the sidebar scroll (above) engages.
+  // Without this the ToC is squeezed to a sliver at the bottom instead of the
+  // column scrolling to reveal it.
+  .page > #quartz-body .sidebar.right > * {
+    flex-shrink: 0;
+  }
+
+  // Remove the large top margin on right-column widget headings (Tags, Table of
+  // Contents, Graph View). base.scss gives every h3 margin-top: 1.62rem, which
+  // stacks on top of the column gap and makes the space above each heading
+  // (most visibly above Tags, under the graph) look too large. Zeroing it lets
+  // the column gap alone control the spacing. Scoped to .sidebar.right so
+  // article h3s are unaffected.
+  //
+  // Also normalise the heading font-size to 1rem. The Graph, ToC, and Backlinks
+  // components each set their own h3 to 1rem, but TagList does not, so the Tags
+  // heading falls through to base.scss's h3 { font-size: 1.12rem } and renders
+  // visibly larger than the others. Setting 1rem here brings Tags into line.
+  .page > #quartz-body .sidebar.right h3 {
+    margin-top: 0;
+    font-size: 1rem;
+  }
+
+  // Normalise the body margin of each widget so the spacing between widgets is
+  // uniform. The Graph (.graph-outer), ToC (ul.toc-content) and Backlinks
+  // (ul.overflow) bodies all use a 0.5rem vertical margin, but the Tags list
+  // (.tags) uses 1rem — twice as much — which made the gap around Tags larger
+  // than around the other widgets. Bring Tags into line at 0.5rem so every
+  // widget body sits the same distance from its heading and the next widget.
+  .page > #quartz-body .sidebar.right .taglist-container .tags {
+    margin: 0.5rem 0;
+  }
+
+  // Size the ToC to its content so the gap above Backlinks matches the others.
+  // Upstream .toc is flex: 0 0.5 auto, which reserves a half-share of leftover
+  // column space below the ToC list — that reserved slack appears as an
+  // oversized gap between the ToC and the Backlinks heading. flex: 0 0 auto
+  // makes the ToC take only the height it needs, so Backlinks follows at the
+  // normal column gap like every other widget.
+  .page > #quartz-body .sidebar.right .toc {
+    flex: 0 0 auto;
+  }
+
+  // Let the explorer grow to fill the left column rather than being squeezed
+  // into the leftover space below the logo (upstream flex is 0 1 auto).
+  .explorer {
+    flex: 1 1 auto;
+  }
+
+  // Cap the explorer's scroll window to the viewport so a long file list
+  // scrolls within a tall area instead of pushing the toggles off-screen.
+  // The 16rem offset reserves room for the logo and toggles above/below.
+  .explorer-content {
+    max-height: calc(100vh - 16rem);
+  }
+}
+// ─────────────────────────────────────────────────────────────────────────────
 
 // Explorer's mobile CSS (explorer.scss compiled) sets position: sticky on
 // .sidebar.left:has(.explorer) — a selector with specificity (1,4,0). Because

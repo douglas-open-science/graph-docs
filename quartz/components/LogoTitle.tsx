@@ -15,7 +15,9 @@ const LogoTitle: QuartzComponent = ({ cfg, displayClass }: QuartzComponentProps)
 }
 LogoTitle.css = `
 .logo-title {
-  margin: 0 0 2rem 0;
+  /* Tightened bottom margin so the search/explorer below the logo sit closer
+     and the explorer starts higher. See QUARTZ.md (LogoTitle / sidebar density). */
+  margin: 0 0 0.5rem 0;
 }
 .logo-title a {
   display: flex;
