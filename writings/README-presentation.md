@@ -1,12 +1,12 @@
-# Building PITCH.md into a Beamer slide deck
+# Building Presentation.md into a Beamer slide deck
 
-This turns `PITCH.md` into a typeset PDF deck using **Pandoc → Beamer** with the
-**Metropolis** theme. `PITCH.md` stays the single source of truth; the slides are
+This turns `Presentation.md` into a typeset PDF deck using **Pandoc → Beamer** with the
+**Metropolis** theme. `Presentation.md` stays the single source of truth; the slides are
 a derived artifact built into `build/`.
 
 ## What it produces
 
-`build/PITCH-slides.pdf` — a 16:9 PDF deck. Prose, headings, lists, the YAML
+`build/Presentation-slides.pdf` — a 16:9 PDF deck. Prose, headings, lists, the YAML
 code block, and citations are typeset by LaTeX. Each Mermaid diagram is
 pre-rendered to a PDF image and embedded.
 
@@ -39,7 +39,7 @@ dependencies `pgfopts` and `fira` if prompted).
 ```bash
 cd writings
 ./build-slides.sh
-open build/PITCH-slides.pdf
+open build/Presentation-slides.pdf
 ```
 
 ## How it works
@@ -72,7 +72,7 @@ open build/PITCH-slides.pdf
 
 ## Files
 
-- `PITCH.md` — canonical source (do not edit for slides; edit for content).
+- `Presentation.md` — the single source of truth (content and slides).
 - `build-slides.sh` — the build entry point.
 - `prerender-mermaid.py` — Mermaid/SVG pre-render step.
 - `build/` — generated; safe to delete and rebuild. Add to `.gitignore`.

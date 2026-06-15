@@ -75,28 +75,54 @@ Each node also carries a `domain/` tag specifying the research area it primarily
 
 ## Relationship predicates
 
-Each connection in the graph carries a predicate drawn from a composite vocabulary built on [[FAIRsharing]], schema.org, and [[Dublin Core]], extended with custom governance terms. Predicates are directional: the more specific or dependent node writes the connection pointing toward the authority or standard. A repository writes `endorsedBy:` pointing at the body that endorsed it, never the reverse. This means parent and authority nodes accumulate connections only as backlinks, keeping them clean.
+Every connection between two nodes carries a predicate: a single word that says what kind of relationship it is. This page is the canonical list. The predicates are drawn from three established vocabularies ([[FAIRsharing]], schema.org, and [[Dublin Core]]) plus a few custom terms for governance relationships that those vocabularies do not cover. Reusing established terms means the graph's connections can be matched to other systems later without translation.
+
+Predicates have a direction. The connection is always written on the more specific or dependent node, pointing toward the authority, standard, or parent it depends on. A repository writes `endorsedBy:` on its own page pointing at the body that endorsed it; the body never lists back. This keeps authority and parent nodes clean, since the reverse relationships appear automatically as backlinks.
+
+The predicates fall into three groups by the kind of relationship they describe.
+
+### Technical: how data and tools relate
 
 | Predicate | Meaning | Example |
 | --------- | ------- | ------- |
-| `accepts` | Repository or tool accepts data deposited in this format or standard | [[de.NBI]] `accepts:` [[NIfTI]] |
-| `implements` | Resource uses this standard in its internal data handling | [[Health Data Hub]] `implements:` [[OMOP CDM]] |
-| `outputs` | Resource delivers or exports data in this format | |
-| `extends` | Resource extends, derives from, or is a constrained profile of the target | [[NIDM]] `extends:` [[PROV-O]] |
-| `requires` | Hard technical dependency: this resource cannot function without, or strictly mandates, the target | [[OpenNeuro]] `requires:` [[BIDS]] |
-| `recommendedBy` | This resource is recommended by the target policy or governance body | [[Zenodo]] `recommendedBy:` [[EC Open Science Policy]] |
-| `endorsedBy` | Target body formally recognises this resource without controlling its development | [[BIDS]] `endorsedBy:` [[INCF]] |
-| `advocates` | This node actively champions a higher-level principle or policy it neither controls nor is bound by | [[INCF]] `advocates:` [[FAIR Principles]] |
-| `governedBy` | Target body controls the development process and owns the specification | [[BIDS]] `governedBy:` [[BIDS Steering Group]] |
-| `producedBy` | Target actor created or maintains this standard, resource, or tool | [[CIFTI]] `producedBy:` [[Human Connectome Project]] |
-| `operatedBy` | Target institution directly operates this digital resource | [[EDS AP-HP]] `operatedBy:` [[AP-HP]] |
-| `fundedBy` | Target organisation or programme is a primary funder | [[DANDI Archive]] `fundedBy:` [[NIH BRAIN Initiative]] |
-| `isPartOf` | Structural membership or sub-unit relationship | [[IFB]] `isPartOf:` [[ELIXIR]] |
-| `memberOf` | Formal member of a consortium, retaining full institutional independence | [[Rotterdam Study]] `memberOf:` [[ENIGMA Consortium]] |
-| `nationalNodeOf` | Formally designated national representative of a network | [[de.NBI]] `nationalNodeOf:` [[ELIXIR]] |
-| `registeredIn` | Trials, datasets, or identifiers formally registered in the target system | [[ADNI]] `registeredIn:` [[LONI IDA]] |
-| `correspondsWith` | Jointly maintained concept-level mapping between peer standards (symmetric) | |
-| `relatedTo` | A direct relationship exists but no more specific predicate fits. Use sparingly. | |
+| `accepts` | The resource takes in data deposited in this format or standard | [[de.NBI]] `accepts:` [[NIfTI]] |
+| `outputs` | The resource delivers or exports data in this format | |
+| `implements` | The resource uses this standard internally, or runs on this platform's software | [[Health Data Hub]] `implements:` [[OMOP CDM]] |
+| `requires` | A hard dependency: the resource cannot function without the target | [[OpenNeuro]] `requires:` [[BIDS]] |
+| `extends` | The resource builds on, derives from, or is a constrained profile of the target | [[NIDM]] `extends:` [[PROV-O]] |
+
+The `implements` term also covers a repository deployed on a shared platform codebase, for example a data archive running on [[Dataverse]] or [[LORIS]]. The platform must itself be a node in the graph, and the edge is written on the repository pointing at the platform.
+
+### Structural: how entities belong to one another
+
+| Predicate | Meaning | Example |
+| --------- | ------- | ------- |
+| `isPartOf` | A structural sub-unit or component of the target | [[IFB]] `isPartOf:` [[ELIXIR]] |
+| `memberOf` | A formal member of a consortium or alliance that keeps its own independence | [[Rotterdam Study]] `memberOf:` [[ENIGMA Consortium]] |
+| `fundedBy` | The target is a primary funder | [[DANDI Archive]] `fundedBy:` [[NIH BRAIN Initiative]] |
+| `producedBy` | The target created or maintains this standard, resource, or tool | [[CIFTI]] `producedBy:` [[Human Connectome Project]] |
+| `operatedBy` | The target directly runs this digital resource | [[EDS AP-HP]] `operatedBy:` [[AP-HP]] |
+| `nationalNodeOf` | The designated national representative of a network | [[de.NBI]] `nationalNodeOf:` [[ELIXIR]] |
+| `registeredIn` | The entity's trials, datasets, or identifiers are formally registered in the target, with a persistent identifier assigned | [[ADNI]] `registeredIn:` [[LONI IDA]] |
+| `correspondsWith` | Two peer standards share a jointly maintained mapping (written on both, pointing at each other) | |
+
+Depositing data in a repository counts as `registeredIn` when it results in a citable identifier such as a DOI or accession number, as it does for [[OpenNeuro]], [[EGA]], or [[DANDI Archive]].
+
+### Governance: how rules and recognition relate
+
+| Predicate | Meaning | Example |
+| --------- | ------- | ------- |
+| `governedBy` | The target sets the rules, owns the specification, and controls its development | [[BIDS]] `governedBy:` [[BIDS Steering Group]] |
+| `endorsedBy` | The target formally recognises this resource without controlling it | [[BIDS]] `endorsedBy:` [[INCF]] |
+| `recommendedBy` | The target policy or body recommends this resource | [[Zenodo]] `recommendedBy:` [[EC Open Science Policy]] |
+
+### When nothing fits
+
+| Predicate | Meaning | Example |
+| --------- | ------- | ------- |
+| `relatedTo` | A direct relationship exists but no more specific predicate applies. Use sparingly, and add a short note in brackets to say what it is | `relatedTo:` [[GA4GH]] (DUO consent ontology) |
+
+When no predicate fits and the relationship is weak, leave the link out rather than weaken the graph with an uninformative edge.
 
 ---
 

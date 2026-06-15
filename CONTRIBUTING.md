@@ -399,12 +399,12 @@ Custom governance predicates cover the governance layer of the open science ecos
 
 The practical meaning of interoperability: a node carrying `accepts: [[BIDS]]` uses the same predicate that FAIRsharing uses for the same relationship in its own registry. A node with `isPartOf: [[ELIXIR]]` uses the same schema.org property that a web page annotated with [Bioschemas](https://bioschemas.org) markup would use. The vault is not directly connected to these systems today, but its edges are expressed in a shared language that makes future export, alignment, or cross-referencing tractable without a translation layer.
 
-The full predicate inventory with sources, categories, and directionality is in [Predicate vocabulary](#predicate-vocabulary) below.
-
-The full vocabulary is: `implements`, `accepts`, `outputs`, `recommendedBy`, `extends`, `isPartOf`, `fundedBy`, `requires`, `governedBy`, `endorsedBy`, `nationalNodeOf`, `operatedBy`, `producedBy`, `registeredIn`, `correspondsWith`, `memberOf`, `relatedTo`.
+The full predicate inventory, with meanings and worked examples, is maintained on the vault's [[Vocabulary]] page as the single source of truth.
 
 ### Predicate vocabulary
-Every Connections line uses one predicate from this vocabulary. Predicates are camelCase for multi-word terms and lowercase for single-word terms.
+Every Connections line uses one predicate from the controlled vocabulary. **The canonical list of predicates, with meanings and examples, lives on the vault's [[Vocabulary]] page.** That page is the single source of truth; do not maintain a second copy here. This section covers only the rule for using them correctly.
+
+Predicates are camelCase for multi-word terms and lowercase for single-word terms.
 
 Format: `- predicate: [[Target Node]]`
 
@@ -412,25 +412,10 @@ Every predicate is directional. The subject is always the more specific or depen
 
 The most common error is writing the predicate from the wrong node. Writing `governs: [[BIDS]]` or `produces: [[BIDS]]` in the BIDS Steering Group node, `recommends: [[Zenodo]]` in the cOAlition S node, or `members: [[IFB]]` in the ELIXIR node all have the direction wrong. The correct lines are `governedBy: [[BIDS Steering Group]]` and `producedBy: [[BIDS Steering Group]]` in BIDS, `recommendedBy: [[cOAlition S]]` in Zenodo, and `isPartOf: [[ELIXIR]]` in IFB. Backlinks in Obsidian and the published site make reverse relationships visible automatically.
 
-| Predicate | Source | Category | Meaning |
-|---|---|---|---|
-| `implements` | FAIRsharing | Technical | Resource uses the target standard internally, or is built on and runs on the target platform software. Use when `accepts` or `outputs` are not more precise. The platform-software sense covers a repository deployed on a shared codebase (for example C-BIG on [[LORIS]], or Recherche Data Gouv and DANS on [[Dataverse]]); the substrate must itself be a vault node passing the inclusion tests, and the edge is written from the dependent repository pointing at the platform. |
-| `accepts` | FAIRsharing | Technical | Repository or tool accepts data deposited or submitted in the target format or standard. |
-| `outputs` | FAIRsharing | Technical | Repository or tool delivers or exports data in the target format. |
-| `recommendedBy` | FAIRsharing | Technical | This resource is recommended by the target policy or governance body. Inverse of FAIRsharing's own `recommends` predicate, expressed from the resource's perspective for directional consistency. |
-| `extends` | FAIRsharing | Technical | Resource extends, derives from, or is a constrained profile of the target. |
-| `isPartOf` | schema.org | Structural | Entity is a structural member, sub-unit, or named component of the target. Covers network membership, institutional hierarchy, and consortia. |
-| `fundedBy` | schema.org | Structural | Target organisation or programme is a primary funder of this entity. |
-| `requires` | Dublin Core | Technical | Hard technical dependency: this resource cannot function without the target. |
-| `governedBy` | custom | Governance | Target body sets the rules, owns the specification, and controls the development process. Requires verification from the governing body's own documentation. See [Accuracy and Verification](#accuracy-and-verification). |
-| `endorsedBy` | custom | Governance | Target body formally recognises this resource without controlling its development. |
-| `nationalNodeOf` | custom | Governance | Entity is the formally designated national representative of the target network. |
-| `operatedBy` | custom | Structural | Target institution directly operates this digital resource, distinct from the governing or funding body. |
-| `producedBy` | custom | Structural | The target actor created or maintains this standard, resource, or tool. |
-| `registeredIn` | custom | Structural | Entity's trials, datasets, or identifiers are formally registered or deposited in the target system, resulting in a persistent identifier (DOI, accession number, or equivalent) being assigned. Originally defined for formal registries and identifier systems (ClinicalTrials.gov, RRID, DataCite); deliberately extended to cover repository deposits where DOI assignment constitutes de facto registration (OpenNeuro, EGA, DANDI Archive). |
-| `correspondsWith` | custom | Structural | Two peer-level standards or terminologies have a jointly maintained, formally published concept-level correspondence document. Symmetric: both nodes carry it pointing at each other. Applies only when both standards bodies co-maintain the mapping and neither is derived from or incorporates the other. Do not use for integrative relationships (where one ontology incorporates another as a source) or for ETL/pipeline interoperability. |
-| `memberOf` | schema.org | Structural | Entity is a recognised formal member of a consortium, alliance, or programme but retains full institutional independence and is not a structural sub-unit. Less strong than `isPartOf:`, which implies structural hierarchy or containment. Based on schema.org `memberOf`. |
-| `relatedTo` | FAIRsharing | Fallback | A direct relationship exists but no more specific predicate applies. Use sparingly; when in doubt, omit the link rather than weakening the graph with an uninformative edge. A brief parenthetical annotation is encouraged to specify the nature of the relationship, since the predicate itself does not. For example: `relatedTo: [[GA4GH]] (DUO consent ontology)`. Parentheticals are not needed on any other predicate, where the relationship type is already carried by the predicate name. |
+Three predicates need extra care before use, because they make strong claims:
+- `governedBy` asserts that the target owns the specification and controls its development. Use it only when verified from the governing body's own documentation. See [Accuracy and Verification](#accuracy-and-verification).
+- `relatedTo` is the fallback for when no specific predicate fits. Use it sparingly, add a short parenthetical saying what the relationship is, and when in doubt omit the link rather than weakening the graph with an uninformative edge.
+- `correspondsWith` applies only when two peer standards co-maintain a published mapping and neither is derived from the other. Do not use it for one ontology incorporating another, or for ETL or pipeline interoperability.
 
 ### Wikilinks in body prose
 Wikilinks in the Overview and descriptive sections are permitted only when the target is a direct dependency or governance relationship intrinsic to explaining the node. A link in body prose that could be removed without making the sentence less accurate is a weak link and should be removed.
