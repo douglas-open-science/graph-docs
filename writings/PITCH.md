@@ -82,7 +82,7 @@ Open science and protecting people pull in different directions but run through 
 The result is one dense landscape. In law, GDPR treats health, genetic, and biometric data as a special category, prohibited unless a specific basis applies, while open-access mandates require deposit; in the US, HIPAA governs protected health information. In policy, consent and ethics review limit what may be done while sharing policies push the other way. In standards, the answer is rarely fully open or closed but controlled access: data available under conditions. De-identifying a brain scan does not reliably make it legally anonymous, so data often stays personal after names are stripped. A researcher must satisfy both forces at once, and the rules differ by country.
 
 ```mermaid
-graph LR
+graph TB
   os([open science]) --> law([law])
   os --> policy([policy and practice])
   os --> std([standards])
@@ -258,7 +258,7 @@ graph TD
 
 ## Is this standard safe to adopt?
 
-	A planner weighing a standard needs to see who governs it and how widely it is used before committing. Edges lead up from each standard to its governing body and endorsing network, and up from the repositories that require it. BIDS and NWB converge on the same endorser, INCF, and DANDI requiring both marks it a dual-standard archive. Adoption and governance are visible in one view.
+A planner weighing a standard needs to see who governs it and how widely it is used before committing. Edges lead up from each standard to its governing body and endorsing network, and up from the repositories that require it. BIDS and NWB converge on the same endorser, INCF, and DANDI requiring both marks it a dual-standard archive. Adoption and governance are visible in one view.
 
 ```mermaid
 graph TD

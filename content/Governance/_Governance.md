@@ -75,6 +75,7 @@ Legal frameworks, regulatory authorities, health IT standardisation, and health 
 - [[EHDS]] (European Health Data Space Regulation) mandates [[HL7 FHIR]] for EHR exchange and has been in force since March 2025.
 - [[EMA]] (European Medicines Agency) is the EU regulatory authority for medicines, mandating [[CDISC]] standards for regulatory data submissions and operating the [[CTIS]] clinical trials system.
 - [[GDPR]] (General Data Protection Regulation, EU 2016/679) is the foundational EU legal framework governing personal data processing, with health data and genetic data designated as special categories requiring additional safeguards under Article 9.
+- [[HIPAA]] (Health Insurance Portability and Accountability Act) is the US federal health-privacy law whose Privacy Rule de-identification standards (Safe Harbor and Expert Determination) set the threshold for sharing US human health, clinical, and genomic data, invoked by the [[NIH Open Science Policy|NIH Data Management and Sharing Policy]].
 - [[ORAD]] (Organisme Responsable de l'Accès aux Données de Santé) is the French national health data access body to be designated under [[EHDS]], with the [[Health Data Hub]] as the primary candidate.
 - [[HDR UK]] (Health Data Research UK) is the UK national health data science institute, working with [[FAIR Principles]], [[OMOP CDM]], and [[HL7 FHIR]].
 - [[IHE]] (Integrating the Healthcare Enterprise) produces implementation profiles specifying how [[HL7 FHIR]], [[DICOM]], and [[SNOMED CT]] are used together in healthcare settings.

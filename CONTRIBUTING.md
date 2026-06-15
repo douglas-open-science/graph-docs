@@ -450,6 +450,19 @@ In short: identified-by is plain text, operates / implements / depends-on is an 
 
 ---
 
+## Registration and citation
+The graph is published as a citable, discoverable research output, and the facts below are stable enough to belong here rather than in a working tracker. A maintainer or anyone forking the vault should keep them current.
+
+**Persistent identifier and citation.** The graph has a Zenodo Concept DOI, [10.5281/zenodo.20181900](https://doi.org/10.5281/zenodo.20181900), which always resolves to the latest version. Cite it as: Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900. The canonical namespace for the graph and its nodes is the w3id identifier https://w3id.org/openneuroscience/graph, used as the schema.org `@id` base in the published pages.
+
+**Metadata files in the repository root.** `CITATION.cff` carries the citation metadata, `codemeta.json` the software metadata, and `LICENSE` the CC BY 4.0 terms. Keep `CITATION.cff` and `codemeta.json` in step with the Zenodo record when a release changes authorship or identifiers.
+
+**External registries.** The graph is registered in Zenodo, [bio.tools](https://bio.tools/open_neuroscience_graph) (`biotools:open_neuroscience_graph`), and FAIRsharing, and is discoverable through the w3id namespace above. These registrations are surfaced to readers in the `index.md` Citing section. Zenodo, bio.tools, and FAIRsharing are themselves nodes in the vault, so the graph's own registration uses the same `registeredIn` predicate the vault applies to any other registered entity.
+
+**Release cadence.** A GitLab release is cut quarterly with a version tag, and the archive is uploaded to Zenodo as a new version (a manual step of a few minutes). The Concept DOI continues to resolve to the latest version after each release. Outstanding registration tasks are tracked in `TODO.md` rather than here.
+
+---
+
 ## Pre-Edit Gate
 > **For human and automated editors.** Scan every proposed edit against each item below before submitting. Do not submit if any item fails.
 

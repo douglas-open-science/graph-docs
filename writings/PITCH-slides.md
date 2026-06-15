@@ -13,162 +13,146 @@ Built to PDF via build-slides.sh. Not published online.
 
 # Part 1 — Why the graph, and how to use it
 
-*For researchers, data stewards, policymakers, and infrastructure planners.*
+*For researchers, data stewards, policymakers, and anyone finding their way through open neuroscience.*
 
 ---
 
-## Open science
+## A field shaped by principles
 
-- **Transparency** — open methods, data, code; as open as possible
-- **Reproducibility** — others can verify, repeat, reuse
-- **Collaboration** — participation across labs, disciplines, society
-- **Collective benefit** — knowledge serves the public good
-- **Equity** — ability to contribute and benefit is shared
-
-For research data, these values become concrete in **FAIR**.
+- **Researchers & engineers** create open knowledge with data standards & data repositories
+- **Lawyers & ethicists** protect the individual, creating regulations such as the GDPR, HIPAA, and French health codes
+- **Nations & regions** defend security & sovereignty with national & regional laws
 
 ```mermaid
-graph LR
-  os([open science]) --> trans([transparency])
-  os --> repro([reproducibility])
-  os --> collab([collaboration])
-  os --> benefit([collective benefit])
-  os --> equity([equity])
+graph TD
+  wg([working groups]) .-> r
+  wg .-> l
+  wg .-> s
+
+  r([researchers, engineers]) -->|open knowledge| fair([data standards<br/>& repositories])
+  l([lawyers, ethicists]) -->|protect the individual| dp([GDPR, HIPAA,<br/>health codes])
+  s([nations, regions]) -->|security & sovereignty| nat([national &<br/>regional laws])
+
+  fair .-> net([network of rules,<br/>standards & infrastructures])
+  dp .-> net
+  nat .-> net
 ```
 
 ::: notes
-Open science rests on five principles. Transparency: outputs and the processes behind them should be as open as possible, as closed as necessary, and FAIR. Reproducibility: open methods, data, and code let others verify, repeat, and reuse the work. Collaboration: accessible outputs open the work to participation across labs, disciplines, and society. Collective benefit: knowledge should serve the public good. Equity: the ability to contribute and benefit should be shared, not confined to the best-resourced. For research data, these values become concrete in the FAIR principles.
+Three communities are writing the rules for neuroscience data, each from its own motivation.
+
+Researchers and engineers want to share knowledge and make data and methods accessible. That gave us the FAIR principles, and bottom-up, the data standards, repositories, and tools for sharing data, code, and articles.
+
+Lawyers, ethicists, and data-protection authorities want to shield people from misuse. A person's data, especially health and biometric data, is theirs and cannot be recalled once leaked. That gives us GDPR, HIPAA, consent frameworks, and controlled access.
+
+Nations and regions want to keep (sensitive) data within trusted borders, as a matter of security, sovereignty, and economic interest. This force is increasingly visible, and it is why parts of the landscape are diverging, for example between the EU and the US, even as they converge on shared standards.
+
+You probably agree with all three, but they pull against each other, caught in the open-science line "as open as possible, as closed as necessary." Together these push and pull into a complicated network of standards and repositories inside policies and regulations. Working groups, committees, and joint actions try to align the people and translate between domains, for example CoSO, the EHDS joint actions, and standards bodies such as GA4GH and INCF.
 :::
 
 ---
 
-## FAIR data
+##  Questions when dealing with neuroscience data
 
-- **Findable** · **Accessible** · **Interoperable** · **Reusable**
-- The operational core of open science for data
-- What lets a dataset be discovered, retrieved, combined, reused
-- Funders, repositories, and infrastructure all point to it
+- **Produce data?** Where, and what, may you (or must you) publish, and on what terms?
+- **Reuse data?** What is out there, where is it, how, and under which conditions?
+- **Shape policy?** Where do we agree, where not, and who decides?
+- **Importantly:** What is true, current, and what does it mean?
+
+::: notes
+As a result, the same questions face anyone working with neuroscience data.
+
+If you produce data: where, and what, may you (or must you) publish, and on what terms?
+
+If you reuse data: what is even out there, where is it, in what format, and under which conditions can you use it?
+
+If you shape policy: where do we already agree, where do we still disagree, and who is actually making these decisions? And if you want to change something, where do you engage?
+
+And underneath all of them, the hardest one: how do you know that what you are reading is true, current, and means what you think it means? Especially when the network keeps shifting, with new tools and new rules. Navigating it with confidence is the real challenge, and it is what the graph is built to answer.
+:::
+
+---
+
+## Open Neuroscience Graph
+
+1. **Curated** selection of nodes of actors, standards, resources and governing entities 
+2. **Explanations** in plain language, readable by newcomer and policymaker
+3. **Connections** between nodes show the meaningful relationships
+4. **Verified** by primary sources and experts
+5. **Maintained** openly by design
+
+::: notes
+The Open Neuroscience Graph is a map of that network, built around five things.
+
+First, it is curated: nodes for the actors who do the research, the standards that encode the data, the resources that store and process it, and the governing entities that regulate it. Not everything, but the entities that matter and connect and are relevant for neuroscience.
+
+Second, each node is explained in plain language, readable by a newcomer and a policymaker, not only by a specialist already inside one corner of the field.
+
+Third, the nodes are joined by named connections that state a concrete relationship: which repository implements which standard, which mandate routes to which platform, which body governs which standard. You can follow the relations rather than infer them.
+
+Fourth, it is verified against primary sources and, increasingly, by the experts in each community, so the claims can be trusted and the source is on the node.
+
+Fifth, it is maintained openly by design: a living map that knows where its own edges are, corrected in the open as the field moves. That is also the honest limit, it is semi-complete on purpose, and it improves by being used and challenged.
+
+Those five describe each node. On top of them sits an editorial layer that slices the graph into perspectives, which is where we point the reader next.
+:::
+
+---
+
+## Perspectives — an editorial layer
+
+- A **perspective** selects and arranges nodes for one need: a point of view, written, not generated
+- Three kinds: **practice** (sharing your data), **domain** (genomics, neuroimaging), **region** (France, Europe, Japan), or **multimodal** (Open access publishing)
+- Openly editorial: we decide what matters for a reader, and we say so
+- It can be re-argued, expanded, or replaced **without a single node changing**
 
 ```mermaid
-graph LR
-  fair([FAIR data]) --> f([Findable])
-  fair --> a([Accessible])
-  fair --> i([Interoperable])
-  fair --> r([Reusable])
+graph TD
+  p1([practice:<br/>sharing your data])
+  p2([domain:<br/>genomics])
+  p3([region:<br/>France])
+  p1 -.-> bids([BIDS])
+  p1 -.-> ega([EGA])
+  p2 -.-> ega
+  p2 -.-> vcf([VCF])
+  p3 -.-> ega
+  p3 -.-> snds([SNDS])
+  p4([general:<br/>open access publishing])
+  p4 -.-> hal([HAL])
+  p4 -.-> plans([Plan S])
 ```
 
 ::: notes
-FAIR sets out that data should be Findable, Accessible, Interoperable, and Reusable. It is the operational core of open science for data: what lets a dataset be discovered, retrieved, combined, and reused rather than left unusable on one lab's drive. Funders, repositories, and infrastructure all point to it.
+The nodes are the facts. The perspectives are the writing about the facts, and writing gets revised.
+
+A perspective is a curated view. It selects the nodes that matter for one need and arranges them into a narrative: a practical guide such as sharing your data, a domain such as genomics or neuroimaging, or a country or region such as France, Europe, or Japan. The same node appears in several of them, EGA sits in the genomics perspective, the France perspective, and the sharing-your-data guide at once, while a node like the VCF variant format belongs only to genomics, which is why the diagram shows three perspectives drawing on a shared set of nodes.
+
+This layer is openly editorial, and that is the point rather than a caveat. We decide what belongs in a perspective and in what order, and we say so. If you disagree with a perspective, that is a contribution: propose a better one.
+
+The payoff is that this layer can grow and change on its own. A perspective can be re-argued, expanded as a field moves, or replaced entirely, and not a single underlying node has to change. The facts stay still; the interpretation of them is free to improve. The four examples that follow are each one of these perspectives.
 :::
 
 ---
 
-## FAIR is fifteen guidelines
+## Example 1 — Europe: the forces hardening
 
-- Each letter breaks into numbered, measurable sub-principles
-- Fifteen in all — where FAIR becomes concrete infrastructure
-- Identifier systems, metadata standards, protocols, vocabularies, repositories
-
-```mermaid
-graph LR
-  fair([FAIR data]) --> f([Findable])
-  fair --> a([Accessible])
-  fair --> i([Interoperable])
-  fair --> r([Reusable])
-
-  f --> fl["F1: persistent ID<br/>F2: rich metadata<br/>F3: metadata names ID<br/>F4: indexed and searchable"]
-  a --> al["A1: standard protocol<br/>A1.1: open protocol<br/>A1.2: authentication<br/>A2: metadata persists"]
-  i --> il["I1: formal language<br/>I2: FAIR vocabularies<br/>I3: qualified links"]
-  r --> rl["R1: rich attributes<br/>R1.1: clear licence<br/>R1.2: provenance<br/>R1.3: community standards"]
-```
+- One perspective gathers the policies, infrastructures, and bodies across the continent
+- Read over time, it shows the *security & sovereignty* principle at work
+- Open science (EOSC), protection (GDPR), now sovereignty (EHDS, federated genomics)
+- Shows convergence and divergence directly, not inferred from stacked regulations
 
 ::: notes
-Each letter breaks into numbered, measurable sub-principles, fifteen in all, where FAIR becomes concrete infrastructure. Findable: persistent identifiers (F1), rich metadata (F2), metadata naming the data's identifier (F3), indexing in a searchable resource (F4). Accessible: a standard retrieval protocol (A1) that is open (A1.1) and supports authentication where needed (A1.2), with metadata that persists when the data does not (A2). Interoperable: a formal knowledge-representation language (I1), FAIR vocabularies (I2), qualified links to other data (I3). Reusable: rich attributes (R1), a clear licence (R1.1), detailed provenance (R1.2), community standards (R1.3). Compliance means meeting all fifteen.
-
-Source: Wilkinson et al. (2016), "The FAIR Guiding Principles for scientific data management and stewardship," Scientific Data 3:160018, doi:10.1038/sdata.2016.18, as articulated by GO FAIR.
+The Europe perspective gathers the policies, infrastructures, and bodies shaping the field across the continent, and read over time it shows the third principle at work. European data policy has tightened and coordinated fast: open-science mandates through Horizon Europe and EOSC, data protection through GDPR, and now security and sovereignty through the European Health Data Space and the federated genomic infrastructure being built across more than twenty member states. The graph shows these not as a reading list but as a connected structure: which mandate routes to which platform, which body governs which standard, where the national mirror of an EU rule lands. For a policymaker the value is seeing convergence and divergence directly, rather than inferring it from a stack of separate regulations.
 :::
 
 ---
 
-## Protecting people
+## Example 2 — Genomics: one domain, many homes
 
-- Research data describes people — privacy, protection from misuse
-- Brain data: biometric, identifying, reveals health, cannot be recalled
-- **Transparency** · **Purpose limitation** · **Data minimisation** · **Security** · **Accountability**
-
-```mermaid
-graph LR
-  protect([protect people]) --> trans([transparency])
-  protect --> purp([purpose limitation])
-  protect --> minim([data minimisation])
-  protect --> sec([security])
-  protect --> acct([accountability])
-```
-
-::: notes
-Research data describes people, who have a right to privacy and to protection from misuse of their data. Brain data raises the stakes: a scan is biometric and uniquely identifying, can reveal health conditions, and cannot be recalled once leaked. The interests of the individual come before the convenience of openness.
-
-This has its own compass. Several principles recur across data-protection frameworks. Transparency: people know how their data is used and by whom. Purpose limitation: data is used only for what it was collected for. Data minimisation: collect and keep only what is needed. Security: data is protected against breach and misuse. Accountability: someone is responsible for upholding this. These echo Article 5 of the EU GDPR, the most widely adopted articulation of data-protection principles.
-:::
-
----
-
-## Two forces, one landscape
-
-- Open science and protecting people pull in different directions
-- Both run through the same three channels: **law, policy, standards**
-- The result is one dense landscape a researcher must navigate
-- Rules differ by country
-
-```mermaid
-graph LR
-  os([open science]) --> law([law])
-  os --> policy([policy and practice])
-  os --> std([standards])
-
-  protect([protect people]) --> law
-  protect --> policy
-  protect --> std
-
-  law --> l1(["open-access mandates,<br/>GDPR, HIPAA"])
-  policy --> p1(["sharing policies,<br/>consent, ethics review"])
-  std --> s1(["FAIR, repositories,<br/>controlled access"])
-```
-
-::: notes
-Open science and protecting people pull in different directions but run through the same three channels: law, policy, and standards. Open science moves through funder mandates and open-access law, sharing policies, and standards like FAIR. Protecting people moves through data-protection law, consent and ethics review, and controlled-access standards. They share the same machinery, often at once.
-
-The result is one dense landscape. In law, GDPR treats health, genetic, and biometric data as a special category, prohibited unless a specific basis applies, while open-access mandates require deposit; in the US, HIPAA governs protected health information. In policy, consent and ethics review limit what may be done while sharing policies push the other way. In standards, the answer is rarely fully open or closed but controlled access: data available under conditions. De-identifying a brain scan does not reliably make it legally anonymous, so data often stays personal after names are stripped. A researcher must satisfy both forces at once, and the rules differ by country.
-:::
-
----
-
-## The Open Neuroscience Graph
-
-- A **knowledge graph**: nodes (entities) joined by named edges (relationships)
-- Curated, openly accessible; standards, repositories, governance, policies
-- Exposed through several site features:
-  - **Perspectives** — by country/region, theme/domain, practice
-  - **Linked nodes and backlinks** — walk the map both ways
-  - **Interactive graph view** — local and global, shapes and colours
-  - **Tags** — `type/` and `domain/`, driving live filtering
-  - **Search, Glossary, Vocabulary** pages
-
-::: notes
-The answer is a knowledge graph: a model of a field as nodes (the entities, standards, repositories, governance bodies, policies) joined by named edges (the relationships between them). Instead of a list of resources, it captures how they actually connect, so the structure of the field becomes something you can read and follow.
-
-The Open Neuroscience Graph applies this to open neuroscience: a curated, openly accessible graph of the standards, repositories, governance bodies, and policies that shape the field, with every relationship between them named.
-
-Perspectives are curated views, three kinds: country and region (France, Germany, the Netherlands, the UK, Japan, Australia, Scandinavia, the Global South); theme or domain (genomics, neuroimaging, reproducibility, clinical trials, rare disease); practice (sharing your data, study registration and data management, data description and discoverability, open access publishing). Linked nodes and backlinks walk the map both ways. The interactive graph view renders connections visually. Tags drive filtering. Search, a Glossary, and a Vocabulary page round it out.
-:::
-
----
-
-## Depositing genomic data
-
-- Two axes settle deposit: **pipeline stage** (format) and **access tier**
-- Same logic, mirrored regional archives: EU vs US
-- One asymmetry: US has an open expression archive (GEO), Europe does not
+- Where data goes is set by two axes: **pipeline stage** (format) × **access tier**
+- Crossed again by region; one domain, a dozen valid destinations
+- Raw reads → ENA / SRA / DDBJ; human-controlled → EGA / dbGaP; variants → EVA / dbSNP
+- A flat list gives the dozen names; the graph gives the route
 
 ```mermaid
 graph LR
@@ -214,174 +198,83 @@ graph LR
 ```
 
 ::: notes
-In genomics, two axes settle deposit: the data's pipeline stage, carried by its format (raw reads in FASTQ, aligned reads in SAM-BAM-CRAM, variants in VCF, expression in TSV), and its access tier (open, or controlled when re-identification is a risk). The same logic runs into mirrored regional archives: EU to ENA / EVA / EGA, US to SRA / dbSNP / dbGaP. One asymmetry: the US has an open expression archive (GEO), Europe does not.
-
-GEO spans functional genomics, not just expression, and brokers raw reads to SRA (the dotted edge); EGA and dbGaP take any human data type under controlled access, so every controlled route converges on them. The diagram shows the typical primary route per format, not exclusive acceptance. Japan's DDBJ is the third INSDC partner for raw reads, kept to speech to preserve the mirror.
+The Genomics perspective shows the opposite face: not policy converging, but destinations multiplying. Where genomic data goes is settled by two axes at once, its pipeline stage (raw reads, aligned reads, variants, expression) carried by its format, and its access tier (open, or controlled when re-identification is a risk), crossed again by region. Raw reads in FASTQ go to the INSDC partners, ENA in Europe, SRA in the US, DDBJ in Japan. Human reads that cannot be openly released go instead to controlled archives, EGA or dbGaP. Variants can often be shared openly, to EVA or dbSNP. Expression matrices go to GEO, open, or to the controlled archives when human. One domain, a dozen valid destinations, and the right one is a path through those choices rather than a name you can memorise. A flat list gives you the dozen names; the graph gives you the route.
 :::
 
 ---
 
-## Staying current
+## Example 3 — Health data: divergence converging
 
-- The hard part: finding the *right* repository as rules change
-- OpenNeuro was removed from the French trusted list, April 2025
-- The node records the change and links to the France perspective
-- A maintained graph corrects a stale instinct a static list would not
-
-```mermaid
-graph TD
-  you([your French fMRI study]) -->|the obvious repository| on([OpenNeuro])
-  on -.->|node flags: removed from FR trusted list, Apr 2025| fr([France perspective])
-  fr -->|points to the compliant route| pn([Public-nEUro])
-```
-
-::: notes
-The hard part is finding the right repository as the rules change. OpenNeuro is the obvious choice, and a French researcher acting on habit would deposit there. But in April 2025 it was removed from the French list of trusted repositories. The OpenNeuro node records the change and links to the France perspective, which points to the compliant route. A maintained, connected graph corrects a stale instinct that a static list would not: the status lives on the node you would visit, and the redirect is one click away.
-:::
-
----
-
-## Does the infrastructure connect countries?
-
-- Two countries reach interoperability by different national routes
-- France: centralised (Health Data Hub → SNDS)
-- Netherlands: federated (HDAB-NL → Lifelines cohort)
-- Both adopt the same standards: **FHIR** (exchange), **OMOP CDM** (research)
-- Shared model lets the two datasets be combined directly
+- The most hopeful pattern: a tangle un-tangling, by design
+- National systems built separately, stored differently
+- Under EHDS, pulled to shared standards: **FHIR** (exchange), **OMOP CDM** (research)
+- France centralised, Netherlands federated — one shared destination, combinable data
 
 ```mermaid
 graph TD
   ehds([EHDS regulation])
-
   ehds -->|access body, France| hdh([Health Data Hub])
-  hdh -->|centralised data asset| snds([SNDS])
-  snds -->|exchange format| frfhir([FHIR])
-  frfhir -->|common data model| fromop([OMOP CDM])
+  hdh -->|centralised| snds([SNDS])
+  snds --> frfhir([FHIR])
+  frfhir --> fromop([OMOP CDM])
 
   ehds -->|access body, Netherlands| hri([HDAB-NL])
-  hri -->|federated data holder| lifelines([Lifelines cohort])
-  lifelines -->|exchange format| nlfhir([FHIR])
-  nlfhir -->|common data model| nlomop([OMOP CDM])
+  hri -->|federated| lifelines([Lifelines cohort])
+  lifelines --> nlfhir([FHIR])
+  nlfhir --> nlomop([OMOP CDM])
 
-  fromop -->| | comb([enriched dataset])
-  nlomop -->| | comb
+  fromop --> comb([combinable dataset])
+  nlomop --> comb
 ```
 
 ::: notes
-A policymaker needs to know whether a regulation has real infrastructure behind it, and whether it connects countries. The graph shows two countries reaching interoperability by different national routes. In France, EHDS access runs through the Health Data Hub to the SNDS, a centralised national claims database. In the Netherlands it runs through HDAB-NL, the access body built by Health-RI, to a federated holder such as the Lifelines cohort. The two stacks rest on different models, one centralised, one federated, yet both adopt the same EHDS-designated standards: FHIR to exchange records (primary use) and OMOP CDM to structure them for research (secondary use). Because both datasets are expressed in the same OMOP structure, they can be combined directly.
+The Health perspective shows the most hopeful pattern: a tangle actively un-tangling, by design. National health systems were built separately and store data differently, yet under the European Health Data Space they are being pulled toward shared standards: FHIR to exchange records, OMOP CDM to structure them for research. France reaches it one way, through the centralised Health Data Hub and SNDS. The Netherlands reaches it another, through HDAB-NL and federated holders such as the Lifelines cohort. Different national routes, one shared destination, so datasets that began in incompatible systems can be combined. The graph makes the convergence legible: you can see where the standards now meet that did not meet before.
 :::
 
 ---
 
-## The data mandate
+## Example 4 — BIDS & HED: finding your neighbours
 
-- EU open science mandate: FAIR data + data-management plan
-- EU arm: EC → EOSC → FAIR, federating national repositories (RDG)
-- France mirrors from below: Ouvrir la Science → CoSO → same RDG
-- Mandate is continuous from Brussels to the national level
+- The first three keep you out of trouble; this is why you open the map anyway
+- **BIDS** organises a dataset; **HED** annotates events, *modality-agnostic*
+- EEG, fMRI, behaviour can share one event vocabulary → comparable across boundaries
+- Follow HED and you find the neighbours you didn't know you had
 
 ```mermaid
 graph TD
-  ec([EC Open Science Policy]) -->|implements| eosc([EOSC])
-  eosc -->|implements| fair([FAIR Principles])
-  eosc -->|harvests| rdg([Recherche Data Gouv])
-
-  coso([CoSO]) -->|implements| ols([Ouvrir la Science])
-  ols -->|"relatedTo<br/>(aligns with)"| eosc
-  ols -->|recommends| rdg
+  hed([HED<br/>event vocabulary])
+  eeg([EEG study]) -->|annotates with| hed
+  fmri([fMRI study]) -->|annotates with| hed
+  behav([behavioural study]) -->|annotates with| hed
+  hed -->|integrated with| bids([BIDS])
+  hed -->|integrated with| nwb([NWB])
+  hed -.->|makes comparable| cross([cross-modal datasets])
 ```
 
 ::: notes
-The EU's open science mandate requires FAIR data and a data-management plan of every Horizon Europe project, resting on infrastructure that already reaches the national level. The EC Open Science Policy implements EOSC, the EU's federated data infrastructure, which implements the FAIR Principles and federates national repositories such as Recherche Data Gouv. France mirrors this from below: Ouvrir la Science, implemented by the CoSO committee, aligns with EOSC and routes researchers to that same Recherche Data Gouv. The EU arm and the French plan land on the same repository, so the mandate is continuous from Brussels to the national level.
+The first three examples keep you out of trouble. This one is why the map is worth opening when nothing is wrong.
+
+BIDS organises a dataset; HED, Hierarchical Event Descriptors, annotates what happened inside it, and HED is modality-agnostic: it describes time-stamped events in any paradigm, and is integrated with both BIDS and NWB. That means an EEG study, an fMRI study, and a behavioural experiment can describe their events in the same shared vocabulary. The moment that vocabulary is shared, your data and your neighbour's become comparable across the boundary that used to separate you.
+
+This is where the graph stops being logistics and becomes discovery. Follow HED across the graph and you find the modalities that already speak it, the repositories that accept it, the cross-modal datasets it makes possible, the community standardising it. You learn what is happening one or two modalities over, which you had no way of knowing to look for. The map does not just route your data. It shows you the neighbours you did not know you had, and the shared work you can build on. The connections you cannot see are the ones with the most to offer, and a map of relations is the only thing that surfaces them.
 :::
 
 ---
 
-## The publication mandate
+## How to contribute
 
-- Same mandate requires immediate open-access publication
-- EU arm: EC → Plan S (cOAlition S), monitored by OpenAIRE
-- France mirrors: Ouvrir la Science → HAL, harvested by OpenAIRE
-- OpenAIRE is where the French and EU routes meet
-
-```mermaid
-graph TD
-  ec([EC Open Science Policy]) -->|implements| plans([Plan S])
-  plans -->|governedBy| coas([cOAlition S])
-  plans -->|monitored by| oa([OpenAIRE])
-
-  ols([Ouvrir la Science]) -->|mandates OA via| hal([HAL])
-  hal -->|harvested by| oa
-```
+- The map is semi-complete on purpose; value grows with connectedness
+- **Map your corner, so your neighbours can find you**
+- Wrong, stale, or missing? Corrected in the open, plain language, against sources
+- Human-readable text under version control; reviewed and merged into the live map
 
 ::: notes
-The same mandate requires immediate open-access publication, on the same EU-to-national pattern. The EC Open Science Policy implements Plan S, the open-access framework run by the cOAlition S funder coalition, with OpenAIRE monitoring compliance. France mirrors it: Ouvrir la Science mandates open access through HAL, the national publication archive, whose metadata OpenAIRE harvests. OpenAIRE is where the French and EU publishing routes meet.
+The map is semi-complete on purpose. Its value grows with its connectedness, and the parts mapped best are the parts whose communities show up.
+
+So the invitation is direct: map your corner, so your neighbours can find you. If a node is wrong, out of date, or missing, it can be corrected in the open, in plain language, against primary sources. Every node and relation is human-readable text under version control, the contribution path is documented, and changes are reviewed and merged into the live map. The people in this room are exactly the neighbours the last example was about. The more of you who add what you know, the more the map can show any one of you what you were missing.
+
+The next part covers how the graph is built, and how to contribute to it or build your own.
 :::
-
----
-
-## The assessment mandate
-
-- A third arm changes how research is *judged*
-- The Commission **endorses** community-led declarations, not builds them
-- EC endorses DORA and CoARA; CoARA implements DORA
-- `endorses`-not-`implements`: community-led, Commission aligns
-
-```mermaid
-graph TD
-  ec([EC Open Science Policy]) -->|endorses| dora([DORA])
-  ec -->|endorses| coara([CoARA])
-  coara -->|implements| dora
-  barcelona([Barcelona Declaration]) -->|relatedTo| dora
-  barcelona -->|relatedTo| coara
-```
-
-::: notes
-A third arm changes how research is judged, moving evaluation away from journal metrics toward open practices. Here the Commission endorses community-led declarations rather than building infrastructure. The EC Open Science Policy endorses DORA, the founding declaration on research assessment, and CoARA, its European operationalisation, which implements DORA's principles. The Barcelona Declaration on open research information relates to both. The endorses-not-implements distinction marks assessment reform as community-led, with the Commission aligning rather than controlling.
-:::
-
----
-
-## Is this standard safe to adopt?
-
-- See who governs a standard and how widely it is used, in one view
-- Edges lead up to governing body and endorsing network
-- BIDS and NWB converge on the same endorser, INCF
-- DANDI requiring both marks it a dual-standard archive
-
-```mermaid
-graph TD
-  datalad([DataLad])
-  on([OpenNeuro]) -->|implements| datalad
-  on -->|requires| bids([BIDS])
-  dandi([DANDI]) -->|requires| bids
-  dandi -->|requires| nwb([NWB])
-  bids -->|governedBy| sg([BIDS Steering Group])
-  bids -->|endorsedBy| incf([INCF])
-  nwb -->|governedBy| nwbwg([NWB Working Group])
-  nwb -->|endorsedBy| incf
-```
-
-::: notes
-A planner weighing a standard needs to see who governs it and how widely it is used before committing. Edges lead up from each standard to its governing body and endorsing network, and up from the repositories that require it. BIDS and NWB converge on the same endorser, INCF, and DANDI requiring both marks it a dual-standard archive. Adoption and governance are visible in one view.
-:::
-
----
-
-## One graph, many questions
-
-- The walks cross the same graph from different angles
-- Shared nodes: researcher and planner both pass through BIDS
-- One structure answers "where do I deposit?", "does the infrastructure exist?", "is this standard safe to adopt?"
-- A data steward uses the same walks to advise researchers
-
-::: notes
-The walks cross the same graph from different angles, touching shared nodes: the researcher and planner both pass through BIDS; the researcher and policymaker both descend from a requirement to the repository and standard that satisfy it. One structure answers "where do I deposit?", "does the infrastructure exist?", and "is this standard safe to adopt?". A data steward uses the same walks to advise researchers.
-
-The next part is for those who want to know how it is built, and how to contribute or build their own.
-:::
-
----
 
 # Part 2 — How the graph is built and maintained
 

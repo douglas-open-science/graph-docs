@@ -371,9 +371,11 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | HRI | [[Health-RI]] |
 | Health Data Hub | [[Health Data Hub]] |
 | Health Data Research UK | [[HDR UK]] |
+| Health Insurance Portability and Accountability Act | [[HIPAA]] |
 | HealthData@EU | [[EHDS\|European Health Data Space Regulation]] |
 | HED | [[HED\|Hierarchical Event Descriptors]] |
 | Hierarchical Event Descriptors | [[HED]] |
+| HIPAA | [[HIPAA\|Health Insurance Portability and Accountability Act]] |
 | Huma-Num | [[Huma-Num]] |
 | Human Protein Atlas | [[Human Protein Atlas]] |
 | Human Technopole | [[Human Technopole]] |

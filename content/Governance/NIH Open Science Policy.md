@@ -32,6 +32,9 @@ Alongside the DMS Policy, the NIH Public Access Policy (2008, strengthened 2023)
 ## Domain-Specific Implementation
 Several NIH institutes have domain-specific data repositories that implement the DMS Policy. The National Cancer Institute (NCI) uses the Genomic Data Commons. The National Heart, Lung, and Blood Institute (NHLBI) uses BioData Catalyst. NIMH funds the NIMH Data Archive and [[OpenNeuro]] as neuroimaging repositories.
 
+## Connections
+- relatedTo: [[HIPAA]] (genomic data sharing implementation requires de-identification per the HIPAA Privacy Rule)
+
 ## Resources
 - https://sharing.nih.gov/data-management-and-sharing-policy (DMS Policy overview)
 - https://grants.nih.gov/grants/guide/notice-files/NOT-OD-21-013.html (NOT-OD-21-013 full text)
