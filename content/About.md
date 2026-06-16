@@ -3,13 +3,10 @@ title: About
 hideInGraph: true
 ---
 
-# Part 1 — Why the graph, and how to use it
+# About
 
-*For researchers, data stewards, policymakers, and anyone finding their way through open neuroscience.*
 
----
-
-## A field shaped by principles
+## Open neuroscience is a field shaped by principles (1/3)
 
 - **Researchers & engineers** create open knowledge with data standards & data repositories
 - **Lawyers & ethicists** protect the individual, creating regulations such as the GDPR and HIPAA
@@ -28,14 +25,14 @@ graph TD
 > [!note]
 > Three communities are writing the rules for neuroscience data, each from its own motivation.
 >
-> Researchers and engineers want to share knowledge and make data and methods accessible. That gave us the FAIR principles, and bottom-up, the data standards, repositories, and tools for sharing data, code, and articles.
+> Researchers and engineers want to share knowledge and make data and methods accessible. That gave us the [[FAIR Principles|FAIR principles]], and bottom-up, the data standards, repositories, and tools for sharing data, code, and articles.
 >
-> Lawyers, ethicists, and data-protection authorities want to shield people from misuse. A person's data, especially health and biometric data, is theirs and cannot be recalled once leaked. That gives us GDPR, HIPAA, consent frameworks, and controlled access.
+> Lawyers, ethicists, and data-protection authorities want to shield people from misuse. A person's data, especially health and biometric data, is theirs and cannot be recalled once leaked. That gives us [[GDPR]], [[HIPAA]], consent frameworks, and controlled access.
 >
 > Nations and regions want to keep (sensitive) data within trusted borders, as a matter of security, sovereignty, and economic interest. This force is increasingly visible, and it is why parts of the landscape are diverging, for example between the EU and the US, even as they converge on shared standards.
 
 ---
-## A field shaped by principles (2/3)
+## Open neuroscience is a field shaped by principles (2/3)
 
 - **Researchers & engineers** create open knowledge with data standards & data repositories
 - **Lawyers & ethicists** protect the individual, creating regulations such as the GDPR and HIPAA
@@ -61,7 +58,7 @@ graph TD
 
 ---
 
-## A field shaped by principles (3/3)
+## Open neuroscience is a field shaped by principles (3/3)
 
 - **Researchers & engineers** create open knowledge with data standards & data repositories
 - **Lawyers & ethicists** protect the individual, creating regulations such as the GDPR and HIPAA
@@ -84,16 +81,16 @@ graph TD
 ```
 
 > [!note]
-> Working groups, committees, and joint actions try to align the people and translate between domains, for example CoSO, the EHDS joint actions, and standards bodies such as GA4GH and INCF. 
+> Working groups, committees, and joint actions try to align the people and translate between domains, for example [[CoSO]], the [[EHDS]] joint actions, and standards bodies such as [[GA4GH]] and [[INCF]]. 
 
 ---
 
 ##  Questions when dealing with neuroscience data
 
-- **Produce data?** Where, and what, can or must you share, and on what terms?
-- **Reuse data?** What is out there, where is it, how, and under which conditions can I use it?
-- **Shape policy?** Where do we agree, where not, and who decides?
-- **Importantly:** What is true, up to date, and what does it mean?
+- **Produce data:** Where, and what, can or must you share, and on what terms?
+- **Reuse data:** What is out there, where is it, how, and under which conditions can I use it?
+- **Shape policy:** Where do we agree, where not, and who decides?
+- **Always:** What is true, up to date, and what does it mean?
 
 > [!note]
 > As a result, similar questions face anyone working with neuroscience data.
@@ -108,7 +105,7 @@ graph TD
 
 ---
 
-## Open Neuroscience Graph: principles
+## Principles of Open Neuroscience Graph
 
 1. **Curated** nodes of actors, standards, resources and governing entities 
 2. **Explanations** in plain readable language
@@ -133,7 +130,7 @@ graph TD
 
 ---
 
-## Open Neuroscience Graph: flow vs. structure
+## Narrative vs. structure
 
 - **practical**, e.g. sharing your data
 - **domain**, e.g. genomics, neuroimaging
@@ -158,15 +155,15 @@ graph TD
 ```
 
 > [!note]
-> Perspective offer curated views. It selects the nodes that matter for one need and arranges them into a narrative: a practical guide such as sharing your data, a domain such as genomics or neuroimaging, or a country or region such as France, Europe, or Japan. 
+> Perspective offer curated views. It selects the nodes that matter for one need and arranges them into a narrative: a practical guide such as [[Sharing your data]], a domain such as [[Genomics]] or [[Neuroimaging]], or a country or region such as [[France]], [[Europe]], or [[Japan]]. 
 > 
-> The same node appears in several of them, EGA sits in the genomics perspective, the France perspective, and the sharing-your-data guide at once, while a node like the VCF variant format belongs only to genomics, which is why the diagram shows three perspectives drawing on a shared set of nodes.
+> The same node appears in several of them, [[EGA]] sits in the genomics perspective, the France perspective, and the sharing-your-data guide at once, while a node like the [[VCF]] variant format belongs only to genomics, which is why the diagram shows three perspectives drawing on a shared set of nodes.
 >
 > This layer is an editorial, and can  grow and change and expand as a field moves, without changing the underlying nodes representing the individual facts. It can also add prose that doesn't belong in/as nodes.
  
 ---
 
-## Example: Europe
+## Example: Europe as structure
 
 - The graph's edges record dependence: pointing up to authorities or standards it relies on
 - Drawn that way, European open neuroscience is several disconnected fragments
@@ -185,13 +182,13 @@ graph BT
 ```
 
 > [!note]
-> The Europe perspective gathers the policies, infrastructures, and bodies shaping the field across the continent. Start from how the graph actually records relationships: every edge points from a dependent node up to the authority or standard it relies on. Zenodo is recommended by the EC open science policy, EOSC implements the FAIR principles, EHDS designates HL7 FHIR, GDI implements the 1+MG Framework, and EBRAINS accepts the BIDS and NWB data standards and implements the openMINDS metadata framework.
+> The [[Europe]] perspective gathers the policies, infrastructures, and bodies shaping the field across the continent. Start from how the graph actually records relationships: every edge points from a dependent node up to the authority or standard it relies on. [[Zenodo]] is recommended by the [[EC Open Science Policy|EC open science policy]], [[EOSC]] implements the [[FAIR Principles|FAIR principles]], [[EHDS]] designates [[HL7 FHIR]], [[GDI]] implements the [[1+MG Framework]], and [[EBRAINS]] accepts the [[BIDS]] and [[NWB]] data standards and implements the [[openMINDS]] metadata framework.
 >
 > Drawn strictly, these do not form a single tree. They are several disconnected fragments, because European open neuroscience has no common root: open-science mandates, health-data sovereignty, and the neuroscience platform each depend on different authorities and standards. Nobody designed the landscape as a whole.
 
 ---
 
-## Example: Europe
+## Example: Europe as narrative
 
 - The editorial perspective connects the same entities into one view, and makes it traversable
 
@@ -216,7 +213,7 @@ graph TD
 ```
 
 > [!note]
-> The same entities, now threaded by the perspective into one connected view. Where the dependency graph fragmented, the editorial layer supplies a root, European open neuroscience, and a route through it along the three forces: open science (the EC policy reaching EOSC, which recommends Zenodo and is built on FAIR), health sovereignty (EHDS designating FHIR for record exchange and driving GDI and the 1+MG Framework for federated genomics), and the neuroscience platform (EBRAINS, which accepts the BIDS and NWB data standards and uses the openMINDS metadata framework). The platform branch lands on the same shared standards that run through the rest of this talk, which is the point: the European hub rests on the community standards, not on anything proprietary. 
+> The same entities, now threaded by the perspective into one connected view. Where the dependency graph fragmented, the editorial layer supplies a root, European open neuroscience, and a route through it along the three forces: open science (the EC policy reaching [[EOSC]], which recommends [[Zenodo]] and is built on FAIR), health sovereignty ([[EHDS]] designating FHIR for record exchange and driving [[GDI]] and the [[1+MG Framework]] for federated genomics), and the neuroscience platform ([[EBRAINS]], which accepts the [[BIDS]] and [[NWB]] data standards and uses the [[openMINDS]] metadata framework). The platform branch lands on the same shared standards that run through the rest of this talk, which is the point: the European hub rests on the community standards, not on anything proprietary. 
 > 
 > For a policymaker the value is seeing convergence and divergence directly, which mandate routes to which platform, where the EU rule's national mirror lands, rather than inferring it from a list of separate regulations.
 
@@ -271,7 +268,7 @@ graph LR
 ```
 
 > [!note]
-> The Genomics perspective shows the opposite face: not policy converging, but destinations multiplying. Where genomic data goes is settled by two axes at once, its pipeline stage (raw reads, aligned reads, variants, expression) carried by its format, and its access tier (open, or controlled when re-identification is a risk), crossed again by region. Raw reads in FASTQ go to the INSDC partners, ENA in Europe, SRA in the US, DDBJ in Japan. Human reads that cannot be openly released go instead to controlled archives, EGA or dbGaP. Variants can often be shared openly, to EVA or dbSNP. Expression matrices go to GEO when open, or to the controlled archives when human.
+> The [[Genomics]] perspective shows the opposite face: not policy converging, but destinations multiplying. Where genomic data goes is settled by two axes at once, its pipeline stage (raw reads, aligned reads, variants, expression) carried by its format, and its access tier (open, or controlled when re-identification is a risk), crossed again by region. Raw reads in [[FASTQ]] go to the INSDC partners, [[ENA]] in Europe, [[SRA]] in the US, [[DDBJ]] in Japan. Human reads that cannot be openly released go instead to controlled archives, [[EGA]] or [[dbGaP]]. Variants can often be shared openly, to [[EVA]] or [[dbSNP]]. Expression matrices go to [[NCBI GEO|GEO]] when open, or to the controlled archives when human.
 ---
 
 ## Example: Health data
@@ -304,17 +301,17 @@ graph TD
 ```
 
 > [!note]
-> National health systems were built separately and store data differently. The EHDS does not yet mandate a single technical standard, but two have emerged as the pair the ecosystem is converging on: FHIR for primary exchange of records between live systems, and OMOP CDM as the common model for secondary research reuse. The bridging work between them is still ongoing, through the TEHDAS2 joint action.
+> National health systems were built separately and store data differently. The [[EHDS]] does not yet mandate a single technical standard, but two have emerged as the pair the ecosystem is converging on: [[HL7 FHIR|FHIR]] for primary exchange of records between live systems, and [[OMOP CDM]] as the common model for secondary research reuse. The bridging work between them is still ongoing, through the TEHDAS2 joint action.
 >
-> Each member state must designate a Health Data Access Body (HDAB) as its national access point for secondary use, by 2027. These are still being built (shown dotted). France: the Health Data Hub is the portal over the SNDS and the candidate HDAB. Netherlands: Health-RI coordinates federated holders such as Lifelines and is building the Dutch HDAB. Each HDAB converges on the shared FHIR layer for cross-border exchange, and structures its own data in OMOP for research, which is what allows combined reuse across countries. Different national routes, one shared destination.
+> Each member state must designate a Health Data Access Body (HDAB) as its national access point for secondary use, by 2027. These are still being built (shown dotted). France: the [[Health Data Hub]] is the portal over the [[SNDS]] and the candidate HDAB. Netherlands: [[Health-RI]] coordinates federated holders such as [[Lifelines]] and is building the Dutch HDAB. Each HDAB converges on the shared FHIR layer for cross-border exchange, and structures its own data in OMOP for research, which is what allows combined reuse across countries. Different national routes, one shared destination.
 
 ---
 
 ## Example: Multimodal data & HED
 
-- **BIDS** organises a dataset; **HED** annotates events, *modality-agnostic*
-- EEG, fMRI, behaviour can share one event vocabulary → comparable across boundaries
-- Follow HED and you find the neighbours you didn't know you had
+- Data is combined based on meaningful events they record
+- This requires a single event vocabulary 
+- **HED** ensures interoperability and findability
 
 ```mermaid
 graph TD
@@ -328,31 +325,14 @@ graph TD
 
 > [!note]
 >
-> BIDS organises a dataset; HED, Hierarchical Event Descriptors, annotates what happened inside it, and HED is modality-agnostic: it describes time-stamped events in any paradigm, and is integrated with both BIDS and NWB. That means an EEG study, an fMRI study, and a behavioural experiment can describe their events in the same shared vocabulary. The moment that vocabulary is shared, your data and your neighbour's become comparable across the boundary that used to separate you.
+> BIDS organises a dataset but [[HED]], Hierarchical Event Descriptors, annotates what happened inside it in a common vocabulary, using HED tags.
 >
-> This is where the graph stops being logistics and becomes discovery. Follow HED across the graph and you find the modalities that already speak it, the repositories that accept it, the cross-modal datasets it makes possible, the community standardising it. You learn what is happening one or two modalities over, which you had no way of knowing to look for. The map does not just route your data. It shows you the neighbours you did not know you had, and the shared work you can build on. The connections you cannot see are the ones with the most to offer, and a map of relations is the only thing that surfaces them.
 
 ---
 
-## Map your corner
 
-- The map is semi-complete on purpose; its value grows with connectedness
-- **Map your corner, so your neighbours can find you**
-- Add missing nodes, or write your own perspective, like the four just shown
-- The next part shows how to contribute
+# How the graph is built and maintained
 
-> [!note]
-> The map is semi-complete on purpose. Its value grows with its connectedness, and the parts mapped best are the parts whose communities show up. So the invitation is direct: map your corner, so your neighbours can find you.
->
-> There are two ways in. You can add the nodes that are missing in your area, the actors, standards, and resources you know that the graph does not yet cover. Or you can write a perspective of your own, a curated view like the four examples just shown, arranging the nodes that matter for one need into a narrative. The people in this room are exactly the neighbours the last example was about, and the more of you who add what you know, the more the map can show any one of you what you were missing.
->
-> The next part shows how: how the graph is built and maintained, and how to contribute to it or build your own.
-
-# Part 2 — How the graph is built and maintained
-
-*For those who might contribute to the graph, fork it, or build something like it.*
-
----
 
 ## A node is a plain text file
 
@@ -379,7 +359,16 @@ last_reviewed: 2026-06-01
 ```
 
 > [!note]
-> Every node originates as a single Markdown file, written in Obsidian: a YAML frontmatter header and a short body. The frontmatter holds name and aliases, website, status and founding year, parent organisation, the type/ and domain/ tags, and a verified flag with the date last checked against primary sources. The type/ tag places the node in one of four families: Actors that do research, Standards that encode data, Resources that store and process it, and Governance that coordinates and regulates it. Anyone who can edit a text file can read, check, or contribute a node. The body has three sections: Overview (a 3-6 sentence plain-language summary), Connections (the labelled edges, e.g. governedBy: BIDS Steering Group), and Resources (primary-source URLs).
+> Every node originates as a single Markdown file, written in Obsidian: a YAML frontmatter header and a short body. 
+> 
+> The frontmatter in YAML holds name and aliases, website, status and founding year, parent organisation, the type/ and domain/ tags, and a verified flag with the date last checked against primary sources. 
+> 
+> The type/ tag places the node in one of four families: Actors that do research, Standards that encode data, Resources that store and process it, and Governance that coordinates and regulates it. 
+> 
+> Anyone who can edit a text file can read, check, or contribute a node. The body has three sections: 
+> - Overview (a 3-6 sentence plain-language summary)
+> - Connections (the labelled edges, e.g. governedBy: [[BIDS Steering Group]])
+> - Resources (primary-source URLs).
 
 ---
 
@@ -402,7 +391,9 @@ graph BT
 > [!note]
 > Every entity, a format, repository, consortium, or policy, is a node, and each node carries labelled edges to its neighbours. A node earns its place only if it generates at least one real connection; an unconnected node says nothing about how the field is organised.
 >
-> An edge has a direction and a label. It is written once, in the more specific or dependent node, pointing up to the authority, standard, or parent it depends on. OpenNeuro requires BIDS; BIDS is governedBy its steering group and endorsedBy INCF. The label comes from a controlled vocabulary composited from FAIRsharing (data-flow terms), schema.org and Dublin Core (structural terms), and custom governance terms. Writing each edge once keeps every fact in one place and stops central nodes from becoming unreadable hubs: the reverse relationships surface automatically as backlinks, so BIDS shows everything that depends on it without having claimed any of it. The full predicate list is on the vault's Vocabulary page.
+> An edge has a direction and a label. It is written once, in the more specific or dependent node, pointing up to the authority, standard, or parent it depends on. 
+> 
+> The label comes from a controlled vocabulary composited from [[FAIRsharing]] (data-flow terms), schema.org and [[Dublin Core]] (structural terms), and custom governance terms. Writing each edge once keeps every fact in one place and stops central nodes from becoming unreadable hubs: the reverse relationships surface automatically as backlinks, so [[BIDS]] shows everything that depends on it without having claimed any of it. The full predicate list is on the vault's [[Vocabulary]] page.
 
 ---
 
@@ -437,7 +428,7 @@ graph TD
 
 - Each data-facing node carries a `domain/` tag for its research area
 - Cross-domain governance and regulatory entities carry none
-- Tags drive filtering: every perspective and domain view is a query
+- Tags allow filtering
 
 ```mermaid
 graph TD
@@ -466,7 +457,7 @@ graph TD
 ```
 
 > [!note]
-> The graph is registered for discovery: a FAIRsharing record, a bio.tools entry, a permanent w3id identifier, and a Zenodo DOI for citation. Two targets are themselves nodes (FAIRsharing and bio.tools are registries the vault catalogues), so the graph's own discoverability uses the same registeredIn predicate it applies to any dataset or identifier.
+> The graph is registered for discovery: a [[FAIRsharing]] record, a [[bio.tools]] entry, a permanent w3id identifier, and a [[Zenodo]] DOI for citation. Two targets are themselves nodes (FAIRsharing and bio.tools are registries the vault catalogues), so the graph's own discoverability uses the same registeredIn predicate it applies to any dataset or identifier.
 
 ---
 
