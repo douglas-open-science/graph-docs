@@ -57,6 +57,7 @@ For wider reference:
 - [[About]] is a presentation-ready explanation of the reason and design of this website.
 - [[Glossary]] is an A-Z index of every entry, acronym, and alias.
 - [[Vocabulary]] lists all entity types, domains, and relationship (predicate) labels.
+- [[Ledger]] lists rejected nodes and categories, and explains why.
 
 ## Contributing
 The field changes continuously, and so do its standards, tools and actors. Currently, the vault also has greater depth in the French and European context than elsewhere, reflecting my position at the [[Paris Brain Institute]] and the systemic concentration of [(br)open science](https://www.bps.org.uk/psychologist/bropenscience-broken-science) infrastructure. Contributions, corrections, and suggestions are therefore essential, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
