@@ -53,7 +53,18 @@ The first openly shared African neuroimaging datasets are recent (2024–2025):
 
 ## Latin America
 
+Latin American populations are substantially under-represented in global neuroimaging resources, and the region's open-neuroscience infrastructure is concentrated in a few institutes and consortia working on dementia and brain health across diverse, admixed populations. Regional research and education networking is coordinated through the Latin America and the Caribbean Consortium on Dementia (LAC-CD) and supported by the Global Brain Health Institute (GBHI), with much of the open-data output flowing through the institutes and consortia below.
+
 - [[CNEURO]] (Centro de Neurociencias de Cuba) coordinates the Cuban Human Brain Mapping Project, an open multimodal dataset of 282 participants combining high-density EEG, MRI, and cognitive testing, distributed through a dedicated [[LORIS]] instance and the [[CONP]] using [[DataLad]]. It has also released the qEEGt quantitative-EEG toolbox as open-source code.
+- [[BrainLat]] (Latin American Brain Health Institute), at Universidad Adolfo Ibáñez in Chile, is a dementia and brain-health institute that produces open multimodal datasets from across the region and runs implementation-science and training programmes. It is affiliated with GBHI and works in partnership with the ReDLat consortium.
+- [[ReDLat]] (Multi-Partner Consortium to Expand Dementia Research in Latin America) studies the genetic and social determinants of Alzheimer's disease and frontotemporal dementia across Argentina, Brazil, Chile, Colombia, Mexico, Peru, and the US, collecting harmonized genomic, neuroimaging, clinical, cognitive, and socioeconomic data. Its open neuroimaging output is released through BrainLat.
+
+Other regional research networks operate alongside these without yet maintaining open-data infrastructure of their own, including the UK-Latin America Brain Connectivity Research Network (affordable EEG-based dementia biomarkers across Colombia, Argentina, Chile, Brazil, and the UK) and the Language and Brain Health Network. National open health-data systems are most developed in Brazil, whose DATASUS and OpenDataSUS portals publish machine-readable mortality, hospital, and disease-notification records that include neurological condition codes, and in Chile and Argentina, where funder data-management mandates are still maturing.
+
+### Notable open datasets
+
+- The BrainLat dataset is a multimodal collection from 780 participants across Argentina, Chile, Colombia, Mexico, and Peru (530 patients with Alzheimer's disease, behavioural variant frontotemporal dementia, Parkinson's disease, or multiple sclerosis, and 250 healthy controls), combining anatomical MRI, resting-state fMRI, diffusion-weighted MRI, and high-density EEG. It is one of the first regional open collections pairing high spatial-resolution and high temporal-resolution recordings across multiple neurodegenerative diseases, produced by [[BrainLat]] and [[ReDLat]] and distributed through the Synapse platform under a data use agreement.
+- The Cuban Human Brain Mapping Project, produced by [[CNEURO]], combines high-density resting-state EEG, MRI, and cognitive testing from 282 participants and is openly available through a [[LORIS]] instance in the [[MNI]] ecosystem.
 
 ## South and Southeast Asia
 

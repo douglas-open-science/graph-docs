@@ -100,6 +100,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Brazilian Reproducibility Network | [[Rede Brasileira de Reprodutibilidade]] |
 | Brain-CODE | [[Brain-CODE]] |
 | BrainCODE | [[Brain-CODE]] |
+| BrainLat | [[BrainLat\|Latin American Brain Health Institute]] |
+| Latin American Brain Health Institute | [[BrainLat]] |
 | BrainLife | [[BrainLife.io]] |
 | BrainLife.io | [[BrainLife.io]] |
 | Bonsai | [[Bonsai\|Bonsai (open-source neuroscience acquisition framework)]] |
@@ -239,6 +241,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | DMP OPIDoR | [[OPIDoR]] |
 | DPUK | [[DPUK\|Dementias Platform UK]] |
 | Dublin Core | [[Dublin Core\|Dublin Core Metadata Initiative]] |
+| Dutch Reproducibility Network | [[Netherlands Reproducibility Network]] |
 | Dublin Core Metadata Initiative | [[Dublin Core]] |
 | DZNE | [[DZNE\|German Centre for Neurodegenerative Diseases]] |
 | EATRIS | [[EATRIS\|European Advanced Translational Research Infrastructure]] |
@@ -518,6 +521,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | NDA | [[NIMH Data Archive]] |
 | Nederlandse Hersenbank | [[Netherlands Brain Bank]] |
 | Netherlands Brain Bank | [[Netherlands Brain Bank]] |
+| Netherlands Reproducibility Network | [[Netherlands Reproducibility Network]] |
 | NeMO Archive | [[NeMO Archive\|Neuroscience Multi-Omic Archive]] |
 | NEMAR | [[NEMAR\|NeuroElectroMagnetic data Archive and tools Resource]] |
 | Neo | [[Neo]] |
@@ -558,6 +562,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Nipoppy | [[Neurobagel]] |
 | NKI-RS | [[NKI-RS\|Nathan Kline Institute Rockland Sample]] |
 | NKI Rockland Sample | [[NKI-RS]] |
+| NLRN | [[Netherlands Reproducibility Network]] |
 | NLM Drug Terminology | [[RxNorm]] |
 | NITRC | [[NITRC\|Neuroimaging Informatics Tools and Resources Clearinghouse]] |
 | NITRC-IR | [[NITRC]] |
@@ -658,6 +663,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | RDG | [[Recherche Data Gouv]] |
 | RDR | [[Radboud Data Repository]] |
 | RDMkit | [[RDMkit\|ELIXIR Research Data Management Toolkit]] |
+| ReDLat | [[ReDLat\|Multi-Partner Consortium to Expand Dementia Research in Latin America]] |
+| Multi-Partner Consortium to Expand Dementia Research in Latin America | [[ReDLat]] |
 | RBR | [[Rede Brasileira de Reprodutibilidade\|Brazilian Reproducibility Network]] |
 | Rede Brasileira de Reprodutibilidade | [[Rede Brasileira de Reprodutibilidade]] |
 | Registered Reports | [[Registered Reports]] |
