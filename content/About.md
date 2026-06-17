@@ -1,12 +1,17 @@
 ---
 title: About
+aliases:
+  - about
+description: "Explanation of rationale and design of Open Neuroscience Graph"
+tags:
+  - type/MOC
 hideInGraph: true
 ---
 
 # About
 
 
-## Open neuroscience is a field shaped by principles (1/3)
+## Shaped by principles (1/3)
 
 - **Researchers & engineers** create open knowledge with data standards & data repositories
 - **Lawyers & ethicists** protect the individual, creating regulations such as the GDPR and HIPAA
@@ -23,16 +28,14 @@ graph TD
 ```
 
 > [!note]
-> Three communities are writing the rules for neuroscience data, each from its own motivation.
+> Researchers and engineers need to share knowledge and make data and methods accessible. That gives us [[FAIR Principles|FAIR principles]], and bottom-up data standards, repositories, and tools for sharing.
 >
-> Researchers and engineers want to share knowledge and make data and methods accessible. That gave us the [[FAIR Principles|FAIR principles]], and bottom-up, the data standards, repositories, and tools for sharing data, code, and articles.
+> Lawyers, ethicists, and data-protection authorities shield people from misuse of a person's data, especially with health and biometric data that cannot be recalled once leaked. That gives us [[GDPR]], [[HIPAA]], consent frameworks, and controlled access.
 >
-> Lawyers, ethicists, and data-protection authorities want to shield people from misuse. A person's data, especially health and biometric data, is theirs and cannot be recalled once leaked. That gives us [[GDPR]], [[HIPAA]], consent frameworks, and controlled access.
->
-> Nations and regions want to keep (sensitive) data within trusted borders, as a matter of security, sovereignty, and economic interest. This force is increasingly visible, and it is why parts of the landscape are diverging, for example between the EU and the US, even as they converge on shared standards.
+> Nations and regions keep (sensitive) data within trusted borders for security, sovereignty, and protecting economic interest. This force is increasingly visible, and a reason why parts of the landscape are diverging, for example between the EU and the US.
 
 ---
-## Open neuroscience is a field shaped by principles (2/3)
+## Shaped by principles (2/3)
 
 - **Researchers & engineers** create open knowledge with data standards & data repositories
 - **Lawyers & ethicists** protect the individual, creating regulations such as the GDPR and HIPAA
@@ -52,13 +55,11 @@ graph TD
 ```
 
 > [!note]
-> You probably agree with all three. Almost everyone does.
->
->However, they push and pull in the same and different directions, leaving a single complex network of standards, tools and repositories, within rules, regulations and policies.
+> You probably agree with all three. However, they push and pull in the same and different directions, leaving a single complex network of standards, tools and repositories, within rules, regulations and policies.
 
 ---
 
-## Open neuroscience is a field shaped by principles (3/3)
+## Shaped by principles (3/3)
 
 - **Researchers & engineers** create open knowledge with data standards & data repositories
 - **Lawyers & ethicists** protect the individual, creating regulations such as the GDPR and HIPAA
@@ -81,56 +82,57 @@ graph TD
 ```
 
 > [!note]
-> Working groups, committees, and joint actions try to align the people and translate between domains, for example [[CoSO]], the [[EHDS]] joint actions, and standards bodies such as [[GA4GH]] and [[INCF]]. 
+> Working groups, committees, and joint actions try to align rules, tools and practices and translate between domain. Examples are [[CoSO]], [[EHDS]] joint actions, and standards bodies such as [[GA4GH]] and [[INCF]]. 
 
 ---
 
-##  Questions when dealing with neuroscience data
+##  Typical questions
 
-- **Produce data:** Where, and what, can or must you share, and on what terms?
-- **Reuse data:** What is out there, where is it, how, and under which conditions can I use it?
-- **Shape policy:** Where do we agree, where not, and who decides?
+- **Sharing data:** Where, and what, can or must I share data, and on what terms?
+- **Reuse data:** What data is out there, where can I find it, and how can I use it?
+- **Shape policy:** On which rules and practices do we agree, where not, and how can I participate?
 - **Always:** What is true, up to date, and what does it mean?
 
 > [!note]
 > As a result, similar questions face anyone working with neuroscience data.
 >
-> If you produce data: where, and what, may you (or must you) publish, and on what terms?
+> If you produce data: where, and what, may or must you publish, and on what terms?
 >
-> If you reuse data: what is even out there, where is it, in what format, and under which conditions can you use it?
+> If you reuse data: what is out there, where is it, in what format, and under which conditions for use?
 >
-> If you shape policy: where do we already agree, where do we still disagree, and who is actually making these decisions? And if you want to change something, where do you engage?
+> If you shape policy: where do we (dis)agree and who is making the decisions? If you want to change something, where do you engage?
 >
-> And underneath all of them, the hardest one: how do you know that what you are reading is true, current, and means what you think it means? Especially when the network keeps shifting, with new tools and new rules. Navigating it with confidence is the real challenge, and it is what the graph is built to answer.
+> And underneath all of them, the hardest one: how do you know that what you are reading is true, current, and that it means what you think it means? Especially when the network keeps shifting, with new tools and new rules. Navigating it with confidence is a challenge.
 
 ---
 
-## Principles of Open Neuroscience Graph
+## 5 pillars
 
 1. **Curated** nodes of actors, standards, resources and governing entities 
-2. **Explanations** in plain readable language
-3. **Connections** that show the meaningful relationships
-4. **Verified** by primary sources and field experts
-5. **Maintained** openly and in line with FAIR principles and practices
+2. **Explanations** in plain readable language for all audiences
+3. **Connections** showing meaningful relationships with standardized vocabulary
+4. **Verified** by primary sources and experts
+5. **Maintained** openly in line with FAIR principles and practices
+6. **Editorial perspectives** (next slide)
 
 > [!note]
-> The Open Neuroscience Graph is a map of that network, built around five things.
+> The Open Neuroscience Graph is a response to these challenges, by provided a map, built around six pillars.
 >
-> First, it is curated: nodes for the actors who do the research, the standards that encode the data, the resources that store and process it, and the governing entities that regulate it. Not everything, but the entities that matter and connect and are relevant for neuroscience.
+> 1. It is curated: nodes for the actors who do the research, the standards that encode the data, the resources that store and process it, and the governing entities that regulate it. Not everything, but the entities that matter and connect and are relevant for neuroscience.
 >
-> Second, each node is explained in plain language, readable by a newcomer and a policymaker, not only by a specialist already inside one corner of the field.
+> 2. Each node is explained in plain language, readable by a newcomer and a policymaker, not only by a specialist already inside one corner of the field.
 >
-> Third, the nodes are joined by named connections that state a concrete relationship: which repository implements which standard, which mandate routes to which platform, which body governs which standard. You can follow the relations rather than infer them.
+> 3. The nodes are joined by named connections that state a concrete relationship: which repository implements which standard, which mandatTe routes to which platform, which body governs which standard. You can follow the relations rather than infer them.
 >
-> Fourth, it is verified against primary sources and, increasingly, by the experts in each community, so the claims can be trusted and the source is on the node.
+> 4. It is verified against primary sources and, increasingly, by the experts in each community, so the claims can be trusted and the source is on the node.
 >
-> Fifth, it is maintained openly by design: a living map that knows where its own edges are, corrected in the open as the field moves. That is also the honest limit, it is semi-complete on purpose, and it improves by being used and challenged.
+> 5. It is maintained openly by design: a living map that knows where its own edges are, corrected in the open as the field moves. That is also the honest limit, it is semi-complete on purpose, and it improves by being used and challenged.
 >
-> Those five describe each node. On top of them sits an editorial layer that slices the graph into perspectives, which is where we point the reader next.
+> On top of them sits an editorial layer that slices the graph into perspectives, which is where we point the reader next.
 
 ---
 
-## Narrative vs. structure
+## Editorial perspectives vs. structure
 
 - **practical**, e.g. sharing your data
 - **domain**, e.g. genomics, neuroimaging
@@ -155,11 +157,11 @@ graph TD
 ```
 
 > [!note]
-> Perspective offer curated views. It selects the nodes that matter for one need and arranges them into a narrative: a practical guide such as [[Sharing your data]], a domain such as [[Genomics]] or [[Neuroimaging]], or a country or region such as [[France]], [[Europe]], or [[Japan]]. 
+> Open Neuroscience Graph provides curated views on the network that discuss the nodes in context that matter. E.g. a practical guide such as [[Sharing your data]], a domain such as [[Genomics]] or [[Neuroimaging]], or a country or region such as [[France]], [[Europe]], or [[Japan]]. 
 > 
-> The same node appears in several of them, [[EGA]] sits in the genomics perspective, the France perspective, and the sharing-your-data guide at once, while a node like the [[VCF]] variant format belongs only to genomics, which is why the diagram shows three perspectives drawing on a shared set of nodes.
+> This means that the same node appears in several of them. E.g. [[EGA]] sits in the genomics perspective, the France perspective, and the sharing-your-data guide at once, while a node like the [[VCF]] variant format belongs only to genomics.
 >
-> This layer is an editorial, and can  grow and change and expand as a field moves, without changing the underlying nodes representing the individual facts. It can also add prose that doesn't belong in/as nodes.
+> This layer is an editorial. The perspective pages can  grow and change or expand as a field develops, without changing the underlying nodes.
  
 ---
 
@@ -182,9 +184,16 @@ graph BT
 ```
 
 > [!note]
-> The [[Europe]] perspective gathers the policies, infrastructures, and bodies shaping the field across the continent. Start from how the graph actually records relationships: every edge points from a dependent node up to the authority or standard it relies on. [[Zenodo]] is recommended by the [[EC Open Science Policy|EC open science policy]], [[EOSC]] implements the [[FAIR Principles|FAIR principles]], [[EHDS]] designates [[HL7 FHIR]], [[GDI]] implements the [[1+MG Framework]], and [[EBRAINS]] accepts the [[BIDS]] and [[NWB]] data standards and implements the [[openMINDS]] metadata framework.
+> The [[Europe]] perspective gathers the policies, infrastructures, and bodies shaping the field across the continent. 
 >
-> Drawn strictly, these do not form a single tree. They are several disconnected fragments, because European open neuroscience has no common root: open-science mandates, health-data sovereignty, and the neuroscience platform each depend on different authorities and standards. Nobody designed the landscape as a whole.
+> Start from how the graph actually records relationships: every edge points from a dependent node up to the authority or standard it relies on:
+> - [[Zenodo]] is recommended by the [[EC Open Science Policy|EC open science policy]]
+> - [[EOSC]] implements the [[FAIR Principles|FAIR principles]]
+> - [[EHDS]] designates [[HL7 FHIR]]
+> - [[GDI]] implements the [[1+MG Framework]]
+> - [[EBRAINS]] accepts the [[BIDS]] and [[NWB]] data standards and implements the [[openMINDS]] metadata framework.
+>
+> These do not form a single tree but are disconnected fragments because European open neuroscience has no common root and each depend on different authorities and standards. Nobody designed the landscape as a whole.
 
 ---
 
@@ -213,9 +222,8 @@ graph TD
 ```
 
 > [!note]
-> The same entities, now threaded by the perspective into one connected view. Where the dependency graph fragmented, the editorial layer supplies a root, European open neuroscience, and a route through it along the three forces: open science (the EC policy reaching [[EOSC]], which recommends [[Zenodo]] and is built on FAIR), health sovereignty ([[EHDS]] designating FHIR for record exchange and driving [[GDI]] and the [[1+MG Framework]] for federated genomics), and the neuroscience platform ([[EBRAINS]], which accepts the [[BIDS]] and [[NWB]] data standards and uses the [[openMINDS]] metadata framework). The platform branch lands on the same shared standards that run through the rest of this talk, which is the point: the European hub rests on the community standards, not on anything proprietary. 
-> 
-> For a policymaker the value is seeing convergence and divergence directly, which mandate routes to which platform, where the EU rule's national mirror lands, rather than inferring it from a list of separate regulations.
+> The Europe perspective provides a more cohesive view with European open neuroscience as the root, and a path through the tree: open science (the EC policy reaching [[EOSC]], which recommends [[Zenodo]] and is built on  [[FAIR Principles|FAIR]]), health sovereignty ([[EHDS]] designating FHIR for record exchange and driving [[GDI]] and the [[1+MG Framework]] for federated genomics), and the neuroscience platform ([[EBRAINS]], which accepts the [[BIDS]] and [[NWB]] data standards and uses the [[openMINDS]] metadata framework). 
+>
 
 ---
 
@@ -268,7 +276,7 @@ graph LR
 ```
 
 > [!note]
-> The [[Genomics]] perspective shows the opposite face: not policy converging, but destinations multiplying. Where genomic data goes is settled by two axes at once, its pipeline stage (raw reads, aligned reads, variants, expression) carried by its format, and its access tier (open, or controlled when re-identification is a risk), crossed again by region. Raw reads in [[FASTQ]] go to the INSDC partners, [[ENA]] in Europe, [[SRA]] in the US, [[DDBJ]] in Japan. Human reads that cannot be openly released go instead to controlled archives, [[EGA]] or [[dbGaP]]. Variants can often be shared openly, to [[EVA]] or [[dbSNP]]. Expression matrices go to [[NCBI GEO|GEO]] when open, or to the controlled archives when human.
+> The [[Genomics]] perspective shows the opposite face: not a single policy that converges, but rather destinations multiplying and diverging. Where genomic data can best be deposited depends on the stage of data processing (raw reads, aligned reads, variants, expression), and the level of sensitivity and therefor access tier (open, or controlled when re-identification is a risk), which depends on region. Raw reads in [[FASTQ]] go to the INSDC partners, [[ENA]] in Europe, [[SRA]] in the US, [[DDBJ]] in Japan. Human reads that cannot be openly released go instead to controlled archives, [[EGA]] or [[dbGaP]]. Variants can often be shared openly, to [[EVA]] or [[dbSNP]]. Expression matrices go to [[NCBI GEO|GEO]] when open, or to the controlled archives when human.
 ---
 
 ## Example: Health data
@@ -309,9 +317,9 @@ graph TD
 
 ## Example: Multimodal data & HED
 
-- Data is combined based on meaningful events they record
-- This requires a single event vocabulary 
-- **HED** ensures interoperability and findability
+- Data can be combined based on meaningful events, such as stimuli or responses
+- Encoding these events for interoperability requires a event vocabulary 
+- **HED** provides such vocabulary, which is supported in community data standards
 
 ```mermaid
 graph TD
@@ -325,7 +333,7 @@ graph TD
 
 > [!note]
 >
-> BIDS organises a dataset but [[HED]], Hierarchical Event Descriptors, annotates what happened inside it in a common vocabulary, using HED tags.
+> BIDS organises a dataset but [[HED]], Hierarchical Event Descriptors, annotates what happened inside it in a common vocabulary, using HED tags. This allows multimodal data to be synchronized either within a recording, between recording of the same experiment.
 >
 
 ---
@@ -359,25 +367,23 @@ last_reviewed: 2026-06-01
 ```
 
 > [!note]
-> Every node originates as a single Markdown file, written in Obsidian: a YAML frontmatter header and a short body. 
+> Every node is a single Markdown file, in the [[https://obsidian.md/|Obsidian]] standard: a YAML frontmatter header and a short body. 
 > 
-> The frontmatter in YAML holds name and aliases, website, status and founding year, parent organisation, the type/ and domain/ tags, and a verified flag with the date last checked against primary sources. 
+> The frontmatter in YAML holds name and aliases, website, status and founding year, parent organisation, the type/ and domain/ tags, and a verified flag with the date last checked against primary sources. The type/ tag places the node in one of four families: Actors that do research, Standards that encode data, Resources that store and process it, and Governance that coordinates and regulates it. 
 > 
-> The type/ tag places the node in one of four families: Actors that do research, Standards that encode data, Resources that store and process it, and Governance that coordinates and regulates it. 
-> 
-> Anyone who can edit a text file can read, check, or contribute a node. The body has three sections: 
+> The body has three sections: 
 > - Overview (a 3-6 sentence plain-language summary)
-> - Connections (the labelled edges, e.g. governedBy: [[BIDS Steering Group]])
+> - Connections (the labelled edges, e.g. ``governedBy``: [[BIDS Steering Group]])
 > - Resources (primary-source URLs).
 
 ---
 
 ## Nodes and edges
 
-- Every entity is a node; each carries labelled edges to its neighbours
+- Every entity is a node with labelled connections (edges) to other nodes
 - The edge is written once, in the dependent node, pointing up to the authority
-- Labels come from a controlled vocabulary (FAIRsharing, schema.org, custom)
-- Reverse links surface automatically as **backlinks**; hubs stay clean
+- Labels come from a controlled vocabulary (FAIRsharing, schema.org, and custom)
+- Reverse connections show automatically as **backlinks** 
 
 ```mermaid
 graph BT
@@ -389,22 +395,22 @@ graph BT
 ```
 
 > [!note]
-> Every entity, a format, repository, consortium, or policy, is a node, and each node carries labelled edges to its neighbours. A node earns its place only if it generates at least one real connection; an unconnected node says nothing about how the field is organised.
+> Each node carries labelled connections (edges) to other nodes. A node requires at least one real significant edge: an unconnected node says nothing about how the field is organised.
 >
-> An edge has a direction and a label. It is written once, in the more specific or dependent node, pointing up to the authority, standard, or parent it depends on. 
+> An edge has a direction and a label. It is written in the more specific or dependent node, pointing up to the authority, standard, or parent it depends on. The authority doesn't point down to those that depend on it, to prevent accumulation upwards. However, these backwards connections (backlinks) are shown automatically on the site (and in Obsidian)
 > 
-> The label comes from a controlled vocabulary composited from [[FAIRsharing]] (data-flow terms), schema.org and [[Dublin Core]] (structural terms), and custom governance terms. Writing each edge once keeps every fact in one place and stops central nodes from becoming unreadable hubs: the reverse relationships surface automatically as backlinks, so [[BIDS]] shows everything that depends on it without having claimed any of it. The full predicate list is on the vault's [[Vocabulary]] page.
+> The label comes from a controlled vocabulary composited from [[FAIRsharing]] (data-flow terms), schema.org, [[Dublin Core]] (structural terms), and custom governance terms. The [[Vocabulary]] page shows the full list.
 
 ---
 
 ## Inclusion criteria
 
-- **1. Domain scope** — operates in a neuroscience data domain
-- **2. Type-appropriate function** — clears the bar for its kind
-- **3. Edge generation** — at least one labelable connection
-- **4. Participation is not enough** — endorsing/belonging does not substitute
-- **5. Precedent** — would adding it commit the vault to all of its kind?
-- **6. Removal** — would deleting it leave a dangling link?
+- **1. Domain scope**: Does the entity operates in a neuroscience data domain?
+- **2. Type-appropriate function**: Does it fit a clear type/ tag (see [[Vocabulary]])
+- **3. Edge generation**: Does it have at least one significant (strong) labelable connection
+- **4. Participation is not enough**: Endorsing or belonging is not enough
+- **5. Precedent**: Would adding the entity commit the vault to include all of its kind? (if yes, exclude)
+- **6. Removal**: Would deleting it leave a dangling link? (if no, exclude)
 
 ```mermaid
 graph TD
@@ -420,7 +426,13 @@ graph TD
 ```
 
 > [!note]
-> A node earns its place only by passing six tests, in order. 1. Domain scope: operates in a neuroscience data domain. 2. Type-appropriate function: clears the bar for its kind (a repository holds data; an institute operates open infrastructure, not just research). 3. Edge generation: produces at least one labelable connection. 4. Participation is not enough: endorsing or belonging does not substitute for tests 1-3. 5. Precedent: would adding it commit the vault to every other entity of the same kind? 6. Removal: if deleted, would any node be left with a dangling link?
+> A node must pass six tests, in order: 
+> 1. Domain scope: operates in a neuroscience data domain. 
+> 2. Type-appropriate function: clears the bar for its kind (a repository holds data; an institute operates open infrastructure, not just research). 
+> 3. Edge generation: produces at least one labelable connection. 
+> 4. Participation is not enough: endorsing or belonging does not substitute for tests 1-3. 
+> 5. Precedent: would adding it commit the vault to every other entity of the same kind? 
+> 6. Removal: if deleted, would any node be left with a dangling link?
 
 ---
 
@@ -457,7 +469,7 @@ graph TD
 ```
 
 > [!note]
-> The graph is registered for discovery: a [[FAIRsharing]] record, a [[bio.tools]] entry, a permanent w3id identifier, and a [[Zenodo]] DOI for citation. Two targets are themselves nodes (FAIRsharing and bio.tools are registries the vault catalogues), so the graph's own discoverability uses the same registeredIn predicate it applies to any dataset or identifier.
+> The graph is registered for Findability (FAIR): a [[FAIRsharing]] record, a [[bio.tools]] entry, a permanent [[[openneuroscience](https://w3id.org.openneuroscience/)|w3id identifier]], and a [[Zenodo]] DOI for citation. Two targets are themselves nodes (FAIRsharing and bio.tools are registries the vault catalogues), so the graph's own discoverability uses the same registeredIn predicate it applies to any dataset or identifier.
 
 ---
 
@@ -484,9 +496,13 @@ graph TD
 ```
 
 > [!note]
-> The stack is plain text and open tooling. The maintainer writes rough notes as Markdown in Obsidian. Claude scopes and evaluates them and writes them back as structured nodes in the real vault format. The maintainer reviews and curates each node in VS Code, the human gate every change passes before commit. From there the flow is mechanical: commit to GitLab, build with Quartz, serve through GitLab Pages, measure with Matomo. Claude assists only before publication; the maintainer authors the notes and validates at the gate.
+> Openneuroscience Graph is build and maintained by me (Stephen Whitmarsh). I build a system that works for me, allows me to maintain and scale this work, while anticipating future contributions and maintenance by the community. The following is therefor written in the first-person, but I explain it because it might be useful for you - as future contributor - as well.
 >
-> Because everything lives in Git, the GitLab-VS Code link runs both ways: any maintainer, on any machine, can clone or pull the vault, so the gate is not tied to one person or place. The git diff at each commit is itself the final review surface. The project is transferable by design.
+> I carry Obsidian with when I can, or write directly - or a fast as possible - in TODO.md in basic markdown forward. These are my notes. I've installed Claude MCP, so that it can directly read and write within the vault. I then use it to scope and evaluate new notes and harmonize formatting. The end result is structured nodes in the real vault format, including the YAML frontmatter. Through git integration in Visual Studio Code, it is easy for me to review and curates the new nodes or edits, often rephrasingor adjusting, performing further scoping etc. When I am ready, I commit to GitLab. From there the site is automatically build with Quartz, hosted through GitLab Pages, and measured with Matomo (no cookies). For more details see CONTRIBUTING.md.
+>
+> Because everything (vault and the build) is shared in Git, any maintainer, on any machine, can clone or pull the vault. 
+>
+> Finally, Quartz is also heavily customized. This is done with custom code in such a way that a rebase of Quartz can be done without problems. This is documented in QUARTZ.md. 
 
 ---
 
@@ -495,12 +511,14 @@ graph TD
 - Site: **openneuroscience.org**
 - Repository: **gitlab.com/icm-institute/dac/opensciencegraph**
 - DOI: **10.5281/zenodo.20181900**
-- More than 300 nodes
-- Contributions via GitLab (or email) are welcome
+- Contribution via GitLab or email: stephen.whitmarsh@icm-institute.org
 
 > [!note]
-> The graph is open. If an entity is missing, a connection is wrong, or a perspective needs updating, contributions via GitLab are welcome. Adding a node or correcting a link takes a text editor and a merge request.
+> The database and code are part of the open neuroscience ecosystem itself, and effort is keep it Findable, Accessible, Interoperable and Reusable. This is important because standards, tools and actors all change continuously. Contributions, corrections, and suggestions are therefore essential, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
+
+## Citing
+Creating and maintaining this resource requires real time and effort, so please acknowledge this in your work by citing: Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900. Open Neuroscience Graph is also registered in [[FAIRsharing]] (https://fairsharing.org/8243), [[bio.tools]] (https://bio.tools/open_neuroscience_graph), and via w3id (https://w3id.org/openneuroscience/graph).
 >
-> More than 300 nodes across Actors, Standards, Resources, and Governance, with geographic and thematic Perspectives. Greatest depth in European and French context; contributions expanding coverage elsewhere are welcome.
+
 
 ---
