@@ -27,7 +27,7 @@ Policy mandates, monitoring, and open science frameworks at all scopes — Frenc
 - [[DFG Open Science]] (Deutsche Forschungsgemeinschaft) requires data management plans and open access to publications and research data for all DFG-funded projects, and coordinates and funds the [[NFDI]] initiative as Germany's primary public research funder.
 - [[ECoC]] (European Code of Conduct for Research Integrity) is ALLEA's voluntary framework for research integrity across all disciplines, formally recognised by the European Commission as the primary standard for Horizon-funded projects.
 - [[EC Open Science Policy]] sets Horizon Europe open-access mandates and Plan S requirements, and provides the policy foundation for [[EOSC]] and [[EHDS]].
-- [[GFRN]] (Global Federation of Reproducibility Networks) is the international coordinating network for national and regional reproducibility networks, including the French RFRR and the founding UK Reproducibility Network.
+- [[GFRN]] (Global Federation of Reproducibility Networks) is the international coordinating network for national and regional reproducibility networks, including the founding UK Reproducibility Network.
 - [[Open Science NL]] is the Dutch national open science programme (regieorgaan within NWO), established in 2023 to accelerate the transition to open science in the Netherlands.
 - [[Inserm Open Science]] is the Inserm institutional open science policy.
 - [[NIH Open Science Policy]] is the NIH Data Management and Sharing Policy (effective 2023), requiring data management plans and open data deposit for all NIH-funded research.
@@ -87,6 +87,8 @@ International bodies that govern technical data standards, interoperability fram
 - [[COS]] (Center for Open Science) is the US-based nonprofit operating the [[OSF]] platform, the [[TOP Guidelines]] transparency framework, and the [[Registered Reports]] publication format.
 - [[CoreTrustSeal]] is the international peer-review certification framework for trustworthy data repositories, based on 16 Core Requirements aligned with [[FAIR Principles]] and ISO 16363, certifying over 160 repositories worldwide.
 - [[FAIR Principles]] are the 15 Findable, Accessible, Interoperable, and Reusable principles published by Wilkinson et al. in 2016.
+- [[Rede Brasileira de Reprodutibilidade]] (BrRN) is the Brazilian national reproducibility network, a multidisciplinary network of groups, institutions, journals, and individuals promoting open and reproducible research practices and the Brazilian member of the [[GFRN]].
+- [[Réseau Français de la Recherche Reproductible]] (FrRR) is the French national reproducibility network, an informal multidisciplinary community of researchers promoting reproducible-research practices and the French member of the [[GFRN]].
 - [[GA4GH]] (Global Alliance for Genomics and Health) governs [[VCF]], [[VRS]], [[Phenopackets]], [[SAM-BAM-CRAM]], and other genomic data sharing standards.
 - [[INCF]] (International Neuroinformatics Coordinating Facility) coordinates and facilitates open neuroscience standards, endorsing [[BIDS]], [[NWB]], [[HED]], [[NIDM]], [[NeuroML]], [[Neo]], and [[SWC]]. Its own products include Neurostars and the INCF TrainingSpace.
 - [[OBO Foundry]] is the governing consortium for interoperable biomedical ontologies including [[GO]], [[HPO]], [[UBERON]], [[MONDO]], [[ORDO]], [[OBI]], and [[Cell Ontology]].

@@ -97,6 +97,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | BRAIN Initiative Cell Atlas Network | [[BICAN]] |
 | Brain Imaging Data Structure | [[BIDS]] |
 | Brain Research International Data Governance & Exchange | [[BRIDGE]] |
+| Brazilian Reproducibility Network | [[Rede Brasileira de Reprodutibilidade]] |
 | Brain-CODE | [[Brain-CODE]] |
 | BrainCODE | [[Brain-CODE]] |
 | BrainLife | [[BrainLife.io]] |
@@ -107,6 +108,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | BrainVision Core Data Format | [[BrainVision]] |
 | BrainVision Data Format | [[BrainVision]] |
 | BRIDGE | [[BRIDGE\|Brain Research International Data Governance & Exchange]] |
+| BrRN | [[Rede Brasileira de Reprodutibilidade\|Brazilian Reproducibility Network]] |
 | BSO | [[Barometre Science Ouverte\|Baromètre Français de la Science Ouverte]] |
 | C-BIG | [[C-BIG\|Clinical Biospecimen Imaging and Genetic Repository]] |
 | C-BIGR | [[C-BIG\|Clinical Biospecimen Imaging and Genetic Repository]] |
@@ -303,6 +305,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | EVA | [[EVA\|European Variation Archive]] |
 | F-CRIN | [[F-CRIN\|French Clinical Research Infrastructure Network]] |
 | FAIR | [[FAIR Principles]] |
+| FR-RN | [[Réseau Français de la Recherche Reproductible\|French Reproducible Research Network]] |
+| FrRR | [[Réseau Français de la Recherche Reproductible\|French Reproducible Research Network]] |
 | FAIR-Checker | [[FAIR-Checker]] |
 | FairChecker | [[FAIR-Checker]] |
 | FAIR Checker | [[FAIR-Checker]] |
@@ -330,6 +334,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | France Life Imaging | [[France Life Imaging]] |
 | French Bioinformatics Institute | [[IFB]] |
 | French Clinical Research Infrastructure Network | [[F-CRIN]] |
+| French Reproducibility Network | [[Réseau Français de la Recherche Reproductible]] |
+| French Reproducible Research Network | [[Réseau Français de la Recherche Reproductible]] |
 | French Open Science Monitor | [[Barometre Science Ouverte]] |
 | French Public Health Code | [[Code de la Sante Publique]] |
 | Friedman Brain Institute | [[Mount Sinai Neuroscience]] |
@@ -652,6 +658,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | RDG | [[Recherche Data Gouv]] |
 | RDR | [[Radboud Data Repository]] |
 | RDMkit | [[RDMkit\|ELIXIR Research Data Management Toolkit]] |
+| RBR | [[Rede Brasileira de Reprodutibilidade\|Brazilian Reproducibility Network]] |
+| Rede Brasileira de Reprodutibilidade | [[Rede Brasileira de Reprodutibilidade]] |
 | Registered Reports | [[Registered Reports]] |
 | re3data | [[re3data\|Registry of Research Data Repositories]] |
 | re3data.org | [[re3data]] |
@@ -672,6 +680,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Research Electronic Data Capture | [[REDCap]] |
 | Research Organization Registry | [[ROR]] |
 | Research Resource Identifiers | [[RRID]] |
+| Réseau Français de la Recherche Reproductible | [[Réseau Français de la Recherche Reproductible]] |
 | RGPD | [[GDPR]] |
 | RIKEN | [[RIKEN CBS\|RIKEN Center for Brain Science]] |
 | RIKEN Brain Science Institute | [[RIKEN CBS]] |

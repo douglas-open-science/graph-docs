@@ -254,9 +254,14 @@ last_reviewed:          # ISO date YYYY-MM-DD; set alongside verified: true
      State the open-neuroscience relevance explicitly and early (first
      two sentences), not buried at the end or left implicit. The reader
      should know why this entity is in scope before the detail arrives.
-     Do this WITHOUT meta-language about the vault itself: write about the
-     entity's role in the open neuroscience ecosystem, never "this node",
-     "this vault", "included here because", "tracked as", or similar.
+     Do this WITHOUT meta-language about the vault itself: describe the
+     entity's role in the open neuroscience ecosystem, never its status
+     within this collection. The test: would a relevance clause still be
+     true and worth saying if this collection did not exist? If it only
+     makes sense relative to the map, cut it. This bans not just "this
+     node" / "this vault" / "included because" / "tracked as" but any
+     phrasing about the map's coverage, gaps, or structure ("anchors
+     coverage of X", "the first/only node for X", "fills a gap").
      No bullet points. No blank lines splitting the paragraph. -->
 
 ## [Optional descriptive section]
@@ -486,7 +491,7 @@ The graph is published as a citable, discoverable research output, and the facts
 - [ ] Overview contains no bullet lists
 - [ ] Overview is 3–6 sentences covering: what, who, founding context, core purpose, and relevance to open neuroscience
 - [ ] Open-neuroscience relevance is stated explicitly and early (within the first two sentences), not buried late or left implicit for the reader to infer
-- [ ] Relevance is conveyed through the entity's role in the ecosystem, with no meta-language about the vault itself ("this node", "this vault", "included because", "tracked as", "belongs in the graph")
+- [ ] Relevance is conveyed through the entity's role in the open neuroscience ecosystem, with no meta-language about the vault itself. The principle: a node describes its subject as it exists in the world, never its status within this collection. This bans any reference to the map's coverage, gaps, or structure, not only a fixed list of phrases. Violations include the obvious ("this node", "this vault", "included because", "tracked as", "belongs in the graph") and the less obvious that evade those exact words while still describing the collection ("anchoring coverage of X", "the first/only node for X", "a candidate for a node", "fills a gap", "underrepresented in the vault", "the vault's coverage of X"). The test: would the clause still be true and worth saying if this collection did not exist? If it only makes sense relative to the map, cut it.
 
 **Bullet lists**
 - [ ] Every bullet item is a complete sentence

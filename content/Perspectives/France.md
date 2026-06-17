@@ -37,7 +37,7 @@ The Collège des Données de la Recherche publishes and maintains a list of trus
 
 France's life sciences research infrastructure is organised through the [[INBS]] umbrella, which federates five national infrastructures:
 - [[IFB]] (Institut Français de Bioinformatique) is the French node of [[ELIXIR]] and provides bioinformatics computing, training, and FAIR data services.
-- [[France BioImaging]] is the French node of [[Euro-BioImaging]] and federates advanced microscopy platforms. Within the CNRS fluorescence microscopy network RTmfm, the GT-GeDeM working group develops FAIR data management guidelines and DMP templates for French microscopy platform staff, implementing [[QUAREP-LiMi]] guidelines.
+- [[France BioImaging]] is the French node of [[Euro-BioImaging]] and federates advanced microscopy platforms. Its platform staff contribute to FAIR data management guidelines and DMP templates for microscopy, implementing [[QUAREP-LiMi]] guidelines.
 - [[France Génomique]] provides high-throughput sequencing services and deposits data in [[ENA]] and [[NCBI GEO]].
 - [[France Life Imaging]] federates multimodal in vivo imaging platforms including [[CATI]] for neuroimaging.
 - [[NeurATRIS]] is the French node of [[EATRIS]] and provides translational neuroscience research infrastructure.
