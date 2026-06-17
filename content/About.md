@@ -1,5 +1,10 @@
 ---
 title: About
+aliases:
+  - about
+description: "Explanation of rationale and design of Open Neuroscience Graph"
+tags:
+  - type/MOC
 hideInGraph: true
 ---
 
@@ -22,7 +27,7 @@ graph TD
 
 ```
 
-> [!note]>
+> [!note]
 > Researchers and engineers need to share knowledge and make data and methods accessible. That gives us [[FAIR Principles|FAIR principles]], and bottom-up data standards, repositories, and tools for sharing.
 >
 > Lawyers, ethicists, and data-protection authorities shield people from misuse of a person's data, especially with health and biometric data that cannot be recalled once leaked. That gives us [[GDPR]], [[HIPAA]], consent frameworks, and controlled access.
@@ -83,9 +88,9 @@ graph TD
 
 ##  Typical questions
 
-- **Produce data:** Where, and what, can or must you share, and on what terms?
-- **Reuse data:** What is out there, where is it, how, and under which conditions can I use it?
-- **Shape policy:** Where do we agree, where not, and who decides?
+- **Sharing data:** Where, and what, can or must I share data, and on what terms?
+- **Reuse data:** What data is out there, where can I find it, and how can I use it?
+- **Shape policy:** On which rules and practices do we agree, where not, and how can I participate?
 - **Always:** What is true, up to date, and what does it mean?
 
 > [!note]
@@ -101,14 +106,14 @@ graph TD
 
 ---
 
-## The 5 pillars
+## 5 pillars
 
 1. **Curated** nodes of actors, standards, resources and governing entities 
 2. **Explanations** in plain readable language for all audiences
 3. **Connections** showing meaningful relationships with standardized vocabulary
 4. **Verified** by primary sources and experts
 5. **Maintained** openly in line with FAIR principles and practices
-6. ...
+6. **Editorial perspectives** (next slide)
 
 > [!note]
 > The Open Neuroscience Graph is a response to these challenges, by provided a map, built around six pillars.
@@ -117,7 +122,7 @@ graph TD
 >
 > 2. Each node is explained in plain language, readable by a newcomer and a policymaker, not only by a specialist already inside one corner of the field.
 >
-> 3. he nodes are joined by named connections that state a concrete relationship: which repository implements which standard, which mandatTe routes to which platform, which body governs which standard. You can follow the relations rather than infer them.
+> 3. The nodes are joined by named connections that state a concrete relationship: which repository implements which standard, which mandatTe routes to which platform, which body governs which standard. You can follow the relations rather than infer them.
 >
 > 4. It is verified against primary sources and, increasingly, by the experts in each community, so the claims can be trusted and the source is on the node.
 >
@@ -127,7 +132,7 @@ graph TD
 
 ---
 
-## Narrative perspectices vs. structure
+## Editorial perspectives vs. structure
 
 - **practical**, e.g. sharing your data
 - **domain**, e.g. genomics, neuroimaging
@@ -312,9 +317,9 @@ graph TD
 
 ## Example: Multimodal data & HED
 
-- Data is combined based on meaningful events they record
-- This requires a single event vocabulary 
-- **HED** ensures interoperability and findability
+- Data can be combined based on meaningful events, such as stimuli or responses
+- Encoding these events for interoperability requires a event vocabulary 
+- **HED** provides such vocabulary, which is supported in community data standards
 
 ```mermaid
 graph TD
@@ -375,10 +380,10 @@ last_reviewed: 2026-06-01
 
 ## Nodes and edges
 
-- Every entity is a node; each carries labelled edges to its neighbours
+- Every entity is a node with labelled connections (edges) to other nodes
 - The edge is written once, in the dependent node, pointing up to the authority
-- Labels come from a controlled vocabulary (FAIRsharing, schema.org, custom)
-- Reverse links surface automatically as **backlinks**; hubs stay clean
+- Labels come from a controlled vocabulary (FAIRsharing, schema.org, and custom)
+- Reverse connections show automatically as **backlinks** 
 
 ```mermaid
 graph BT
@@ -390,22 +395,22 @@ graph BT
 ```
 
 > [!note]
-> Each node carries labelled edges to its neighbours. A node requires at least one real connection (edge) because an unconnected node says nothing about how the field is organised.
+> Each node carries labelled connections (edges) to other nodes. A node requires at least one real significant edge: an unconnected node says nothing about how the field is organised.
 >
-> An edge has a direction and a label. It is written in the more specific or dependent node, pointing up to the authority, standard, or parent it depends on. The authority doesn't point down to those that depend on it, to prevent accumulation upwards. However, these backwards connections (backlinks) are determined automatically.
+> An edge has a direction and a label. It is written in the more specific or dependent node, pointing up to the authority, standard, or parent it depends on. The authority doesn't point down to those that depend on it, to prevent accumulation upwards. However, these backwards connections (backlinks) are shown automatically on the site (and in Obsidian)
 > 
-> The label comes from a controlled vocabulary composited from [[FAIRsharing]] (data-flow terms), schema.org, [[Dublin Core]] (structural terms), and custom governance terms. The full predicate list is on the vault's [[Vocabulary]] page.
+> The label comes from a controlled vocabulary composited from [[FAIRsharing]] (data-flow terms), schema.org, [[Dublin Core]] (structural terms), and custom governance terms. The [[Vocabulary]] page shows the full list.
 
 ---
 
 ## Inclusion criteria
 
-- **1. Domain scope** — operates in a neuroscience data domain
-- **2. Type-appropriate function** — clears the bar for its kind
-- **3. Edge generation** — at least one labelable connection
-- **4. Participation is not enough** — endorsing/belonging does not substitute
-- **5. Precedent** — would adding it commit the vault to all of its kind?
-- **6. Removal** — would deleting it leave a dangling link?
+- **1. Domain scope**: Does the entity operates in a neuroscience data domain?
+- **2. Type-appropriate function**: Does it fit a clear type/ tag (see [[Vocabulary]])
+- **3. Edge generation**: Does it have at least one significant (strong) labelable connection
+- **4. Participation is not enough**: Endorsing or belonging is not enough
+- **5. Precedent**: Would adding the entity commit the vault to include all of its kind? (if yes, exclude)
+- **6. Removal**: Would deleting it leave a dangling link? (if no, exclude)
 
 ```mermaid
 graph TD
@@ -506,12 +511,14 @@ graph TD
 - Site: **openneuroscience.org**
 - Repository: **gitlab.com/icm-institute/dac/opensciencegraph**
 - DOI: **10.5281/zenodo.20181900**
-- More than 300 nodes
-- Contributions via GitLab (or email) are welcome
+- Contribution via GitLab or email: stephen.whitmarsh@icm-institute.org
 
 > [!note]
-> The graph is open. If an entity is missing, a connection is wrong, or a perspective needs updating, contributions via GitLab are welcome. Adding a node or correcting a link takes a text editor and a merge request.
+> The database and code are part of the open neuroscience ecosystem itself, and effort is keep it Findable, Accessible, Interoperable and Reusable. This is important because standards, tools and actors all change continuously. Contributions, corrections, and suggestions are therefore essential, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
+
+## Citing
+Creating and maintaining this resource requires real time and effort, so please acknowledge this in your work by citing: Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900. Open Neuroscience Graph is also registered in [[FAIRsharing]] (https://fairsharing.org/8243), [[bio.tools]] (https://bio.tools/open_neuroscience_graph), and via w3id (https://w3id.org/openneuroscience/graph).
 >
-> More than 300 nodes across Actors, Standards, Resources, and Governance, with geographic and thematic Perspectives. Greatest depth in European and French context; contributions expanding coverage elsewhere are welcome.
+
 
 ---

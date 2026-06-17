@@ -29,26 +29,6 @@ See `CONTRIBUTING.md` for the editing workflow, pre-edit gate, link discipline, 
 
 ## South America Audit:
 
----
-title: "Open Neuroscience & Health Data Sharing Initiatives in South America"
-subtitle: "A Landscape Audit for the Open Neuroscience Community"
-date: 2025-01
-version: "1.0"
-status: "draft-for-review"
-authors: ["OpenNeuroscience.org Community Audit"]
-tags: ["south-america", "open-data", "neuroscience", "data-sharing", "latin-america", "FAIR", "infrastructure"]
-license: "CC BY 4.0"
----
-
-# Open Neuroscience & Health Data Sharing Initiatives in South America
-
-> **Audit Purpose:** This document maps existing open neuroscience initiatives,
-> health data infrastructures, and data-sharing ecosystems across South America
-> to identify resources, gaps, and opportunities for the global open neuroscience
-> community.
-
----
-
 ## Table of Contents
 
 1. [Overview](#1-overview)
