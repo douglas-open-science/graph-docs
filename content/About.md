@@ -10,6 +10,8 @@ hideInGraph: true
 
 # About
 
+Hi! What follows is a presentation about why and how this website exists. 
+Feel free to [contact me](stephenwhitmarsh@proton.me) with questions and ideas.
 
 ## Shaped by principles (1/3)
 
@@ -511,7 +513,7 @@ graph TD
 - Site: **openneuroscience.org**
 - Repository: **gitlab.com/icm-institute/dac/opensciencegraph**
 - DOI: **10.5281/zenodo.20181900**
-- Contribution via GitLab or email: stephen.whitmarsh@icm-institute.org
+- Contribution via GitLab or email: stephenwhitmarsh@proton.me
 
 > [!note]
 > The database and code are part of the open neuroscience ecosystem itself, and effort is keep it Findable, Accessible, Interoperable and Reusable. This is important because standards, tools and actors all change continuously. Contributions, corrections, and suggestions are therefore essential, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.

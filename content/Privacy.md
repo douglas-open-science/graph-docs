@@ -37,4 +37,4 @@ Data is retained for 180 days and then deleted automatically. It is used solely 
 
 ## Contact
 
-This resource is maintained by Stephen Whitmarsh. For questions about data processing, contact [stephen.whitmarsh@icm-institute.org](mailto:stephen.whitmarsh@icm-institute.org).
+This resource is maintained by Stephen Whitmarsh. For questions about data processing, contact [Stephen Whitmarsh](mailto:stephenwhitmarsh@proton.me).
