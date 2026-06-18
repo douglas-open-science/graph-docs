@@ -26,8 +26,7 @@ DANS is the Dutch national centre of expertise and repository for research data,
 - **EASY** is an older archiving system for humanities, health sciences, and social sciences datasets that remains accessible for legacy deposits.
 
 ## Access
-All publicly archived datasets are freely accessible without registration. Datasets with restricted access conditions are governed by terms set by the depositing researcher or institution. DANS provides a unified search interface across its Data Stations and the Data Vault.
-
+All publicly archived datasets are freely accessible without registration. Datasets with restricted access conditions are governed by terms set by the depositing researcher or institution.
 ## Connections
 - implements: [[Dataverse]] (the DataverseNL publishing service runs on the Dataverse platform)
 - endorsedBy: [[CoreTrustSeal]]

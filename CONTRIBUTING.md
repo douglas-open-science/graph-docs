@@ -30,7 +30,7 @@ The sections below define how to create, edit, and verify nodes so the graph sta
 ---
 
 ## Inclusion Criteria
-Before creating a node, verify that the entity clears the tests below. The vault maps the open neuroscience ecosystem: the standards, resources, governance bodies, and research actors that shape how neuroscience data is produced, shared, reused, and governed. An entity that does not contribute to that ecosystem does not belong here, regardless of how prominent it is in the field. Entities that are rejected are published in the [Ledger](https://openneuroscience.org/Ledger). Consult it before re-proposing an entity, and add to it when a candidate is rejected.
+Before creating a node, verify that the entity clears the tests below. The vault maps the open neuroscience ecosystem: the standards, resources, governance bodies, and research actors that shape how neuroscience data is produced, shared, reused, and governed. An entity that does not contribute to that ecosystem does not belong here, regardless of how prominent it is in the field. Entities that are rejected are recorded in [LEDGER.md](LEDGER.md), with the test each failed and the condition that would reopen it. Consult it before re-proposing an entity, and add to it when a candidate is rejected.
 
 ### Test 1: domain scope
 The entity must plausibly carry at least one `domain/` tag from the controlled vocabulary, or be a cross-domain governance entity exempt from the domain tag requirement (see [Tags: controlled vocabulary](#tags-controlled-vocabulary)).

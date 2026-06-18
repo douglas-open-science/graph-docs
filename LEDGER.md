@@ -1,25 +1,13 @@
----
-title: Rejected nodes
-aliases:
-  - ledger
-  - candidate ledger
-description: "Entities evaluated against the inclusion gate and not added as nodes, with the test each failed and the condition that would reopen it"
-tags:
-  - type/MOC
-hideInGraph: true
-last_reviewed: 2026-06-18
----
+# Rejected nodes
 
-# Candidate ledger
+This is the record of entities that were evaluated against the inclusion criteria and deliberately not added as nodes. Curation is as much about what is left out as what is included, and this file is where the boundary is drawn. No re-evaluations are needed except sometimes by triggers when indicated in the comments. Category rejections are explained below the table. The inclusion criteria themselves are in `CONTRIBUTING.md`.
 
-This is the record of entities that were evaluated against the inclusion criteria and deliberately not added as nodes. Curation is as much about what is left out as what is included, and this page is where the boundary is drawn. No re-evaluations are needed except sometimes by triggers when indicated in the comments. Category rejections are explained below the table.
-
-The six tests are described in full in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [[About]]. In short:
-1.  domain scope 
-2. type-appropriate function 
-3. edge generation 
-4. participation is not sufficient 
-5. precedent 
+The six tests are described in full in `CONTRIBUTING.md`. In short:
+1. domain scope
+2. type-appropriate function
+3. edge generation
+4. participation is not sufficient
+5. precedent
 6. removal.
 
 The **Tests** column reads left to right as T1 to T6: `P` pass, `F` fail, `-` not established in the current record (not a pass). So `PPF---` means T1 and T2 pass, T3 fails, and T4 to T6 were not reached. The decisive test is named in the comment.
