@@ -576,8 +576,17 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       })
       .on("pointerleave", () => {
         updateHoverInfo(null)
-        label.alpha = oldLabelOpacity
+        // Only restore the label's pre-hover opacity when NOT dragging. The
+        // restore exists to undo the hover preview on a normal mouse-off. During
+        // a drag the cursor often slips off the dragged node's hitArea, firing
+        // pointerleave mid-drag; running the restore there snapped the dragged
+        // node's own label back to its faded pre-hover value (≈0 on the hero
+        // graph) while its neighbours — which receive no pointerleave — stayed
+        // opaque. Guarding the restore (like the render below) leaves the
+        // dragged node's label as the active-state tween set it; the correct
+        // resting opacity is re-established when the drag ends.
         if (!dragging) {
+          label.alpha = oldLabelOpacity
           renderPixiFromD3()
         }
       })
