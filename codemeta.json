@@ -6,7 +6,7 @@
   "url": "https://openneuroscience.org",
   "codeRepository": "https://gitlab.com/icm-institute/dac/opensciencegraph",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "identifier": "https://doi.org/10.5281/zenodo.20181900",
+  "identifier": "https://doi.org/10.5281/zenodo.20741803",
   "sameAs": [
     "swh:1:rev:5c2132d375da2233e60b5345dd6da92bab807af9",
     "https://bio.tools/open_neuroscience_graph"
