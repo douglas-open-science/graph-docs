@@ -23,7 +23,7 @@ Online Mendelian Inheritance in Man (OMIM) is a curated compendium of human gene
 OMIM assigns unique 6-digit identifiers with prefix symbols indicating the entry type. A hash (#) prefix indicates a phenotype with known molecular basis. A percent (%) prefix indicates a phenotype with unknown or suspected genetic basis. A plus (+) prefix indicates a gene of known sequence and phenotype.
 
 ## Connections
-- implements: [[HPO]] (phenotype annotation of disease entries)
+- relatedTo: [[HPO]] (phenotype annotation of disease entries)
 - relatedTo: [[ClinVar]] (variant records linked from gene entries)
 
 ## Resources

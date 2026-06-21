@@ -27,7 +27,7 @@ MedDRA uses a five-level hierarchy:
 5. **LLT** (Lowest Level Term) — most granular, maps to verbatim terms
 
 ## Connections
-- isPartOf: [[OMOP CDM]] (MedDRA vocabulary in Athena)
+- relatedTo: [[OMOP CDM]] (MedDRA vocabulary available in OMOP via Athena)
 - relatedTo: [[CDISC]] (SDTM adverse event data uses MedDRA coding)
 
 ## Resources

@@ -35,7 +35,7 @@ Health-RI is the primary national vehicle for preparing the Netherlands for the 
 - relatedTo: [[EOSC]] (Health-RI co-designs EOSC as the cross-connecting European FAIR data layer)
 - relatedTo: [[DANS]] (DANS is responsible for the FAIR health data architecture within Health-RI and is a co-partner in the RDNL consortium)
 - implements: [[DCAT]] (National Health Data Catalogue implements HealthDCAT-AP, the health-sector DCAT-AP extension)
-- implements: [[FAIR Principles]]
+- relatedTo: [[FAIR Principles]] (Health-RI builds its discovery layer on FAIR principles)
 
 ## Resources
 - https://www.health-ri.nl/en

@@ -1,7 +1,6 @@
 ---
 name: "Open Brain Institute"
 aliases:
-  - OBI
   - Blue Brain Project
   - BBP
 website: "https://www.openbraininstitute.org"

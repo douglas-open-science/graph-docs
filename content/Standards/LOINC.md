@@ -35,7 +35,6 @@ LOINC codes cover CSF and blood biomarkers used in neurodegeneration research, i
 
 ## Connections
 - relatedTo: [[OMOP CDM]] (LOINC is a core vocabulary in OMOP CDM for lab and clinical observation coding)
-- implements: [[HL7 FHIR]]
 
 ## Resources
 - https://loinc.org

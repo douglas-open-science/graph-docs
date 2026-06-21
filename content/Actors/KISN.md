@@ -23,7 +23,7 @@ KISN grid cell and systems neuroscience recordings are archived on DANDI Archive
 
 ## Connections
 - registeredIn: [[DANDI Archive]] (grid cell and systems neuroscience datasets archived in NWB format)
-- implements: [[NWB]] (primary data format for all KISN electrophysiology deposits)
+- relatedTo: [[NWB]] (NWB is the primary data format for all KISN electrophysiology deposits)
 - relatedTo: [[EBRAINS]] (KISN hosts the EBRAINS Norway national node via NORBRAIN)
 - relatedTo: [[NORBRAIN]] (KISN is the scientific director hub of NORBRAIN4)
 - relatedTo: [[Sainsbury Wellcome Centre]] (named BrainGlobe Initiative partner)

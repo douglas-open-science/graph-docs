@@ -8,7 +8,7 @@ tags:
 
 # Glossary
 
-This is a flat alphabetical index of every abbreviation, acronym, and significant alias used across the graph, linking to the canonical node where each is defined. It covers all entries in Actors, Standards, Platforms, and Governance. Use it when you encounter an unfamiliar term in a perspective document or node. The definitions themselves live in the linked nodes, not here.
+This is a flat alphabetical index of every abbreviation, acronym, and significant alias used across the graph, linking to the canonical node where each is defined. It covers all entries in Actors, Standards, Resources, and Governance. Use it when you encounter an unfamiliar term in a perspective document or node. The definitions themselves live in the linked nodes, not here.
 
 ---
 
@@ -216,6 +216,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | DOAJ | [[DOAJ\|Directory of Open Access Journals]] |
 | Directory of Open Access Journals | [[DOAJ]] |
 | dbSNP | [[dbSNP\|NCBI Database of Single Nucleotide Polymorphisms]] |
+| dbVar | [[dbVar\|Database of Genomic Structural Variation]] |
+| Database of Genomic Structural Variation | [[dbVar]] |
 | deCODE genetics | [[deCODE genetics]] |
 | deCODE | [[deCODE genetics]] |
 | DDBJ | [[DDBJ\|DNA Data Bank of Japan]] |
@@ -467,11 +469,13 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | LOINC | [[LOINC\|Logical Observation Identifiers Names and Codes]] |
 | Longitudinal Online Research and Imaging System | [[LORIS]] |
 | LORIS | [[LORIS\|Longitudinal Online Research and Imaging System]] |
-| madbot | [[Madbot\|Metadata And Data Brokering Online Tool]] |
-| Madbot | [[Madbot]] |
-| MADBOT | [[Madbot]] |
-| Metadata And Data Brokering Online Tool | [[Madbot]] |
+| madbot | [[madbot\|Metadata And Data Brokering Online Tool]] |
+| Madbot | [[madbot]] |
+| MADBOT | [[madbot]] |
+| Metadata And Data Brokering Online Tool | [[madbot]] |
 | Max Planck Institute for Human Cognitive and Brain Sciences | [[MPI CBS]] |
+| Mammalian Phenotype Ontology | [[MP]] |
+| MP | [[MP\|Mammalian Phenotype Ontology]] |
 | MedDRA | [[MedDRA\|Medical Dictionary for Regulatory Activities]] |
 | Medical Dictionary for Regulatory Activities | [[MedDRA]] |
 | Medical Subject Headings | [[MeSH]] |
@@ -577,7 +581,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | OASIS | [[OASIS\|Open Access Series of Imaging Studies]] |
 | OASIS Brains | [[OASIS]] |
 | OASIS-3 | [[OASIS]] |
-| OBI | [[Open Brain Institute\|Open Brain Institute]] |
+| OBI (Open Brain Institute) | [[Open Brain Institute]] |
+| OBI (Ontario Brain Institute) | [[Ontario Brain Institute]] |
+| OBI (Ontology for Biomedical Investigations) | [[OBI\|Ontology for Biomedical Investigations]] |
 | Open Brain Institute | [[Open Brain Institute]] |
 | OBC | [[Open Brain Consent]] |
 | OBO | [[OBO Foundry\|Open Biological and Biomedical Ontology Foundry]] |
@@ -754,12 +760,14 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | The Neuro | [[MNI\|Montreal Neurological Institute-Hospital]] |
 | The Neuro Open Science | [[TOSI]] |
 | The Turing Way | [[The Turing Way]] |
+| The Virtual Brain | [[The Virtual Brain]] |
 | TOSI | [[TOSI\|Tanenbaum Open Science Institute]] |
 | TransCelerate | [[TransCelerate\|TransCelerate BioPharma]] |
 | TransCelerate BioPharma | [[TransCelerate]] |
 | Translational Research Infrastructure for Biotherapies in Neurosciences | [[NeurATRIS]] |
 | TTW | [[The Turing Way]] |
 | Turing Way | [[The Turing Way]] |
+| TVB | [[The Virtual Brain]] |
 | UBERON | [[UBERON\|Uber Anatomy Ontology]] |
 | Uber Anatomy Ontology | [[UBERON]] |
 | UK Biobank | [[UK Biobank]] |

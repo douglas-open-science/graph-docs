@@ -25,7 +25,8 @@ The NCI Thesaurus (NCIt) is a reference terminology produced by the US National 
 NCIt covers diseases and conditions, anatomy, drugs and therapeutic agents, clinical trial concepts including study design and adverse event grades (via the Common Terminology Criteria for Adverse Events, CTCAE), genes and molecular targets, and surgical and imaging procedures. Its coverage of oncology is particularly deep, making it the standard terminology for cancer registries and cancer clinical trial submissions.
 
 ## Connections
-- relatedTo: [[CDISC]] (SDTM controlled terminology source), [[ICD-O-3]] (oncology cross-map)
+- relatedTo: [[CDISC]] (SDTM controlled terminology source)
+- relatedTo: [[ICD-O-3]] (oncology cross-map)
 
 ## Resources
 - https://ncithesaurus.nci.nih.gov

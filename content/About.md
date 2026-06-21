@@ -275,6 +275,7 @@ graph LR
   us_tsv -->|public| geo
   us_tsv -->|controlled| dbgap
   geo -.->|brokers raw reads| sra
+  dbsnp -.->|large variants| dbvar([dbVar])
 ```
 
 > [!note]
@@ -337,6 +338,129 @@ graph TD
 >
 > BIDS organises a dataset but [[HED]], Hierarchical Event Descriptors, annotates what happened inside it in a common vocabulary, using HED tags. This allows multimodal data to be synchronized either within a recording, between recording of the same experiment.
 >
+
+---
+
+## Example: Ontologies (1/4) — anatomy, cells, and molecules
+
+- Ontologies name what a dataset is about, where metadata describes how it is structured
+- Each ontology covers a different kind of biological thing and links to the next
+- Cell type sits in anatomy, performs molecular functions, which act on chemicals
+
+```mermaid
+graph TD
+  cl([Cell Ontology<br/>cell type])
+  uberon([UBERON<br/>anatomy])
+  go([GO<br/>molecular function])
+  chebi([ChEBI<br/>chemical entities])
+
+  cl -->|located in| uberon
+  cl -->|performs| go
+  go -->|acts on| chebi
+```
+
+> [!note]
+> Where metadata standards describe how a dataset is structured, ontologies name what it is about: the cell types, brain regions, molecules, traits, and diseases a record refers to. Each ontology covers one kind of thing and links to its neighbours, so a term defined in one can be used consistently in another. All of them are endorsed by the [[OBO Foundry]], which sets shared design rules so the separate ontologies fit together. That endorsement is the same for every ontology, so it is left out of these diagrams.
+>
+> This first group names the biological subject matter. A cell type ([[Cell Ontology]]) is located in a brain region or other anatomical structure ([[UBERON]]) and performs molecular functions ([[GO]]), which act on chemical entities ([[ChEBI]]) such as drugs and neurotransmitters. The phenotype and disease groups that follow build on this layer.
+
+---
+
+## Example: Ontologies (2/4) — phenotype and behaviour
+
+- A phenotype is an observable trait, named separately from the disease behind it
+- Human and mouse phenotypes use different ontologies, linked by a shared mapping
+- The mapping lets a trait seen in a mouse be matched to the human equivalent
+
+```mermaid
+graph TD
+  hpo([HPO<br/>human phenotype])
+  mp([MP<br/>mouse, rat<br/>phenotype])
+  nbo([NBO<br/>behaviour])
+
+  hpo <-->|co-maintained mapping| mp
+  nbo -->|describes behaviour for| hpo
+  nbo -->|describes behaviour for| mp
+```
+
+> [!note]
+> A phenotype is an observable trait, such as a seizure type or a memory deficit, named separately from the disease that produces it (the next group). [[HPO]] covers human phenotypes and [[MP]] covers the phenotypes of mice, rats, and other model organisms.
+>
+> The link between them is the vault predicate `correspondsWith`: two standards that maintain a shared mapping together, where neither is derived from the other. Here it is the Mouse-Human Ontology Mapping Initiative, which lets a trait seen in a mouse model be matched to the human equivalent for disease research. [[NBO]] adds behavioural and neurological traits for both.
+
+---
+
+## Example: Ontologies (3/4) — disease harmonisation
+
+- The same disease is coded differently for clinics, genetics, and rare disease
+- Each system was built for its own purpose, so the codes do not line up
+- One ontology maps a single disease identifier to the code in each system
+
+```mermaid
+graph TD
+  mondo([MONDO<br/>one disease ID])
+  icd([ICD-10 / ICD-11<br/>clinical coding])
+  omim([OMIM<br/>Mendelian genetics])
+  ordo([ORDO<br/>rare disease])
+
+  mondo -->|maps to| icd
+  mondo -->|maps to| omim
+  mondo -->|maps to| ordo
+```
+
+> [!note]
+> The same disease is recorded in several systems, each built for a different purpose. [[ICD-10]] and its successor [[ICD-11]] are the WHO classifications used for clinical coding and statistics. [[OMIM]] catalogues Mendelian gene-disease relationships. [[ORDO]], produced by [[Orphanet]], is the European rare-disease reference. Because each was built separately, their codes do not line up.
+>
+> [[MONDO]] assigns one identifier per disease and maps it to the matching code in every system. For example MONDO:0004975 for Alzheimer's maps to ICD-10 G30, OMIM 104300, and ORPHA:26929. That single mapping is what lets a disease be queried across databases that each chose a different classification.
+
+---
+
+## Example: Ontologies (4/5) — disease coding and the research bridge
+
+- Clinics, registries, and literature each code disease in their own terminology
+- These are operational coding systems, not research ontologies
+- They connect to the research layer through the disease ontology [[MONDO]]
+
+```mermaid
+graph TD
+  snomed([SNOMED CT<br/>clinical records])
+  icd([ICD-10 / ICD-11<br/>diagnoses])
+  mesh([MeSH<br/>literature])
+
+  snomed -->|cross-maps to| icd
+  icd -->|maps to| mondo([MONDO<br/>research disease ID])
+  mesh -->|maps to| mondo
+```
+
+> [!note]
+> Disease is also coded inside health systems, for operational use rather than research annotation. [[SNOMED CT]] codes the diagnoses in a clinical record, [[ICD-10]] and [[ICD-11]] code them for statistics and billing, and [[MeSH]] indexes the disease literature for PubMed. [[SNOMED CT]] cross-maps to [[ICD-10]] and [[ICD-11]], so the same diagnosis can move between systems.
+>
+> These connect back to the research layer through the disease ontology from the previous group. [[MONDO]] maps to [[ICD-10]] and [[ICD-11]], and [[MeSH]] cross-maps to it directly, so a diagnosis coded in a clinic can be matched to the same disease in a research database. Disease is only one field of a clinical record, though. The next group shows the terminologies that code the rest.
+
+---
+
+## Example: Ontologies (5/5) — coding a clinical record
+
+- A patient record holds several kinds of fact, each coded in its own terminology
+- Diagnoses, drugs, labs, procedures, adverse events, and cancer detail each have one
+- A common data model such as [[OMOP CDM]] gives every field a slot and a standard code
+
+```mermaid
+graph TD
+  omop([OMOP CDM<br/>common data model])
+
+  omop -->|conditions| snomed([SNOMED CT])
+  omop -->|drugs| rxnorm([RxNorm / ATC])
+  omop -->|measurements| loinc([LOINC])
+  omop -->|procedures| ccam([CCAM])
+  omop -->|adverse events| meddra([MedDRA])
+  omop -->|cancer detail| icdo([ICD-O-3])
+```
+
+> [!note]
+> A single patient record is not coded by one terminology but by several, one for each kind of fact it holds. Diagnoses use [[SNOMED CT]], drugs use [[RxNorm]] (with [[ATC]] for drug class), lab results and measurements use [[LOINC]], procedures use [[CCAM]] in France, adverse events use [[MedDRA]], and cancer morphology uses [[ICD-O-3]]. Each codes one slice of the record, the way the research ontologies each code one kind of biological thing.
+>
+> This is where the data models come in, and it answers how they relate to the terminologies. A common data model such as the [[OMOP CDM]] does not replace these vocabularies. It provides a table for each kind of fact (conditions, drugs, measurements, procedures) and requires each to be coded in a designated standard: conditions in [[SNOMED CT]], drugs in [[RxNorm]], measurements in [[LOINC]]. The model is the container, the terminologies are what fill it. [[CDISC]], the clinical-trials model, does the same for trial submissions, drawing its adverse-event coding from [[MedDRA]]. The models are covered in the [[Health]] and [[Clinical Trials]] perspectives.
 
 ---
 

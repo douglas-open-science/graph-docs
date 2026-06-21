@@ -19,7 +19,7 @@ tags:
 Neurobagel is an open-source ecosystem of tools for federated neuroscience cohort discovery across decentralised BIDS datasets. Developed at McGill University in collaboration with [[CONP]] and [[ReproNim]], it enables participant-level cohort search across multiple institutions simultaneously, without centralising data or requiring data transfer. Each participating institution deploys a local Neurobagel node. The federation API aggregates query results across all nodes while data files remain under local custody and governance.
 
 ## Architecture
-Neurobagel uses a hub-and-spoke federated model. Each institution deploys a Neurobagel node (containerised, self-hosted) containing a knowledge graph of harmonised participant-level metadata. The federation API (federate.neurobagel.org) aggregates queries across all public nodes simultaneously. The query tool (query.neurobagel.org) provides a web interface for defining cohort criteria and retrieving matching participant lists.
+Neurobagel uses a hub-and-spoke federated model, in which many local nodes (the spokes) answer a query coordinated through a central API (the hub). Each institution deploys a Neurobagel node (self-hosted in a software container) containing a knowledge graph of harmonised participant-level metadata. The federation API (federate.neurobagel.org) aggregates queries across all public nodes simultaneously. The query tool (query.neurobagel.org) provides a web interface for defining cohort criteria and retrieving matching participant lists.
 
 ## Data Model and Standards
 - Phenotypic data is annotated using [[BIDS]] conventions and [[NIDM]] terms.

@@ -33,7 +33,7 @@ Open neuroscience is a global effort built on a dense network of standards, repo
 
 ## Overview
 
-Each node sits inside a set of widgets that surround the content and let you move through the graph:
+A set of widgets helps you explore the graph:
 
 - **Searchbar** does a full-text search across all nodes, and is the quickest way to jump straight to an entry by name or keyword if you know what you are looking for.
 - **Explorer** on the left is the full directory of nodes. Clicking a section header opens that directory's overview page.

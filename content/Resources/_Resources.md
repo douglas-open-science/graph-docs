@@ -80,6 +80,7 @@ Archives, management platforms, and format tools for biological microscopy data.
 ## Computational models
 - [[ModelDB]] is the primary open repository for published computational neuroscience models, hosted at Yale University, accepting any simulation language with strong support for [[NeuroML]] format.
 - [[OpenSourceBrain]] (OSB) is a web platform for sharing and collaboratively developing standardised computational models of neurons and circuits, using [[NeuroML]] as its primary format and integrating [[NWB]] data exploration and [[DANDI Archive]] repository links in OSBv2.
+- [[The Virtual Brain]] (TVB) is an open-source platform for constructing and simulating personalised whole-brain network models from individual connectivity, generating predicted EEG, MEG, SEEG, and fMRI signals, distributed within the [[EBRAINS]] ecosystem.
 
 ## Neuroscience data management tools
 Tools and platforms for managing, harmonising, and federating neuroscience datasets across sites.
@@ -110,6 +111,7 @@ Sequence archives, controlled-access repositories, expression databases, and sin
 - [[ClinVar]] is the NCBI database of clinical variant interpretations and pathogenicity classifications, curated by [[ClinGen]] expert panels.
 - [[dbGaP]] is the NIH controlled-access repository for GWAS and human genotype-phenotype data.
 - [[dbSNP]] is the NCBI reference database for small-scale human genomic variants, assigning stable RefSNP identifiers to over 1.1 billion unique variants as of 2024.
+- [[dbVar]] is the NCBI open-access archive for human genomic structural variation (large variants over 50 bp), the structural-variant counterpart to [[dbSNP]], co-accessioning with the EMBL-EBI DGVa and DDBJ.
 - [[DDBJ]] (DNA Data Bank of Japan) is Japan's INSDC member repository for open nucleotide sequences, synchronising daily with [[ENA]] and GenBank, and operates JGA (Japanese Genotype-phenotype Archive), Japan's controlled-access equivalent of [[EGA]] for sensitive human genomic data.
 - [[EGA]] is the [[EMBL]]-EBI and CRG controlled-access repository for sensitive human genomics and phenotypic data.
 - [[ENA]] is the [[EMBL]]-EBI open-access raw sequence archive and INSDC partner.

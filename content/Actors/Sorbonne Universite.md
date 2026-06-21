@@ -47,7 +47,7 @@ Sorbonne Université contributes academic staff positions, doctoral programme in
 ## Connections
 - relatedTo: [[DORA]] (Sorbonne Université signed DORA in April 2022)
 - relatedTo: [[CoARA]] (Sorbonne Université signed CoARA in November 2022)
-- implements: [[ECoC]]
+- relatedTo: [[ECoC]] (Sorbonne Université aligns its research-integrity framework with the ALLEA European Code of Conduct)
 
 ## Resources
 - https://www.sorbonne-universite.fr

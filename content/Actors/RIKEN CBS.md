@@ -32,7 +32,6 @@ RIKEN's institutional data policy, formally titled the Basic Policy on Managemen
 In 2023, RIKEN CBS was selected as a Core Centre for the AMED Neuroscience Integration Programme (FY2023). This programme uses a CBS-developed repository system to share data with participating Japanese neuroscience institutions, with a focus on integrated brain data platforms and computational brain modelling for Brain/MINDS 2.0.
 
 ## Connections
-- operates: [[Brain-MINDS]] (RIKEN CBS manages the Brain/MINDS Data Portal on behalf of the Brain/MINDS Database Council)
 - relatedTo: [[DDBJ]] (Brain-MINDS genomics and transcriptomics data deposited via DDBJ infrastructure)
 - relatedTo: [[OpenNeuro]] (SRPBS Multi-Disorder Neuroimaging Dataset deposited on OpenNeuro as part of Brain/MINDS Beyond)
 - relatedTo: [[INCF]] (RIKEN CBS active in INCF neuroinformatics governance; Japan is an INCF member country)

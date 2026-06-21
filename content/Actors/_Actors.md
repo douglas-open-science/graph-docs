@@ -91,7 +91,6 @@ Physical and compute service providers with institutional identity, from single-
 - [[Health-RI]] is the Dutch national health data infrastructure connecting biobanks, imaging collections, genomics resources, and clinical registries, hosting the Dutch node of [[ELIXIR]] (ELIXIR-NL) and operating the National Health Data Catalogue.
 - [[IFB]] (Institut Français de Bioinformatique) is the French national bioinformatics infrastructure and the French node of [[ELIXIR]] (ELIXIR-FR), providing compute, FAIR tools, and training.
 - [[NeurATRIS]] is the French national translational neuroscience infrastructure and the French node of [[EATRIS]], providing direct translational research services.
-- [[TDCC]] (Thematic Digital Competence Centres) are NWO-funded Dutch national research-data-management networks; the Life Sciences & Health pillar coordinates FAIR-adoption and data-stewardship work alongside [[Health-RI]] and [[DANS]].
 
 ### Core technology platforms
 - [[CATI]] (Centre d'Acquisition et de Traitement des Images) is a neuroimaging data management node of [[France Life Imaging]], providing multisite MRI quality control and data management.

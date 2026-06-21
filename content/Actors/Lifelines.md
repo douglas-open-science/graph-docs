@@ -32,7 +32,7 @@ Data are collected at examination visits and through regular questionnaire follo
 Data access is managed through a formal application process via the Lifelines research portal. Requests require submission of a research proposal and are reviewed by the Lifelines data access committee. There is no cost for academic access. Genomics data from the LifeLines-DEEP sub-cohort are additionally available via [[EGA]] under accession EGAS00001001704.
 
 ## Connections
-- isPartOf: [[BBMRI-ERIC]]
+- memberOf: [[BBMRI-ERIC]]
 - registeredIn: [[EGA]]
 
 ## Resources

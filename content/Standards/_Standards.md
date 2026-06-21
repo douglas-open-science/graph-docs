@@ -101,6 +101,7 @@ Ontologies and reference resources for classifying diseases, annotating phenotyp
 - [[ADO]] (Alzheimer's Disease Ontology) covers biomarkers, staging, and genetics relevant to Alzheimer's cohort data annotation.
 - [[ERN Vocabularies]] are the ERN-RND and ERN-EpiCARE patient registry terminologies, combining [[ORDO]], [[HPO]], and [[OMOP CDM]].
 - [[HPO]] (Human Phenotype Ontology) provides over 18,000 phenotypic abnormality terms (as of 2024) and is the primary vocabulary for rare disease genomics.
+- [[MP]] (Mammalian Phenotype Ontology) is the OBO Foundry vocabulary for mouse, rat, and other mammalian phenotypes, the model-organism counterpart to [[HPO]] with which it co-maintains a cross-species mapping.
 - [[MONDO]] (Monarch Disease Ontology) harmonises [[ICD-10]], [[OMIM]], and [[ORDO]] into a single disease hierarchy.
 - [[NBO]] (Neurobehavior Ontology) describes behavioural phenotypes in both humans and model organisms.
 - [[OMIM]] (Online Mendelian Inheritance in Man) is a curated compendium of gene-disease relationships, identified by MIM numbers.

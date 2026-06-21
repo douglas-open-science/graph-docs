@@ -59,6 +59,8 @@ The right repository depends on data modality, access policy, and any funder or 
 | Any modality                 | [[Zenodo]]                                                          | —                                                                                 |                       |
 | Discover domain repositories | [[FAIRsharing]], [[re3data]]                                        | —                                                                                 |                       |
 
+When no domain-specific or institutional repository fits, [[Zenodo]] and [[Figshare]] are general-purpose options that accept any file type and assign a [[DataCite]] DOI on deposit. Zenodo, operated by [[OpenAIRE]] and CERN, is the recommended destination for EU-funded projects without a domain repository.
+
 ## Depositing and registering
 
 Deposit the dataset with complete metadata, including [[ORCID]] identifiers for all contributors. Most repositories assign a DOI via [[DataCite]] automatically on submission, making the dataset citable from the moment of deposit.

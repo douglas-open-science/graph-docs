@@ -4,11 +4,12 @@ aliases:
   - open-neuroscience.com
 website: https://open-neuroscience.com
 status: active
+founded: 2012
 parent_org: community-led
 tags:
   - type/repository
   - domain/multimodal
-verified: true
+verified: false
 last_reviewed: 2026-06-01
 ---
 

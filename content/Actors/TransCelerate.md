@@ -36,9 +36,9 @@ TransCelerate has an active programme on digital pathology standards for clinica
 TransCelerate provides guidance on remote patient monitoring, telemedicine visits, and home nursing in clinical trials, developed in response to post-pandemic acceleration of decentralised trial models.
 
 ## Connections
-- extends: [[CDISC]]
-- extends: [[DICOM]]
-- extends: [[OME File Formats]]
+- relatedTo: [[CDISC]] (Common Protocol Template and Data Exchange Standards build on CDISC CDASH/SDTM/ADaM)
+- relatedTo: [[DICOM]] (digital pathology programme aligns image transfer and analysis with DICOM)
+- relatedTo: [[OME File Formats]] (digital pathology programme aligns with OME imaging formats)
 - relatedTo: [[ClinicalTrials.gov]]
 
 ## Resources

@@ -26,6 +26,7 @@ The Human Phenotype Ontology is a controlled vocabulary for describing human dis
 - Releases are monthly with stable versioned term identifiers in the format HP:XXXXXXX.
 
 ## Connections
+- correspondsWith: [[MP]] (HPO and the Mammalian Phenotype Ontology co-maintain a published cross-species phenotype mapping; neither is derived from the other)
 - relatedTo: [[SNOMED CT]] (HPO and SNOMED CT cross-mapped for clinical phenotype coding)
 - relatedTo: [[OMOP CDM]] (HPO terms used in OMOP CDM for phenotype-genotype associations)
 - endorsedBy: [[OBO Foundry]]

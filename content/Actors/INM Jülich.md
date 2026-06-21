@@ -6,12 +6,13 @@ aliases:
   - Institute of Neuroscience and Medicine
 website: https://www.fz-juelich.de/en/institutes/inm
 status: active
+founded: 2008
 parent_org: Forschungszentrum Jülich / Helmholtz Association
 tags:
   - type/institute
   - domain/reproducibility
   - domain/multimodal
-verified: true
+verified: false
 last_reviewed: 2026-05-23
 ---
 

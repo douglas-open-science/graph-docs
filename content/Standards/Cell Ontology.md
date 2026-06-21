@@ -28,7 +28,9 @@ CL has detailed coverage of neural and glial cell types, organised from broad cl
 
 ## Connections
 - endorsedBy: [[OBO Foundry]]
-- relatedTo: [[UBERON]] (anatomy), [[GO]] (molecular function), [[HPO]] (phenotypes)
+- relatedTo: [[UBERON]] (anatomy)
+- relatedTo: [[GO]] (molecular function)
+- relatedTo: [[HPO]] (phenotypes)
 
 ## Resources
 - https://cell-ontology.github.io

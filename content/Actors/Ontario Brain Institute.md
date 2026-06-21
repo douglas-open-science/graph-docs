@@ -1,7 +1,6 @@
 ---
 name: Ontario Brain Institute
-aliases:
-  - OBI
+aliases: []
 website: https://braininstitute.ca
 status: active
 founded: 2010

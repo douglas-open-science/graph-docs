@@ -1,7 +1,6 @@
 ---
 name: Ontology for Biomedical Investigations
-aliases:
-  - OBI
+aliases: []
 website: https://obi-ontology.org
 status: active
 founded: 2007

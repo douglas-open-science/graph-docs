@@ -43,7 +43,7 @@ The [[Health Data Hub]] is working on transforming SNDS extracts to [[OMOP CDM]]
 ## Connections
 - relatedTo: [[Health Data Hub]] (joint data controller; manages researcher access through the HDH Datalab)
 - endorsedBy: [[CNIL]]
-- endorsedBy: [[EHDS]]
+- endorsedBy: [[EHDS]] (EHDS designates the SNDS as France's reference dataset for secondary-use obligations)
 
 ## Resources
 - Community documentation portal: https://documentation-snds.health-data-hub.fr

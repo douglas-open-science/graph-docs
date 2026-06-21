@@ -36,6 +36,6 @@ Large-scale federated meta-analysis across these and other cohorts is coordinate
 
 ## Interoperability across sites
 
-Shared formats organise a single dataset, but analysis across data across sites requires the acquisition itself to be comparable, which vary in scanner vendor, field strength, and sequence parameters. [[CATI]] is an organisation that handles multisite MRI harmonisation for large cohort studies across French and European sites, ensuring protocol consistency and quality control across scanners.
+Shared formats organise a single dataset, but analysis across sites requires the acquisitions themselves to be comparable, and these vary in scanner vendor, field strength, and sequence parameters. [[CATI]] is an organisation that handles multisite MRI harmonisation for large cohort studies across French and European sites, ensuring protocol consistency and quality control across scanners.
 
 For the reproducibility and provenance tools that apply to neuroimaging workflows, see [[Reproducibility]]. For a step-by-step guide to formatting and depositing a neuroimaging dataset, see [[Sharing your data]].

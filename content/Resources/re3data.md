@@ -26,9 +26,7 @@ Repository descriptions in re3data are based on the re3data Metadata Schema, cur
 - relatedTo: [[FAIRsharing]] (re3data and FAIRsharing complement each other; FAIRsharing links standards and policies to repositories registered in re3data)
 - relatedTo: [[Recherche Data Gouv]] (Recherche Data Gouv is listed in re3data as a certified French multidisciplinary research data repository)
 - isPartOf: [[EOSC]]
-- isPartOf: [[OpenAIRE]]
-- implements: [[DataCite]]
-- implements: [[ORCID]]
+- relatedTo: [[OpenAIRE]] (re3data is integrated with OpenAIRE discovery services)
 - relatedTo: [[RDA]] (re3data collaborates with RDA working groups on repository certification and metadata standards)
 
 ## Resources

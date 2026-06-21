@@ -25,10 +25,6 @@ Submissions are moderated by volunteer subject-matter experts who check for scie
 ## Open Science Role
 All arXiv content is freely accessible without registration or cost. Authors choose a licence at submission from options including CC BY, CC BY-SA, CC BY-NC-SA, and CC0. arXiv integrates ORCID for author attribution and assigns DOIs via DataCite.
 
-## Connections
-- relatedTo: [[bioRxiv]] (bioRxiv and medRxiv extended the arXiv preprint model to life and clinical sciences)
-- relatedTo: [[medRxiv]] (medRxiv extended the arXiv preprint model to clinical medicine and epidemiology)
-
 ## Resources
 - https://arxiv.org
 - https://arxiv.org/list/q-bio.NC/recent (Neurons and Cognition subcategory)

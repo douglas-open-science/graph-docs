@@ -55,6 +55,7 @@ National and European research infrastructure networks, ERICs, data commons, and
 - [[NFDI4Bioimage]] is the NFDI consortium for microscopy and bioimage analysis data, promoting [[OME File Formats]] adoption and coordinating with [[Euro-BioImaging]] for European bioimaging infrastructure.
 - [[NFDI4Health]] is the NFDI consortium for personal health data, building FAIR infrastructure for clinical trials and epidemiological studies and aligning with [[HL7 FHIR]] and the [[EHDS]] secondary-use framework.
 - [[NFDI Neuroscience]] (NFDI-Neuro) is the neuroscience consortium of the German National Research Data Infrastructure, building FAIR research data management infrastructure for the German neuroscience community in formal partnership with [[EBRAINS]].
+- [[TDCC]] (Thematic Digital Competence Centres) are NWO-funded Dutch national research-data-management networks; the Life Sciences & Health pillar coordinates FAIR-adoption and data-stewardship work alongside [[Health-RI]] and [[DANS]].
 
 ## Health data and regulation
 Legal frameworks, regulatory authorities, health IT standardisation, and health data access governance.

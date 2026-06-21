@@ -34,7 +34,10 @@ MeSH, [[ICD-10]], [[SNOMED CT]], and [[MONDO]] serve different purposes but over
 | [[HPO]] | Phenotype description | Very high; symptom-level |
 
 ## Connections
-- relatedTo: [[SNOMED CT]], [[ICD-10]], [[MONDO]], [[HPO]]
+- relatedTo: [[SNOMED CT]]
+- relatedTo: [[ICD-10]]
+- relatedTo: [[MONDO]]
+- relatedTo: [[HPO]]
 
 ## Resources
 - https://www.nlm.nih.gov/mesh/ (MeSH homepage)

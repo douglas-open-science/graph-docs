@@ -29,11 +29,11 @@ TDCC-LSH runs a Data Steward Interest Group (DSIG) and contributes to a Dutch In
 ## Connections
 - relatedTo: [[Health-RI]] (both coordinate national life-science RDM and FAIR adoption in the Netherlands; TDCC-LSH runs the Data Steward Interest Group)
 - relatedTo: [[DANS]] (Dutch national data-stewardship and archiving body in the same coordination layer)
-- advocates: [[FAIR Principles]] (TDCC-LSH funds and promotes FAIR-adoption projects across the life-science domain)
+- relatedTo: [[FAIR Principles]] (TDCC-LSH funds and promotes FAIR-adoption projects across the life-science domain)
 
 ## Resources
 - https://tdcc.nl/
 - https://tdcc.nl/about-tddc/lsh/ (TDCC-LSH pillar)
 - https://tdcc.nl/network/dsig/ (Data Steward Interest Group)
 - https://tdcc.nl/nwo-tdcc-call-for-proposals-2026/ (NWO TDCC call for proposals)
-</content>
+

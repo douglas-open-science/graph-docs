@@ -46,6 +46,7 @@ The domain tags define what "neuroscience" means for this vault:
 | `genomics` | Genomics and single-cell data in brain research |
 | `clinical` | Clinical research trials and infrastructure |
 | `health` | Health data systems relevant to neuroscience |
+| `computational` | Computational models, simulations, model-description languages, and morphology reconstruction formats |
 | `reproducibility` | Open science, provenance, and rigour infrastructure |
 | `multimodal` | Domain-agnostic or three-or-more-domain entities |
 
@@ -344,6 +345,7 @@ A node may carry a primary and a secondary `type/` tag. The primary tag determin
 | `genomics` | Genomics and single-cell data in brain research |
 | `clinical` | Clinical research trials and infrastructure |
 | `health` | Health data systems relevant to neuroscience |
+| `computational` | Computational models, simulations, model-description languages, and morphology reconstruction formats |
 | `reproducibility` | Open science, provenance, and rigour infrastructure |
 | `multimodal` | Domain-agnostic or three-or-more-domain entities |
 

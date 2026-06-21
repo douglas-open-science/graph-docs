@@ -20,10 +20,11 @@ tags:
 dbSNP is the NCBI open-access reference database for small-scale human genomic variants, established in 1998. It assigns stable Reference SNP identifiers (rs numbers) that serve as the canonical cross-database identifiers for variants across the genomics ecosystem. As of 2024 it holds over 1.1 billion unique RefSNPs from approximately 3,900 contributing labs in 81 countries. Since 2017 it covers human variants only, with non-human submissions redirected to the European Variation Archive ([[EVA]]).
 
 ## Relationship to other NCBI variant databases
-The NCBI variant database ecosystem divides submissions by data type and sensitivity. Variants with clinical significance assertions should be submitted to [[ClinVar]], which accessions them and forwards the records to dbSNP for genome mapping and rs number assignment. Sensitive human genomic data that cannot be publicly released routes through [[dbGaP]] (controlled access). Large structural variants over 50 bp in length belong in dbVar, NCBI's structural variation archive. dbSNP therefore holds the open-access, publicly released layer of human small variant data.
+The NCBI variant database ecosystem divides submissions by data type and sensitivity. Variants with clinical significance assertions should be submitted to [[ClinVar]], which accessions them and forwards the records to dbSNP for genome mapping and rs number assignment. Sensitive human genomic data that cannot be publicly released routes through [[dbGaP]] (controlled access). Large structural variants over 50 bp in length belong in [[dbVar]], NCBI's structural variation archive. dbSNP therefore holds the open-access, publicly released layer of human small variant data.
 
 ## Connections
 - relatedTo: [[EVA]] (European counterpart for open-access variant archiving)
+- relatedTo: [[dbVar]] (NCBI sibling archive for structural variants over 50 bp)
 - relatedTo: [[ClinVar]] (clinical significance submissions are assigned rs numbers by dbSNP)
 - relatedTo: [[dbGaP]] (controlled-access counterpart for sensitive individual-level genomic data)
 

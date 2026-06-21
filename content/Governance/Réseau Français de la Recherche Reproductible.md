@@ -7,8 +7,9 @@ aliases:
   - French Reproducibility Network
 website: https://www.recherche-reproductible.fr
 status: active
+founded: 2023
 parent_org: Independent (informal national network, supported by the French Ministry of Higher Education and Research)
-verified: true
+verified: false
 last_reviewed: 2026-06-17
 tags:
   - type/network

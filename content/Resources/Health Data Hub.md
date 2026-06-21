@@ -24,12 +24,12 @@ The Health Data Hub (HDH) is the French national platform for health data access
 Since 2020, the HDH has led the standardisation of the [[SNDS]] base to [[OMOP CDM]] format, through two successive EHDEN (European Health Data and Evidence Network) project grants. The second project, validated in September 2023, covers a 3-million-patient cohort from 2015 to 2021, with mapping rules and transformation scripts published openly on the HDH GitLab. Source terminologies including [[CCAM]], NABM, and CSARR are mapped to standard vocabularies such as [[SNOMED CT]]. This work positions the HDH as a node in the [[OHDSI]] federated research network and supports participation in cross-border studies under the [[EHDS]] HealthData@EU infrastructure. [[HL7 FHIR]] is used as part of the HDH interoperability framework alongside OMOP CDM, consistent with [[ANS]] national standards. The [[SNDS]] base remains coded in source terminologies ([[ICD-10]] / CIM-10 for diagnoses, [[CCAM]] for procedures, [[LOINC]] for lab results) in its native form.
 
 ## Connections
-- isPartOf: [[SNDS]]
+- relatedTo: [[SNDS]] (HDH is joint data controller of the SNDS with CNAM)
 - endorsedBy: [[CNIL]]
 - implements: [[OMOP CDM]]
 - implements: [[HL7 FHIR]]
-- isPartOf: [[OHDSI]]
-- isPartOf: [[EHDS]]
+- relatedTo: [[OHDSI]] (HDH participates in the OHDSI federated research network as a node)
+- relatedTo: [[EHDS]] (HDH is France's candidate Health Data Access Body under EHDS)
 
 ## Resources
 - https://www.health-data-hub.fr

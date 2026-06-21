@@ -30,7 +30,10 @@ IHE profiles are grouped into domain-specific technical frameworks:
 - **IHE QRPH** (Quality, Research and Public Health) covers profiles for clinical research registries and public health reporting.
 
 ## Connections
-- extends: [[HL7 FHIR]], [[DICOM]], [[SNOMED CT]], [[LOINC]] (IHE profiles specify how these standards are applied together; they complement rather than compete with them)
+- extends: [[HL7 FHIR]]
+- extends: [[DICOM]]
+- extends: [[SNOMED CT]]
+- extends: [[LOINC]]
 - relatedTo: [[EHDS]] (EHDS mandates HL7 FHIR for EHR exchange but delegates technical implementation specifics to IHE profiles; the eHealth Network and national Digital Health Authorities are adopting specific IHE profile sets for EHDS compliance)
 
 ## Resources

@@ -17,7 +17,7 @@ tags:
 # Neurobehavior Ontology (NBO)
 
 ## Overview
-The Neurobehavior Ontology is an [[OBO Foundry]] ontology providing a controlled vocabulary for the description of behavioural and neurological phenotypes in both humans and model organisms. It is designed to be used in conjunction with [[HPO]] for human phenotypic abnormalities and the Mammalian Phenotype Ontology (MP) for model organism phenotypes, and integrates with [[UBERON]] for anatomical localisation of behavioural functions.
+The Neurobehavior Ontology is an [[OBO Foundry]] ontology providing a controlled vocabulary for the description of behavioural and neurological phenotypes in both humans and model organisms. It is designed to be used in conjunction with [[HPO]] for human phenotypic abnormalities and the [[MP|Mammalian Phenotype Ontology (MP)]] for model organism phenotypes, and integrates with [[UBERON]] for anatomical localisation of behavioural functions.
 
 ## Coverage and Use
 NBO covers the following domains (examples of terms given for each):
@@ -31,7 +31,9 @@ These terms are used to annotate behavioural data from preclinical phenotyping p
 
 ## Connections
 - endorsedBy: [[OBO Foundry]]
-- relatedTo: [[HPO]] (human phenotype abnormalities), [[UBERON]] (anatomical localisation)
+- relatedTo: [[HPO]] (human phenotype abnormalities)
+- relatedTo: [[MP]] (NBO is designed to be used alongside MP for model-organism phenotypes)
+- relatedTo: [[UBERON]] (anatomical localisation)
 
 ## Resources
 - https://obofoundry.org/ontology/nbo.html

@@ -26,4 +26,4 @@ The 1+MG Framework is the normative reference document for the 1+ Million Genome
 
 ## Resources
 - https://framework.onemilliongenomes.eu
-- https://doi.org/10.5281/zenodo.20741803 (B1MG D3.6 Phenotypic and clinical metadata framework v3, primary specification for phenotypic data standards)
+- https://doi.org/10.5281/zenodo.10058688 (B1MG D3.6 Phenotypic and clinical metadata framework v3, primary specification for phenotypic data standards)

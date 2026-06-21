@@ -33,7 +33,7 @@ The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) Initia
 - [[NWB]] is the mandated format for neurophysiology data submissions.
 
 ## Connections
-- implements: [[NIH Open Science Policy]]
+- relatedTo: [[NIH Open Science Policy]] (all BRAIN Initiative grants operate under the NIH data management and sharing policy)
 
 ## Resources
 - https://braininitiative.nih.gov

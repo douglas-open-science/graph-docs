@@ -32,7 +32,7 @@ Development of [[openMINDS]], the metadata framework for neuroscience research p
 The HBP contributed significantly to the development and application of [[UBERON]] (cross-species anatomy ontology) for brain region annotation in atlases and data models, establishing it as the standard for linking brain structure names across species in computational models and data repositories.
 
 ### Multi-Level Brain Atlas
-The HBP created the Julich Brain Atlas, a cytoarchitectonic probabilistic atlas of the human brain at cellular resolution developed at [[INM Jülich]], integrated into [[EBRAINS]] and freely available. The atlas provides probability maps for 200+ brain areas and is linked to [[UBERON]] anatomy terms.
+The HBP created the Julich Brain Atlas, a cytoarchitectonic probabilistic atlas of the human brain at cellular resolution. Developed at [[INM Jülich]] and hosted on [[EBRAINS]] as the foundation of its Multilevel Human Brain Atlas, it provides probability maps for 200+ brain areas in standard reference space, linked to [[UBERON]] anatomy terms, and is openly available and continuously updated.
 
 ### Neuromorphic Computing
 The HBP built two neuromorphic computing platforms, SpiNNaker (Manchester) and BrainScaleS (Heidelberg), available via [[EBRAINS]] for energy-efficient neural simulation, relevant to computational neuroscience and AI hardware research.

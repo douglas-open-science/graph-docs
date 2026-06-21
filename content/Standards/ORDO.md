@@ -39,7 +39,7 @@ Orphanet is coordinated by INSERM and funded by the European Commission. Europea
 
 ## Connections
 - producedBy: [[Orphanet]]
-- isPartOf: [[MONDO]]
+- relatedTo: [[MONDO]] (MONDO integrates ORDO as a primary source for rare-disease terms)
 - endorsedBy: [[OBO Foundry]]
 
 ## Resources

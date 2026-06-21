@@ -16,7 +16,7 @@ tags:
 # NeMO Archive — Neuroscience Multi-Omic Archive
 
 ## Overview
-The NeMO Archive (Neuroscience Multi-Omic Archive) is a data repository for multi-omic single-cell data from the [[NIH BRAIN Initiative]] and the primary archive for [[BICAN]] (BRAIN Initiative Cell Atlas Network) datasets. Hosted at the University of Maryland Institute for Genome Sciences, NeMO stores and distributes single-cell and single-nucleus sequencing data from human, non-human primate, and mouse brain studies. As of April 2025, NeMO Archive was removed from the Recherche Data Gouv list of trusted thematic repositories. The [[France]] perspective covers the background.
+The NeMO Archive (Neuroscience Multi-Omic Archive) is a data repository for multi-omic single-cell data from the [[NIH BRAIN Initiative]] and the primary archive for [[BICAN]] (BRAIN Initiative Cell Atlas Network) datasets. Hosted at the University of Maryland Institute for Genome Sciences, NeMO stores and distributes single-cell and single-nucleus sequencing data from human, non-human primate, and mouse brain studies. As of April 2025, NeMO Archive was removed from the Recherche Data Gouv list of trusted thematic repositories.
 
 ## What NeMO Stores
 NeMO stores scRNA-seq and snRNA-seq (single-cell and single-nucleus transcriptomics of brain tissue) as [[AnnData]]/h5ad files. It also stores scATAC-seq (chromatin accessibility), spatial transcriptomics (MERFISH, Slide-seq, Visium), multi-omics (joint transcriptome and chromatin accessibility), epigenomics (DNA methylation), and processed data including cell type annotations and clustering results.

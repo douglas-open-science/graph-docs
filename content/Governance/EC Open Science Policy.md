@@ -40,8 +40,8 @@ The EC AI Office, established in 2024 to oversee the EU AI Act, is developing gu
 French open science policy ([[Ouvrir la Science]], [[ANR Open Science Policy]]) is explicitly aligned with EC open science requirements.
 
 ## Connections
-- implements: [[EOSC]]
-- implements: [[Plan S]]
+- relatedTo: [[EOSC]] (EOSC is the operational implementation of EC open science policy)
+- relatedTo: [[Plan S]] (the EC co-leads cOAlition S and drives the Plan S immediate-open-access requirement)
 - relatedTo: [[EHDS]] (EC Open Science Policy provides the regulatory framework underpinning EHDS health data rules)
 
 ## Resources

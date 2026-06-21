@@ -25,8 +25,7 @@ Submissions are screened for scientific soundness and ethical compliance but are
 bioRxiv is a Plan S compliant deposit route under the Rights Retention Strategy, since depositing the accepted manuscript version satisfies the [[Plan S]] immediate open access requirement. It integrates ORCID for author attribution. Preprint DOIs are assigned by DataCite.
 
 ## Connections
-- extends: [[arXiv]]
-- endorsedBy: [[Plan S]]
+- relatedTo: [[arXiv]] (bioRxiv adapts the preprint-server model arXiv pioneered, to the biological sciences)
 
 ## Resources
 - https://www.biorxiv.org
