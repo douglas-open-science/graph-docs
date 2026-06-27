@@ -76,7 +76,11 @@ Each node also carries a `domain/` tag specifying the research area it primarily
 
 ## Relationship predicates
 
-Every connection between two nodes carries a predicate: a single word that says what kind of relationship it is. This page is the canonical list. The predicates are drawn from three established vocabularies ([[FAIRsharing]], schema.org, and [[Dublin Core]]) plus a few custom terms for governance relationships that those vocabularies do not cover. Reusing established terms means the graph's connections can be matched to other systems later without translation.
+Every connection between two nodes carries a predicate: a single word that says what kind of relationship it is. This page is the canonical list.
+
+The predicates are not invented here. They form an *application profile*: a documented selection of terms drawn from established standard vocabularies, plus a few custom terms minted only where no standard covers the relationship. The standards reused are [[Dublin Core]] and schema.org for structural and descriptive relations, and [[FAIRsharing]] conventions for data-flow relations. Each is published as a typed, identified property, the way a [W3C](https://www.w3.org/) vocabulary such as DCAT defines `dcat:distribution` or SKOS defines `skos:broader`. Reusing their identifiers, rather than coining synonyms, is what lets the graph's connections be matched to other systems later without translation. It is also the same discipline the graph documents elsewhere: a vocabulary supplies approved terms, and here the predicates are the vocabulary, while DCAT, SKOS, and Dublin Core are the published standards that define what each such term is.
+
+Custom predicates are added only when the open-science governance relationships have no standard equivalent (for example `governedBy`, `nationalNodeOf`, `correspondsWith`). Where a standard term exists, it is preferred over a local one.
 
 Predicates have a direction. The connection is always written on the more specific or dependent node, pointing toward the authority, standard, or parent it depends on. A repository writes `endorsedBy:` on its own page pointing at the body that endorsed it; the body never lists back. This keeps authority and parent nodes clean, since the reverse relationships appear automatically as backlinks.
 

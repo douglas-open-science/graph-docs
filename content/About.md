@@ -339,11 +339,89 @@ graph TD
 
 ---
 
-## Example: Ontologies (1/4) — anatomy, cells, and molecules
+## Introduction: Describing data is a shared discipline
 
-- Ontologies name what a dataset is about, metadata describes how it is structured
-- Each ontology covers a different kind of biological thing and links to the next
-- Cell type sits in anatomy, performs molecular functions, which act on chemicals
+- Every field must describe its data so others can find and reuse it
+- The ways of doing this come from information science
+- Bodies like **DCMI** and the **W3C** publish standard ways to describe data
+- Most fields reuse these standard terms and add domain-specific ones
+- That documented selection is called an **application profile**
+
+```mermaid
+graph TD
+  dcmi([DCMI<br/>standards body])
+  w3c([W3C<br/>standards body])
+  dcmi -->|publishes| dc([Dublin Core<br/>general descriptive terms])
+  w3c -->|publishes| dcat([DCAT<br/>data and catalogue terms])
+  dc -->|reused by| ap([application profile<br/>a field's chosen terms])
+  dcat -->|reused by| ap
+  custom([custom<br/>domain-specific]) -->|added to| ap
+```
+
+> [!note]
+> One general point before the specific standards. Describing data so others can find, trust, and reuse it is not unique to neuroscience. It is a shared discipline, worked out over decades in library and information science, and the same ideas recur in genomics, health, climate science, and government data.
+>
+> There are recognised bodies for it. The [W3C](https://www.w3.org/), the organisation behind the standards of the web, publishes [DCAT](https://www.w3.org/TR/vocab-dcat/) for describing datasets, alongside older standards such as [[Dublin Core]]. These supply ready-made terms for who published a dataset, what it covers, and where to find it.
+>
+> A field rarely invents its own scheme. It reuses these standard terms and adds domain-specific ones only where nothing standard fits. That documented mix is an application profile, the normal and interoperable way to proceed. What follows are some examples of how neuroscience ends up organising its terms and relations.
+
+---
+
+## Introduction: Vocabularies, ontologies, and data models
+
+- A **vocabulary** defines approved terms
+- A **thesaurus** adds broader, narrower, and related links
+- An **ontology** adds typed relations
+- A **data model** is a set of required (and optional) fields
+- **Metadata** is a dataset's filled-in description
+
+```mermaid
+graph TD
+  vocab(["vocabulary<br/>approved term: <code>jaguar</code><br/>not <code>panther</code>"])
+  thes(["thesaurus<br/>broader: <code>big cat</code><br/>related: <code>Panthera</code>"])
+  onto(["ontology<br/><code>jaguar</code> <code>is-a</code> <code>Panthera</code><br/><code>preys-on</code> <code>capybara</code>"])
+  vocab -->|adds structure| thes -->|adds structure| onto
+  onto -->|supplies terms to| dm(["data model<br/>required: <code>species</code>"])
+  dm -->|becomes| meta(["metadata<br/><code>species</code> = <code>jaguar</code>"])
+```
+
+> [!note]
+> You will here certain terms being use a lot, sometimes seemingly interchangable - which they are not. We will use the example of describing a jaguar to explain these terms.
+>
+> A **vocabulary** is an agreed list of approved words, so everyone writes `jaguar` and nobody writes `panther` for the same animal. A **thesaurus** adds a little structure on top: it records that `jaguar` sits under `big cat` and is related to `Panthera`, without saying exactly how. An **ontology** does say how: a jaguar *is a* kind of `Panthera` and *preys on* `capybara`. Because each link has a stated meaning, software can follow it and reason about it. The `located in`, `performs`, and `acts on` links in the diagrams ahead are exactly this kind of stated relationship, which is why those resources are ontologies and not just lists.
+>
+> The last two words are about description rather than naming. A **data model** is a form with fields, where each field has to be filled from an approved vocabulary: a `species` field that only accepts a listed term. A data model is also called a **schema** (a database schema, a JSON schema), though that word is used loosely elsewhere too. **Metadata** is that form filled in for one dataset: `species = jaguar`. So the data model gives the blank fields, vocabularies and ontologies supply the words allowed in them, and the metadata is the finished description.
+>
+> In practice these really do blur. SNOMED CT has enough structure to be called an ontology by some, MeSH is built as a thesaurus but often used as a plain vocabulary. The order on the slide is the thing to remember: each step adds more structure and more meaning a person or computer can act on.
+
+---
+
+## Example: Ontologies — from biology to the clinic
+
+- Biology gives rise to traits, traits define diseases, diseases are recorded as diagnoses
+- A disease can be matched from the genetics that underlie it to the code a clinician enters
+
+```mermaid
+graph TD
+  bio([biology<br/>cells, anatomy, molecules]) -->|manifests as| trait([traits<br/>phenotypes, behaviour])
+  trait -->|grouped into| disease([disease<br/>one identifier])
+  disease -->|recorded as| record([clinical record<br/>a coded diagnosis])
+```
+
+> [!note]
+> Biology (cell types, anatomy, molecular function) gives rise to observable traits (phenotypes and behaviour). Traits define diseases. A disease is recorded in a patient's record as a diagnosis code. Each step is a different relationship: a trait is a manifestation of biology, a disease is a grouping of traits, a diagnosis code is a record of a disease.
+>
+> The standard naming each of these maps to the standard naming the next. So a single disease can be matched from the genetics that underlie it to the diagnosis code a clinician enters.
+>
+> The ontologies for biology and traits, and [[MONDO]] and [[ORDO]] for disease, follow the shared rules of the [[OBO Foundry]]: one term defined in one ontology and reused by the others, under an open licence. That shared discipline is what lets them fit together. The clinical and literature coding systems that appear later (ICD, MeSH, SNOMED CT, and the drug, lab, and procedure codes) are governed separately and do not follow these rules.
+
+---
+
+## Example: Ontologies (1/4) — biology: anatomy, cells, and molecules
+
+
+- Each ontology covers a distinct biological domain and connects to adjacent ones.
+- Cell type is one aspect of anatomy, performs molecular function, acting on chemicals
 
 ```mermaid
 graph TD
@@ -360,11 +438,11 @@ graph TD
 > [!note]
 > Where metadata standards describe how a dataset is structured, ontologies name what it is about: the cell types, brain regions, molecules, traits, and diseases a record refers to. Each ontology covers one kind of thing and links to its neighbours, so a term defined in one can be used consistently in another. All of them are endorsed by the [[OBO Foundry]], which sets shared design rules so the separate ontologies fit together. That endorsement is the same for every ontology, so it is left out of these diagrams.
 >
-> This first group names the biological subject matter. A cell type ([[Cell Ontology]]) is located in a brain region or other anatomical structure ([[UBERON]]) and performs molecular functions ([[GO]]), which act on chemical entities ([[ChEBI]]) such as drugs and neurotransmitters. The phenotype and disease groups that follow build on this layer.
+> This first group covers the biological subject matter. A cell type ([[Cell Ontology]]) is located in a brain region or other anatomical structure ([[UBERON]]) and performs molecular functions ([[GO]]), which act on chemical entities ([[ChEBI]]) such as drugs and neurotransmitters. This is the biology that the traits, diseases, and diagnoses in the examples that follow rest on.
 
 ---
 
-## Example: Ontologies (2/4) — phenotype and behaviour
+## Example: Ontologies (2/4) — traits: phenotype and behaviour
 
 - A phenotype is an observable trait, named separately from the disease behind it
 - Human and mouse phenotypes use different ontologies, linked by a shared mapping
@@ -384,60 +462,34 @@ graph TD
 > [!note]
 > A phenotype is an observable trait, such as a seizure type or a memory deficit, named separately from the disease that produces it (the next group). [[HPO]] covers human phenotypes and [[MP]] covers the phenotypes of mice, rats, and other model organisms.
 >
-> The link between them is the vault predicate `correspondsWith`: two standards that maintain a shared mapping together, where neither is derived from the other. Here it is the Mouse-Human Ontology Mapping Initiative, which lets a trait seen in a mouse model be matched to the human equivalent for disease research. [[NBO]] adds behavioural and neurological traits for both.
+> The link between them is the vault predicate `correspondsWith`: two standards that maintain a shared mapping together, where neither is derived from the other. Here it is the Mouse-Human Ontology Mapping Initiative, which lets a trait seen in a mouse model be matched to the human equivalent for disease research. [[NBO]] adds behavioural and neurological traits for both. [[HPO]], [[MP]], and [[NBO]] are all [[OBO Foundry]] ontologies, which is what makes the mapping between them tractable.
 
 ---
 
-## Example: Ontologies (3/4) — disease harmonisation
+## Example: Ontologies (3/4) — disease: harmonising the systems
 
-- The same disease is coded differently for clinics, genetics, and rare disease
+- The same disease is coded differently for clinics, genetics, rare disease, and literature
 - Each system was built for its own purpose, so the codes do not line up
-- One ontology maps a single disease identifier to the code in each system
+- One ontology maps every system to a single research disease identifier
 
 ```mermaid
-graph TD
-  mondo([MONDO<br/>one disease ID])
-  icd([ICD-10 / ICD-11<br/>clinical coding])
-  omim([OMIM<br/>Mendelian genetics])
-  ordo([ORDO<br/>rare disease])
-
-  mondo -->|maps to| icd
-  mondo -->|maps to| omim
-  mondo -->|maps to| ordo
+graph BT
+  omim([OMIM<br/>Mendelian genetics]) -->|maps to| mondo([MONDO<br/>one research disease ID])
+  ordo([ORDO<br/>rare disease]) -->|maps to| mondo
+  icd([ICD-10 / ICD-11<br/>clinical coding]) -->|maps to| mondo
+  mesh([MeSH<br/>literature]) -->|maps to| mondo
 ```
 
 > [!note]
-> The same disease is recorded in several systems, each built for a different purpose. [[ICD-10]] and its successor [[ICD-11]] are the WHO classifications used for clinical coding and statistics. [[OMIM]] catalogues Mendelian gene-disease relationships. [[ORDO]], produced by [[Orphanet]], is the European rare-disease reference. Because each was built separately, their codes do not line up.
+> The same disease is recorded in several systems, each built for a different purpose. [[ICD-10]] and its successor [[ICD-11]] are the WHO classifications used for clinical coding, statistics, and billing. [[OMIM]] catalogues Mendelian gene-disease relationships. [[ORDO]], produced by [[Orphanet]], is the European rare-disease reference. [[MeSH]] indexes the disease literature for PubMed. Because each was built separately, their codes do not line up.
 >
-> [[MONDO]] assigns one identifier per disease and maps it to the matching code in every system. For example MONDO:0004975 for Alzheimer's maps to ICD-10 G30, OMIM 104300, and ORPHA:26929. That single mapping is what lets a disease be queried across databases that each chose a different classification.
+> [[MONDO]] assigns one identifier per disease and curates a mapping to the matching code in every system, which is why all the arrows point up into it. For example MONDO:0004975 for Alzheimer's maps to ICD-10 G30, OMIM 104300, and ORPHA:26929. That single set of mappings is what lets a disease be queried across databases that each chose a different classification, whether the starting point is a clinical code, a genetic catalogue, a rare-disease reference, or the literature.
+>
+> This is also where the [[OBO Foundry]] boundary falls. [[MONDO]] and [[ORDO]] follow OBO's rules; [[ICD-10]], [[ICD-11]], and [[MeSH]] are governed separately and do not. MONDO, an OBO ontology, is the one that reaches across the boundary, mapping out to the clinical and literature systems that sit outside it. So this is not a handover between two separate worlds. An ontology built to OBO's rules does the work of connecting them.
 
 ---
 
-## Example: Ontologies (4/5) — disease coding and the research bridge
-
-- Clinics, registries, and literature each code disease in their own terminology
-- These are operational coding systems, not research ontologies
-- They connect to the research layer through the disease ontology [[MONDO]]
-
-```mermaid
-graph TD
-  snomed([SNOMED CT<br/>clinical records])
-  icd([ICD-10 / ICD-11<br/>diagnoses])
-  mesh([MeSH<br/>literature])
-
-  snomed -->|cross-maps to| icd
-  icd -->|maps to| mondo([MONDO<br/>research disease ID])
-  mesh -->|maps to| mondo
-```
-
-> [!note]
-> Disease is also coded inside health systems, for operational use rather than research annotation. [[SNOMED CT]] codes the diagnoses in a clinical record, [[ICD-10]] and [[ICD-11]] code them for statistics and billing, and [[MeSH]] indexes the disease literature for PubMed. [[SNOMED CT]] cross-maps to [[ICD-10]] and [[ICD-11]], so the same diagnosis can move between systems.
->
-> These connect back to the research layer through the disease ontology from the previous group. [[MONDO]] maps to [[ICD-10]] and [[ICD-11]], and [[MeSH]] cross-maps to it directly, so a diagnosis coded in a clinic can be matched to the same disease in a research database. Disease is only one field of a clinical record, though. The next group shows the terminologies that code the rest.
-
----
-
-## Example: Ontologies (5/5) — coding a clinical record
+## Example: Ontologies (4/4) — the clinic: coding a record
 
 - A patient record holds several kinds of fact, each coded in its own terminology
 - Diagnoses, drugs, labs, procedures, adverse events, and cancer detail each have one
@@ -447,18 +499,20 @@ graph TD
 graph TD
   omop([OMOP CDM<br/>common data model])
 
-  omop -->|conditions| snomed([SNOMED CT])
-  omop -->|drugs| rxnorm([RxNorm / ATC])
-  omop -->|measurements| loinc([LOINC])
-  omop -->|procedures| ccam([CCAM])
-  omop -->|adverse events| meddra([MedDRA])
-  omop -->|cancer detail| icdo([ICD-O-3])
+  omop -->|codes with| snomed([SNOMED CT<br/>conditions])
+  omop -->|codes with| rxnorm([RxNorm / ATC<br/>drugs])
+  omop -->|codes with| loinc([LOINC<br/>measurements])
+  omop -->|codes with| ccam([CCAM<br/>procedures])
+  omop -->|codes with| meddra([MedDRA<br/>adverse events])
+  omop -->|codes with| icdo([ICD-O-3<br/>cancer detail])
 ```
 
 > [!note]
 > A single patient record is not coded by one terminology but by several, one for each kind of fact it holds. Diagnoses use [[SNOMED CT]], drugs use [[RxNorm]] (with [[ATC]] for drug class), lab results and measurements use [[LOINC]], procedures use [[CCAM]] in France, adverse events use [[MedDRA]], and cancer morphology uses [[ICD-O-3]]. Each codes one slice of the record, the way the research ontologies each code one kind of biological thing.
 >
 > This is where the data models come in, and it answers how they relate to the terminologies. A common data model such as the [[OMOP CDM]] does not replace these vocabularies. It provides a table for each kind of fact (conditions, drugs, measurements, procedures) and requires each to be coded in a designated standard: conditions in [[SNOMED CT]], drugs in [[RxNorm]], measurements in [[LOINC]]. The model is the container, the terminologies are what fill it. [[CDISC]], the clinical-trials model, does the same for trial submissions, drawing its adverse-event coding from [[MedDRA]]. The models are covered in the [[Health]] and [[Clinical Trials]] perspectives.
+>
+> The same disease runs through all of these examples. A molecular function gives rise to an observable trait; traits define a disease; the disease is recorded as a diagnosis code in a patient's chart. Because the standard naming each step maps to the one naming the next, a single disease can be matched from the genetics that underlie it to the diagnosis code used in care.
 
 ---
 
@@ -523,7 +577,7 @@ graph BT
 >
 > An edge has a direction and a label. It is written in the more specific or dependent node, pointing up to the authority, standard, or parent it depends on. The authority doesn't point down to those that depend on it, to prevent accumulation upwards. However, these backwards connections (backlinks) are shown automatically on the site (and in Obsidian)
 > 
-> The label comes from a controlled vocabulary composited from [[FAIRsharing]] (data-flow terms), schema.org, [[Dublin Core]] (structural terms), and custom governance terms. The [[Vocabulary]] page shows the full list.
+> The label comes from a controlled vocabulary composited from [[FAIRsharing]] (data-flow terms), schema.org, [[Dublin Core]] (structural terms), and custom governance terms. Reusing established terms where they exist, and minting our own only where open-neuroscience governance has no standard equivalent, is what makes this an application profile rather than a private vocabulary. The [[Vocabulary]] page shows the full list and names each term's source.
 
 ---
 
