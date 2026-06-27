@@ -27,7 +27,7 @@ An archetype is a reusable clinical concept definition (e.g. Blood Pressure, Neu
 ## Connections
 - relatedTo: [[HL7 FHIR]] (bidirectional mapping for clinical data interoperability)
 - relatedTo: [[SNOMED CT]] (SNOMED CT terms bound to openEHR archetypes as coded concept references)
-- relatedTo: [[OMOP CDM]] (ETL pathway for converting openEHR data to OMOP format for analytics)
+- relatedTo: [[OMOP CDM]] (data-conversion pathway for transforming openEHR data to OMOP format for analytics)
 
 ## Resources
 - https://openehr.org

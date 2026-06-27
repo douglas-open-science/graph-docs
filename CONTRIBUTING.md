@@ -1,18 +1,8 @@
 # Contributing to the Open Neuroscience Graph
 
-The graph is built as an Obsidian vault, published on the web, and openly available in its Git repository. It began as a working reference at the [[Paris Brain Institute]] and still reflects that perspective in places, with nodes for ICM platforms and French infrastructure covered in particular depth. The `icm/uses` and `icm/participates` tags make this perspective explicit and filterable without imposing it on the graph as a whole.
-
-The vault is intentionally open and decentralised. Any institute, lab, or individual is welcome to use it, adapt it, or contribute to it. Contributions, corrections, and suggestions are welcome via an issue or pull request in the repository, or by email.
-
-For geographic context and to add nodes from your region, see the [[_Perspectives]] directory. Each regional page describes the relevant ecosystem and invites contributions.
-
-### ICM-origin bias
-This vault originated at the [[Paris Brain Institute|Paris Brain Institute (ICM)]] and reflects that perspective in places, with ICM platforms and French infrastructure covered in particular depth. ICM's core facilities (CENIR, iGENSEQ, the Data Analysis Core, Banque ADN et Cellules, and others) are described within the [[Paris Brain Institute]] node itself rather than as separate nodes, so that the institute carries the same single-node weight as comparable institutes elsewhere. Two co-located but independently governed entities retain their own nodes on their own merits: [[CIC Neurosciences]] (an Inserm/AP-HP clinical investigation centre in the national CIC network) and [[CATI]] (a [[France Life Imaging]] neuroimaging data node). The `icm/uses` and `icm/participates` tags make the ICM perspective explicit and filterable without imposing it on the graph as a whole. Contributions that bring equivalent depth to other institutes are especially welcome.
-
-The sections below define how to create, edit, and verify nodes so the graph stays accurate, useful, and maintainable by both humans and automated queries.
+The graph is built as an Obsidian vault, published on the web, and openly available in its Git repository. The vault is intentionally open and decentralised. Any institute, lab, or individual is welcome to use it, adapt it, or contribute to it. Contributions, corrections, and suggestions are welcome via an issue or pull request in the repository, or by email. The sections below define how to create, edit, and verify nodes so the graph stays accurate, useful, and maintainable by both humans and automated queries.
 
 ---
-
 ## Contents
 - [Inclusion Criteria](#inclusion-criteria)
 - [Type System](#type-system)

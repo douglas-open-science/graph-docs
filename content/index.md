@@ -11,7 +11,7 @@ tags:
 ---
 # Open Neuroscience Graph
 
-Open neuroscience is a global effort built on a dense network of standards, repositories, tools, institutes, consortia, working groups, and policies. This graph maps that landscape in over 300 nodes, each explained in plain language and connected by controlled relationships: a repository `accepts` a file format, a working group `governs` a specification, a coordinating body `endorses` a standard. The aim is that researchers, data stewards, developers, and policymakers can see how the pieces fit together, and what to adopt to make their research data open, interoperable, and compliant with the rules that apply.
+Open neuroscience is a global effort built on a dense network of standards, repositories, tools, institutes, consortia, working groups, and policies. This graph maps that landscape in over 300 nodes, each explained in plain language and connected by controlled relationships: a repository `accepts` a file format, a specification is `governedBy` a working group, a standard is `endorsedBy` a coordinating body. The aim is that researchers, data stewards, developers, and policymakers can see how the pieces fit together, and what to adopt to make their research data open, interoperable, and compliant with the rules that apply.
 
 <div class="hero-graph-outer">
 <div class="hero-graph-container" data-cfg='{"depth":-1,"drag":true,"zoom":true,"scale":0.9,"repelForce":0.3,"centerForce":0.7,"linkDistance":50,"fontSize":1,"opacityScale":1,"showTags":false,"focusOnHover":true,"enableRadial":false,"initialZoom":0.7,"removeTags":[]}'></div>

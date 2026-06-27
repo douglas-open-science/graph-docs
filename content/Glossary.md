@@ -1,7 +1,7 @@
 ---
 title: Glossary
 hideInGraph: true
-last_reviewed: 2026-05-13
+last_reviewed: 2026-06-27
 tags:
   - type/MOC
 ---
@@ -39,6 +39,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Agence du Numérique en Santé | [[ANS]] |
 | Agence Nationale de la Recherche | [[ANR Open Science Policy]] |
 | AIBS | [[Allen Institute for Brain Science]] |
+| Allen Institute | [[Allen Institute for Brain Science]] |
+| Allen Institute for Brain Science | [[Allen Institute for Brain Science]] |
 | ALLEA ECoC | [[ECoC\|European Code of Conduct for Research Integrity]] |
 | ALBA | [[ALBA Network]] |
 | ALBA Declaration | [[ALBA Network\|ALBA Declaration on Equity and Inclusion]] |
@@ -97,6 +99,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | BRAIN Initiative Cell Atlas Network | [[BICAN]] |
 | Brain Imaging Data Structure | [[BIDS]] |
 | Brain Research International Data Governance & Exchange | [[BRIDGE]] |
+| Brain Mapping by Integrated Neurotechnologies for Disease Studies | [[Brain-MINDS\|Brain/MINDS]] |
+| Brain/MINDS | [[Brain-MINDS\|Brain/MINDS]] |
+| Brain/MINDS Beyond | [[Brain-MINDS\|Brain/MINDS]] |
 | Brazilian Reproducibility Network | [[Rede Brasileira de Reprodutibilidade]] |
 | Brain-CODE | [[Brain-CODE]] |
 | BrainCODE | [[Brain-CODE]] |
@@ -143,6 +148,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | CIFTI-2 | [[CIFTI]] |
 | CIM-10 | [[ICD-10\|International Classification of Diseases, 10th Revision]] |
 | CL | [[Cell Ontology]] |
+| Cell Ontology | [[Cell Ontology]] |
 | Classification Commune des Actes Médicaux | [[CCAM]] |
 | CleanWEB | [[CleanWEB]] |
 | Clinical Biospecimen Imaging and Genetic Repository | [[C-BIG]] |

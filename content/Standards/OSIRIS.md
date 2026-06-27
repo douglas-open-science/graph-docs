@@ -28,7 +28,6 @@ The OSIRIS event-based data model organises data around Treatment Plan Episodes 
 - It supports retrospective and prospective data from EHRs, eCRFs, data warehouses, and cancer registries.
 - A FHIR Implementation Guide (v1.1.0) is published at ig-osiris.cancer.fr.
 - The model is GDPR-compliant by design and has been reviewed by CNIL.
-- A proof-of-concept was demonstrated on a 300-patient cohort across multiple French cancer centres.
 
 ## Connections
 - implements: [[HL7 FHIR]]
