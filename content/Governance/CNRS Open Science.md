@@ -11,6 +11,7 @@ tags:
   - type/policy
 
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # CNRS Open Science

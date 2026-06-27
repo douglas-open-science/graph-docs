@@ -7,6 +7,7 @@ status: active
 founded: 2017
 parent_org: University of Maryland / NIH BRAIN Initiative
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/repository
   - domain/genomics

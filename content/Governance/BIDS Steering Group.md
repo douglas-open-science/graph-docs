@@ -6,6 +6,7 @@ website: https://bids.neuroimaging.io/governance
 status: active
 founded: 2019
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/working-group
   - domain/multimodal

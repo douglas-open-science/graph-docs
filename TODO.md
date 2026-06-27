@@ -7,7 +7,7 @@ Working notes for graph maintenance and growth. It holds only live, actionable, 
 - The record of entities evaluated and **not** added as nodes (deferred and declined, with the test each failed and its reopen trigger) lives in `LEDGER.md` at the repository root, beside `CONTRIBUTING.md`.
 - Completed work is recorded in the git history and in the nodes themselves, not in a narrative log here.
 
-See `CONTRIBUTING.md` for the editing workflow, pre-edit gate, link discipline, and accuracy standards. See `DATAVIEW.md` for live queries surfacing unverified nodes, verified-but-undated nodes, empty Connections, and type mismatches.
+See `CONTRIBUTING.md` for the editing workflow, pre-edit gate, link discipline, and accuracy standards. See `DATAVIEW.md` for live queries surfacing unverified nodes, verified-but-undated nodes, isolated (zero-outlink) nodes, and type mismatches.
 
 ### How to work on a node
 1. Read `CONTRIBUTING.md` — load the pre-edit gate into working memory.
@@ -22,12 +22,6 @@ See `CONTRIBUTING.md` for the editing workflow, pre-edit gate, link discipline, 
 ## Open audit items
 
 The full A–P vault audit pass is complete; closed items live in git history. These are the remaining open threads, grouped by the original audit letter.
-
-### B. Reverse-direction edges — INBS consistency tail
-
-- [ ] **INBS membership consistency.** The core INBS fix is done (FBI, FLI, IFB carry `memberOf: [[INBS]]`; reverse edges removed from the INBS node). Remaining small consistency pass, do when these nodes are next touched:
-  - [[France Génomique]] and [[NeurATRIS]] are also designated INBS named in the INBS prose; they should carry `memberOf: [[INBS]]` for consistency.
-  - [[Institut Pasteur]] carries `isPartOf: [[INBS]]` directly, but Pasteur is an institution that founds/hosts [[France BioImaging]] (an INBS), not itself a designated INBS. The INBS relationship is already carried transitively via `isPartOf: [[France BioImaging]]`, so the direct edge is imprecise and probably redundant; review whether to drop it.
 
 ### G. Missing connections — non-node confirmation
 
@@ -48,9 +42,6 @@ The full A–P vault audit pass is complete; closed items live in git history. T
 ### L. Frontmatter / metadata
 
 - [~] **Founding-year confirmations — one of three confirmed.** [[Réseau Français de la Recherche Reproductible|FrRR]] → **2023 CONFIRMED** and `verified: true` (first meeting at Institut Pasteur 8–9 March 2023; no prior activity under this name). Two remain `verified: false`, founding year unconfirmable from sources reached: [[INM Jülich]] → 2008 (official fz-juelich.de pages state no founding year; neuroscience at Jülich dates to 1964 with the INM a later reorganisation — 2008 has no primary-source confirmation, kept as best-available anchor); [[Open Neuroscience]] → 2012 (platform verified, but no source seen states 2012; needs the specific Simons Foundation profile to confirm). Both re-dated `last_reviewed: 2026-06-27`.
-- [~] **`last_reviewed` backfill — near-complete.** Risk-triaged then full re-reads on everything. Done 2026-06-27 (~57 nodes re-read + dated): the entire Standards directory (file formats, data models, ontologies, clinical terminologies), the major Resources archives and tools (the genomics + neuroimaging repositories, NITRC, LORIS, dbGaP), the EU governance bodies, and the scattered undated Actors. **Two systematic predicate errors found and swept, now documented as rules below.** Honest exclusions: [[MP]], [[dbVar]], [[The Virtual Brain]] are `verified: false` (content looks sound but figures not fresh-verified — verification candidates, correctly left undated). **To finish the small remaining tail:** run the **"Verified nodes missing a review date"** query in `DATAVIEW.md` (added this session; scoped to the four entity directories so it returns a clean list with no build-file noise) to enumerate the exact remaining undated `verified: true` nodes, then re-read and date each. Likely remaining: some Governance policy/funder bodies, smaller Resources registries, regional/Global-South actors. Apply the two error-pattern checks below to any health/clinical node in the tail.
-  - **Error pattern 1 — `endorsedBy: [[CNIL]]` is wrong.** CNIL *authorises/regulates*, it does not endorse. Fixed on SNDS, Health Data Hub, EDS AP-HP (re-predicated to annotated `relatedTo`); bounded to the three French health-data warehouses. Re-predicate any other `endorsedBy: [[CNIL]]` to annotated `relatedTo`.
-  - **Error pattern 2 — the EHDS relationship is a three-way distinction** the vault was flattening to `endorsedBy`. Check each node's EHDS edge against how the [[EHDS]] node itself characterises that standard: *designated/mandated* → `endorsedBy` (correct, e.g. HL7 FHIR); *recommended* (TEHDAS) → `recommendedBy` (e.g. OMOP CDM); *referenced* → `relatedTo` (e.g. SNOMED CT).
 - [ ] **Tag ordering** — some nodes lead with `icm/...` before `type/` (HBP, OpenNeuro, BIDS); others put `type/` first. Cosmetic; normalize only if any tooling assumes order.
 
 ### M. Glossary
@@ -84,3 +75,7 @@ The full A–P vault audit pass is complete; closed items live in git history. T
 - Authority nodes (FAIR Principles, RDA, OBO Foundry, GA4GH, INCF, EOSC, ELIXIR) correctly keeping minimal outgoing edges and letting backlinks carry structure.
 - The data-protection-authority set (CNIL, EDPB, BfDI, AP, FDPIC, ICO, IMY, OPC) and the DMP-tool set (OPIDoR, DMPTool, DMP Online, DSW) are models of internal consistency — use them as the reference template when reconciling messier clusters.
 - `search_files` is unreliable for existence checks (it has returned no-match for nodes that exist, e.g. NKI-RS, EPINOV). Always confirm a file's absence with a directory listing, never a failed search.
+- **Two health-data predicate rules** (swept vault-wide during the 2026-06-27 `last_reviewed` backfill; apply to any health/clinical node when next touched):
+  - **`endorsedBy: [[CNIL]]` is wrong.** CNIL *authorises/regulates*, it does not endorse. Re-predicate any `endorsedBy: [[CNIL]]` to annotated `relatedTo`. Known correct cases are bounded to the three French health-data warehouses (SNDS, Health Data Hub, EDS AP-HP), all already fixed.
+  - **The EHDS relationship is a three-way distinction** the vault was flattening to `endorsedBy`. Check each node's EHDS edge against how the [[EHDS]] node characterises that standard: *designated/mandated* → `endorsedBy` (e.g. HL7 FHIR); *recommended* (TEHDAS) → `recommendedBy` (e.g. OMOP CDM); *referenced* → `relatedTo` (e.g. SNOMED CT).
+- **INBS membership uses `memberOf`, not `isPartOf`.** Designated INBS are independent infrastructures associated in the INBS club, not structural parts of it. The designated set (FBI, FLI, IFB, France Génomique, NeurATRIS) all carry `memberOf: [[INBS]]`; the INBS node carries no reverse edges. A node that merely reaches INBS transitively (via FBI or IFB) should carry no direct INBS edge at all.

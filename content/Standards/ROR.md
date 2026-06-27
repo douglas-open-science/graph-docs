@@ -11,6 +11,7 @@ tags:
   - type/datamodel
   - domain/multimodal
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # ROR — Research Organization Registry

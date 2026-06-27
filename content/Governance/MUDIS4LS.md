@@ -12,6 +12,7 @@ tags:
   - type/programme
   - domain/multimodal
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # MUDIS4LS — Mutualised Digital Spaces for FAIR Data in Life and Health Sciences
@@ -43,7 +44,6 @@ Five case studies demonstrate the framework across different communities:
 
 ## Connections
 - isPartOf: [[IFB]]
-- isPartOf: [[INBS]]
 - relatedTo: [[France BioImaging]] (data-producing infrastructure contributing to MUDIS4LS imaging pilots)
 - relatedTo: [[France Life Imaging]] (data-producing infrastructure contributing to MUDIS4LS imaging pilots)
 - relatedTo: [[OPIDoR]] (DMP tooling integrated into MUDIS4LS data management framework)

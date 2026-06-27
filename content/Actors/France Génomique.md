@@ -7,6 +7,7 @@ status: active
 founded: 2012
 parent_org: ANR / Investissements d'Avenir PIA
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/facility
   - type/network
@@ -23,7 +24,7 @@ France Génomique is a French national genomics infrastructure, funded through t
 France Génomique sits at the intersection of sequencing infrastructure and open data policy. Member platforms are expected to follow [[ANR Open Science Policy]] data sharing requirements, depositing sequencing data in open archives ([[ENA]], [[NCBI GEO]]) or controlled-access repositories ([[EGA]]) depending on data sensitivity. France Génomique coordinates with [[IFB]] on bioinformatics workflows and FAIR data management, and participates in the broader [[INBS]] strategy for integrating French national platforms into European infrastructures.
 
 ## Connections
-- isPartOf: [[INBS]]
+- memberOf: [[INBS]] (France Génomique is one of the designated Infrastructures Nationales en Biologie Santé, associated in the INBS club)
 - relatedTo: [[IFB]]
 - relatedTo: [[ENA]]
 - relatedTo: [[NCBI GEO]]

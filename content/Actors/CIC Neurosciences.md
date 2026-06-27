@@ -14,6 +14,7 @@ tags:
   - type/facility
   - domain/clinical
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # CIC Neurosciences — Centre d'Investigation Clinique (INSERM CIC-1422)

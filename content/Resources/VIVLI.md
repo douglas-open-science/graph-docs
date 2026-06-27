@@ -6,6 +6,7 @@ website: https://vivli.org
 status: active
 founded: 2016
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/tool
   - domain/clinical

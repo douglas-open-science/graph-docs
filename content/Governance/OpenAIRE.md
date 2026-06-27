@@ -8,6 +8,7 @@ status: active
 founded: 2009
 parent_org: EU / OpenAIRE consortium (50+ organisations)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/network
   - domain/multimodal

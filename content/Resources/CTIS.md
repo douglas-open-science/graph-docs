@@ -9,6 +9,7 @@ status: active
 founded: 2023
 parent_org: European Medicines Agency (EMA) / European Commission
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/tool
   - domain/clinical

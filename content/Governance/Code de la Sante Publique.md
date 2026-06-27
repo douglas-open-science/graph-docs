@@ -8,6 +8,7 @@ status: active
 founded: 1953
 parent_org: French Government / Ministère de la Santé
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/policy
   - domain/clinical

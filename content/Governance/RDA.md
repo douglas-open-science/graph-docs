@@ -7,6 +7,7 @@ status: active
 founded: 2013
 parent_org: EU, NSF, NIH, Australian Government
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/working-group
 

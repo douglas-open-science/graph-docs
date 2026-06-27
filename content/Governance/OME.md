@@ -12,6 +12,7 @@ tags:
   - type/working-group
   - domain/bioimaging
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # OME — Open Microscopy Environment

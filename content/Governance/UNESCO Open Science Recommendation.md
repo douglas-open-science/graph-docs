@@ -7,6 +7,7 @@ status: active
 founded: 2021
 parent_org: UNESCO
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/principles
 

@@ -12,6 +12,7 @@ tags:
   - type/working-group
 
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # CoSO — Comité pour la Science Ouverte

@@ -15,6 +15,7 @@ tags:
   - type/fileformat
   - domain/bioimaging
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # OME File Formats — OME-TIFF and OME-NGFF (OME-Zarr)
@@ -41,7 +42,8 @@ The next-generation format, designed for cloud storage, streaming access, and ve
 
 ## Connections
 - governedBy: [[OME]]
-- endorsedBy: [[Euro-BioImaging]], [[ELIXIR]]
+- endorsedBy: [[Euro-BioImaging]]
+- endorsedBy: [[ELIXIR]]
 - implements: [[REMBI]]
 
 ## Resources

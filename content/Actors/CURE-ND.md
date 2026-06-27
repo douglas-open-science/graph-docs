@@ -11,6 +11,7 @@ tags:
   - type/consortium
   - domain/clinical
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # CURE-ND — Catalysing a United Response in Europe to Neurodegenerative Diseases
@@ -28,9 +29,6 @@ CURE-ND runs an annual workshop for Early Career Researchers from all four insti
 
 ### Advocacy
 CURE-ND advocates jointly to European institutions and funders for long-term, coordinated investment in neurodegenerative disease research, calling for increased Horizon Europe budgets and a coherent European brain health strategy.
-
-## Connections
-<!-- Intentionally empty: the four founding members carry the alliance via backlinks. -->
 
 ## Resources
 - https://www.ukdri.ac.uk/partners/cure-nd

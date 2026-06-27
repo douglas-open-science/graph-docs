@@ -7,6 +7,7 @@ status: active
 founded: 2004
 parent_org: ESFRI / EU Member States
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/network
   - domain/clinical

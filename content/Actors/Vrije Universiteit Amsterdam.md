@@ -9,6 +9,7 @@ status: active
 founded: 1880
 parent_org: Independent (publicly funded)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/institute
   - domain/multimodal
@@ -29,8 +30,6 @@ The VU Open Science Programme is structured around five pillars:
 - **Community Engagement** supports the Open Science Community Amsterdam (OSCA), a network of academics and research support staff across Amsterdam institutions, through community management and events.
 - **Support and Training** develops data steward and research software engineer roles and provides open science training for researchers, teachers, and students.
 - **Infrastructure** develops and maintains FAIR-aligned research data management systems in collaboration with national and international partners, with the Network Research Data Support (NRDS) responsible for implementation and operation.
-
-## Connections
 
 ## Resources
 - https://vu.nl/en/about-vu/more-about/vu-open-science-programme (Open Science Programme)

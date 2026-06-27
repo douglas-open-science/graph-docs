@@ -6,6 +6,7 @@ website: https://adni.loni.usc.edu
 status: active
 founded: 2004
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/consortium
   - type/biobank

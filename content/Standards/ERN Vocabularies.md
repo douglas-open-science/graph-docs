@@ -9,6 +9,7 @@ status: active
 founded: 2017
 parent_org: European Commission / DG SANTE
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/ontology
   - domain/clinical

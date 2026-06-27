@@ -9,6 +9,7 @@ status: active
 founded: 2016
 parent_org: European Parliament and Council of the European Union
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/policy
   - domain/health

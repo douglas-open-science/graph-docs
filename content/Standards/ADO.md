@@ -7,6 +7,7 @@ status: active
 founded: 2016
 parent_org: University of Michigan / BioPortal community
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/ontology
   - domain/clinical

@@ -11,6 +11,7 @@ status: active
 founded: 1995
 parent_org: Dublin Core Metadata Initiative
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/datamodel
   - domain/multimodal

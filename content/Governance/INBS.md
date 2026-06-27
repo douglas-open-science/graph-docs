@@ -11,6 +11,7 @@ tags:
   - type/network
 
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # INBS — Infrastructures Nationales en Biologie Santé

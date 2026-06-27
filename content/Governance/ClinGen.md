@@ -7,6 +7,7 @@ status: active
 founded: 2013
 parent_org: NIH / NHGRI (National Human Genome Research Institute)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/working-group
   - domain/genomics

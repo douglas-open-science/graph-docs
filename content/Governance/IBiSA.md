@@ -12,6 +12,7 @@ tags:
   - type/network
   - domain/multimodal
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # IBiSA — Infrastructures en Biologie Santé et Agronomie

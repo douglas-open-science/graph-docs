@@ -7,6 +7,7 @@ status: active
 founded: 1998
 parent_org: HIMSS / RSNA (founding sponsors; now independent)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/working-group
   - domain/clinical

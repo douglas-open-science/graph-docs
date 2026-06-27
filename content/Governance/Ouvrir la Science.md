@@ -15,6 +15,7 @@ tags:
   - type/policy
 
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # Ouvrir la Science — French National Open Science Plan

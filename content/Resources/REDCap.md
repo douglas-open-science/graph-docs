@@ -12,6 +12,7 @@ tags:
   - type/tool
   - domain/clinical
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # REDCap — Research Electronic Data Capture

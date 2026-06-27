@@ -9,6 +9,7 @@ status: active
 founded: 2018
 parent_org: RIKEN
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/institute
   - domain/multimodal

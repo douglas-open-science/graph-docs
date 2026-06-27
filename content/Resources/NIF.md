@@ -11,6 +11,7 @@ tags:
   - type/tool
   - domain/multimodal
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # NIF — Neuroscience Information Framework
@@ -25,8 +26,6 @@ RRIDs are assigned across six resource categories:
 - Model organisms carry identifiers in the format RRID:IMSR_JAX:xxxxxx (mouse strains from JAX and other repositories).
 - Software tools and databases carry identifiers in the format RRID:SCR_xxxxxx (from SciCrunch Registry).
 - Service platforms and core facilities (e.g. imaging facilities, sequencing centres, biobanks) carry identifiers in the format RRID:SCR_xxxxxx, enabling citation of the specific facility or service used in a study.
-
-## Connections
 
 ## Resources
 - https://neuinfo.org

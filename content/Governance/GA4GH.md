@@ -6,6 +6,7 @@ website: https://www.ga4gh.org
 status: active
 founded: 2013
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/working-group
   - domain/genomics

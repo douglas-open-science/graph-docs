@@ -13,6 +13,7 @@ tags:
   - type/network
   - domain/multimodal
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # NeurATRIS
@@ -46,7 +47,7 @@ NeurATRIS provides a one-stop access model for academic and industrial researche
 ## Connections
 - nationalNodeOf: [[EATRIS]]
 - relatedTo: [[Institut de Myologie]]
-- isPartOf: [[INBS]]
+- memberOf: [[INBS]] (NeurATRIS is one of the designated Infrastructures Nationales en Biologie Santé, associated in the INBS club)
 - operatedBy: [[CEA]]
 
 ## Resources

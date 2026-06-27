@@ -6,6 +6,7 @@ website: https://quarep.org
 status: active
 founded: 2020
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/working-group
   - domain/bioimaging

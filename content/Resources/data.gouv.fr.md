@@ -9,6 +9,7 @@ status: active
 founded: 2011
 parent_org: Etalab / Direction interministérielle du numérique (DINUM)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/tool
   - domain/multimodal

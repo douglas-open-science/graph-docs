@@ -9,6 +9,7 @@ tags:
   - type/principles
   - domain/reproducibility
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # DORA — San Francisco Declaration on Research Assessment

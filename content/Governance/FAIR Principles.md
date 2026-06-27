@@ -7,6 +7,7 @@ website: https://www.go-fair.org/fair-principles/
 status: active
 founded: 2016
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/principles
 ---

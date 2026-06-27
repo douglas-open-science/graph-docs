@@ -7,6 +7,7 @@ status: active
 founded: 2002
 parent_org: European Commission / EU Member States
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/working-group
 

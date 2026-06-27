@@ -294,7 +294,9 @@ last_reviewed:          # ISO date YYYY-MM-DD; set alongside verified: true
 ## Connections
 <!-- Each line uses a predicate from the controlled vocabulary followed by a [[wikilink]].
      Predicates are camelCase for multi-word, lowercase for single-word.
-     Remove any line where no predicate from the vocabulary accurately fits. -->
+     Remove any line where no predicate from the vocabulary accurately fits.
+     If the node has no outgoing edges at all, omit this whole section
+     (heading included) — see "Edge-free nodes" in Link Discipline. -->
 - governedBy: [[Governing Body]]
 - isPartOf: [[Parent Network or Consortium]]
 
@@ -455,8 +457,8 @@ Three predicates need extra care before use, because they make strong claims:
 ### Wikilinks in body prose
 Wikilinks in the Overview and descriptive sections are permitted only when the target is a direct dependency or governance relationship intrinsic to explaining the node. A link in body prose that could be removed without making the sentence less accurate is a weak link and should be removed.
 
-### Edge-free nodes and the empty Connections heading
-Some nodes legitimately have no outgoing edges. This happens in two cases: an authority or antecedent node that other nodes point at rather than the reverse (the directionality rule keeps the reverse links off it, so [[OBO Foundry]], [[OHDSI]], [[INCF]], and [[FAIR Principles]] carry few or no outgoing edges and let backlinks carry the structure), and an alliance or umbrella whose only relationships are to its own members, already carried by those members' backlinks ([[CURE-ND]]). In both cases, still include the `## Connections` heading, left empty, with an HTML comment stating why it is edge-free. Keeping the heading present and annotated signals that the emptiness is intentional rather than an omission, and keeps the section skeleton uniform across the vault. Do not manufacture an edge to fill the section.
+### Edge-free nodes
+Some nodes legitimately have no outgoing edges. This happens in two cases: an authority or antecedent node that other nodes point at rather than the reverse (the directionality rule keeps the reverse links off it, so [[OBO Foundry]], [[OHDSI]], [[INCF]], and [[FAIR Principles]] carry few or no outgoing edges and let backlinks carry the structure), and an alliance or umbrella whose only relationships are to its own members, already carried by those members' backlinks ([[CURE-ND]]). In both cases, simply omit the `## Connections` section. The absence is self-explanatory: no section means there are no outgoing connections, and the reverse relationships are carried by backlinks from the nodes that point at this one. Do not add an empty heading or an explanatory comment, and do not manufacture an edge to fill a section. (A node that genuinely forgot its Connections section is indistinguishable from a deliberately edge-free one, this is accepted: the cost of a comment on every authority node outweighs that marginal signal, and the Isolated-nodes query in [[DATAVIEW]] surfaces zero-outlink nodes for periodic human review regardless.)
 
 ### Universal identifier and metadata infrastructure
 Identifier and metadata systems that nearly every entity is assigned by, rather than has a selective relationship with, must not be wikilinked. This covers [[ROR]], [[RRID]], [[ORCID]], [[DataCite]] DOIs, and similar. Almost every institute has a ROR ID, almost every facility and tool has an RRID, almost every dataset has a DOI. "Is identified by" is a universal property, not a relationship, and wikilinking it would make these systems accumulate an inbound edge from nearly every node, producing uninformative hub nodes that distort the graph (the same outsized-weight problem the vault avoids elsewhere).
@@ -591,7 +593,7 @@ Before publishing a new node:
 - [ ] Frontmatter is complete and valid YAML (no wikilinks in YAML values)
 - [ ] Title follows the naming convention
 - [ ] Overview is written in prose, not bullet points
-- [ ] `## Connections` section includes wikilinks to related vault nodes
+- [ ] `## Connections` section includes wikilinks to related vault nodes, or is omitted entirely if the node has no outgoing edges (see [Edge-free nodes](#edge-free-nodes))
 - [ ] All cross-references use `[[wikilinks]]` to existing vault nodes
 - [ ] `icm/uses` or `icm/participates` tag added only if substantiated
 - [ ] Node added to the relevant section of `_<Directory>.md`

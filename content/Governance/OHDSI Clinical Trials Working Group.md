@@ -8,6 +8,7 @@ status: active
 founded: 2020
 parent_org: OHDSI
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/working-group
   - domain/clinical

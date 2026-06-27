@@ -9,6 +9,7 @@ status: active
 founded: 2021
 parent_org: Chan Zuckerberg Initiative (CZI)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/tool
   - domain/genomics

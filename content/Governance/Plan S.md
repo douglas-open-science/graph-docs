@@ -6,6 +6,7 @@ website: https://www.coalition-s.org/plan_s_principles/
 status: active
 founded: 2018
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/principles
 ---

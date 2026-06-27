@@ -12,6 +12,7 @@ tags:
   - domain/neuroimaging
   - domain/clinical
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # DICOM — Digital Imaging and Communications in Medicine

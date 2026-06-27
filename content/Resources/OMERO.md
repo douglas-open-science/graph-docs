@@ -11,6 +11,7 @@ tags:
   - type/tool
   - domain/bioimaging
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # OMERO — OME Remote Objects

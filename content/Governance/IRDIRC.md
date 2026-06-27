@@ -9,6 +9,7 @@ tags:
   - type/network
   - domain/clinical
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # IRDiRC — International Rare Diseases Research Consortium

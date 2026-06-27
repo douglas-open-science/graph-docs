@@ -8,6 +8,7 @@ status: active
 founded: 1909
 parent_org: Fondation privée reconnue d'utilité publique
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/institute
   - domain/bioimaging
@@ -28,8 +29,8 @@ PICT-IBiSA (Plateforme d'Imagerie Cellulaire et Tissulaire) provides 40+ microsc
 - BioImageIT is an open-source framework for integration of image data management with analysis, developed in collaboration with France BioImaging and Inria.
 
 ## Connections
-- nationalNodeOf: [[France BioImaging]]
-- nationalNodeOf: [[Euro-BioImaging]]
+- isPartOf: [[France BioImaging]] (PICT-IBiSA is a founding constituent node of the France BioImaging infrastructure)
+- relatedTo: [[Euro-BioImaging]] (PICT-IBiSA is accessible through the Euro-BioImaging service catalogue via France BioImaging, the French national node)
 - relatedTo: [[QUAREP-LiMi]] (participates in QC and metadata working groups for microscopy)
 
 ## Resources

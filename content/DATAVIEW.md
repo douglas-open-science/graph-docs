@@ -33,10 +33,12 @@ LIMIT <n>
 | Source | Returns |
 |---|---|
 | `FROM ""` | All files in the vault |
-| `FROM "Platforms"` | All files in the `Platforms/` directory |
-| `FROM "Governance" OR "Standards"` | Files in either directory |
+| `FROM "content/Actors"` | All files in the `content/Actors/` directory |
+| `FROM "content/Governance" OR "content/Standards"` | Files in either directory |
 | `FROM #icm/uses` | Files tagged `icm/uses` |
 | `FROM #type/repository` | Files tagged `type/repository` |
+
+Note: the Obsidian vault is rooted at the repository root (`.obsidian` sits beside `content/`), so directory sources must be prefixed with `content/`. `FROM "Actors"` matches nothing; `FROM "content/Actors"` is correct.
 
 ### Fields available in this vault
 
@@ -92,13 +94,21 @@ To run a query for a specific directory, change `FROM ""` to `FROM "Platforms"` 
 
 ---
 
+## temp
+
+```dataview
+TABLE file.folder
+FROM "content/Actors" OR "content/Standards" OR "content/Resources" OR "content/Governance"
+WHERE econtains(file.lists.section, "Connections") = false AND type != "MOC"
+```
+
 ## Node count
 
 Run this query to get the current total of entity nodes before updating the number in `index.md`. It counts all files in the four entity directories and excludes MOC files (prefixed `_`), the node template, and any file tagged `type/MOC` or `type/perspective`.
 
 ```dataview
 TABLE WITHOUT ID length(rows) AS "Entity nodes"
-FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
+FROM "content/Actors" OR "content/Standards" OR "content/Resources" OR "content/Governance"
 WHERE !startswith(file.name, "_")
   AND !contains(tags, "type/MOC")
   AND !contains(tags, "type/perspective")
@@ -111,23 +121,13 @@ GROUP BY true
 
 ## Maintenance queries
 
-### Nodes with wikilinked identifiers
-
-```dataview
-LIST
-WHERE contains(file.outlinks, link("ROR"))
-   OR contains(file.outlinks, link("RRID"))
-   OR contains(file.outlinks, link("ORCID"))
-   OR contains(file.outlinks, link("DataCite"))
-```
-
 ### Unverified nodes
 
 Nodes where `verified` is absent or `false`. Review against primary sources before setting `verified: true`.
 
 ```dataview
 TABLE tags, last_reviewed
-FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
+FROM "content/Actors" OR "content/Standards" OR "content/Resources" OR "content/Governance"
 WHERE (!verified OR verified = false) AND type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.name ASC
 ```
@@ -140,7 +140,7 @@ Nodes where `verified: true` but `last_reviewed` is absent. The template ties th
 
 ```dataview
 TABLE tags
-FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
+FROM "content/Actors" OR "content/Standards" OR "content/Resources" OR "content/Governance"
 WHERE verified = true AND !last_reviewed AND type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.name ASC
 ```
@@ -151,7 +151,7 @@ SORT file.name ASC
 
 ```dataview
 TABLE tags
-FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
+FROM "content/Actors" OR "content/Standards" OR "content/Resources" OR "content/Governance"
 WHERE !website AND type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.name ASC
 ```
@@ -164,7 +164,7 @@ Nodes with a `last_reviewed` date older than one year. Nodes without `last_revie
 
 ```dataview
 TABLE last_reviewed, tags
-FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
+FROM "content/Actors" OR "content/Standards" OR "content/Resources" OR "content/Governance"
 WHERE last_reviewed AND date(last_reviewed) < date(today) - dur(365 days)
 SORT last_reviewed ASC
 ```
@@ -177,7 +177,7 @@ Nodes with no wikilinks — likely missing a `## Connections` section or not yet
 
 ```dataview
 TABLE tags
-FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
+FROM "content/Actors" OR "content/Standards" OR "content/Resources" OR "content/Governance"
 WHERE length(file.outlinks) = 0 AND type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.name ASC
 ```
@@ -190,7 +190,7 @@ Coverage distribution across data domains.
 
 ```dataview
 TABLE length(rows) AS count
-FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
+FROM "content/Actors" OR "content/Standards" OR "content/Resources" OR "content/Governance"
 WHERE any(tags, (t) => startswith(t, "domain/"))
 FLATTEN filter(tags, (t) => startswith(t, "domain/")) AS tag
 GROUP BY tag
@@ -203,7 +203,7 @@ SORT length(rows) DESC
 
 ```dataview
 TABLE length(rows) AS count
-FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
+FROM "content/Actors" OR "content/Standards" OR "content/Resources" OR "content/Governance"
 WHERE any(tags, (t) => startswith(t, "type/")) AND !contains(tags, "type/MOC") AND !contains(tags, "type/perspective")
 FLATTEN filter(tags, (t) => startswith(t, "type/") AND t != "type/MOC" AND t != "type/perspective") AS tag
 GROUP BY tag
@@ -218,7 +218,7 @@ Governance nodes carrying a type that belongs in a different directory (`type/co
 
 ```dataview
 TABLE tags
-FROM "Governance"
+FROM "content/Governance"
 WHERE any(tags, (t) => contains(["type/consortium", "type/institute", "type/biobank", "type/facility", "type/tool", "type/repository"], t))
   AND !contains(tags, "type/MOC")
   AND !startswith(file.name, "_")
@@ -243,7 +243,7 @@ SORT file.name ASC
 
 ```dataview
 TABLE file.mtime AS modified, tags
-FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
+FROM "content/Actors" OR "content/Standards" OR "content/Resources" OR "content/Governance"
 WHERE type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.mtime DESC
 LIMIT 20

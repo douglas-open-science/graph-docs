@@ -11,6 +11,7 @@ tags:
   - type/tool
   - domain/neuroimaging
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # XNAT — Extensible Neuroimaging Archive Toolkit

@@ -7,6 +7,7 @@ status: active
 founded: 2015
 parent_org: Allen Institute for Brain Science / NIH BRAIN Initiative
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/working-group
   - domain/electrophysiology

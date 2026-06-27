@@ -8,6 +8,7 @@ status: active
 founded: 1999
 parent_org: openEHR Foundation
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/datamodel
   - domain/clinical

@@ -12,6 +12,7 @@ tags:
   - type/policy
 
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # ANR Open Science Policy

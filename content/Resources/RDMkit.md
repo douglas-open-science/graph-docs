@@ -8,6 +8,7 @@ status: active
 founded: 2021
 parent_org: ELIXIR Europe
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/tool
   - domain/multimodal

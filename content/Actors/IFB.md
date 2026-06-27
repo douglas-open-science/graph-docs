@@ -14,6 +14,7 @@ tags:
   - type/network
   - domain/multimodal
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # IFB — Institut Français de Bioinformatique (ELIXIR-FR)

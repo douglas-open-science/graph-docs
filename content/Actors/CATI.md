@@ -12,6 +12,7 @@ tags:
   - type/facility
   - domain/neuroimaging
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # CATI — Centre d'Acquisition et de Traitement des Images

@@ -8,6 +8,7 @@ status: active
 founded: 2019
 parent_org: Ministère de l'Enseignement Supérieur et de la Recherche (MESR)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/tool
 

@@ -12,6 +12,7 @@ tags:
   - type/repository
   - domain/multimodal
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # Recherche Data Gouv
@@ -36,7 +37,6 @@ Metadata is harvested by [[EOSC]] via DCAT-AP, making French research datasets d
 ## Connections
 - isPartOf: [[data.gouv.fr]]
 - implements: [[Dataverse]] (the national repository runs on the Dataverse platform)
-- nationalNodeOf: [[IFB]]
 - implements: [[DCAT]] (catalogue metadata is published as DCAT / DCAT-AP for EOSC harvesting)
 - recommendedBy: [[Ouvrir la Science]] (the recommended national deposit destination fulfilling the FAIR data pillar of the French national open science plan)
 - relatedTo: [[OPIDoR]] (DMP OPIDoR links directly to Recherche Data Gouv as the recommended deposit destination)

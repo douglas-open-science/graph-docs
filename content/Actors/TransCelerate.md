@@ -7,6 +7,7 @@ status: active
 founded: 2012
 parent_org: Independent non-profit industry consortium
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/consortium
   - domain/clinical

@@ -7,6 +7,7 @@ status: active
 founded: 2016
 parent_org: EMBL-EBI / University of Dundee / OME Consortium
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/repository
   - domain/bioimaging

@@ -6,6 +6,7 @@ status: active
 founded: 2018
 parent_org: Volunteer-run (founded at University of Oxford)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/working-group
   - domain/reproducibility
@@ -19,6 +20,9 @@ ReproducibiliTea is a grassroots journal club initiative for open and reproducib
 
 ## Model and Activities
 Each local chapter selects papers broadly relevant to research improvement and the replication crisis and discusses them in regular informal meetings. The model is intentionally lightweight: materials are freely available and adaptable, and chapters run independently without central coordination beyond the shared framework. ReproducibiliTea also produces a podcast highlighting open research work by early career researchers. National reproducibility networks within [[GFRN]] use ReproducibiliTea chapters as a community engagement mechanism.
+
+## Connections
+- relatedTo: [[GFRN]] (national reproducibility networks affiliated with GFRN use ReproducibiliTea chapters as a community engagement mechanism)
 
 ## Resources
 - https://reproducibilitea.org

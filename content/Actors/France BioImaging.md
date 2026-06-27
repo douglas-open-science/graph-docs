@@ -12,6 +12,7 @@ tags:
   - type/network
   - domain/bioimaging
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # France BioImaging (FBI)
