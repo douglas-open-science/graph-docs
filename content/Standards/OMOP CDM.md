@@ -13,6 +13,7 @@ tags:
   - domain/clinical
   - domain/health
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # OMOP CDM — Observational Medical Outcomes Partnership Common Data Model
@@ -42,7 +43,7 @@ The OMOP CDM organises clinical data into domain tables. Each domain maps source
 
 ## Connections
 - governedBy: [[OHDSI]]
-- endorsedBy: [[EHDS]]
+- recommendedBy: [[EHDS]]
 - implements: [[SNOMED CT]]
 - implements: [[LOINC]]
 - implements: [[ICD-10]]

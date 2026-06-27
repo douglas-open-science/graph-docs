@@ -424,6 +424,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Integritetsskyddsmyndigheten | [[IMY]] |
 | IMY | [[IMY\|Integritetsskyddsmyndigheten]] |
 | INCF | [[INCF\|International Neuroinformatics Coordinating Facility]] |
+| INDI | [[INDI\|International Neuroimaging Data-sharing Initiative]] |
 | INM | [[INM Jülich\|Institut für Neurowissenschaften und Medizin]] |
 | INM Jülich | [[INM Jülich]] |
 | Institut für Neurowissenschaften und Medizin | [[INM Jülich]] |
@@ -441,6 +442,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | International Brain Laboratory | [[IBL]] |
 | International Brain Research Organization | [[IBRO]] |
 | International Classification of Diseases, 10th Revision | [[ICD-10]] |
+| International Neuroimaging Data-sharing Initiative | [[INDI]] |
 | International Classification of Diseases, 11th Revision | [[ICD-11]] |
 | International Classification of Diseases for Oncology, 3rd Edition | [[ICD-O-3]] |
 | International Neuroinformatics Coordinating Facility | [[INCF]] |
@@ -488,6 +490,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | MNI | [[MNI\|Montreal Neurological Institute-Hospital]] |
 | MONDO | [[MONDO\|Monarch Disease Ontology]] |
 | Monarch Disease Ontology | [[MONDO]] |
+| Monarch | [[Monarch Initiative]] |
+| Monarch Initiative | [[Monarch Initiative]] |
 | Montreal Neurological Institute | [[MNI]] |
 | Montreal Neurological Institute-Hospital | [[MNI]] |
 | Mount Sinai Neuroscience | [[Mount Sinai Neuroscience]] |
@@ -770,6 +774,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | TVB | [[The Virtual Brain]] |
 | UBERON | [[UBERON\|Uber Anatomy Ontology]] |
 | Uber Anatomy Ontology | [[UBERON]] |
+| uPheno | [[uPheno\|Unified Phenotype Ontology]] |
+| Unified Phenotype Ontology | [[uPheno]] |
 | UK Biobank | [[UK Biobank]] |
 | UK Dementia Research Institute | [[UK DRI]] |
 | UK DRI | [[UK DRI\|UK Dementia Research Institute]] |

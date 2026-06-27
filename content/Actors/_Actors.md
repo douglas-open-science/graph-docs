@@ -67,6 +67,7 @@ This index covers entities with institutional identity: research institutes, mul
 - [[IBL]] (International Brain Laboratory) operates a fully open data and code model, with its Brain Wide Map dataset archived on [[DANDI Archive]] in [[NWB]] format.
 - [[Lifelines]] is a three-generation Dutch population cohort and biobank enrolling approximately 167,000 participants, a founding partner of BBMRI-NL, with genomics data via [[EGA]].
 - [[Mission Lucidity]] is a Belgian neurotechnology research consortium (imec, KU Leuven, VIB, UZ Leuven) focused on decoding neurodegenerative diseases.
+- [[Monarch Initiative]] is an international consortium integrating gene, disease, and phenotype data across species, producing the disease ontology [[MONDO]], the cross-species phenotype framework [[uPheno]], and co-developing the [[HPO]].
 - [[Netherlands Brain Bank]] (NBB) is an independent non-profit Dutch brain tissue biobank established in 1985, distributing postmortem brain tissue and neuropathological records to researchers worldwide under an open access policy.
 - [[NIH BRAIN Initiative]] is the primary US funder of open neuroscience data infrastructure, including [[DANDI Archive]] and the [[NWB]] data sharing mandate.
 - [[NKI-RS]] is a community-ascertained open-science lifespan neuroimaging sample (ages 6–85), continuously expanding with approximately 1,400 participants as of 2024, distributed via [[OpenNeuro]].

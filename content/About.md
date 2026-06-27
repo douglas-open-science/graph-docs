@@ -170,9 +170,7 @@ graph TD
 ## Example: Europe as structure
 
 - The graph's edges record dependence: pointing up to authorities or standards it relies on
-- Drawn that way, European open neuroscience is several disconnected fragments
-- Open science, health sovereignty, and the neuroscience platform share no common root
-- Nobody designed the continent's landscape as a whole, and the dependencies show it
+- European open neuroscience has no common root: it is not designed as a whole
 
 ```mermaid
 graph BT
@@ -321,7 +319,7 @@ graph TD
 ## Example: Multimodal data & HED
 
 - Data can be combined based on meaningful events, such as stimuli or responses
-- Encoding these events for interoperability requires a event vocabulary 
+- Encoding these events for interoperability requires an event vocabulary 
 - **HED** provides such vocabulary, which is supported in community data standards
 
 ```mermaid
@@ -343,7 +341,7 @@ graph TD
 
 ## Example: Ontologies (1/4) — anatomy, cells, and molecules
 
-- Ontologies name what a dataset is about, where metadata describes how it is structured
+- Ontologies name what a dataset is about, metadata describes how it is structured
 - Each ontology covers a different kind of biological thing and links to the next
 - Cell type sits in anatomy, performs molecular functions, which act on chemicals
 
@@ -601,11 +599,10 @@ graph TD
 
 ## How it is built and run
 
-- Plain text and open tooling, transferable by design
-- Maintainer writes notes in Obsidian; Claude structures them
-- Maintainer curates in VS Code — the human gate before commit
-- GitLab → Quartz → Pages → Matomo
-- The git diff at each commit is the final review surface
+- Plain text and open tooling, fully transferable by design
+- Maintainer writes notes in Obsidian, Claude structures and completes them
+- Maintainer curates in VS Code using Git
+- Site build with Quartz, hosted on Gitlab Pages, with Matomo analytics
 
 ```mermaid
 graph TD
@@ -624,7 +621,7 @@ graph TD
 > [!note]
 > Openneuroscience Graph is build and maintained by me (Stephen Whitmarsh). I build a system that works for me, allows me to maintain and scale this work, while anticipating future contributions and maintenance by the community. The following is therefor written in the first-person, but I explain it because it might be useful for you - as future contributor - as well.
 >
-> I carry Obsidian with when I can, or write directly - or a fast as possible - in TODO.md in basic markdown forward. These are my notes. I've installed Claude MCP, so that it can directly read and write within the vault. I then use it to scope and evaluate new notes and harmonize formatting. The end result is structured nodes in the real vault format, including the YAML frontmatter. Through git integration in Visual Studio Code, it is easy for me to review and curates the new nodes or edits, often rephrasingor adjusting, performing further scoping etc. When I am ready, I commit to GitLab. From there the site is automatically build with Quartz, hosted through GitLab Pages, and measured with Matomo (no cookies). For more details see CONTRIBUTING.md.
+> I use Obsidian when I can, or write directly in TODO.md. I've installed Claude MCP, so that it can directly read and write within the vault. I then use it to scope and evaluate new notes and harmonize formatting. The end result is structured in the real vault format, including the YAML frontmatter. Through git integration in Visual Studio Code, it is easy for me to review, curate and validate new nodes. From each commit the site is automatically build with Quartz, hosted through GitLab Pages, and measured with Matomo (no cookies). For more details see CONTRIBUTING.md.
 >
 > Because everything (vault and the build) is shared in Git, any maintainer, on any machine, can clone or pull the vault. 
 >
@@ -640,7 +637,7 @@ graph TD
 - Contribution via GitLab or email: stephenwhitmarsh@proton.me
 
 > [!note]
-> The database and code are part of the open neuroscience ecosystem itself, and effort is keep it Findable, Accessible, Interoperable and Reusable. This is important because standards, tools and actors all change continuously. Contributions, corrections, and suggestions are therefore essential, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
+> The database and code are part of the open neuroscience ecosystem itself, and effort is keep it [[FAIR Principles|FAIR]]. This is important because standards, tools and actors all change continuously. Contributions, corrections, and suggestions are therefore essential, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
 
 ## Citing
 Creating and maintaining this resource requires real time and effort, so please acknowledge this in your work by citing: Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20741803. Open Neuroscience Graph is also registered in [[FAIRsharing]] (https://fairsharing.org/8243), [[bio.tools]] (https://bio.tools/open_neuroscience_graph), and via w3id (https://w3id.org/openneuroscience/graph).

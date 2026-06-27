@@ -48,6 +48,7 @@ Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related 
 - [[AfNiA]] (African Neuroimaging Archive) is a [[CAMERA]] initiative building an open archive of annotated brain MRI from across Africa, beginning in Nigeria, currently in development with its first datasets publicly released.
 - [[C-BIG]] is the Montreal Neurological Institute's open science repository for clinical, neuroimaging, genomic, and biospecimen data, built on [[LORIS]] and part of [[TOSI]].
 - [[EBRAINS]] is the EU brain research infrastructure supporting [[BIDS]], [[NWB]], and [[openMINDS]], with brain atlas services and simulation environments.
+- [[INDI]] (International Neuroimaging Data-sharing Initiative) is a Child Mind Institute programme releasing open neuroimaging collections such as ABIDE, ADHD-200, and CoRR.
 - [[NEMAR]] is an open-access EEG, MEG, and iEEG data portal that automatically mirrors datasets from [[OpenNeuro]] and adds HPC processing via the Neuroscience Gateway.
 - [[NeuroVault]] hosts unthresholded statistical maps, parcellations, and atlases and enables meta-analysis workflows.
 - [[Neurosynth]] is a platform for large-scale automated fMRI meta-analysis, mapping activation coordinates to [[Cognitive Atlas]] terms.

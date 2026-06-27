@@ -41,7 +41,7 @@ French open science policy ([[Ouvrir la Science]], [[ANR Open Science Policy]]) 
 
 ## Connections
 - relatedTo: [[EOSC]] (EOSC is the operational implementation of EC open science policy)
-- relatedTo: [[Plan S]] (the EC co-leads cOAlition S and drives the Plan S immediate-open-access requirement)
+- memberOf: [[cOAlition S]] (the EC co-leads the coalition. Horizon Europe grant conditions implement Plan S)
 - relatedTo: [[EHDS]] (EC Open Science Policy provides the regulatory framework underpinning EHDS health data rules)
 
 ## Resources

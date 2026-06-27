@@ -50,7 +50,8 @@ Standards, repositories, and governance by type of research data, aligned with t
 Cross-cutting open science practices and domain-specific research contexts.
 
 - [[Clinical Trials]]: regulatory data standards, mandatory trial registration, and individual patient data sharing for clinical research.
-- [[Data Description and Discoverability]]: metadata vocabularies, ontologies, and persistent identifiers for findable and interoperable research data.
+- [[Data Discoverability]]: metadata standards, persistent identifiers, and registries for findable and locatable research data.
+- [[Ontologies]]: the controlled vocabularies that describe what neuroscience data records about the world, from anatomy and cell type to phenotype and disease.
 - [[Open access publishing]]: the routes, licences, policies, and infrastructure for making publications openly available, from Plan S and research-assessment reform to repositories and journal vetting.
 - [[Health]]: the regulatory constraints on health data, the access models used in practice, and the interoperability standards that enable secondary use for research.
 - [[Preclinical and animal research]]: the shared and distinct open-data infrastructure for animal neuroscience, the major open animal datasets, and the coverage gaps that remain.

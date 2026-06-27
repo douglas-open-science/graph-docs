@@ -7,6 +7,7 @@ status: active
 founded: 2021
 parent_org: McGill University / CONP / ReproNim
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/tool
   - domain/multimodal
@@ -16,29 +17,17 @@ tags:
 # Neurobagel
 
 ## Overview
-Neurobagel is an open-source ecosystem of tools for federated neuroscience cohort discovery across decentralised BIDS datasets. Developed at McGill University in collaboration with [[CONP]] and [[ReproNim]], it enables participant-level cohort search across multiple institutions simultaneously, without centralising data or requiring data transfer. Each participating institution deploys a local Neurobagel node. The federation API aggregates query results across all nodes while data files remain under local custody and governance.
+Neurobagel is an open-source ecosystem for federated neuroscience cohort discovery across decentralised BIDS datasets. Developed at McGill University with [[CONP]] and [[ReproNim]], it lets researchers search for matching participants across many institutions at once without centralising data: each institution self-hosts a node holding a knowledge graph of harmonised participant-level metadata, and a central federation API aggregates query results across all nodes while the data files stay under local custody.
 
-## Architecture
-Neurobagel uses a hub-and-spoke federated model, in which many local nodes (the spokes) answer a query coordinated through a central API (the hub). Each institution deploys a Neurobagel node (self-hosted in a software container) containing a knowledge graph of harmonised participant-level metadata. The federation API (federate.neurobagel.org) aggregates queries across all public nodes simultaneously. The query tool (query.neurobagel.org) provides a web interface for defining cohort criteria and retrieving matching participant lists.
+## Standards
+Phenotypic data is annotated following [[BIDS]] conventions and [[NIDM]] terms, with [[SNOMED CT]] as the controlled vocabulary for diagnosis, and is represented as JSON-LD knowledge graphs. A [[DataLad]] backend supports imaging data download from participating nodes. The companion package Nipoppy, which standardises neuroimaging pipeline tracking, produces Neurobagel-ready metadata, giving a path from raw data curation to federated discovery.
 
-## Data Model and Standards
-- Phenotypic data is annotated using [[BIDS]] conventions and [[NIDM]] terms.
-- Controlled vocabularies include [[SNOMED CT]] for diagnosis, with age, sex, and imaging modality standardised from BIDS.
-- Linked data representation uses JSON-LD and knowledge graphs.
-- The DataLad backend supports imaging data download from participating nodes.
-
-## Public Nodes
-As documented in the [public nodes guide](https://neurobagel.org/user_guide/public_nodes/), three public nodes are currently available:
-- OpenNeuro provides a growing subset of OpenNeuro datasets annotated by the community.
-- INDI provides public datasets from the International Neuroimaging Data-sharing Initiative.
-- Quebec Parkinson Network provides federated access for discovery only, with no participant-level details or data download.
-
-## Companion Tool: Nipoppy
-Nipoppy is a Python package that extends [[BIDS]] for managing neuroimaging pipeline tracking and curation. It standardises the management and monitoring of neuroimaging data processing workflows, producing Neurobagel-ready metadata as output. The Neurobagel+Nipoppy stack provides a complete pipeline from raw data curation to federated discovery.
+## Public nodes
+Three public nodes are currently queryable: an [[OpenNeuro]] node holding a growing community-annotated subset of its datasets, an [[INDI]] node holding public datasets including the CoRR collection, and a Quebec Parkinson Network node that returns discovery results only. The network continues to add institutional nodes.
 
 ## Connections
-- extends: [[BIDS]]
-- extends: [[NIDM]]
+- relatedTo: [[BIDS]] (Neurobagel annotates phenotypic data following BIDS conventions and exports BIDS-compliant data dictionaries)
+- relatedTo: [[NIDM]] (the Neurobagel annotation schema was developed with the NIDM community and uses NIDM terms)
 - implements: [[DataLad]]
 
 ## Resources

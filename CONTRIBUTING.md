@@ -282,6 +282,10 @@ last_reviewed:          # ISO date YYYY-MM-DD; set alongside verified: true
 
 ## [Optional descriptive section]
 <!-- e.g. "## Scope", "## Services", "## Infrastructure"
+     Only add a section that does a job the Overview cannot: enumerate a set,
+     disambiguate a boundary, or record something a reader acts on. Do not add
+     sections that narrate history or sub-structure. See "Body sections beyond
+     the Overview" below.
      Write as continuous prose, or use bullet lists where items are parallel
      and independently meaningful (e.g. a list of outputs, tools, or policy
      requirements). All bullet items must be complete sentences. Do not use
@@ -298,6 +302,15 @@ last_reviewed:          # ISO date YYYY-MM-DD; set alongside verified: true
 - https://primary-website.org
 <!-- Add DOIs or documentation portals where available. -->
 ```
+
+### Body sections beyond the Overview
+The Overview is a short orientation, not the whole node. Nodes may carry additional H2 sections, and for many entities they improve readability: a heading and a list are clearer than a dense paragraph. But additional sections are where the vault drifts from a reference into an encyclopedia, so each one must earn its place by doing a job the Overview structurally cannot. A section is justified when it does one of the following:
+
+- **It enumerates a set.** The Overview is prose and cannot cleanly hold a list of parallel items: the modalities a standard covers, the tools a body ships, the requirements a policy imposes. When the entity genuinely has such a set, a section holding it does work prose cannot, and a list is more readable than a sentence. (BIDS *Scope*, the OHDSI tool table.)
+- **It disambiguates a boundary the reader would otherwise get wrong.** Some sections exist because without them the reader misplaces the entity: how a data model relates to the terminologies that fill it, why NWB is a datamodel and not a fileformat, what a profiling body does versus the standards it profiles. These prevent error rather than add colour.
+- **It records something operationally load-bearing.** A reader acts on this: the access model for a biobank, the deposit route for a repository, the specific obligations a policy imposes. It is the difference between describing the entity and equipping someone to deal with it.
+
+A section fails, and the node is drifting, when it **narrates rather than serves**: an institutional history, a list of sub-programmes, the evolution of an organisation. The test is not length and not topic but whether a present reader needs the section to understand or use the entity. History is admissible only when it pays its way in present-tense usefulness. A version change that alters what a reader must do today (the standard moved, the previous form is no longer compliant) is operative information and belongs; a chronicle of how the entity reached its current form is narration and does not. When in doubt, ask: would this section still be worth reading by someone who only wants to understand what the entity is and what to do about it? If it answers that, keep it. If it only completes the record, cut it.
 
 ---
 
@@ -442,6 +455,9 @@ Three predicates need extra care before use, because they make strong claims:
 ### Wikilinks in body prose
 Wikilinks in the Overview and descriptive sections are permitted only when the target is a direct dependency or governance relationship intrinsic to explaining the node. A link in body prose that could be removed without making the sentence less accurate is a weak link and should be removed.
 
+### Edge-free nodes and the empty Connections heading
+Some nodes legitimately have no outgoing edges. This happens in two cases: an authority or antecedent node that other nodes point at rather than the reverse (the directionality rule keeps the reverse links off it, so [[OBO Foundry]], [[OHDSI]], [[INCF]], and [[FAIR Principles]] carry few or no outgoing edges and let backlinks carry the structure), and an alliance or umbrella whose only relationships are to its own members, already carried by those members' backlinks ([[CURE-ND]]). In both cases, still include the `## Connections` heading, left empty, with an HTML comment stating why it is edge-free. Keeping the heading present and annotated signals that the emptiness is intentional rather than an omission, and keeps the section skeleton uniform across the vault. Do not manufacture an edge to fill the section.
+
 ### Universal identifier and metadata infrastructure
 Identifier and metadata systems that nearly every entity is assigned by, rather than has a selective relationship with, must not be wikilinked. This covers [[ROR]], [[RRID]], [[ORCID]], [[DataCite]] DOIs, and similar. Almost every institute has a ROR ID, almost every facility and tool has an RRID, almost every dataset has a DOI. "Is identified by" is a universal property, not a relationship, and wikilinking it would make these systems accumulate an inbound edge from nearly every node, producing uninformative hub nodes that distort the graph (the same outsized-weight problem the vault avoids elsewhere).
 
@@ -516,6 +532,12 @@ The graph is published as a citable, discoverable research output, and the facts
 - [ ] Exception: Connections and Resources sections
 
 Bullets are appropriate when items are parallel and independently meaningful (a list of tools, policy requirements, or outputs). Continuous prose is appropriate when items have logical flow or are better understood as a connected argument. Readability governs the choice — do not convert scannable parallel bullets into a single dense sentence, and do not fragment connected reasoning into isolated bullets.
+
+**Body sections beyond the Overview**
+- [ ] Each additional H2 section does a job the Overview cannot: enumerates a set, disambiguates a boundary the reader would misjudge, or records something operationally load-bearing
+- [ ] No section narrates institutional history, sub-programme evolution, or origin story for its own sake
+- [ ] Any historical or versioning detail present is operative (it changes what a reader must do now), not a record of how the entity reached its current form
+- [ ] The test applied to each section: would it be worth reading by someone who only wants to know what the entity is and what to do about it
 
 ### Accuracy
 

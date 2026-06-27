@@ -106,3 +106,4 @@ Ontologies and reference resources for classifying diseases, annotating phenotyp
 - [[NBO]] (Neurobehavior Ontology) describes behavioural phenotypes in both humans and model organisms.
 - [[OMIM]] (Online Mendelian Inheritance in Man) is a curated compendium of gene-disease relationships, identified by MIM numbers.
 - [[ORDO]] (Orphanet Rare Disease Ontology) is the European standard classification for rare neurological diseases.
+- [[uPheno]] (Unified Phenotype Ontology) integrates [[HPO]], [[MP]], and other species-specific phenotype ontologies into a single cross-species representation, developed within the [[Monarch Initiative]].

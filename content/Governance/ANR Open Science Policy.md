@@ -21,6 +21,7 @@ The Agence Nationale de la Recherche (ANR) is France's main public research fund
 
 ## Connections
 - implements: [[Ouvrir la Science]]
+- memberOf: [[cOAlition S]] (ANR is a co-founder and member. Its grant conditions implement Plan S)
 - relatedTo: [[FAIR Principles]] (ANR mandates FAIR data deposit for all funded projects)
 - relatedTo: [[Recherche Data Gouv]] (mandated deposit platform for ANR-funded research data)
 - relatedTo: [[OPIDoR]] (DMP tool for ANR-funded projects)

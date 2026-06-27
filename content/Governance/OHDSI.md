@@ -44,6 +44,9 @@ OHDSI coordinates multi-database **network studies** — analytical studies that
 ### Phenotype Library
 OHDSI maintains an open **Phenotype Library** of validated ATLAS cohort definitions for hundreds of clinical conditions, enabling researchers to reuse rigorously validated phenotype algorithms for disease cohorts.
 
+## Connections
+<!-- Intentionally empty: [[OMOP CDM]] points at OHDSI (governedBy), so the relationship is carried by backlink. -->
+
 ## Resources
 - https://ohdsi.org
 - https://ohdsi.github.io/Hades/ (HADES R packages documentation)

@@ -21,8 +21,6 @@ cOAlition S membership includes major European and international research funder
 
 ## Connections
 - operatedBy: [[Science Europe]]
-- relatedTo: [[ANR Open Science Policy]] (ANR is a cOAlition S member funder; Plan S is embedded in ANR open science requirements)
-- relatedTo: [[EC Open Science Policy]] (the European Commission and ERC are cOAlition S founding members)
 
 ## Resources
 - https://www.coalition-s.org

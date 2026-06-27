@@ -125,6 +125,17 @@ Depositing data in a repository counts as `registeredIn` when it results in a ci
 
 When no predicate fits and the relationship is weak, leave the link out rather than weaken the graph with an uninformative edge.
 
+#### Adopting, aligning with, or advocating a standard or framework
+
+A recurring case needs its own rule: an entity that adopts, aligns with, operates under, or advocates a standard, policy, or framework, without it being a hard technical dependency, a governance relationship, or a formal membership. There is no dedicated predicate for this, by design, since adding one would break the rule that every predicate maps to an established vocabulary. Route each case to the predicate that already fits:
+
+- A hard technical use of the target (deployed on it, runs its software, cannot function without it) is `implements` or `requires`.
+- A formal member of the body is `memberOf`, and a structural sub-unit is `isPartOf`.
+- Mere compliance with a near-universal norm (adhering to FAIR, operating under a broad open-science policy that applies to a whole sector) is not an edge at all. It fails the consistency test in CONTRIBUTING (nearly every node would carry it), so it is recorded in prose, not the graph.
+- A genuine, selective alignment that is none of the above is `relatedTo` with a bracket note naming the alignment, for example `relatedTo: [[FAIR Principles]] (builds its data model on FAIR)`. The note carries what a dedicated predicate would have, and reserves `relatedTo` for relationships specific enough to be worth recording.
+
+The test for the last two is the consistency test: if the alignment, applied consistently, would appear on nearly every node of the same kind, it is a universal property and belongs in prose. If it is selective, the annotated `relatedTo` records it.
+
 ---
 
 ## ICM tags
