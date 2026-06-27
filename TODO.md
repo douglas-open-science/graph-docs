@@ -22,8 +22,6 @@ See `CONTRIBUTING.md` for the editing workflow, pre-edit gate, link discipline, 
 
 ## Open items
 
-The full A–P vault audit pass is complete; closed items live in git history. The letter labels below (G, H, J, K, L, M) refer to the original audit sections for traceability. Everything here is live, actionable, or parked behind a trigger.
-
 - [ ] **FAIRsharing identifier.** Submission made, identifier not yet assigned. Confirm the ID once issued and add it to the `index.md` Citing section alongside the existing Zenodo, bio.tools, and w3id entries.
 - [ ] **Zenodo record w3id path.** On the Zenodo deposit, update the description text and Related works field to use the confirmed namespace https://w3id.org/openneuroscience/graph (the record currently shows the older https://w3id.org/openneuroscience). One-line consistency fix.
 - [ ] **Publishing DCAT metadata.** The graph already carries DCAT relationships in prose (in node `## Connections` sections, e.g. [[Recherche Data Gouv]] `implements: [[DCAT]]`), so the catalogue structure exists in human-readable form. Decide whether and how to *emit* machine-harvestable DCAT (or schema.org / RO-Crate) for the graph itself, so it can be harvested by registries (EOSC, FAIRsharing, re3data) rather than only registered manually. Open question: generate a DCAT/RDF serialisation as a Quartz build step, or maintain a separate catalogue export. Decide before any claim that the graph is machine-harvestable; for now the registrations ([[FAIRsharing]] 8243, [[bio.tools]], w3id, Zenodo DOI) are the discoverability surface.
