@@ -7,6 +7,7 @@ status: active
 founded: 2022
 parent_org: World Health Organization (WHO)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/ontology
   - domain/clinical

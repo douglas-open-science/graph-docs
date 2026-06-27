@@ -7,6 +7,7 @@ status: active
 founded: 2018
 parent_org: VIB / KU Leuven / UZ Leuven / imec
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/consortium
   - domain/clinical

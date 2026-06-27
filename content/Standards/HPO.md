@@ -7,6 +7,7 @@ status: active
 founded: 2008
 parent_org: The Jackson Laboratory / Monarch Initiative
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/ontology
   - domain/genomics

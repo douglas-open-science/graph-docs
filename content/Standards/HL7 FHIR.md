@@ -10,6 +10,7 @@ status: active
 founded: 2014
 parent_org: HL7 International
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/datamodel
   - domain/clinical

@@ -13,6 +13,7 @@ tags:
   - type/fileformat
   - domain/genomics
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # FASTQ — Raw Sequencing Read Format

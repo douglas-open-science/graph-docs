@@ -9,6 +9,7 @@ status: active
 founded: 2009
 parent_org: National Center for Biotechnology Information (NCBI) / NIH
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/repository
   - domain/genomics

@@ -7,6 +7,7 @@ status: active
 founded: 2019
 parent_org: UCSD Swartz Center for Computational Neuroscience / Stanford University
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/repository
   - domain/neuroimaging

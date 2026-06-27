@@ -7,6 +7,7 @@ status: active
 founded: 2009
 parent_org: OBO Foundry / NBO Consortium
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/ontology
   - domain/behavior

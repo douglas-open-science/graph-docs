@@ -12,6 +12,7 @@ tags:
   - domain/clinical
   - domain/health
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # LOINC — Logical Observation Identifiers Names and Codes

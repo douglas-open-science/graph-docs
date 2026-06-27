@@ -11,6 +11,7 @@ tags:
   - type/ontology
   - domain/clinical
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # MedDRA — Medical Dictionary for Regulatory Activities

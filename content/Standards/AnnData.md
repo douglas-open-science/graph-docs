@@ -9,6 +9,7 @@ status: active
 founded: 2017
 parent_org: Theislab / Helmholtz Munich / Broad Institute
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/datamodel
   - type/fileformat

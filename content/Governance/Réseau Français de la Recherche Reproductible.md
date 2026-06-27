@@ -9,8 +9,8 @@ website: https://www.recherche-reproductible.fr
 status: active
 founded: 2023
 parent_org: Independent (informal national network, supported by the French Ministry of Higher Education and Research)
-verified: false
-last_reviewed: 2026-06-17
+verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/network
   - domain/reproducibility

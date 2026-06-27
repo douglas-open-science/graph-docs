@@ -8,6 +8,7 @@ status: active
 founded: 2004
 parent_org: OBO Foundry
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/ontology
   - domain/genomics

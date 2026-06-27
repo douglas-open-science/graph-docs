@@ -386,7 +386,7 @@ graph TD
 ```
 
 > [!note]
-> You will here certain terms being use a lot, sometimes seemingly interchangable - which they are not. We will use the example of describing a jaguar to explain these terms.
+> You will hear certain terms being used a lot, sometimes seemingly interchangeable, which they are not. We will use the example of describing a jaguar to explain these terms.
 >
 > A **vocabulary** is an agreed list of approved words, so everyone writes `jaguar` and nobody writes `panther` for the same animal. A **thesaurus** adds a little structure on top: it records that `jaguar` sits under `big cat` and is related to `Panthera`, without saying exactly how. An **ontology** does say how: a jaguar *is a* kind of `Panthera` and *preys on* `capybara`. Because each link has a stated meaning, software can follow it and reason about it. The `located in`, `performs`, and `acts on` links in the diagrams ahead are exactly this kind of stated relationship, which is why those resources are ontologies and not just lists.
 >
@@ -396,7 +396,7 @@ graph TD
 
 ---
 
-## Example: Ontologies — from biology to the clinic
+## Ontologies: from biology to the clinic
 
 - Biology gives rise to traits, traits define diseases, diseases are recorded as diagnoses
 - A disease can be matched from the genetics that underlie it to the code a clinician enters
@@ -418,7 +418,6 @@ graph TD
 ---
 
 ## Example: Ontologies (1/4) — biology: anatomy, cells, and molecules
-
 
 - Each ontology covers a distinct biological domain and connects to adjacent ones.
 - Cell type is one aspect of anatomy, performs molecular function, acting on chemicals
@@ -686,16 +685,17 @@ graph TD
 ## Where it lives
 
 - Site: **openneuroscience.org**
-- Repository: **gitlab.com/icm-institute/dac/opensciencegraph**
-- DOI: **10.5281/zenodo.20741803**
-- Contribution via GitLab or email: stephenwhitmarsh@proton.me
+- Repository: gitlab.com/icm-institute/dac/opensciencegraph
+- DOI: 10.5281/zenodo.20741803
+- [[FAIRsharing]]: https://fairsharing.org/8243
+- [[bio.tools]]: https://bio.tools/open_neuroscience_graph
+- w3id: https://w3id.org/openneuroscience/graph
+- Contact: stephenwhitmarsh@proton.me
 
 > [!note]
 > The database and code are part of the open neuroscience ecosystem itself, and effort is keep it [[FAIR Principles|FAIR]]. This is important because standards, tools and actors all change continuously. Contributions, corrections, and suggestions are therefore essential, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
 
 ## Citing
-Creating and maintaining this resource requires real time and effort, so please acknowledge this in your work by citing: Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20741803. Open Neuroscience Graph is also registered in [[FAIRsharing]] (https://fairsharing.org/8243), [[bio.tools]] (https://bio.tools/open_neuroscience_graph), and via w3id (https://w3id.org/openneuroscience/graph).
->
-
+Creating and maintaining this resource requires real time and effort, so please acknowledge this in your work by citing: Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20741803.
 
 ---

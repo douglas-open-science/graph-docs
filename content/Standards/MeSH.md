@@ -8,6 +8,7 @@ status: active
 founded: 1960
 parent_org: National Library of Medicine (NLM) / NIH
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/ontology
   - domain/multimodal

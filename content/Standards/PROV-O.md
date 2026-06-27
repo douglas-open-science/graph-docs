@@ -9,6 +9,7 @@ status: active
 founded: 2013
 parent_org: W3C (World Wide Web Consortium)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/datamodel
   - type/ontology

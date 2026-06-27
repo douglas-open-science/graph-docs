@@ -14,6 +14,7 @@ tags:
   - type/fileformat
   - domain/neuroimaging
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # CIFTI — Connectivity Informatics Technology Initiative File Format

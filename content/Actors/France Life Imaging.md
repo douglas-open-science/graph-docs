@@ -26,6 +26,7 @@ The transverse hub, IAM (Information Analysis and Management), builds the hardwa
 
 ## Connections
 - operatedBy: [[CEA]]
+- memberOf: [[INBS]] (France Life Imaging is one of the 27 designated Infrastructures Nationales en Biologie Santé, coordinated by the CEA)
 - relatedTo: [[Euro-BioImaging]]
 
 ## Resources

@@ -9,6 +9,7 @@ status: active
 founded: 1934
 parent_org: McGill University
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/institute
   - domain/neuroimaging

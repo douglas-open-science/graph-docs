@@ -8,6 +8,7 @@ status: active
 founded: 2001
 parent_org: US National Library of Medicine (NLM)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/ontology
   - domain/clinical

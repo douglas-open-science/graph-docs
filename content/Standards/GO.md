@@ -8,6 +8,7 @@ status: active
 founded: 1998
 parent_org: Gene Ontology Consortium
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/ontology
   - domain/genomics

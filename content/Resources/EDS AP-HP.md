@@ -15,6 +15,7 @@ tags:
   - domain/clinical
   - domain/health
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # EDS AP-HP — Entrepôt de Données de Santé
@@ -57,7 +58,7 @@ The Datalab is a secure private workspace for data analysis, providing up to 5 C
 
 ## Connections
 - operatedBy: [[AP-HP]]
-- endorsedBy: [[CNIL]]
+- relatedTo: [[CNIL]] (CNIL authorised the EDS for research reuse in January 2017, authorisation n°1980120)
 - implements: [[OMOP CDM]]
 - implements: [[HL7 FHIR]]
 - relatedTo: [[i2b2]] (EDS exposes data through an i2b2 interface enabling federated queries with the broader i2b2/SHRINE network)

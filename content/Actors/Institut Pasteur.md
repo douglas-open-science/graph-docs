@@ -8,6 +8,7 @@ status: active
 founded: 1887
 parent_org: Fondation privée reconnue d'utilité publique
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/institute
   - domain/multimodal

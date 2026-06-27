@@ -8,6 +8,7 @@ status: active
 founded: 1999
 parent_org: Telemedicine Technologies (Boulogne-Billancourt, France)
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/tool
   - domain/clinical

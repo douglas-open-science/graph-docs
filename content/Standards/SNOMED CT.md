@@ -13,6 +13,7 @@ tags:
   - domain/clinical
   - domain/health
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # SNOMED CT — Systematized Nomenclature of Medicine Clinical Terms
@@ -27,7 +28,7 @@ SNOMED CT uses a description logic model in which concepts are formally defined 
 SNOMED CT and [[ICD-10]] serve different purposes and coexist in clinical systems rather than competing. SNOMED CT is a relational terminology: concepts are defined by typed relationships and sit in a polyhierarchy, so a single finding can belong to several parent categories at once and software can query across them (every infectious lung disease, for example). This supports detailed recording at the point of care and computational reuse. ICD is a flat statistical classification with far fewer codes, each placed in exactly one mutually exclusive category, which is what makes it suited to counting, reporting, and billing. The two are reconciled through a maintained SNOMED-CT-to-ICD map, so care recorded in SNOMED can be reduced to ICD codes for statistics, with detail lost in that direction but not added.
 
 ## Connections
-- endorsedBy: [[EHDS]]
+- relatedTo: [[EHDS]] (SNOMED CT is a referenced clinical terminology for EHR content under EHDS, not a mandated standard)
 - correspondsWith: [[ICD-10]]
 - correspondsWith: [[ICD-11]]
 - relatedTo: [[ANS]] (ANS is the French National Release Centre responsible for SNOMED CT in France)

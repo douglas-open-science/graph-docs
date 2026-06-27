@@ -7,6 +7,7 @@ status: active
 founded: 2004
 parent_org: EMBL-EBI
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/ontology
   - domain/genomics

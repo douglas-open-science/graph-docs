@@ -8,6 +8,7 @@ status: active
 founded: 2015
 parent_org: NWB Working Group / NIH BRAIN Initiative
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/datamodel
   - type/fileformat

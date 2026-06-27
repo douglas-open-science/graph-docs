@@ -50,7 +50,7 @@ Every node exposes these frontmatter fields to Dataview:
 | `tags` | list | All tags, e.g. `["type/repository", "domain/neuroimaging"]` |
 | `verified` | boolean | `true` / `false` / absent |
 | `last_reviewed` | date | ISO date of last fact-check pass |
-| `status` | string | `active` / `legacy` / `proposed` |
+| `status` | string | `active` / `completed` / `legacy` / `proposed`. `active` = ongoing; `completed` = a time-boxed programme or project that ran its course and ended (not superseded); `legacy` = superseded or deprecated by a current replacement; `proposed` = announced but not yet operational. |
 | `website` | string | Primary URL |
 | `founded` | number | Year as integer |
 | `parent_org` | string | Parent organisation |
@@ -111,11 +111,6 @@ GROUP BY true
 
 ## Maintenance queries
 
-
-```dataview
-LIST WHERE publish = false
-```
-
 ### Nodes with wikilinked identifiers
 
 ```dataview
@@ -132,8 +127,21 @@ Nodes where `verified` is absent or `false`. Review against primary sources befo
 
 ```dataview
 TABLE tags, last_reviewed
-FROM ""
+FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
 WHERE (!verified OR verified = false) AND type != "MOC" AND !contains(tags, "type/perspective")
+SORT file.name ASC
+```
+
+---
+
+### Verified nodes missing a review date
+
+Nodes where `verified: true` but `last_reviewed` is absent. The template ties the two together, so a verified node should always carry the date it was last checked against primary sources. This query catches the gap the two queries either side of it miss: the unverified query above only returns `verified: false` or absent, and the twelve-month query below only looks at nodes that already have a date, so a verified node with no date at all falls through both. Backfill the date after re-reading each node (see the `L` backfill item in `TODO.md` for the risk-triaged approach).
+
+```dataview
+TABLE tags
+FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
+WHERE verified = true AND !last_reviewed AND type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.name ASC
 ```
 
@@ -143,7 +151,7 @@ SORT file.name ASC
 
 ```dataview
 TABLE tags
-FROM ""
+FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
 WHERE !website AND type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.name ASC
 ```
@@ -152,11 +160,11 @@ SORT file.name ASC
 
 ### Nodes not reviewed in 12 months
 
-Nodes with a `last_reviewed` date older than one year. Nodes without `last_reviewed` at all are surfaced by the unverified query above.
+Nodes with a `last_reviewed` date older than one year. Nodes without `last_reviewed` at all are surfaced by the "Verified nodes missing a review date" query above.
 
 ```dataview
 TABLE last_reviewed, tags
-FROM ""
+FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
 WHERE last_reviewed AND date(last_reviewed) < date(today) - dur(365 days)
 SORT last_reviewed ASC
 ```
@@ -169,7 +177,7 @@ Nodes with no wikilinks — likely missing a `## Connections` section or not yet
 
 ```dataview
 TABLE tags
-FROM ""
+FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
 WHERE length(file.outlinks) = 0 AND type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.name ASC
 ```
@@ -182,7 +190,7 @@ Coverage distribution across data domains.
 
 ```dataview
 TABLE length(rows) AS count
-FROM ""
+FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
 WHERE any(tags, (t) => startswith(t, "domain/"))
 FLATTEN filter(tags, (t) => startswith(t, "domain/")) AS tag
 GROUP BY tag
@@ -195,7 +203,7 @@ SORT length(rows) DESC
 
 ```dataview
 TABLE length(rows) AS count
-FROM ""
+FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
 WHERE any(tags, (t) => startswith(t, "type/")) AND !contains(tags, "type/MOC") AND !contains(tags, "type/perspective")
 FLATTEN filter(tags, (t) => startswith(t, "type/") AND t != "type/MOC" AND t != "type/perspective") AS tag
 GROUP BY tag
@@ -235,7 +243,7 @@ SORT file.name ASC
 
 ```dataview
 TABLE file.mtime AS modified, tags
-FROM ""
+FROM "Actors" OR "Standards" OR "Resources" OR "Governance"
 WHERE type != "MOC" AND !contains(tags, "type/perspective")
 SORT file.mtime DESC
 LIMIT 20

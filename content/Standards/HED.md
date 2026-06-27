@@ -7,6 +7,7 @@ status: active
 founded: 2010
 parent_org: HED Working Group
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/ontology
   - domain/multimodal

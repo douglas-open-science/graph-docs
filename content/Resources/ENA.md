@@ -7,6 +7,7 @@ status: active
 founded: 2008
 parent_org: EMBL-EBI
 verified: true
+last_reviewed: 2026-06-27
 tags:
   - type/repository
   - domain/genomics

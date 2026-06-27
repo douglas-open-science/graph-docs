@@ -24,6 +24,7 @@ France BioImaging provides open access to advanced microscopy platforms for Fren
 
 ## Connections
 - nationalNodeOf: [[Euro-BioImaging]]
+- memberOf: [[INBS]] (France-BioImaging is one of the 27 designated Infrastructures Nationales en Biologie Santé)
 - relatedTo: [[IFB]]
 
 ## Resources

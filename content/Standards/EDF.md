@@ -14,6 +14,7 @@ tags:
   - domain/electrophysiology
   - domain/clinical
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # EDF / EDF+ — European Data Format

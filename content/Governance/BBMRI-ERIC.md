@@ -13,6 +13,7 @@ tags:
   - domain/clinical
   - domain/genomics
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # BBMRI-ERIC — Biobanking and Biomolecular Resources Research Infrastructure

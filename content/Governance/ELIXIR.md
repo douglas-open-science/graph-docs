@@ -11,6 +11,7 @@ tags:
   - type/network
   - domain/multimodal
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # ELIXIR Europe

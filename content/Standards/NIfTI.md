@@ -15,6 +15,7 @@ tags:
   - type/fileformat
   - domain/neuroimaging
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # NIfTI — Neuroimaging Informatics Technology Initiative File Format

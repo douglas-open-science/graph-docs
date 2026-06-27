@@ -11,6 +11,7 @@ tags:
   - type/ontology
   - domain/multimodal
 verified: true
+last_reviewed: 2026-06-27
 ---
 
 # UBERON — Uber Anatomy Ontology
