@@ -10,7 +10,6 @@ parent_org: French Ministry of Higher Education and Research
 tags:
   - icm/participates
   - type/institute
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-01
 ---

@@ -11,7 +11,10 @@ verified: true
 last_reviewed: 2026-06-01
 tags:
   - type/programme
-  - domain/multimodal
+  - domain/electrophysiology
+  - domain/genomics
+  - domain/bioimaging
+  - domain/clinical
 
 ---
 

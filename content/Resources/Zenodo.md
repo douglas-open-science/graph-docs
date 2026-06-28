@@ -9,7 +9,6 @@ parent_org: CERN / OpenAIRE / EU
 tags:
   - icm/uses
   - type/repository
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-27
 ---

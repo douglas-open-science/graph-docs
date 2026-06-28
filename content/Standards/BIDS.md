@@ -9,7 +9,11 @@ parent_org: BIDS Steering Group
 tags:
   - icm/uses
   - type/datamodel
-  - domain/multimodal
+  - domain/neuroimaging
+  - domain/electrophysiology
+  - domain/bioimaging
+  - domain/genomics
+  - domain/behavior
 verified: true
 last_reviewed: 2026-06-27
 icon: https://bids.neuroimaging.io/assets/img/bids-logo.png

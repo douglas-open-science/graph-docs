@@ -11,7 +11,7 @@ last_reviewed: 2026-06-27
 tags:
   - type/consortium
   - domain/clinical
-  - domain/multimodal
+  - domain/electrophysiology
 
 ---
 

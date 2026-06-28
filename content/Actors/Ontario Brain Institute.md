@@ -9,7 +9,10 @@ verified: true
 last_reviewed: 2026-06-01
 tags:
   - type/institute
-  - domain/multimodal
+  - domain/neuroimaging
+  - domain/clinical
+  - domain/genomics
+  - domain/behavior
 
 ---
 

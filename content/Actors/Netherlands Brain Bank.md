@@ -11,7 +11,9 @@ verified: true
 last_reviewed: 2026-06-01
 tags:
   - type/biobank
-  - domain/multimodal
+  - domain/biosamples
+  - domain/neuroimaging
+  - domain/genomics
 ---
 
 # NBB — Netherlands Brain Bank

@@ -9,7 +9,6 @@ founded: 1991
 parent_org: Cornell University
 tags:
   - type/repository
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-05-13
 ---

@@ -12,7 +12,10 @@ last_reviewed: 2026-06-01
 tags:
   - type/repository
   - type/biobank
-  - domain/multimodal
+  - domain/biosamples
+  - domain/clinical
+  - domain/neuroimaging
+  - domain/genomics
 
 ---
 

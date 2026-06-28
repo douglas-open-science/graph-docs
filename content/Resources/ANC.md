@@ -8,7 +8,9 @@ founded: 2020
 parent_org: University of Salzburg
 tags:
   - type/repository
-  - domain/multimodal
+  - domain/behavior
+  - domain/neuroimaging
+  - domain/electrophysiology
 verified: true
 last_reviewed: 2026-05-21
 ---

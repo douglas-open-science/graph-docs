@@ -8,7 +8,6 @@ founded: 2003
 parent_org: Infrastructure Services for Open Access (IS4OA)
 tags:
   - type/tool
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-09
 ---

@@ -9,7 +9,6 @@ parent_org: UCSD / NIH Blueprint for Neuroscience Research
 tags:
   - icm/uses
   - type/tool
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-27
 ---

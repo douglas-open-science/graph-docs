@@ -8,7 +8,6 @@ founded: 2015
 parent_org: "ELIXIR / University of Southern Denmark"
 tags:
   - type/tool
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-05-21
 ---

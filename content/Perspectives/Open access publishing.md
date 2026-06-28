@@ -2,7 +2,6 @@
 hideInGraph: true
 tags:
   - type/perspective
-  - domain/multimodal
 ---
 
 # Open access publishing

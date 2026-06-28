@@ -9,7 +9,6 @@ parent_org: NIF / SciCrunch (UCSD)
 tags:
   - icm/uses
   - type/datamodel
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-27
 ---

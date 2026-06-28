@@ -12,7 +12,6 @@ parent_org: CCSD (Centre pour la Communication Scientifique Directe) / CNRS
 tags:
   - icm/uses
   - type/repository
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-27
 ---

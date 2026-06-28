@@ -11,7 +11,9 @@ last_reviewed: 2026-05-23
 verified: true
 tags:
   - type/datamodel
-  - domain/multimodal
+  - domain/electrophysiology
+  - domain/bioimaging
+  - domain/behavior
 
 ---
 

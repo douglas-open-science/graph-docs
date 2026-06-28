@@ -11,7 +11,6 @@ tags:
   - type/facility
   - type/network
   - domain/health
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-11
 ---

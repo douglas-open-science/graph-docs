@@ -11,7 +11,6 @@ parent_org: INIST-CNRS
 tags:
   - icm/uses
   - type/tool
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-27
 ---

@@ -18,7 +18,10 @@ verified: true
 last_reviewed: 2026-06-27
 tags:
   - type/institute
-  - domain/multimodal
+  - domain/biosamples
+  - domain/neuroimaging
+  - domain/genomics
+  - domain/clinical
 
 ---
 

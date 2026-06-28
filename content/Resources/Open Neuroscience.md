@@ -8,7 +8,10 @@ founded: 2012
 parent_org: community-led
 tags:
   - type/repository
-  - domain/multimodal
+  - domain/electrophysiology
+  - domain/bioimaging
+  - domain/behavior
+  - domain/computational
 verified: false
 last_reviewed: 2026-06-27
 ---

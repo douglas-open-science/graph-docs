@@ -10,8 +10,9 @@ founded: 2008
 parent_org: Forschungszentrum Jülich / Helmholtz Association
 tags:
   - type/institute
+  - domain/neuroimaging
+  - domain/computational
   - domain/reproducibility
-  - domain/multimodal
 verified: false
 last_reviewed: 2026-06-27
 ---

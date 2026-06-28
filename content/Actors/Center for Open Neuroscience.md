@@ -9,7 +9,6 @@ parent_org: Dartmouth College (Psychological and Brain Sciences)
 tags:
   - type/institute
   - domain/reproducibility
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-05-20
 ---

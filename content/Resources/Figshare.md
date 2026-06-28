@@ -9,7 +9,6 @@ founded: 2011
 parent_org: Digital Science
 tags:
   - type/repository
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-05-13
 ---

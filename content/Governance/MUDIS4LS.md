@@ -10,7 +10,8 @@ parent_org: IFB / ANR Equipex+ PIA3
 tags:
   - icm/participates
   - type/programme
-  - domain/multimodal
+  - domain/genomics
+  - domain/bioimaging
 verified: true
 last_reviewed: 2026-06-27
 ---

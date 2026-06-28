@@ -10,7 +10,10 @@ verified: true
 last_reviewed: 2026-06-27
 tags:
   - type/repository
-  - domain/multimodal
+  - domain/electrophysiology
+  - domain/bioimaging
+  - domain/behavior
+  - domain/neuroimaging
 
 ---
 # DANDI Archive

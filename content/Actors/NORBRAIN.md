@@ -10,7 +10,7 @@ founded: 2011
 parent_org: "Research Council of Norway"
 tags:
   - type/programme
-  - domain/multimodal
+  - domain/electrophysiology
 verified: true
 last_reviewed: 2026-06-06
 ---

@@ -9,7 +9,7 @@ founded: 2025
 parent_org: "Independent non-profit"
 tags:
   - type/institute
-  - domain/multimodal
+  - domain/computational
 verified: true
 last_reviewed: 2026-06-06
 ---

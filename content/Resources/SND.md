@@ -9,7 +9,6 @@ founded: 2012
 parent_org: "Swedish Research Council / consortium of nine Swedish universities"
 tags:
   - type/tool
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-06
 ---

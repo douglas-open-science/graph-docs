@@ -8,7 +8,7 @@ founded: 2005
 parent_org: Jisc
 tags:
   - type/tool
-  - domain/multimodal
+  - domain/reproducibility
 verified: true
 last_reviewed: 2026-05-15
 ---

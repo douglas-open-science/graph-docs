@@ -8,7 +8,6 @@ founded: 2011
 parent_org: Digital Curation Centre
 tags:
   - type/tool
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-01
 ---

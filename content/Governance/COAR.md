@@ -9,7 +9,6 @@ founded: 2009
 parent_org: Stichting COAR
 tags:
   - type/working-group
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-05-15
 ---

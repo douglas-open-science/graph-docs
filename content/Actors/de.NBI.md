@@ -11,7 +11,7 @@ parent_org: Bundesministerium für Bildung und Forschung (BMBF)
 tags:
   - type/facility
   - type/network
-  - domain/multimodal
+  - domain/genomics
 verified: true
 last_reviewed: 2026-06-01
 ---

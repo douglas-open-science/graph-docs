@@ -10,7 +10,6 @@ parent_org: Ministere de l'Enseignement Superieur et de la Recherche (MESR)
 tags:
   - icm/uses
   - type/repository
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-27
 ---

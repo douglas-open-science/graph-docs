@@ -8,7 +8,6 @@ founded: 1961
 parent_org: Independent international nonprofit
 tags:
   - type/network
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-01
 ---

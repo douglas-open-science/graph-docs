@@ -7,7 +7,12 @@ status: active
 founded: 2018
 tags:
   - type/network
-  - domain/multimodal
+  - domain/neuroimaging
+  - domain/electrophysiology
+  - domain/genomics
+  - domain/behavior
+  - domain/clinical
+  - domain/computational
 verified: true
 last_reviewed: 2026-06-01
 

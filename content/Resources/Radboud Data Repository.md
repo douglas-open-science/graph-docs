@@ -11,7 +11,6 @@ verified: true
 last_reviewed: 2026-06-01
 tags:
   - type/repository
-  - domain/multimodal
 ---
 
 # RDR — Radboud Data Repository

@@ -537,7 +537,7 @@ founded: 2016
 parent_org: BIDS Steering Group
 tags:
   - type/datamodel       # directory + graph colour
-  - domain/multimodal    # research area, used for filtering
+  - domain/neuroimaging  # research area, used for filtering
 verified: true
 last_reviewed: 2026-06-01
 ---
@@ -627,7 +627,7 @@ graph TD
 ```
 
 > [!note]
-> Each data-facing node carries a domain/ tag for the research area it serves. Cross-domain governance and regulatory entities carry none. Tags drive filtering: every perspective and domain view is a query over them. Domains: neuroimaging, electrophysiology, genomics, bioimaging, behavior, clinical, health, reproducibility, multimodal.
+> Each data-facing node carries a domain/ tag for the research area it serves. Cross-domain governance and regulatory entities carry none. Tags drive filtering: every perspective and domain view is a query over them. Domains: neuroimaging, electrophysiology, genomics, biosamples, bioimaging, behavior, clinical, health, computational, reproducibility.
 
 ---
 

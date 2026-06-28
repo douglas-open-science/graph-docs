@@ -10,7 +10,6 @@ parent_org: CNRS / INSERM / INRAE / CEA / INRIA / INCa / France Universités / M
 tags:
   - icm/participates
   - type/network
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-27
 ---

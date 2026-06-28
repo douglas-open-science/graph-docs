@@ -2,7 +2,7 @@
 hideInGraph: true
 tags:
   - type/perspective
-  - domain/multimodal
+  - domain/reproducibility
 
 ---
 

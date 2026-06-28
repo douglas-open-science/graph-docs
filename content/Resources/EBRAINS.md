@@ -10,7 +10,13 @@ tags:
   - icm/participates
   - type/repository
   - type/tool
-  - domain/multimodal
+  - domain/neuroimaging
+  - domain/electrophysiology
+  - domain/bioimaging
+  - domain/genomics
+  - domain/behavior
+  - domain/clinical
+  - domain/computational
 verified: true
 last_reviewed: 2026-06-27
 ---

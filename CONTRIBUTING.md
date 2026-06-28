@@ -34,15 +34,13 @@ The domain tags define what "neuroscience" means for this vault:
 | `bioimaging` | Microscopy and cellular imaging |
 | `behavior` | Behavioural and cognitive data |
 | `genomics` | Genomics and single-cell data in brain research |
+| `biosamples` | Physical biological material: brain tissue, biospecimens, CSF, cell lines |
 | `clinical` | Clinical research trials and infrastructure |
 | `health` | Health data systems relevant to neuroscience |
 | `computational` | Computational models, simulations, model-description languages, and morphology reconstruction formats |
 | `reproducibility` | Open science, provenance, and rigour infrastructure |
-| `multimodal` | Domain-agnostic or three-or-more-domain entities |
 
-If the entity maps only to `multimodal` (because it is entirely domain-agnostic), a stronger justification is required: see [Domain-agnostic entities](#domain-agnostic-entities) below.
-
-If the entity cannot be tagged with any of these domain tags, it is outside scope.
+The domain tags reflect neuroscience data modalities. Tag a node with every modality its data or work falls within. A node carries no `domain/` tag when the node doesn't act in any specific domain, such as nodes on general-science infrastructure, domain-agnostic governance, policy, and principles (see [Tags: controlled vocabulary](#tags-controlled-vocabulary)).
 
 ### Test 2: type-appropriate function
 The function bar differs by node type. Use the primary `type/` tag the entity would carry to find the relevant bar:
@@ -99,7 +97,7 @@ Analysis and processing software (neuroimaging pipelines and viewers such as FSL
 High-performance-compute and national research-IT providers (FENIX, SURF, GENCI, HLRS, CSC, CINECA, LUMI, and the equivalent national centres elsewhere) do not get nodes. They supply general compute capacity to all of science, of which neuroscience is a fraction, so they are upstream infrastructure in the same sense a national funder is upstream funding: too broad and too far removed to carry a distinguishing open-neuroscience relationship, and their natural edges are near-universal rather than selective. Admitting any one also commits the vault to the whole class (Test 5), since there is no principled line that includes one national compute centre but excludes the rest. A researcher's use of a given cluster is recorded, where it matters at all, as plain text in the using node's prose, not as a node or an edge. This decision was taken deliberately as a category rather than case by case; reopen only if the vault changes scope to map compute infrastructure as a class, under an explicit sub-policy.
 
 ### Domain-agnostic entities
-An entity tagged only with `domain/multimodal` requires additional justification: it must be a resource or standard that vault-domain nodes demonstrably depend on. Zenodo qualifies because vault-domain platforms recommend it for deposit. Dublin Core qualifies because vault repositories use it as a base metadata layer. A general university with an open access policy does not qualify, because that policy does not make any vault-domain node depend on it.
+An entity that carries no `domain/` tag because it is entirely domain-agnostic requires additional justification: it must be a resource or standard that vault-domain nodes demonstrably depend on. Zenodo qualifies because vault-domain platforms recommend it for deposit. Dublin Core qualifies because vault repositories use it as a base metadata layer. A general university with an open access policy does not qualify, because that policy does not make any vault-domain node depend on it.
 
 The distinction is between **compliance** (adopting the field-wide norm) and **infrastructure** (building or governing something vault-domain nodes depend on).
 
@@ -348,15 +346,15 @@ A node may carry a primary and a secondary `type/` tag. The primary tag determin
 | `bioimaging` | Microscopy and cellular imaging |
 | `behavior` | Behavioural and cognitive data |
 | `genomics` | Genomics and single-cell data in brain research |
+| `biosamples` | Physical biological material: brain tissue, biospecimens, CSF, cell lines |
 | `clinical` | Clinical research trials and infrastructure |
 | `health` | Health data systems relevant to neuroscience |
 | `computational` | Computational models, simulations, model-description languages, and morphology reconstruction formats |
 | `reproducibility` | Open science, provenance, and rigour infrastructure |
-| `multimodal` | Domain-agnostic or three-or-more-domain entities |
 
 **Rule for `domain/health` vs `domain/clinical`:** use `health` for administrative, EHR, and public health data systems; use `clinical` for clinical research trials and research infrastructure.
 
-**Rule for `domain/multimodal`:** use `multimodal` when an entity genuinely covers three or more specific data modalities, or when it is entirely domain-agnostic. Do not combine `multimodal` with specific domain tags. For entities covering exactly one or two specific domains, list those domains explicitly instead.
+**Tag with every applicable modality, or none.** The `domain/` vocabulary names the data modalities of neuroscience. Tag a node with each modality its data or work falls within, up to the full list if it genuinely spans the field. Adding every applicable tag carries no penalty and makes the node findable in each corresponding perspective. A node carries no `domain/` tag when none of the listed modalities applies, which is the correct state for general-science infrastructure (Zenodo, ORCID, DataCite, ROR) and for domain-agnostic governance, policy, and principles nodes. Absence of a domain tag is meaningful: it marks a node as modality-neutral, not as unclassified. There is no "spans everything, so tag it as general" case. A node that touches many modalities receives many tags, and a node that touches none receives none.
 
 **Rule for `domain/reproducibility`:** use `reproducibility` for entities whose primary purpose is improving the rigour, transparency, provenance, or re-executability of scientific results, regardless of data modality.
 

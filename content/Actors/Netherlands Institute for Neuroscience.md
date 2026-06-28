@@ -9,7 +9,9 @@ founded: 2005
 parent_org: "Royal Netherlands Academy of Arts and Sciences (KNAW)"
 tags:
   - type/institute
-  - domain/multimodal
+  - domain/neuroimaging
+  - domain/electrophysiology
+  - domain/bioimaging
 verified: true
 last_reviewed: 2026-06-06
 ---

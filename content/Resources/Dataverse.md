@@ -9,7 +9,6 @@ founded: 2006
 parent_org: Institute for Quantitative Social Science (IQSS), Harvard University
 tags:
   - type/tool
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-12
 ---

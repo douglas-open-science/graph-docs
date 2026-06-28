@@ -10,7 +10,11 @@ verified: true
 last_reviewed: 2026-06-27
 tags:
   - type/biobank
-  - domain/multimodal
+  - domain/genomics
+  - domain/neuroimaging
+  - domain/health
+  - domain/behavior
+  - domain/biosamples
 
 ---
 

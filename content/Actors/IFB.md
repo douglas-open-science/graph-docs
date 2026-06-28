@@ -12,7 +12,7 @@ tags:
   - icm/participates
   - type/facility
   - type/network
-  - domain/multimodal
+  - domain/genomics
 verified: true
 last_reviewed: 2026-06-27
 ---

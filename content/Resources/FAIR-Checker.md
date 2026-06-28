@@ -9,7 +9,6 @@ founded: 2021
 parent_org: IFB
 tags:
   - type/tool
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-01
 ---

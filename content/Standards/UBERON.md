@@ -9,7 +9,6 @@ parent_org: OBO Foundry / Monarch Initiative
 tags:
   - icm/uses
   - type/ontology
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-27
 ---

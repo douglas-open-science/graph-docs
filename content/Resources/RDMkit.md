@@ -11,8 +11,6 @@ verified: true
 last_reviewed: 2026-06-27
 tags:
   - type/tool
-  - domain/multimodal
-
 ---
 
 # RDMkit — ELIXIR Research Data Management Toolkit

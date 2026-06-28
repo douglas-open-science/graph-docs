@@ -11,7 +11,13 @@ last_reviewed: 2026-06-27
 tags:
   - icm/participates
   - type/programme
-  - domain/multimodal
+  - domain/neuroimaging
+  - domain/electrophysiology
+  - domain/bioimaging
+  - domain/genomics
+  - domain/behavior
+  - domain/clinical
+  - domain/computational
 
 ---
 

@@ -9,7 +9,6 @@ founded: 2019
 parent_org: ELIXIR
 tags:
   - type/tool
-  - domain/multimodal
 verified: true
 last_reviewed: 2026-06-01
 ---

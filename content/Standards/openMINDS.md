@@ -10,7 +10,6 @@ verified: true
 last_reviewed: 2026-05-23
 tags:
   - type/datamodel
-  - domain/multimodal
 
 ---
 

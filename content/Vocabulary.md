@@ -57,20 +57,20 @@ Entities whose primary activity is coordinating, regulating, or setting norms fo
 
 ## Research domains
 
-Each node also carries a `domain/` tag specifying the research area it primarily serves. Nodes that span three or more specific domains, or that are entirely domain-agnostic, use `domain/multimodal` instead. Clicking any tag below opens all nodes in that domain.
+Each node also carries `domain/` tags. These specify the research modalities the node is directly involved in. A node can carry several when it spans more than one. Nodes with a general science function, such as infrastructure, cross-domain governance, and broad policy, have no domain tag. Clicking any tag below opens all nodes in that domain, so the tags double as the entry point to each modality's slice of the graph.
 
 | Domain | Covers |
 | ------ | ------ |
 | [[tags/domain/neuroimaging\|domain/neuroimaging]] | MRI, fMRI, PET, and related structural or functional brain imaging |
 | [[tags/domain/electrophysiology\|domain/electrophysiology]] | EEG, MEG, iEEG, LFP, and multi-electrode or single-unit recordings |
 | [[tags/domain/genomics\|domain/genomics]] | DNA/RNA sequencing, variant data, single-cell omics, and multi-omics |
+| [[tags/domain/biosamples\|domain/biosamples]] | Physical biological material: brain tissue, biospecimens, CSF, cell lines |
 | [[tags/domain/bioimaging\|domain/bioimaging]] | Light microscopy, electron microscopy, and biological imaging |
 | [[tags/domain/behavior\|domain/behavior]] | Behavioural, cognitive, and psychophysiological measurements |
 | [[tags/domain/clinical\|domain/clinical]] | Clinical trials, patient registries, and regulated research settings |
 | [[tags/domain/health\|domain/health]] | Health data infrastructure, interoperability standards, and health data governance |
 | [[tags/domain/computational\|domain/computational]] | Computational models and simulations: model-description languages, morphology reconstruction formats, and the model and simulation repositories that produce or host them |
 | [[tags/domain/reproducibility\|domain/reproducibility]] | Open code, workflow management, provenance tracking, and replication infrastructure |
-| [[tags/domain/multimodal\|domain/multimodal]] | Data repositories, tools, and networks whose primary function is handling or coordinating research data across three or more modalities, or that are entirely modality-agnostic infrastructure. Governance, policy, and regulatory entities that apply across domains carry no `domain/` tag. |
 
 ---
 
