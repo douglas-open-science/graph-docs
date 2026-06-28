@@ -14,7 +14,7 @@ version: 1.1.0
 date-released: 2026-06-18
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.20741803
+    value: 10.5281/zenodo.20181900
     description: "Concept DOI for the Open Neuroscience Graph"
   - type: swh
     value: swh:1:rev:5c2132d375da2233e60b5345dd6da92bab807af9

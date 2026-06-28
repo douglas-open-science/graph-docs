@@ -541,7 +541,7 @@ Because everything lives in Git, the GitLab-VS Code link runs both ways: any mai
 
 - Site: **openneuroscience.org**
 - Repository: **gitlab.com/icm-institute/dac/opensciencegraph**
-- DOI: **10.5281/zenodo.20741803**
+- DOI: **10.5281/zenodo.20181900**
 - More than 300 nodes
 - Contributions via GitLab (or email) are welcome
 

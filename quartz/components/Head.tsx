@@ -99,7 +99,7 @@ export default (() => {
                 description:
                   "Knowledge graph of the global open neuroscience ecosystem: data standards, platforms, repositories, policies, and governance bodies.",
                 url: "https://openneuroscience.org",
-                identifier: "https://doi.org/10.5281/zenodo.20741803",
+                identifier: "https://doi.org/10.5281/zenodo.20181900",
                 license: "https://creativecommons.org/licenses/by/4.0/",
                 keywords: [
                   "open neuroscience",
@@ -115,11 +115,11 @@ export default (() => {
                   familyName: "Whitmarsh",
                   "@id": "https://orcid.org/0000-0002-3969-6565",
                 },
-                codeRepository: "https://gitlab.com/icm-institute/dac/opensciencegraph",
                 sameAs: [
-                  "https://doi.org/10.5281/zenodo.20741803",
+                  "https://doi.org/10.5281/zenodo.20181900",
                   "https://bio.tools/open_neuroscience_graph",
                   "https://fairsharing.org/8243",
+                  "https://gitlab.com/icm-institute/dac/opensciencegraph",
                 ],
               }),
             }}
