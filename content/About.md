@@ -11,7 +11,7 @@ hideInGraph: true
 # About
 
 Hi! What follows is a presentation about why and how this website exists. 
-Feel free to [contact me](stephenwhitmarsh@proton.me) with questions and ideas.
+Feel free to [contact me](mailto:stephenwhitmarsh@proton.me) with questions and ideas.
 
 ## Shaped by principles (1/3)
 
