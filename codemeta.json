@@ -12,7 +12,9 @@
     "https://bio.tools/open_neuroscience_graph"
   ],
   "author": {
-    "@type": "Organization",
-    "name": "Open Neuroscience Graph Contributors"
+    "@type": "Person",
+    "givenName": "Stephen",
+    "familyName": "Whitmarsh",
+    "@id": "https://orcid.org/0000-0002-3969-6565"
   }
 }

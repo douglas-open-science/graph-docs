@@ -85,6 +85,47 @@ export default (() => {
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
 
+        {/* schema.org Dataset metadata for the graph as a whole — homepage only.
+            Identifiers kept in step with CITATION.cff and codemeta.json at the repo root. */}
+        {fileData.slug === "index" && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "Dataset",
+                "@id": "https://w3id.org/openneuroscience/graph",
+                name: "Open Neuroscience Graph",
+                description:
+                  "Knowledge graph of the global open neuroscience ecosystem: data standards, platforms, repositories, policies, and governance bodies.",
+                url: "https://openneuroscience.org",
+                identifier: "https://doi.org/10.5281/zenodo.20741803",
+                license: "https://creativecommons.org/licenses/by/4.0/",
+                keywords: [
+                  "open neuroscience",
+                  "open science",
+                  "FAIR data",
+                  "data standards",
+                  "data repositories",
+                  "research data governance",
+                ],
+                creator: {
+                  "@type": "Person",
+                  givenName: "Stephen",
+                  familyName: "Whitmarsh",
+                  "@id": "https://orcid.org/0000-0002-3969-6565",
+                },
+                codeRepository: "https://gitlab.com/icm-institute/dac/opensciencegraph",
+                sameAs: [
+                  "https://doi.org/10.5281/zenodo.20741803",
+                  "https://bio.tools/open_neuroscience_graph",
+                  "https://fairsharing.org/8243",
+                ],
+              }),
+            }}
+          />
+        )}
+
         {css.map((resource) => CSSResourceToStyleElement(resource, true))}
         {js
           .filter((resource) => resource.loadTime === "beforeDOMReady")

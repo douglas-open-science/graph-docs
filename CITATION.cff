@@ -4,7 +4,9 @@ type: dataset
 title: "Open Neuroscience Graph"
 abstract: "A map of the open science ecosystem for neuroscience."
 authors:
-  - name: "Open Neuroscience Graph Contributors"
+  - family-names: Whitmarsh
+    given-names: Stephen
+    orcid: "https://orcid.org/0000-0002-3969-6565"
 url: "https://openneuroscience.org"
 repository-code: "https://gitlab.com/icm-institute/dac/opensciencegraph"
 license: CC-BY-4.0
