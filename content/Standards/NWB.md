@@ -35,8 +35,8 @@ NWB and [[BIDS]] serve complementary roles. BIDS organises datasets at the file 
 - governedBy: [[NWB Working Group]]
 - endorsedBy: [[INCF]]
 - fundedBy: [[NIH BRAIN Initiative]]
-- relatedTo: [[Allen Institute for Brain Science]] (co-founder of NWB; all large-scale Allen electrophysiology data archived in NWB format)
-- relatedTo: [[DANDI Archive]] (DANDI is the primary public archive for NWB-formatted datasets)
+- relatedTo: [[Allen Institute for Brain Science]] (co-founder of NWB, with all large-scale Allen electrophysiology data archived in NWB format)
+- relatedTo: [[DANDI Archive]] (DANDI requires NWB format for cellular neurophysiology datasets)
 - relatedTo: [[BIDS]] (BEP032 defines how to organise NWB files within a BIDS dataset structure)
 - accepts: [[HED]]
 
