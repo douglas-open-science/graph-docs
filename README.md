@@ -19,14 +19,16 @@ This work is licensed under [Creative Commons Attribution 4.0 International (CC 
 ## Acknowledgement
 Thanks to the following people for comments, suggestions and moral support:
 
-- Mathias Antunes (DAC)
+- Mathias Antunes (ICM)
 - Sylvie Bothorel (ICM)
-- Dominique Chiter (DAC)
+- Dominique Chiter (ICM)
 - Frédéric de Lamotte (IFB)
+- Pawlik Mateusz (ANC)
 - Edouard Henrion (ICM)
-- Tawba Korichi (DAC)
+- Tawba Korichi (ICM)
 - Robert Oostenveld (Donders)
 - Jean-Baptiste Poline (TOSI)
-- Lamia Sasaoud (DAC)
-- Samon Takahashi
-- Zahia Yanes (DAC)
+- Olivier Renaud (ICM)
+- Lamia Sasaoud (ICM)
+- Samon Takahashi (BRAIN)
+- Zahia Yanes (ICM)

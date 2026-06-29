@@ -16,7 +16,7 @@ Electrophysiology data in open science is organised around a complementary pair 
 
 ## Tools and annotation
 
-[[HED]] (Hierarchical Event Descriptors) provides structured event annotation applicable to any paradigm producing time-stamped events, and is integrated with both [[BIDS]] and [[NWB]]. [[Neo]] is an open-source Python object model and I/O library for reading electrophysiology data across a wide range of proprietary and open formats, enabling interoperability across recording systems.
+[[HED]] (Hierarchical Event Descriptors) provides structured event annotation applicable to any paradigm producing time-stamped events, and is integrated with both [[BIDS]] and [[NWB]]. For clinical EEG specifically, the [[SCORE]] (Standardized Computer-based Organized Reporting of EEG) reporting terminology has been encoded as a [[HED]] library schema, bringing standardised seizure and clinical-EEG annotation into the same framework. [[Neo]] is an open-source Python object model and I/O library for reading electrophysiology data across a wide range of proprietary and open formats, enabling interoperability across recording systems.
 
 ## Data archives
 

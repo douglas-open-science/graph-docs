@@ -141,6 +141,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Centre d'Investigation Clinique Neurosciences | [[CIC Neurosciences]] |
 | ChEBI | [[ChEBI\|Chemical Entities of Biological Interest]] |
 | Chemical Entities of Biological Interest | [[ChEBI]] |
+| Child Mind Institute | [[Child Mind Institute]] |
 | CIC-1422 | [[CIC Neurosciences]] |
 | CIC Neurosciences | [[CIC Neurosciences\|Centre d'Investigation Clinique Neurosciences]] |
 | CIC Pitié Neurosciences | [[CIC Neurosciences]] |
@@ -154,6 +155,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Clinical Biospecimen Imaging and Genetic Repository | [[C-BIG]] |
 | Clinical Data Interchange Standards Consortium | [[CDISC]] |
 | Clinical Genome Resource | [[ClinGen]] |
+| CMI | [[Child Mind Institute]] |
 | CNEURO | [[CNEURO\|Centro de Neurociencias de Cuba]] |
 | Centro de Neurociencias de Cuba | [[CNEURO]] |
 | Cuban Neuroscience Center | [[CNEURO]] |
@@ -378,6 +380,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | HAL-CNRS | [[HAL]] |
 | HAL-Inserm | [[HAL]] |
 | HBP | [[Human Brain Project]] |
+| HBN | [[Child Mind Institute\|Healthy Brain Network]] |
+| Healthy Brain Network | [[Child Mind Institute\|Healthy Brain Network]] |
 | HCP | [[Human Connectome Project]] |
 | HDH | [[Health Data Hub]] |
 | HealthDCAT-AP | [[DCAT\|DCAT (HealthDCAT-AP health-sector application profile)]] |
@@ -391,6 +395,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Health Insurance Portability and Accountability Act | [[HIPAA]] |
 | HealthData@EU | [[EHDS\|European Health Data Space Regulation]] |
 | HED | [[HED\|Hierarchical Event Descriptors]] |
+| HED-SCORE | [[SCORE\|HED-SCORE library schema]] |
 | Hierarchical Event Descriptors | [[HED]] |
 | HIPAA | [[HIPAA\|Health Insurance Portability and Accountability Act]] |
 | Huma-Num | [[Huma-Num]] |
@@ -738,6 +743,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | SAM-BAM-CRAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
 | San Francisco Declaration on Research Assessment | [[DORA]] |
 | Science Europe | [[Science Europe]] |
+| SCORE | [[SCORE\|Standardized Computer-based Organized Reporting of EEG]] |
+| SCORE-EEG | [[SCORE\|Standardized Computer-based Organized Reporting of EEG]] |
+| Standardized Computer-based Organized Reporting of EEG | [[SCORE]] |
 | SDS | [[SPARC SDS\|SPARC Data Structure]] |
 | Second PNSO | [[Ouvrir la Science]] |
 | Sequence Alignment Map / Binary Alignment Map / CRAM | [[SAM-BAM-CRAM]] |

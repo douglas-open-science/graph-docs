@@ -17,10 +17,14 @@ tags:
 # HED — Hierarchical Event Descriptors
 
 ## Overview
-HED (Hierarchical Event Descriptors) is a structured annotation system for describing experimental events in neuroscience data. It provides a hierarchical, machine-readable vocabulary allowing researchers to annotate what happened during a recording in a standardised way that supports automated analysis and cross-dataset comparison. HED is integrated into [[BIDS]] event files and endorsed by [[INCF]]. A clinical extension called SCORE covers seizure and clinical EEG event annotation.
+HED (Hierarchical Event Descriptors) is a structured annotation system for describing experimental events in neuroscience data. It provides a hierarchical, machine-readable vocabulary allowing researchers to annotate what happened during a recording in a standardised way that supports automated analysis and cross-dataset comparison. HED is integrated into [[BIDS]] event files and endorsed by [[INCF]]. The clinical EEG terminology [[SCORE]] (Standardized Computer-based Organized Reporting of EEG) has been encoded as a HED library schema, extending HED annotation to seizure and clinical EEG events.
+
+## Adoption
+A large-scale example of HED is the Healthy Brain Network EEG release produced by the [[Child Mind Institute]], a multi-release [[BIDS]] dataset of EEG from thousands of children and adolescents with full HED event annotation, hosted on [[OpenNeuro]] and [[NEMAR]].
 
 ## Connections
 - endorsedBy: [[INCF]]
+- implements: [[SCORE]] (the HED-SCORE library schema encodes SCORE clinical EEG terminology as a HED library schema)
 - relatedTo: [[BIDS]] (HED event annotations integrated into BIDS event files)
 - relatedTo: [[NWB]] (HED annotations supported for NWB event data)
 

@@ -535,6 +535,10 @@ Bullets are appropriate when items are parallel and independently meaningful (a 
 - [ ] Any historical or versioning detail present is operative (it changes what a reader must do now), not a record of how the entity reached its current form
 - [ ] The test applied to each section: would it be worth reading by someone who only wants to know what the entity is and what to do about it
 
+**MOC and list entries**
+- [ ] Entries in `_<Directory>.md` and perspective lists follow `[[Node]] (Full Expansion) is/provides [one distinguishing fact]`: acronym expanded, one sentence
+- [ ] No governing or founding body, founding date, or second descriptive clause after the expansion (see [MOC entry style](#moc-entry-style))
+
 ### Accuracy
 
 **Epistemic confidence**
@@ -580,6 +584,18 @@ Bullets are appropriate when items are parallel and independently meaningful (a 
 
 ---
 
+## MOC entry style
+Entries in the `_<Directory>.md` index files and in perspective lists are one-line **pointers**, not node summaries. The pattern is: `[[Node]] (Full Expansion) is/provides [one distinguishing fact].` Expand the acronym so a reader scanning the list knows what each node is without clicking. Then give the single most distinguishing fact, in one sentence. Do not add the governing or founding body, the founding date, or a second descriptive clause: those belong in the node, not the index line.
+
+The test: a reader scanning the list should learn what the node is and why they would open it, nothing more. A crosslink to another node is allowed where it clarifies what the entry is or why it matters, since an entry's position in the web is part of its value. What does not belong is a second clause that merely adds detail recoverable by clicking through (a founding date, a governing body, a list of every downstream user).
+
+Too verbose: `[[SCORE]] (Standardized Computer-based Organized Reporting of EEG) is the IFCN/ILAE clinical EEG reporting terminology, encoded as a [[HED]] library schema for annotating seizure and clinical EEG events.`
+Right: `[[SCORE]] (Standardized Computer-based Organized Reporting of EEG) is a clinical EEG reporting terminology encoded as a [[HED]] library schema.`
+
+The expansion stays, since it tells a scanner what SCORE is. The governing bodies (IFCN/ILAE) and the doubled description were the redundant parts, both one click away in the node.
+
+---
+
 ## Publishing Checklist
 Before publishing a new node:
 
@@ -590,7 +606,7 @@ Before publishing a new node:
 - [ ] `## Connections` section includes wikilinks to related vault nodes, or is omitted entirely if the node has no outgoing edges (see [Edge-free nodes](#edge-free-nodes))
 - [ ] All cross-references use `[[wikilinks]]` to existing vault nodes
 - [ ] `icm/uses` or `icm/participates` tag added only if substantiated
-- [ ] Node added to the relevant section of `_<Directory>.md`
+- [ ] Node added to the relevant section of `_<Directory>.md` (see [MOC entry style](#moc-entry-style))
 - [ ] **`Glossary.md` updated** — every new node requires at least two entries: one for the full name and one for each abbreviation or alias. Format: `| Full Name | [[NodeTitle]] |` and `| ABBREV | [[NodeTitle\|Full Name]] |`. The Glossary is strictly alphabetical. Nodes without a natural abbreviation still need their full name entered.
 - [ ] Relevant Perspectives reviewed; node added as inline text where it adds value
 - [ ] All quantitative figures include an approximate date
