@@ -60,7 +60,6 @@ ICM's translational clinical research is organised through iCRIN (Infrastructure
 - relatedTo: [[CATI]] (CATI is headquartered at [[CEA]] NeuroSpin in Saclay and hosts a node at ICM)
 - relatedTo: [[CIC Neurosciences]] (co-located Inserm/AP-HP clinical trials platform supporting ICM translational research)
 - relatedTo: [[EBRAINS]]
-- relatedTo: [[France BioImaging]]
 - registeredIn: [[NCBI GEO]] (ICM sequencing data from publications is deposited here)
 - memberOf: [[CURE-ND]]
 - isPartOf: [[EEG101]]
