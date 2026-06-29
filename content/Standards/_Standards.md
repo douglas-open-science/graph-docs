@@ -15,6 +15,7 @@ Metadata vocabularies, provenance standards, and persistent identifier schemes t
 
 - [[DCAT]] (Data Catalog Vocabulary) is the W3C standard that powers discoverability across [[EOSC]] and [[Recherche Data Gouv]].
 - [[Dublin Core]] provides 15 basic metadata elements widely used as a base metadata layer across repositories including [[Zenodo]] and [[HAL]].
+- [[MIABIS]] (Minimum Information About BIobank data Sharing) is the [[BBMRI-ERIC]] metadata standard for describing biobanks, sample collections, and donors, underpinning the BBMRI-ERIC Directory.
 - [[OBI]] (Ontology for Biomedical Investigations) provides a formal vocabulary for describing study protocols and experimental designs.
 - [[PROV-O]] is the W3C Provenance Ontology and the formal foundation on which [[NIDM]] and DataLad provenance tracking are built.
 - [[RRID]] (Research Resource Identifiers) are persistent identifiers for reagents, software, and core facilities, governed by [[NIF]].

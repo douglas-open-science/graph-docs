@@ -489,6 +489,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Medical Subject Headings | [[MeSH]] |
 | medRxiv | [[medRxiv]] |
 | MeSH | [[MeSH\|Medical Subject Headings]] |
+| MIABIS | [[MIABIS\|Minimum Information About BIobank data Sharing]] |
+| Minimum Information About BIobank data Sharing | [[MIABIS]] |
 | MIMIC | [[PhysioNet\|MIMIC critical-care database (PhysioNet)]] |
 | MIS | Minimal Information Specification — a separate SPARC semantic metadata scheme, distinct from [[SPARC SDS]] |
 | Mission Lucidity | [[Mission Lucidity]] |
