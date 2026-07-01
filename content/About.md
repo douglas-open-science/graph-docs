@@ -653,19 +653,20 @@ graph TD
 ## How it is built and run
 
 - Plain text and open tooling, fully transferable by design
-- Maintainer writes notes in Obsidian, Claude structures and completes them
-- Maintainer curates in VS Code using Git
+- Maintainer writes notes in Obsidian, Claude structures and harmonizes them following CONTRIBUTING.md
+- Maintainer reviews and curates in VS Code using Git
 - Site build with Quartz, hosted on Gitlab Pages, with Matomo analytics
 
 ```mermaid
 graph TD
   maint([Maintainer]) -->|writes raw notes| notes([Obsidian<br/>Raw notes])
   notes -->|scope & evaluate| claude([Claude])
+  contrib([CONTRIBUTING.md<br/>rules, gates, criteria]) -->|governs| claude
   claude -->|write nodes| nodes([Obsidian<br/>Structured node])
-  claude -.->|curate| nodes
+  nodes -->|harmonize| claude
   nodes -->|review| vsc([VS Code<br/>any maintainer curates])
   vsc -->|commit| gl([GitLab])
-  gl -.->|change log| vsc
+  gl -->|change log| vsc
   gl -->|build| quartz([Quartz])
   quartz -->|deploy| pages([GitLab Pages])
   pages -->|measure| matomo([Matomo analytics])
@@ -674,7 +675,7 @@ graph TD
 > [!note]
 > Openneuroscience Graph is build and maintained by me (Stephen Whitmarsh). I build a system that works for me, allows me to maintain and scale this work, while anticipating future contributions and maintenance by the community. The following is therefor written in the first-person, but I explain it because it might be useful for you - as future contributor - as well.
 >
-> I use Obsidian when I can, or write directly in TODO.md. I've installed Claude MCP, so that it can directly read and write within the vault. I then use it to scope and evaluate new notes and harmonize formatting. The end result is structured in the real vault format, including the YAML frontmatter. Through git integration in Visual Studio Code, it is easy for me to review, curate and validate new nodes. From each commit the site is automatically build with Quartz, hosted through GitLab Pages, and measured with Matomo (no cookies). For more details see CONTRIBUTING.md.
+> I use Obsidian when I can, or write directly in TODO.md. I've installed Claude MCP, so that it can directly read and write within the vault. I then use it to scope and evaluate new notes against the inclusion criteria, write them up, and harmonize formatting, all following the rules, gates, and criteria set out in CONTRIBUTING.md. The end result is structured in the real vault format, including the YAML frontmatter. Through git integration in Visual Studio Code, it is easy for me to review, curate and validate new nodes. From each commit the site is automatically build with Quartz, hosted through GitLab Pages, and measured with Matomo (no cookies). For more details see CONTRIBUTING.md.
 >
 > Because everything (vault and the build) is shared in Git, any maintainer, on any machine, can clone or pull the vault. 
 >
