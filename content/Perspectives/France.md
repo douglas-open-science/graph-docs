@@ -11,6 +11,8 @@ France has a dense national open science infrastructure: mandatory data manageme
 
 ## Open Science Policy
 
+The statutory basis for French open science is the Loi pour une République numérique (loi n° 2016-1321 of 7 October 2016). Its Article 30, codified as Article L. 533-4 of the Code de la recherche, grants researchers a secondary-publication right: for any work funded at least half by public money and published in a periodical appearing at least annually, the author may make the accepted manuscript openly available after an embargo of at most 6 months (science, technology, medicine) or 12 months (humanities and social sciences), and this right overrides any exclusive contract signed with the publisher. The law establishes the right to deposit rather than an obligation to do so. The mandates below, which do require deposit, rest on this legal foundation.
+
 The principal open science mandates applicable to French researchers and institutions are summarised below.
 
 | Who | What is required | For whom | In force since |
