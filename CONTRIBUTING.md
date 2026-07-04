@@ -13,6 +13,7 @@ The graph is built as an Obsidian vault, published on the web, and openly availa
 - [Accuracy and Verification](#accuracy-and-verification)
 - [Link Discipline](#link-discipline)
   - [Vocabulary design and interoperability](#vocabulary-design-and-interoperability)
+- [Diagrams, Captions, and Transclusion](#diagrams-captions-and-transclusion)
 - [Pre-Edit Gate](#pre-edit-gate)
 - [Publishing Checklist](#publishing-checklist)
 - [Worked Example](#worked-example)
@@ -482,6 +483,51 @@ The graph is published as a citable, discoverable research output, and the facts
 
 ---
 
+## Diagrams, Captions, and Transclusion
+
+A diagram is one more kind of body section, and is held to the same test as any other: see [Body sections beyond the Overview](#body-sections-beyond-the-overview). Perspective pages are navigational and editorial rather than node content, so they use diagrams, tables, and other structural elements more freely than a node's fixed Overview/Connections/Resources template.
+
+### Mermaid diagrams
+
+Use a diagram on a perspective page when a relationship between several entities is genuinely clearer as a diagram than as prose: a routing decision across several axes (see the Genomics deposit-routing diagram), a mapping between several standards (see the Ontologies diagrams), a dependency chain (see the Europe diagrams in `About.md`). A diagram illustrating a single simple relationship, or restating what one sentence of prose already says, does not earn its place.
+
+Match the visual language already established across the vault's diagrams: `graph TD` / `graph LR` / `graph BT` as the relationships warrant, rounded node labels (`([Label])`), `<br/>` for a second line inside a label, and edge labels in pipes (`-->|label|`). Place the diagram immediately after the paragraph it illustrates, before the next heading.
+
+### Figure captions
+
+A plain sentence in its own paragraph, placed directly after the diagram's closing ` ``` ` (with a blank line separating them), is automatically styled as a figure caption: muted, smaller, centred, italic. No special markdown syntax is required beyond the blank line. See `custom.scss` (documented in `QUARTZ.md`) for the underlying rule.
+
+If the diagram also carries a block reference for transclusion (below), the caption goes on its own paragraph *after* the `^block-id` marker line, separated from it by a blank line:
+
+`````markdown
+```mermaid
+...
+```
+^some-block-id
+
+*One sentence describing what the diagram shows.*
+`````
+
+A caption states what the diagram shows in one sentence. It should not restate the surrounding prose, and it does not need to repeat context that a fuller narration elsewhere (e.g. the `[!note]` callout under a transcluded copy in `About.md`) already covers.
+
+### Transclusion
+
+Transclusion lets a diagram (or other block) live once, on its canonical perspective page, and be embedded elsewhere rather than copied. The only current use is `About.md` embedding diagrams that also live on their perspective page (Genomics, Ontologies, Health), so the two never drift apart.
+
+**Marking a block for transclusion.** Add a line containing only `^block-id` directly after the block (no blank line before the marker, though there is one after it if a caption follows). Choose a short, descriptive, globally unique id: block ids are not scoped to a page automatically, so prefix them to avoid collisions with an identically named block on another page (`^genomics-deposit-routing`, not `^deposit-routing`).
+
+**Embedding a block elsewhere.** `![[Page Name#^block-id]]` embeds that one block. Add a custom link label with a pipe: `![[Page Name#^block-id|custom link text]]`, for example `![[Genomics#^genomics-deposit-routing|to Genomics perspective]]`. Without the alias, the embed falls back to the default "Link to original" text.
+
+**Limitations to know before relying on this.**
+
+- A block transclude captures exactly one node: the block immediately preceding the `^block-id` marker (the diagram itself), not any prose above it and not anything after the marker, including a caption written for the perspective page. Write separate narration on the transcluding page if it needs its own explanation.
+- Multiple distinct blocks from the same source page can be transcluded onto one destination page (`About.md` currently pulls four separate diagrams from `Ontologies.md`) without being mistaken for a circular transclusion, provided each has its own block id.
+- Heading-based transclusion (`![[Page#Heading Text]]`, without a `^`) is supported by Quartz in principle but is not used for diagrams in this vault and has not been verified to reliably match headings containing spaces or punctuation, since heading anchors are slugified during the build while the transclusion match is against the raw heading text. Prefer block references for diagrams.
+
+See `QUARTZ.md` for the underlying Quartz fixes that make multi-block and aliased transclusion work correctly.
+
+---
+
 ## Pre-Edit Gate
 > **For human and automated editors.** Scan every proposed edit against each item below before submitting. Do not submit if any item fails.
 
@@ -538,6 +584,12 @@ Bullets are appropriate when items are parallel and independently meaningful (a 
 **MOC and list entries**
 - [ ] Entries in `_<Directory>.md` and perspective lists follow `[[Node]] (Full Expansion) is/provides [one distinguishing fact]`: acronym expanded, one sentence
 - [ ] No governing or founding body, founding date, or second descriptive clause after the expansion (see [MOC entry style](#moc-entry-style))
+
+**Diagrams and transclusion**
+- [ ] A mermaid diagram earns its place: it shows a relationship genuinely clearer as a diagram than as prose, not a restatement of one sentence of prose
+- [ ] Diagram node/edge style matches existing vault diagrams (rounded labels, piped edge labels)
+- [ ] Every diagram carries a one-sentence caption directly below it (see [Diagrams, Captions, and Transclusion](#diagrams-captions-and-transclusion))
+- [ ] Any `^block-id` is globally unique and descriptively prefixed, not generic (e.g. `^genomics-deposit-routing`, not `^deposit-routing`)
 
 ### Accuracy
 

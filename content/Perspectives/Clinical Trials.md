@@ -20,7 +20,7 @@ Registration of clinical trials before first patient enrolment is a legal requir
 
 ## Data sharing after completion
 
-Individual patient data from completed trials can be shared via controlled-access platforms. [[VIVLI]] is an international platform for clinical trial data sharing, providing a secure analysis environment with governance infrastructure for data access agreements. The [[YODA Project]] (Yale Open Data Access) is an independent third-party platform focused on pharmaceutical trial data sharing.
+Individual patient data from completed trials can be shared via controlled-access platforms. [[VIVLI]] is an international platform for clinical trial data sharing, providing a secure analysis environment with governance infrastructure for data access agreements. The [[YODA Project]] (Yale Open Data Access) is an independent third-party platform focused on pharmaceutical trial data sharing. From March 2031, the [[EHDS]] secondary-use framework adds a mandatory route alongside these voluntary platforms: national Health Data Access Bodies must make clinical trial data available for research and policy purposes beyond the original trial.
 
 ## Notable examples
 

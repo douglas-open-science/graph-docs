@@ -14,6 +14,57 @@ Genomic sequencing produces data at successive stages (raw reads, aligned sequen
 
 The core sequence and variant formats ([[SAM-BAM-CRAM]], [[VCF]], [[VRS]], [[Phenopackets]]) are standardised by [[GA4GH]], which also provides data access and interoperability APIs adopted by controlled-access repositories including [[EGA]] and [[dbGaP]].
 
+## Deposit routing
+
+Where genomic data is deposited follows three axes: the stage of processing (raw reads, aligned reads, variants, expression), the resulting access tier (open or controlled, depending on re-identification risk), and the region of origin.
+
+```mermaid
+graph LR
+  start([Genomic data])
+  start --> eu([EU])
+  start --> us([USA])
+
+  eu -->|raw reads| eu_fastq([FASTQ])
+  eu -->|aligned reads| eu_bam([SAM-BAM-CRAM])
+  eu -->|variants| eu_vcf([VCF])
+  eu -->|expression| eu_tsv([TSV])
+
+  us -->|raw reads| us_fastq([FASTQ])
+  us -->|aligned reads| us_bam([SAM-BAM-CRAM])
+  us -->|variants| us_vcf([VCF])
+  us -->|expression| us_tsv([TSV])
+
+  ena([ENA])
+  ega([EGA])
+  eva([EVA])
+  sra([SRA])
+  dbgap([dbGaP])
+  dbsnp([dbSNP])
+  geo([NCBI GEO])
+
+  eu_fastq -->|public| ena
+  eu_fastq -->|controlled| ega
+  eu_bam -->|public| ena
+  eu_bam -->|controlled| ega
+  eu_vcf -->|public| eva
+  eu_vcf -->|controlled| ega
+  eu_tsv -->|controlled| ega
+
+  us_fastq -->|public| sra
+  us_fastq -->|controlled| dbgap
+  us_bam -->|public| sra
+  us_bam -->|controlled| dbgap
+  us_vcf -->|public| dbsnp
+  us_vcf -->|controlled| dbgap
+  us_tsv -->|public| geo
+  us_tsv -->|controlled| dbgap
+  geo -.->|brokers raw reads| sra
+  dbsnp -.->|large variants| dbvar([dbVar])
+```
+^genomics-deposit-routing
+
+*Deposit routing for genomic data by processing stage, access tier, and region of origin.*
+
 ## Data archives
 
 Genomic data deposits follow the processing pipeline. Raw reads in [[FASTQ]] format go to the INSDC (International Nucleotide Sequence Database Collaboration) partner archives: [[ENA]] (Europe), [[SRA]] (USA), and [[DDBJ]] (Japan), which synchronise their holdings daily. Human raw reads that cannot be openly released due to re-identification risk are deposited in controlled-access archives instead: [[EGA]] (Europe) or [[dbGaP]] (USA). Aligned reads in [[SAM-BAM-CRAM]] follow the same open or controlled-access frameworks as the raw reads they derive from. Processed variants in [[VCF]] can often be shared as anonymised summary statistics, with open-access submissions going to [[EVA]] (Europe) or [[dbSNP]] (USA). Large structural variants over 50 bp are archived separately in [[dbVar]] (USA), the structural-variation counterpart to dbSNP. Clinical significance classifications are curated in [[ClinVar]], with expert panel assessments from [[ClinGen]]. Expression count matrices from bulk RNA-seq studies are deposited in [[NCBI GEO]] (open access) or, when human data requires controlled access, in [[dbGaP]] (USA) or [[EGA]] (Europe).

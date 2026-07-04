@@ -232,49 +232,7 @@ graph TD
 - Where data goes is set by three axes: **pipeline stage** (format) × **access tier** x **region**
 - Raw reads → ENA / SRA / DDBJ; human-controlled → EGA / dbGaP; variants → EVA / dbSNP
 
-```mermaid
-graph LR
-  start([Genomic data])
-  start --> eu([EU])
-  start --> us([USA])
-
-  eu -->|raw reads| eu_fastq([FASTQ])
-  eu -->|aligned reads| eu_bam([SAM-BAM-CRAM])
-  eu -->|variants| eu_vcf([VCF])
-  eu -->|expression| eu_tsv([TSV])
-
-  us -->|raw reads| us_fastq([FASTQ])
-  us -->|aligned reads| us_bam([SAM-BAM-CRAM])
-  us -->|variants| us_vcf([VCF])
-  us -->|expression| us_tsv([TSV])
-
-  ena([ENA])
-  ega([EGA])
-  eva([EVA])
-  sra([SRA])
-  dbgap([dbGaP])
-  dbsnp([dbSNP])
-  geo([NCBI GEO])
-
-  eu_fastq -->|public| ena
-  eu_fastq -->|controlled| ega
-  eu_bam -->|public| ena
-  eu_bam -->|controlled| ega
-  eu_vcf -->|public| eva
-  eu_vcf -->|controlled| ega
-  eu_tsv -->|controlled| ega
-
-  us_fastq -->|public| sra
-  us_fastq -->|controlled| dbgap
-  us_bam -->|public| sra
-  us_bam -->|controlled| dbgap
-  us_vcf -->|public| dbsnp
-  us_vcf -->|controlled| dbgap
-  us_tsv -->|public| geo
-  us_tsv -->|controlled| dbgap
-  geo -.->|brokers raw reads| sra
-  dbsnp -.->|large variants| dbvar([dbVar])
-```
+![[Genomics#^genomics-deposit-routing|to Genomics perspective]]
 
 > [!note]
 > The [[Genomics]] perspective shows the opposite face: not a single policy that converges, but rather destinations multiplying and diverging. Where genomic data can best be deposited depends on the stage of data processing (raw reads, aligned reads, variants, expression), and the level of sensitivity and therefor access tier (open, or controlled when re-identification is a risk), which depends on region. Raw reads in [[FASTQ]] go to the INSDC partners, [[ENA]] in Europe, [[SRA]] in the US, [[DDBJ]] in Japan. Human reads that cannot be openly released go instead to controlled archives, [[EGA]] or [[dbGaP]]. Variants can often be shared openly, to [[EVA]] or [[dbSNP]]. Expression matrices go to [[NCBI GEO|GEO]] when open, or to the controlled archives when human.
@@ -310,7 +268,7 @@ graph TD
 ```
 
 > [!note]
-> National health systems were built separately and store data differently. The [[EHDS]] does not yet mandate a single technical standard, but two have emerged as the pair the ecosystem is converging on: [[HL7 FHIR|FHIR]] for primary exchange of records between live systems, and [[OMOP CDM]] as the common model for secondary research reuse. The bridging work between them is still ongoing, through the TEHDAS2 joint action.
+> National health systems were built separately and store data differently. The [[EHDS]] does not yet mandate a single technical standard, but two have emerged as the pair the ecosystem is converging on: [[HL7 FHIR|FHIR]] for primary exchange of records between live systems, and [[OMOP CDM]] as the common model for secondary research reuse. The bridging work between them is still ongoing, through the [[TEHDAS|TEHDAS2]] joint action.
 >
 > Each member state must designate a Health Data Access Body (HDAB) as its national access point for secondary use, by 2027. These are still being built (shown dotted). France: the [[Health Data Hub]] is the portal over the [[SNDS]] and the candidate HDAB. Netherlands: [[Health-RI]] coordinates federated holders such as [[Lifelines]] and is building the Dutch HDAB. Each HDAB converges on the shared FHIR layer for cross-border exchange, and structures its own data in OMOP for research, which is what allows combined reuse across countries. Different national routes, one shared destination.
 
@@ -322,15 +280,7 @@ graph TD
 - Encoding these events for interoperability requires an event vocabulary 
 - **HED** provides such vocabulary, which is supported in community data standards
 
-```mermaid
-graph TD
-  hed([HED<br/>event vocabulary])
-  eeg([EEG study]) -->|annotates with| hed
-  fmri([fMRI study]) -->|annotates with| hed
-  behav([behavioural study]) -->|annotates with| hed
-  hed -->|integrated with| bids([BIDS])
-  hed -->|integrated with| nwb([NWB])
-```
+![[Electrophysiology#^hed-multimodal-annotation|to Electrophysiology perspective]]
 
 > [!note]
 >
@@ -401,12 +351,7 @@ graph TD
 - Biology gives rise to traits, traits define diseases, diseases are recorded as diagnoses
 - A disease can be matched from the genetics that underlie it to the code a clinician enters
 
-```mermaid
-graph TD
-  bio([biology<br/>cells, anatomy, molecules]) -->|manifests as| trait([traits<br/>phenotypes, behaviour])
-  trait -->|grouped into| disease([disease<br/>one identifier])
-  disease -->|recorded as| record([clinical record<br/>a coded diagnosis])
-```
+![[Ontologies#^bio-to-clinic|to Ontologies perspective]]
 
 > [!note]
 > Biology (cell types, anatomy, molecular function) gives rise to observable traits (phenotypes and behaviour). Traits define diseases. A disease is recorded in a patient's record as a diagnosis code. Each step is a different relationship: a trait is a manifestation of biology, a disease is a grouping of traits, a diagnosis code is a record of a disease.
@@ -422,17 +367,7 @@ graph TD
 - Each ontology covers a distinct biological domain and connects to adjacent ones.
 - Cell type is one aspect of anatomy, performs molecular function, acting on chemicals
 
-```mermaid
-graph TD
-  cl([Cell Ontology<br/>cell type])
-  uberon([UBERON<br/>anatomy])
-  go([GO<br/>molecular function])
-  chebi([ChEBI<br/>chemical entities])
-
-  cl -->|located in| uberon
-  cl -->|performs| go
-  go -->|acts on| chebi
-```
+![[Ontologies#^ontology-anatomy|to Ontologies perspective]]
 
 > [!note]
 > Where metadata standards describe how a dataset is structured, ontologies name what it is about: the cell types, brain regions, molecules, traits, and diseases a record refers to. Each ontology covers one kind of thing and links to its neighbours, so a term defined in one can be used consistently in another. All of them are endorsed by the [[OBO Foundry]], which sets shared design rules so the separate ontologies fit together. That endorsement is the same for every ontology, so it is left out of these diagrams.
@@ -447,16 +382,7 @@ graph TD
 - Human and mouse phenotypes use different ontologies, linked by a shared mapping
 - The mapping lets a trait seen in a mouse be matched to the human equivalent
 
-```mermaid
-graph TD
-  hpo([HPO<br/>human phenotype])
-  mp([MP<br/>mouse, rat<br/>phenotype])
-  nbo([NBO<br/>behaviour])
-
-  hpo <-->|co-maintained mapping| mp
-  nbo -->|describes behaviour for| hpo
-  nbo -->|describes behaviour for| mp
-```
+![[Ontologies#^ontology-phenotype|to Ontologies perspective]]
 
 > [!note]
 > A phenotype is an observable trait, such as a seizure type or a memory deficit, named separately from the disease that produces it (the next group). [[HPO]] covers human phenotypes and [[MP]] covers the phenotypes of mice, rats, and other model organisms.
@@ -471,13 +397,7 @@ graph TD
 - Each system was built for its own purpose, so the codes do not line up
 - One ontology maps every system to a single research disease identifier
 
-```mermaid
-graph BT
-  omim([OMIM<br/>Mendelian genetics]) -->|maps to| mondo([MONDO<br/>one research disease ID])
-  ordo([ORDO<br/>rare disease]) -->|maps to| mondo
-  icd([ICD-10 / ICD-11<br/>clinical coding]) -->|maps to| mondo
-  mesh([MeSH<br/>literature]) -->|maps to| mondo
-```
+![[Ontologies#^ontology-disease|to Ontologies perspective]]
 
 > [!note]
 > The same disease is recorded in several systems, each built for a different purpose. [[ICD-10]] and its successor [[ICD-11]] are the WHO classifications used for clinical coding, statistics, and billing. [[OMIM]] catalogues Mendelian gene-disease relationships. [[ORDO]], produced by [[Orphanet]], is the European rare-disease reference. [[MeSH]] indexes the disease literature for PubMed. Because each was built separately, their codes do not line up.
@@ -494,17 +414,7 @@ graph BT
 - Diagnoses, drugs, labs, procedures, adverse events, and cancer detail each have one
 - A common data model such as [[OMOP CDM]] gives every field a slot and a standard code
 
-```mermaid
-graph TD
-  omop([OMOP CDM<br/>common data model])
-
-  omop -->|codes with| snomed([SNOMED CT<br/>conditions])
-  omop -->|codes with| rxnorm([RxNorm / ATC<br/>drugs])
-  omop -->|codes with| loinc([LOINC<br/>measurements])
-  omop -->|codes with| ccam([CCAM<br/>procedures])
-  omop -->|codes with| meddra([MedDRA<br/>adverse events])
-  omop -->|codes with| icdo([ICD-O-3<br/>cancer detail])
-```
+![[OMOP CDM#^omop-cdm-vocab-mapping|to OMOP CDM]]
 
 > [!note]
 > A single patient record is not coded by one terminology but by several, one for each kind of fact it holds. Diagnoses use [[SNOMED CT]], drugs use [[RxNorm]] (with [[ATC]] for drug class), lab results and measurements use [[LOINC]], procedures use [[CCAM]] in France, adverse events use [[MedDRA]], and cancer morphology uses [[ICD-O-3]]. Each codes one slice of the record, the way the research ontologies each code one kind of biological thing.

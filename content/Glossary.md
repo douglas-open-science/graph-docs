@@ -769,6 +769,10 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Système National des Données de Santé | [[SNDS]] |
 | Systematized Nomenclature of Medicine Clinical Terms | [[SNOMED CT]] |
 | Tanenbaum Open Science Institute | [[TOSI]] |
+| TEHDAS | [[TEHDAS]] |
+| TEHDAS1 | [[TEHDAS]] |
+| TEHDAS2 | [[TEHDAS]] |
+| Towards the European Health Data Space | [[TEHDAS]] |
 | TDCC | [[TDCC\|Thematic Digital Competence Centres]] |
 | TDCC-LSH | [[TDCC\|Thematic Digital Competence Centres]] |
 | Thematic Digital Competence Centres | [[TDCC]] |

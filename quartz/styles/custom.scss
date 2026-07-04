@@ -90,6 +90,25 @@
 }
 // ─────────────────────────────────────────────────────────────────────────────
 
+// ─── Mermaid figure captions ────────────────────────────────────────────────
+// Convention: a plain paragraph placed directly after a ```mermaid diagram is
+// styled as a figure caption (muted, smaller, centred, italic) — no special
+// markdown needed beyond a blank line to separate it from the diagram.
+// Diagrams that also carry an Obsidian block reference (^block-id, used for
+// transclusion into About.md) leave behind an empty paragraph where the marker
+// text used to be, so the caption sits one paragraph further along in that
+// case. Both selectors are needed to cover diagrams with and without a
+// block-id marker. See QUARTZ.md.
+pre:has(> code.mermaid) + p:not(:empty),
+pre:has(> code.mermaid) + p:empty + p {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--gray);
+  text-align: center;
+}
+// ─────────────────────────────────────────────────────────────────────────────
+
 // In the left sidebar the search bar should fill the full sidebar width to align
 // with the logo above it. The 14rem max-width in search.scss is appropriate for
 // other contexts but clips the bar here on both desktop and mobile.

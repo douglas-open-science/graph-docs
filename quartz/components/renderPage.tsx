@@ -69,7 +69,7 @@ function renderTranscludes(
   cfg: GlobalConfiguration,
   slug: FullSlug,
   componentData: QuartzComponentProps,
-  visited: Set<FullSlug>,
+  visited: Set<string>,
 ) {
   // process transcludes in componentData
   visit(root, "element", (node, _index, _parent) => {
@@ -78,7 +78,12 @@ function renderTranscludes(
       if (classNames.includes("transclude")) {
         const inner = node.children[0] as Element
         const transcludeTarget = (inner.properties["data-slug"] ?? slug) as FullSlug
-        if (visited.has(transcludeTarget)) {
+        // key on target page AND block/heading ref, not just the target page, so that
+        // multiple distinct blocks transcluded from the same source page within one
+        // page are not mistaken for a circular transclusion (see QUARTZ.md)
+        const rawBlockRef = (node.properties.dataBlock as string | undefined) ?? ""
+        const transclusionKey = `${transcludeTarget}${rawBlockRef}`
+        if (visited.has(transclusionKey)) {
           console.warn(
             styleText(
               "yellow",
@@ -100,12 +105,20 @@ function renderTranscludes(
           ]
           return
         }
-        visited.add(transcludeTarget)
+        visited.add(transclusionKey)
 
         const page = componentData.allFiles.find((f) => f.slug === transcludeTarget)
         if (!page) {
           return
         }
+
+        // optional custom link text via embed alias, e.g. ![[Page#^block|custom text]]
+        // (see QUARTZ.md: falls back to the default i18n string when no alias is given)
+        const rawEmbedAlias = node.properties?.dataEmbedAlias as string | undefined
+        const linkText =
+          rawEmbedAlias && rawEmbedAlias !== "undefined" && rawEmbedAlias.trim() !== ""
+            ? rawEmbedAlias
+            : i18n(cfg.locale).components.transcludes.linkToOriginal
 
         let blockRef = node.properties.dataBlock as string | undefined
         if (blockRef?.startsWith("#^")) {
@@ -128,9 +141,7 @@ function renderTranscludes(
                 type: "element",
                 tagName: "a",
                 properties: { href: inner.properties?.href, class: ["internal", "transclude-src"] },
-                children: [
-                  { type: "text", value: i18n(cfg.locale).components.transcludes.linkToOriginal },
-                ],
+                children: [{ type: "text", value: linkText }],
               },
             ]
           }
@@ -171,9 +182,7 @@ function renderTranscludes(
               type: "element",
               tagName: "a",
               properties: { href: inner.properties?.href, class: ["internal", "transclude-src"] },
-              children: [
-                { type: "text", value: i18n(cfg.locale).components.transcludes.linkToOriginal },
-              ],
+              children: [{ type: "text", value: linkText }],
             },
           ]
         } else if (page.htmlAst) {
@@ -201,9 +210,7 @@ function renderTranscludes(
               type: "element",
               tagName: "a",
               properties: { href: inner.properties?.href, class: ["internal", "transclude-src"] },
-              children: [
-                { type: "text", value: i18n(cfg.locale).components.transcludes.linkToOriginal },
-              ],
+              children: [{ type: "text", value: linkText }],
             },
           ]
         }
@@ -222,7 +229,7 @@ export function renderPage(
   // make a deep copy of the tree so we don't remove the transclusion references
   // for the file cached in contentMap in build.ts
   const root = clone(componentData.tree) as Root
-  const visited = new Set<FullSlug>([slug])
+  const visited = new Set<string>([slug])
   renderTranscludes(root, cfg, slug, componentData, visited)
 
   // set componentData.tree to the edited html that has transclusions rendered

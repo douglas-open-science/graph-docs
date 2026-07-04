@@ -18,6 +18,19 @@ Electrophysiology data in open science is organised around a complementary pair 
 
 [[HED]] (Hierarchical Event Descriptors) provides structured event annotation applicable to any paradigm producing time-stamped events, and is integrated with both [[BIDS]] and [[NWB]]. For clinical EEG specifically, the [[SCORE]] (Standardized Computer-based Organized Reporting of EEG) reporting terminology has been encoded as a [[HED]] library schema, bringing standardised seizure and clinical-EEG annotation into the same framework. [[Neo]] is an open-source Python object model and I/O library for reading electrophysiology data across a wide range of proprietary and open formats, enabling interoperability across recording systems.
 
+```mermaid
+graph TD
+  hed([HED<br/>event vocabulary])
+  eeg([EEG study]) -->|annotates with| hed
+  fmri([fMRI study]) -->|annotates with| hed
+  behav([behavioural study]) -->|annotates with| hed
+  hed -->|integrated with| bids([BIDS])
+  hed -->|integrated with| nwb([NWB])
+```
+^hed-multimodal-annotation
+
+*EEG, fMRI, and behavioural studies annotate events in a shared HED vocabulary, integrated into both BIDS and NWB.*
+
 ## Data archives
 
 Open electrophysiology data is deposited across several repositories depending on format and context. [[DANDI Archive]] requires [[NWB]] format for all submissions and is the principal archive for animal neurophysiology from [[NIH BRAIN Initiative]] projects. Both [[NWB]] and [[DANDI Archive]] are species-agnostic. [[OpenNeuro]] accepts [[BIDS]]-formatted EEG, MEG, and iEEG datasets alongside its neuroimaging collections. [[NEMAR]] mirrors EEG, MEG, and iEEG datasets from [[OpenNeuro]] and provides HPC (high-performance computing) processing support. [[G-Node]] offers long-term GDPR-compliant storage for European electrophysiology and neuroimaging data. [[EBRAINS]] accepts both [[NWB]] and [[BIDS]] data within its federated infrastructure. [[Zenodo]] accepts any file format and serves as a domain-agnostic option. [[FAIRsharing]] and [[re3data]] index further repository options.

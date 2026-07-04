@@ -116,6 +116,7 @@ Multi-institute alliances, transnational funding programmes, and clinical resear
 - [[IRDIRC]] (International Rare Diseases Research Consortium) coordinates global rare disease research and data sharing standards.
 - [[JPND]] (Joint Programme Neurodegenerative Disease Research) is the main European transnational funding framework for neurodegeneration.
 - [[MUDIS4LS]] is an [[IFB]]-coordinated funded project building FAIR digital infrastructure for French life sciences.
+- [[TEHDAS]] (Towards the European Health Data Space) is the EU joint action that recommended [[OMOP CDM]] for EHDS secondary-use data standardisation.
 - [[YODA Project]] (Yale Open Data Access) takes independent jurisdiction over access decisions for clinical trial data, removing conflicts of interest between data holders and requesters.
 
 - [[SPHN]] (Swiss Personalized Health Network) makes clinical health data from Swiss university hospitals interoperable for research, aligned with [[HL7 FHIR]] and the [[EHDS]].
