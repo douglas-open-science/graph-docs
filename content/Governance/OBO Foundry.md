@@ -43,7 +43,8 @@ The following OBO Foundry member ontologies have dedicated nodes:
 | OBI | [[OBI]] | Biomedical investigation protocols and assays |
 | Cell Ontology | [[Cell Ontology]] | Cell type classification |
 | ChEBI | [[ChEBI]] | Chemical entities of biological interest |
-| MeSH | [[MeSH]] | Medical subject headings (NLM; OBO aligned) |
+
+MeSH is not an OBO Foundry member. It predates the OBO Foundry by four decades and is a hierarchical thesaurus maintained by the NLM rather than a formal ontology built to OBO principles, though it is frequently mapped to OBO ontologies by external developers.
 
 ## Tools and Infrastructure
 OntoBee (https://www.ontobee.org) is the OBO ontology browser. The EBI Ontology Lookup Service (https://www.ebi.ac.uk/ols) is the EMBL-EBI ontology browser supporting all OBO Foundry members. BioPortal (https://bioportal.bioontology.org) is the NCBO ontology portal hosting OBO and non-OBO ontologies. Protégé (https://protege.stanford.edu) is the primary ontology editing tool used by OBO Foundry curators. ROBOT (https://robot.obolibrary.org) is a command-line tool for OBO ontology manipulation and quality control.
@@ -56,4 +57,5 @@ OntoBee (https://www.ontobee.org) is the OBO ontology browser. The EBI Ontology 
 - https://obofoundry.org (OBO Foundry portal — full ontology list)
 - https://www.ebi.ac.uk/ols (EBI Ontology Lookup Service)
 - https://obofoundry.org/principles/fp-000-summary.html (OBO Foundry Principles)
+- https://obofoundry.org/about-OBO-Foundry.html (OBO Foundry history and scope, incl. non-membership of terminologies such as MeSH)
 - https://github.com/OBOFoundry (GitHub organisation)

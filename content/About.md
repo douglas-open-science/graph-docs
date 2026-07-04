@@ -8,64 +8,12 @@ tags:
 hideInGraph: true
 ---
 
-# About
-
-Hi! What follows is a presentation about why and how this website exists. 
-Feel free to [contact me](mailto:stephenwhitmarsh@proton.me) with questions and ideas.
-
-## Shaped by principles (1/3)
+## The Open Neuroscience landscape
 
 - **Researchers & engineers** create open knowledge with data standards & data repositories
 - **Lawyers & ethicists** protect the individual, creating regulations such as the GDPR and HIPAA
 - **Nations & regions** defend security & sovereignty with national & regional laws
-
-```mermaid
-graph TD
-
-
-  r([researchers, engineers]) -->|open knowledge| fair([data standards<br/>& repositories])
-  l([lawyers, ethicists]) -->|protect the individual| dp([GDPR, HIPAA,<br/>health codes])
-  s([nations, regions]) -->|security & sovereignty| nat([national &<br/>regional laws])
-
-```
-
-> [!note]
-> Researchers and engineers need to share knowledge and make data and methods accessible. That gives us [[FAIR Principles|FAIR principles]], and bottom-up data standards, repositories, and tools for sharing.
->
-> Lawyers, ethicists, and data-protection authorities shield people from misuse of a person's data, especially with health and biometric data that cannot be recalled once leaked. That gives us [[GDPR]], [[HIPAA]], consent frameworks, and controlled access.
->
-> Nations and regions keep (sensitive) data within trusted borders for security, sovereignty, and protecting economic interest. This force is increasingly visible, and a reason why parts of the landscape are diverging, for example between the EU and the US.
-
----
-## Shaped by principles (2/3)
-
-- **Researchers & engineers** create open knowledge with data standards & data repositories
-- **Lawyers & ethicists** protect the individual, creating regulations such as the GDPR and HIPAA
-- **Nations & regions** defend security & sovereignty with national & regional laws
-
-```mermaid
-graph TD
-
-
-  r([researchers, engineers]) -->|open knowledge| fair([data standards<br/>& repositories])
-  l([lawyers, ethicists]) -->|protect the individual| dp([GDPR, HIPAA,<br/>health codes])
-  s([nations, regions]) -->|security & sovereignty| nat([national &<br/>regional laws])
-
-  fair .-> net([network of rules,<br/>standards & infrastructures])
-  dp .-> net
-  nat .-> net
-```
-
-> [!note]
-> You probably agree with all three. However, they push and pull in the same and different directions, leaving a single complex network of standards, tools and repositories, within rules, regulations and policies.
-
----
-
-## Shaped by principles (3/3)
-
-- **Researchers & engineers** create open knowledge with data standards & data repositories
-- **Lawyers & ethicists** protect the individual, creating regulations such as the GDPR and HIPAA
-- **Nations & regions** defend security & sovereignty with national & regional laws
+- **Working groups** try to align and translate between these forces
 
 ```mermaid
 graph TD
@@ -84,11 +32,19 @@ graph TD
 ```
 
 > [!note]
-> Working groups, committees, and joint actions try to align rules, tools and practices and translate between domain. Examples are [[CoSO]], [[EHDS]] joint actions, and standards bodies such as [[GA4GH]] and [[INCF]]. 
+> Researchers and engineers need to share knowledge and make data and methods accessible. That gives us [[FAIR Principles|FAIR principles]], and bottom-up data standards, repositories, and tools for sharing.
+>
+> Lawyers, ethicists, and data-protection authorities shield people from misuse of a person's data, especially with health and biometric data that cannot be recalled once leaked. That gives us [[GDPR]], [[HIPAA]], consent frameworks, and controlled access.
+>
+> Nations and regions keep (sensitive) data within trusted borders for security, sovereignty, and protecting economic interest. This force is increasingly visible, and a reason why parts of the landscape are diverging, for example between the EU and the US.
+>
+> You probably agree with all three. However, they push and pull in the same and different directions, leaving a single complex network of standards, tools, and repositories, within rules, regulations, and policies.
+>
+> Working groups, committees, and joint actions try to align rules, tools, and practices, and translate between domains. Examples are [[CoSO]], [[EHDS]] joint actions, and standards bodies such as [[GA4GH]] and [[INCF]].
 
 ---
 
-##  Typical questions
+##  Navigating the landscape
 
 - **Sharing data:** Where, and what, can or must I share data, and on what terms?
 - **Reuse data:** What data is out there, where can I find it, and how can I use it?
@@ -108,7 +64,7 @@ graph TD
 
 ---
 
-## 5 pillars
+## The Open Science Graph
 
 1. **Curated** nodes of actors, standards, resources and governing entities 
 2. **Explanations** in plain readable language for all audiences
@@ -134,300 +90,23 @@ graph TD
 
 ---
 
-## Editorial perspectives vs. structure
+## Editorial perspectives on the landscape
 
 - **practical**, e.g. sharing your data
 - **domain**, e.g. genomics, neuroimaging
 - **regional**, e.g. France, Europe, Japan
 - **general**, e.g. Open access publishing
 
-
-```mermaid
-graph TD
-  p1([practice:<br/>sharing your data])
-  p2([domain:<br/>genomics])
-  p3([region:<br/>France])
-  p1 -.-> bids([BIDS])
-  p1 -.-> ega([EGA])
-  p2 -.-> ega
-  p2 -.-> vcf([VCF])
-  p3 -.-> ega
-  p3 -.-> snds([SNDS])
-  p4([general:<br/>open access publishing])
-  p4 -.-> hal([HAL])
-  p4 -.-> plans([Plan S])
-```
-
 > [!note]
-> Open Neuroscience Graph provides curated views on the network that discuss the nodes in context that matter. E.g. a practical guide such as [[Sharing your data]], a domain such as [[Genomics]] or [[Neuroimaging]], or a country or region such as [[France]], [[Europe]], or [[Japan]]. 
-> 
-> This means that the same node appears in several of them. E.g. [[EGA]] sits in the genomics perspective, the France perspective, and the sharing-your-data guide at once, while a node like the [[VCF]] variant format belongs only to genomics.
+> Open Neuroscience Graph provides curated views on the network that discuss the nodes in context that matter. A practical guide such as [[Sharing your data]], a domain such as [[Genomics]] or [[Neuroimaging]], or a country or region such as [[France]], [[Europe]], or [[Japan]].
 >
-> This layer is an editorial. The perspective pages can  grow and change or expand as a field develops, without changing the underlying nodes.
+> The same node can appear in several perspectives at once. [[EGA]], for example, sits in the [[Genomics]] perspective, the [[France]] perspective, and the [[Sharing your data]] guide, discussed each time in the context that matters there, while a node like [[VCF]] belongs only to genomics. Open any of these pages to see it for yourself.
+>
+> This layer is editorial. The perspective pages can grow and change as the field develops, without changing the underlying nodes.
  
 ---
 
-## Example: Europe as structure
-
-- The graph's edges record dependence: pointing up to authorities or standards it relies on
-- European open neuroscience has no common root: it is not designed as a whole
-
-```mermaid
-graph BT
-  zen([Zenodo]) -->|recommendedBy| ec([EC Open Science<br/>policy])
-  eosc([EOSC]) -->|implements| fair([FAIR principles])
-  fhir([HL7 FHIR]) -->|endorsedBy| ehds([EHDS])
-  gdi([GDI]) -->|implements| onemg([1+MG Framework])
-  ebrains([EBRAINS]) -->|accepts| bids([BIDS])
-  ebrains -->|accepts| nwb([NWB])
-  ebrains -->|implements| omind([openMINDS])
-```
-
-> [!note]
-> The [[Europe]] perspective gathers the policies, infrastructures, and bodies shaping the field across the continent. 
->
-> Start from how the graph actually records relationships: every edge points from a dependent node up to the authority or standard it relies on:
-> - [[Zenodo]] is recommended by the [[EC Open Science Policy|EC open science policy]]
-> - [[EOSC]] implements the [[FAIR Principles|FAIR principles]]
-> - [[EHDS]] designates [[HL7 FHIR]]
-> - [[GDI]] implements the [[1+MG Framework]]
-> - [[EBRAINS]] accepts the [[BIDS]] and [[NWB]] data standards and implements the [[openMINDS]] metadata framework.
->
-> These do not form a single tree but are disconnected fragments because European open neuroscience has no common root and each depend on different authorities and standards. Nobody designed the landscape as a whole.
-
----
-
-## Example: Europe as narrative
-
-- The editorial perspective connects the same entities into one view, and makes it traversable
-
-```mermaid
-graph TD
-  eu([European open<br/>neuroscience])
-  eu -->|open science| ec([EC Open Science<br/>policy])
-  eu -->|health sovereignty| ehds([EHDS])
-  eu -->|neuro platform| ebrains([EBRAINS])
-
-  ec -->|federated cloud| eosc([EOSC])
-  eosc -->|recommended deposit| zen([Zenodo])
-  eosc -->|built on| fair([FAIR principles])
-
-  ehds -->|record exchange| fhir([HL7 FHIR])
-  ehds -->|federated genomics| gdi([GDI])
-  gdi -->|framework| onemg([1+MG Framework])
-
-  ebrains -->|accepts| bids([BIDS])
-  ebrains -->|accepts| nwb([NWB])
-  ebrains -->|metadata| omind([openMINDS])
-```
-
-> [!note]
-> The Europe perspective provides a more cohesive view with European open neuroscience as the root, and a path through the tree: open science (the EC policy reaching [[EOSC]], which recommends [[Zenodo]] and is built on  [[FAIR Principles|FAIR]]), health sovereignty ([[EHDS]] designating FHIR for record exchange and driving [[GDI]] and the [[1+MG Framework]] for federated genomics), and the neuroscience platform ([[EBRAINS]], which accepts the [[BIDS]] and [[NWB]] data standards and uses the [[openMINDS]] metadata framework). 
->
-
----
-
-## Example: Genomics
-
-- Where data goes is set by three axes: **pipeline stage** (format) × **access tier** x **region**
-- Raw reads → ENA / SRA / DDBJ; human-controlled → EGA / dbGaP; variants → EVA / dbSNP
-
-![[Genomics#^genomics-deposit-routing|to Genomics perspective]]
-
-> [!note]
-> The [[Genomics]] perspective shows the opposite face: not a single policy that converges, but rather destinations multiplying and diverging. Where genomic data can best be deposited depends on the stage of data processing (raw reads, aligned reads, variants, expression), and the level of sensitivity and therefor access tier (open, or controlled when re-identification is a risk), which depends on region. Raw reads in [[FASTQ]] go to the INSDC partners, [[ENA]] in Europe, [[SRA]] in the US, [[DDBJ]] in Japan. Human reads that cannot be openly released go instead to controlled archives, [[EGA]] or [[dbGaP]]. Variants can often be shared openly, to [[EVA]] or [[dbSNP]]. Expression matrices go to [[NCBI GEO|GEO]] when open, or to the controlled archives when human.
----
-
-## Example: Health data
-
-- European regulations are pushing towards coherence across nation states.
-- Each country is required to develop a designated EHDS access body (HDAB) for secondary use
-- Two standards are emerging: **FHIR** for primary exchange, **OMOP CDM** for secondary reuse
-
-```mermaid
-graph TD
-  ehds([EHDS regulation])
-
-  ehds -->|France| hdh([Health Data Hub])
-  hdh -->|portal over| snds([SNDS])
-  hdh -.->|is developing| hdabfr([designated HDAB])
-  snds -.-> hdabfr
-
-  ehds -->|Netherlands| hri([Health-RI])
-  hri -->|federated holders| lifelines([Lifelines cohort])
-  hri -.->|is developing| hdabnl([designated HDAB])
-  lifelines -.-> hdabnl
-
-  hdabfr -.-> fromop([OMOP CDM<br/>*secondary reuse*])
-  hdabfr <-.-> fhir([FHIR<br/>*primary data exchange*])
-  hdabnl <-.-> fhir
-  hdabnl -.-> nlomop([OMOP CDM<br/>*secondary reuse*])
-
-  fromop -.-> comb([combined data reuse])
-  nlomop -.-> comb
-```
-
-> [!note]
-> National health systems were built separately and store data differently. The [[EHDS]] does not yet mandate a single technical standard, but two have emerged as the pair the ecosystem is converging on: [[HL7 FHIR|FHIR]] for primary exchange of records between live systems, and [[OMOP CDM]] as the common model for secondary research reuse. The bridging work between them is still ongoing, through the [[TEHDAS|TEHDAS2]] joint action.
->
-> Each member state must designate a Health Data Access Body (HDAB) as its national access point for secondary use, by 2027. These are still being built (shown dotted). France: the [[Health Data Hub]] is the portal over the [[SNDS]] and the candidate HDAB. Netherlands: [[Health-RI]] coordinates federated holders such as [[Lifelines]] and is building the Dutch HDAB. Each HDAB converges on the shared FHIR layer for cross-border exchange, and structures its own data in OMOP for research, which is what allows combined reuse across countries. Different national routes, one shared destination.
-
----
-
-## Example: Multimodal data & HED
-
-- Data can be combined based on meaningful events, such as stimuli or responses
-- Encoding these events for interoperability requires an event vocabulary 
-- **HED** provides such vocabulary, which is supported in community data standards
-
-![[Electrophysiology#^hed-multimodal-annotation|to Electrophysiology perspective]]
-
-> [!note]
->
-> BIDS organises a dataset but [[HED]], Hierarchical Event Descriptors, annotates what happened inside it in a common vocabulary, using HED tags. This allows multimodal data to be synchronized either within a recording, between recording of the same experiment.
->
-
----
-
-## Introduction: Describing data is a shared discipline
-
-- Every field must describe its data so others can find and reuse it
-- The ways of doing this come from information science
-- Bodies like **DCMI** and the **W3C** publish standard ways to describe data
-- Most fields reuse these standard terms and add domain-specific ones
-- That documented selection is called an **application profile**
-
-```mermaid
-graph TD
-  dcmi([DCMI<br/>standards body])
-  w3c([W3C<br/>standards body])
-  dcmi -->|publishes| dc([Dublin Core<br/>general descriptive terms])
-  w3c -->|publishes| dcat([DCAT<br/>data and catalogue terms])
-  dc -->|reused by| ap([application profile<br/>a field's chosen terms])
-  dcat -->|reused by| ap
-  custom([custom<br/>domain-specific]) -->|added to| ap
-```
-
-> [!note]
-> One general point before the specific standards. Describing data so others can find, trust, and reuse it is not unique to neuroscience. It is a shared discipline, worked out over decades in library and information science, and the same ideas recur in genomics, health, climate science, and government data.
->
-> There are recognised bodies for it. The [W3C](https://www.w3.org/), the organisation behind the standards of the web, publishes [DCAT](https://www.w3.org/TR/vocab-dcat/) for describing datasets, alongside older standards such as [[Dublin Core]]. These supply ready-made terms for who published a dataset, what it covers, and where to find it.
->
-> A field rarely invents its own scheme. It reuses these standard terms and adds domain-specific ones only where nothing standard fits. That documented mix is an application profile, the normal and interoperable way to proceed. What follows are some examples of how neuroscience ends up organising its terms and relations.
-
----
-
-## Introduction: Vocabularies, ontologies, and data models
-
-- A **vocabulary** defines approved terms
-- A **thesaurus** adds broader, narrower, and related links
-- An **ontology** adds typed relations
-- A **data model** is a set of required (and optional) fields
-- **Metadata** is a dataset's filled-in description
-
-```mermaid
-graph TD
-  vocab(["vocabulary<br/>approved term: <code>jaguar</code><br/>not <code>panther</code>"])
-  thes(["thesaurus<br/>broader: <code>big cat</code><br/>related: <code>Panthera</code>"])
-  onto(["ontology<br/><code>jaguar</code> <code>is-a</code> <code>Panthera</code><br/><code>preys-on</code> <code>capybara</code>"])
-  vocab -->|adds structure| thes -->|adds structure| onto
-  onto -->|supplies terms to| dm(["data model<br/>required: <code>species</code>"])
-  dm -->|becomes| meta(["metadata<br/><code>species</code> = <code>jaguar</code>"])
-```
-
-> [!note]
-> You will hear certain terms being used a lot, sometimes seemingly interchangeable, which they are not. We will use the example of describing a jaguar to explain these terms.
->
-> A **vocabulary** is an agreed list of approved words, so everyone writes `jaguar` and nobody writes `panther` for the same animal. A **thesaurus** adds a little structure on top: it records that `jaguar` sits under `big cat` and is related to `Panthera`, without saying exactly how. An **ontology** does say how: a jaguar *is a* kind of `Panthera` and *preys on* `capybara`. Because each link has a stated meaning, software can follow it and reason about it. The `located in`, `performs`, and `acts on` links in the diagrams ahead are exactly this kind of stated relationship, which is why those resources are ontologies and not just lists.
->
-> The last two words are about description rather than naming. A **data model** is a form with fields, where each field has to be filled from an approved vocabulary: a `species` field that only accepts a listed term. A data model is also called a **schema** (a database schema, a JSON schema), though that word is used loosely elsewhere too. **Metadata** is that form filled in for one dataset: `species = jaguar`. So the data model gives the blank fields, vocabularies and ontologies supply the words allowed in them, and the metadata is the finished description.
->
-> In practice these really do blur. SNOMED CT has enough structure to be called an ontology by some, MeSH is built as a thesaurus but often used as a plain vocabulary. The order on the slide is the thing to remember: each step adds more structure and more meaning a person or computer can act on.
-
----
-
-## Ontologies: from biology to the clinic
-
-- Biology gives rise to traits, traits define diseases, diseases are recorded as diagnoses
-- A disease can be matched from the genetics that underlie it to the code a clinician enters
-
-![[Ontologies#^bio-to-clinic|to Ontologies perspective]]
-
-> [!note]
-> Biology (cell types, anatomy, molecular function) gives rise to observable traits (phenotypes and behaviour). Traits define diseases. A disease is recorded in a patient's record as a diagnosis code. Each step is a different relationship: a trait is a manifestation of biology, a disease is a grouping of traits, a diagnosis code is a record of a disease.
->
-> The standard naming each of these maps to the standard naming the next. So a single disease can be matched from the genetics that underlie it to the diagnosis code a clinician enters.
->
-> The ontologies for biology and traits, and [[MONDO]] and [[ORDO]] for disease, follow the shared rules of the [[OBO Foundry]]: one term defined in one ontology and reused by the others, under an open licence. That shared discipline is what lets them fit together. The clinical and literature coding systems that appear later (ICD, MeSH, SNOMED CT, and the drug, lab, and procedure codes) are governed separately and do not follow these rules.
-
----
-
-## Example: Ontologies (1/4) — biology: anatomy, cells, and molecules
-
-- Each ontology covers a distinct biological domain and connects to adjacent ones.
-- Cell type is one aspect of anatomy, performs molecular function, acting on chemicals
-
-![[Ontologies#^ontology-anatomy|to Ontologies perspective]]
-
-> [!note]
-> Where metadata standards describe how a dataset is structured, ontologies name what it is about: the cell types, brain regions, molecules, traits, and diseases a record refers to. Each ontology covers one kind of thing and links to its neighbours, so a term defined in one can be used consistently in another. All of them are endorsed by the [[OBO Foundry]], which sets shared design rules so the separate ontologies fit together. That endorsement is the same for every ontology, so it is left out of these diagrams.
->
-> This first group covers the biological subject matter. A cell type ([[Cell Ontology]]) is located in a brain region or other anatomical structure ([[UBERON]]) and performs molecular functions ([[GO]]), which act on chemical entities ([[ChEBI]]) such as drugs and neurotransmitters. This is the biology that the traits, diseases, and diagnoses in the examples that follow rest on.
-
----
-
-## Example: Ontologies (2/4) — traits: phenotype and behaviour
-
-- A phenotype is an observable trait, named separately from the disease behind it
-- Human and mouse phenotypes use different ontologies, linked by a shared mapping
-- The mapping lets a trait seen in a mouse be matched to the human equivalent
-
-![[Ontologies#^ontology-phenotype|to Ontologies perspective]]
-
-> [!note]
-> A phenotype is an observable trait, such as a seizure type or a memory deficit, named separately from the disease that produces it (the next group). [[HPO]] covers human phenotypes and [[MP]] covers the phenotypes of mice, rats, and other model organisms.
->
-> The link between them is the vault predicate `correspondsWith`: two standards that maintain a shared mapping together, where neither is derived from the other. Here it is the Mouse-Human Ontology Mapping Initiative, which lets a trait seen in a mouse model be matched to the human equivalent for disease research. [[NBO]] adds behavioural and neurological traits for both. [[HPO]], [[MP]], and [[NBO]] are all [[OBO Foundry]] ontologies, which is what makes the mapping between them tractable.
-
----
-
-## Example: Ontologies (3/4) — disease: harmonising the systems
-
-- The same disease is coded differently for clinics, genetics, rare disease, and literature
-- Each system was built for its own purpose, so the codes do not line up
-- One ontology maps every system to a single research disease identifier
-
-![[Ontologies#^ontology-disease|to Ontologies perspective]]
-
-> [!note]
-> The same disease is recorded in several systems, each built for a different purpose. [[ICD-10]] and its successor [[ICD-11]] are the WHO classifications used for clinical coding, statistics, and billing. [[OMIM]] catalogues Mendelian gene-disease relationships. [[ORDO]], produced by [[Orphanet]], is the European rare-disease reference. [[MeSH]] indexes the disease literature for PubMed. Because each was built separately, their codes do not line up.
->
-> [[MONDO]] assigns one identifier per disease and curates a mapping to the matching code in every system, which is why all the arrows point up into it. For example MONDO:0004975 for Alzheimer's maps to ICD-10 G30, OMIM 104300, and ORPHA:26929. That single set of mappings is what lets a disease be queried across databases that each chose a different classification, whether the starting point is a clinical code, a genetic catalogue, a rare-disease reference, or the literature.
->
-> This is also where the [[OBO Foundry]] boundary falls. [[MONDO]] and [[ORDO]] follow OBO's rules; [[ICD-10]], [[ICD-11]], and [[MeSH]] are governed separately and do not. MONDO, an OBO ontology, is the one that reaches across the boundary, mapping out to the clinical and literature systems that sit outside it. So this is not a handover between two separate worlds. An ontology built to OBO's rules does the work of connecting them.
-
----
-
-## Example: Ontologies (4/4) — the clinic: coding a record
-
-- A patient record holds several kinds of fact, each coded in its own terminology
-- Diagnoses, drugs, labs, procedures, adverse events, and cancer detail each have one
-- A common data model such as [[OMOP CDM]] gives every field a slot and a standard code
-
-![[OMOP CDM#^omop-cdm-vocab-mapping|to OMOP CDM]]
-
-> [!note]
-> A single patient record is not coded by one terminology but by several, one for each kind of fact it holds. Diagnoses use [[SNOMED CT]], drugs use [[RxNorm]] (with [[ATC]] for drug class), lab results and measurements use [[LOINC]], procedures use [[CCAM]] in France, adverse events use [[MedDRA]], and cancer morphology uses [[ICD-O-3]]. Each codes one slice of the record, the way the research ontologies each code one kind of biological thing.
->
-> This is where the data models come in, and it answers how they relate to the terminologies. A common data model such as the [[OMOP CDM]] does not replace these vocabularies. It provides a table for each kind of fact (conditions, drugs, measurements, procedures) and requires each to be coded in a designated standard: conditions in [[SNOMED CT]], drugs in [[RxNorm]], measurements in [[LOINC]]. The model is the container, the terminologies are what fill it. [[CDISC]], the clinical-trials model, does the same for trial submissions, drawing its adverse-event coding from [[MedDRA]]. The models are covered in the [[Health]] and [[Clinical Trials]] perspectives.
->
-> The same disease runs through all of these examples. A molecular function gives rise to an observable trait; traits define a disease; the disease is recorded as a diagnosis code in a patient's chart. Because the standard naming each step maps to the one naming the next, a single disease can be matched from the genetics that underlie it to the diagnosis code used in care.
-
----
-
-
 # How the graph is built and maintained
-
 
 ## A node is a plain text file
 
@@ -607,6 +286,7 @@ graph TD
 > The database and code are part of the open neuroscience ecosystem itself, and effort is keep it [[FAIR Principles|FAIR]]. This is important because standards, tools and actors all change continuously. Contributions, corrections, and suggestions are therefore essential, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
 
 ## Citing
+
 Creating and maintaining this resource requires real time and effort, so please acknowledge this in your work by citing: Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900.
 
 ---

@@ -24,7 +24,7 @@ last_reviewed: 2026-06-27
 # EBRAINS
 
 ## Overview
-EBRAINS is the open neuroscience research infrastructure created by the [[Human Brain Project]] (HBP) and launched as an independent infrastructure in 2020. It is the central European hub for brain data sharing, brain atlas services, simulation, and HPC for neuroscience. EBRAINS is integrated into [[EOSC]] as a key service provider, with datasets and services discoverable via the EOSC Portal and openMINDS metadata harvested for EU open science monitoring.
+EBRAINS is the open neuroscience research infrastructure created by the [[Human Brain Project]] (HBP) and launched as an independent infrastructure in 2020. It is the central European hub for brain data sharing, brain atlas services, simulation, and HPC for neuroscience. EBRAINS is not a structural or organisational component of [[EOSC]]: it operates independently but is integrated into EOSC as a key service provider, with datasets and services discoverable via the EOSC Portal and openMINDS metadata harvested for EU open science monitoring.
 
 ## Key Services
 
@@ -46,7 +46,7 @@ Live Papers are interactive, reproducible scientific publications that embed dat
 - accepts: [[BIDS]]
 - accepts: [[NWB]]
 - producedBy: [[Human Brain Project]]
-- isPartOf: [[EOSC]]
+- memberOf: [[EOSC]]
 - implements: [[openMINDS]]
 - implements: [[UBERON]]
 

@@ -22,11 +22,11 @@ Zenodo is a general-purpose open research repository operated by CERN in partner
 Zenodo is domain-agnostic and discipline-neutral, making it particularly useful for research outputs that don't fit the scope of a specialised repository, such as software releases, supplementary datasets, preprints, and grey literature. It is widely used in neuroscience for code, small datasets, and analysis pipelines associated with publications. All deposits are versioned, allowing updates while preserving the original DOI record. Communities can be created within Zenodo to group related deposits, and the platform integrates directly with GitHub for automated software archiving with DOI assignment on each release.
 
 ## Role in the French and European Open Science Ecosystem
-Zenodo sits at the intersection of French and European open science mandates. It is operated by [[OpenAIRE]], which monitors Horizon Europe compliance and harvests Zenodo metadata. French funders ([[ANR Open Science Policy]]) and institutional policies ([[CNRS Open Science]], [[Inserm Open Science]]) recommend Zenodo for data and software deposits where no disciplinary repository is appropriate. Within the [[EOSC]] service catalogue, Zenodo is one of the core recommended repositories for cross-domain research outputs. For domain-specific data, [[Recherche Data Gouv]] is the preferred French alternative, but Zenodo remains the default for international and multidisciplinary contexts.
+Zenodo sits at the intersection of French and European open science mandates. It is operated by [[OpenAIRE]], which monitors Horizon Europe compliance and harvests Zenodo metadata. French funders ([[ANR Open Science Policy]]) and institutional policies ([[CNRS Open Science]], [[Inserm Open Science]]) recommend Zenodo for data and software deposits where no disciplinary repository is appropriate. Zenodo is not a structural or organisational component of [[EOSC]]: it was developed by CERN and OpenAIRE and continues to operate independently, but it is deeply integrated into the EOSC ecosystem as one of its recommended repositories within the EOSC service catalogue, and it hosts dedicated EOSC-related communities such as the EOSC Association and FAIRCORE4EOSC for depositing project deliverables, software, and research data. For domain-specific data, [[Recherche Data Gouv]] is the preferred French alternative, but Zenodo remains the default for international and multidisciplinary contexts.
 
 ## Connections
 - operatedBy: [[OpenAIRE]]
-- isPartOf: [[EOSC]]
+- memberOf: [[EOSC]]
 - endorsedBy: [[CoreTrustSeal]]
 
 ## Resources
@@ -35,3 +35,5 @@ Zenodo sits at the intersection of French and European open science mandates. It
 - https://developers.zenodo.org (REST API documentation)
 - https://zenodo.org/help (help and documentation)
 - https://scicrunch.org/resolver/SCR_004129 (RRID: SCR_004129)
+- https://zenodo.org/communities/eosc/about (Zenodo's EOSC Association community)
+- https://cordis.europa.eu/project/id/101256740 (HORIZON-ZEN+ project, deepening Zenodo-EOSC integration)
