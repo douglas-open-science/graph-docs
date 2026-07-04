@@ -53,6 +53,7 @@ This index covers entities with institutional identity: research institutes, mul
 ## Consortia and cohort projects
 - [[ABCD Study]] (Adolescent Brain Cognitive Development Study) is a longitudinal multisite study of child brain development, with data distributed via [[NIMH Data Archive]] and [[dbGaP]].
 - [[ADNI]] (Alzheimer's Disease Neuroimaging Initiative) is a multisite open clinical neuroimaging cohort covering the Alzheimer's disease spectrum, accessible via [[LONI IDA]].
+- [[All of Us Research Program]] is a US national precision medicine cohort of whole genome sequencing, electronic health records, and survey data, standardised to [[OMOP CDM]].
 - [[BICAN]] (BRAIN Initiative Cell Atlas Network) is an NIH-funded programme building a mammalian brain cell atlas, with data in [[NeMO Archive]] and [[CELLxGENE]].
 - [[Brain-MINDS]] (Brain Mapping by Integrated Neurotechnologies for Disease Studies) is the Japanese brain mapping programme producing an open marmoset atlas, with its SRPBS dataset on [[OpenNeuro]].
 - [[Cam-CAN]] (Cambridge Centre for Ageing and Neuroscience) is an open lifespan MRI and MEG dataset of healthy adults, available via [[OpenNeuro]].
