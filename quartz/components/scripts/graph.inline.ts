@@ -142,7 +142,6 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
     centerForce,
     linkDistance,
     fontSize,
-    opacityScale,
     removeTags,
     showTags,
     focusOnHover,
@@ -409,14 +408,15 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
 
     const defaultScale = 1 / scale
     const activeScale = defaultScale * 1.1
-    // Mirror the zoom-handler formula so labels return to zoom-based opacity on
-    // pointerleave. Tweening to n.label.alpha would freeze labels at 1 after hover.
-    // On local/side-graphs labels stay fully visible (no zoom-based fade) since
-    // the neighbourhood is small and centred — see labelsAlwaysVisible.
-    const currentZoomScale = currentTransform.k * opacityScale
-    const restingAlpha = labelsAlwaysVisible
-      ? 1
-      : Math.max((currentZoomScale - 1) / 3.75, 0)
+    // On local/side-graphs labels stay fully visible at rest (labelsAlwaysVisible).
+    // On the hero/global graph (depth -1) labels stay fully hidden at rest,
+    // regardless of zoom level, and are revealed only by hovering a node or its
+    // direct neighbours (the `n.active` branch below). Previously this used a
+    // zoom-driven formula so labels faded in gradually above zoom level 1; that
+    // left labels semitransparent at rest whenever the user had zoomed in, and
+    // just as semitransparent for anything hovering did not mark active.
+    // Resting opacity is now a hard 0 instead.
+    const restingAlpha = labelsAlwaysVisible ? 1 : 0
 
     for (const n of nodeRenderData) {
       // Show labels for the hovered node AND all direct neighbours.
@@ -693,10 +693,11 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
         stage.scale.set(transform.k, transform.k)
         stage.position.set(transform.x, transform.y)
 
-        // zoom adjusts opacity of labels too — except on local/side-graphs,
-        // where labels stay fully visible regardless of zoom (labelsAlwaysVisible).
-        const scale = transform.k * opacityScale
-        let scaleOpacity = labelsAlwaysVisible ? 1 : Math.max((scale - 1) / 3.75, 0)
+        // Zoom no longer changes label opacity. Local/side-graphs keep labels
+        // fully visible (labelsAlwaysVisible); the hero/global graph keeps
+        // non-active labels hidden at every zoom level, so only renderLabels()'s
+        // hover-driven `n.active` tween ever brings a label to full opacity.
+        const scaleOpacity = labelsAlwaysVisible ? 1 : 0
         const activeNodes = nodeRenderData.filter((n) => n.active).flatMap((n) => n.label)
 
         for (const label of labelsContainer.children) {
