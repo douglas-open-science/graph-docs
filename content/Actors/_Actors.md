@@ -53,6 +53,7 @@ This index covers entities with institutional identity: research institutes, mul
 ## Consortia and cohort projects
 - [[ABCD Study]] (Adolescent Brain Cognitive Development Study) is a longitudinal multisite study of child brain development, with data distributed via [[NIMH Data Archive]] and [[dbGaP]].
 - [[ADNI]] (Alzheimer's Disease Neuroimaging Initiative) is a multisite open clinical neuroimaging cohort covering the Alzheimer's disease spectrum, accessible via [[LONI IDA]].
+- [[AIBL]] (Australian Imaging, Biomarkers and Lifestyle Study of Ageing) is ADNI's Australian sibling cohort, using matched MRI and PET protocols and sharing the same [[LONI IDA]] infrastructure.
 - [[All of Us Research Program]] is a US national precision medicine cohort of whole genome sequencing, electronic health records, and survey data, standardised to [[OMOP CDM]].
 - [[BICAN]] (BRAIN Initiative Cell Atlas Network) is an NIH-funded programme building a mammalian brain cell atlas, with data in [[NeMO Archive]] and [[CELLxGENE]].
 - [[Brain-MINDS]] (Brain Mapping by Integrated Neurotechnologies for Disease Studies) is the Japanese brain mapping programme producing an open marmoset atlas, with its SRPBS dataset on [[OpenNeuro]].
@@ -60,11 +61,13 @@ This index covers entities with institutional identity: research institutes, mul
 - [[CURE-ND]] is a European alliance of neurodegenerative disease research institutes ([[DZNE]], [[Paris Brain Institute]], [[Mission Lucidity]], and [[UK DRI]]).
 - [[DPUK]] (Dementias Platform UK) provides secure Trusted Research Environment access to longitudinal dementia cohort data, harmonised using [[OMOP CDM]] and linked via [[HDR UK]].
 - [[FinnGen]] is a Finnish public-private genomics consortium releasing GWAS summary statistics for disease endpoints including neurological and psychiatric.
+- [[FTC]] (Finnish Twin Cohort) is a national twin registry and biobank whose samples have been combined into [[FinnGen]] since 2018.
 - [[NORBRAIN]] (Norwegian Brain Initiative) is the national neuroscience infrastructure programme that established the EBRAINS Norway national node.
 - [[ENIGMA Consortium]] (Enhancing Neuro Imaging Genetics through Meta-Analysis) conducts federated neuroimaging meta-analysis across working groups for neurological and psychiatric diseases.
 - [[EPINOV]] (Improving EPilepsy surgery management and progNOsis using Virtual brain technology) was a French national trial testing personalised Virtual Epileptic Patient simulation, built on [[Human Brain Project]] methodology.
 - [[foundingGIDE]] is an international project coordinated by [[Euro-BioImaging]], building the foundations for a Global Image Data Ecosystem.
 - [[Genome of Europe]] is a Horizon Europe programme building a pan-European reference genome cohort, coordinated through [[BBMRI-ERIC]] with data via [[EGA]].
+- [[GTEx]] (Genotype-Tissue Expression) is an NIH project mapping genetic effects on gene expression across human tissues, with deep sampling of distinct brain regions, via [[dbGaP]].
 - [[Human Connectome Project]] produced a landmark open MRI dataset and developed the [[CIFTI]] surface-volume format.
 - [[IBL]] (International Brain Laboratory) operates a fully open data and code model, with its Brain Wide Map dataset on [[DANDI Archive]] in [[NWB]] format.
 - [[Lifelines]] is a three-generation Dutch population cohort and biobank, a founding partner of BBMRI-NL, with genomics data via [[EGA]].
@@ -73,10 +76,13 @@ This index covers entities with institutional identity: research institutes, mul
 - [[Netherlands Brain Bank]] is an independent non-profit Dutch brain tissue biobank, distributing postmortem brain tissue and neuropathological records under an open access policy.
 - [[NIH BRAIN Initiative]] is the primary US funder of open neuroscience data infrastructure, including [[DANDI Archive]] and the [[NWB]] data sharing mandate.
 - [[NKI-RS]] (Nathan Kline Institute Rockland Sample) is a community-ascertained open lifespan neuroimaging sample, distributed via [[OpenNeuro]].
+- [[NTR]] (Netherlands Twin Register) is a national twin and twin-family registry with a dedicated biobank, contributing samples to the Genome of the Netherlands project via [[EGA]].
 - [[Personalized Parkinson Project]] is a longitudinal Parkinson's cohort run by Radboudumc and the [[Donders Institute]], pseudonymised with the [[PEP]] framework.
 - [[PPMI]] (Parkinson's Precision Medicine Initiative) is a longitudinal multisite Parkinson's biomarker study, with data via [[LONI IDA]].
+- [[PGC]] (Psychiatric Genomics Consortium) conducts genome-wide association studies of psychiatric and neurodevelopmental disorders across disease-specific working groups, with data via [[dbGaP]].
 - [[ReDLat]] (Multi-Partner Consortium to Expand Dementia Research in Latin America) studies Alzheimer's disease and frontotemporal dementia across Latin America, releasing open neuroimaging through [[BrainLat]].
 - [[Rotterdam Study]] is a Dutch population cohort and biobank with neuroimaging and genomics components.
+- [[TOPMed]] (Trans-Omics for Precision Medicine) is an NHLBI programme adding whole genome sequencing to more than 90 existing cohort and clinical studies, with data via [[dbGaP]].
 - [[TransCelerate]] is a non-profit consortium of pharmaceutical companies promoting [[CDISC]] data standards and cross-sponsor trial infrastructure.
 - [[UK Biobank]] provides data from 500,000 participants including brain MRI, genomics, and linked NHS records, via the Research Analysis Platform.
 - [[Virtual Brain Twin]] is the Horizon Europe successor to [[EPINOV]], extending personalised whole-brain modelling through [[EBRAINS]] to epilepsy and psychiatric conditions.

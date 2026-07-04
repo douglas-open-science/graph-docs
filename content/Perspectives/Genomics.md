@@ -86,6 +86,9 @@ Single-cell data is analysed in two primary ecosystems: [[AnnData]] (Python/scve
 - [[BICAN]] is assembling a multi-resolution mammalian brain cell type atlas from single-cell transcriptomic data, deposited in [[NeMO Archive]] and [[CELLxGENE]].
 - [[UK Biobank]] includes whole-exome sequencing and array genotyping from 500,000 participants, linked to neuroimaging and phenotypic data, available under controlled access.
 - [[All of Us Research Program]] has released whole genome sequences linked to electronic health records for hundreds of thousands of participants as of 2026, standardised to [[OMOP CDM]] and accessed through its Researcher Workbench.
+- [[TOPMed]] adds whole genome sequencing to dozens of existing NHLBI cohort studies, releasing genotypes via [[dbGaP]] and aligned reads via [[SRA]].
+- [[GTEx]] catalogues genetic effects on gene expression across human tissues, including a dozen distinct brain regions, with individual-level data via [[dbGaP]].
+- [[PGC]] conducts genome-wide association meta-analyses of psychiatric disorders across disease-specific working groups, with data via [[dbGaP]] and [[EGA]].
 - [[ENIGMA Consortium]] coordinates genome-wide association studies integrated with neuroimaging data across hundreds of sites, with summary statistics openly shared.
 
 For the phenotyping standards and variant curation infrastructure relevant to rare neurological disease, see [[Rare Disease and Phenotyping]]. For the health data access models and regulatory constraints governing sensitive genomic data, see [[Health]].

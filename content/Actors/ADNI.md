@@ -18,7 +18,7 @@ tags:
 # ADNI — Alzheimer's Disease Neuroimaging Initiative
 
 ## Overview
-ADNI is a longitudinal multicenter study tracking MRI, PET, biomarkers, clinical, and genetic data across the Alzheimer's disease spectrum. Launched in 2004 and now in its fourth phase (ADNI4), it is a widely used open resource for Alzheimer's disease research.
+ADNI is a longitudinal multicenter study tracking MRI, PET, biomarkers, clinical, and genetic data across the Alzheimer's disease spectrum. Launched in 2004 and now in its fourth phase (ADNI4), it provides openly shared data for Alzheimer's disease research.
 
 ## Key Outputs
 - ADNI has enrolled over 2,000 participants across phases ADNI1, GO, 2, 3, and 4 as of 2024.

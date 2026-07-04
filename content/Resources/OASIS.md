@@ -20,7 +20,7 @@ tags:
 # OASIS — Open Access Series of Imaging Studies
 
 ## Overview
-OASIS is a series of freely available MRI datasets focused on normal ageing and Alzheimer's disease, produced by Washington University in St. Louis. Released incrementally since 2007, it was one of the earliest large open neuroimaging resources and remains widely used for methods development and dementia research.
+OASIS is a series of freely available MRI datasets focused on normal ageing and Alzheimer's disease, produced by Washington University in St. Louis. Released incrementally since 2007, it was among the earliest open neuroimaging resources and continues to be used for methods development and dementia research.
 
 ## Releases
 - **OASIS-1**, released in 2007, provides cross-sectional structural MRI data from 416 participants aged 18–96, including subjects across the spectrum from normal ageing to moderate Alzheimer's disease.

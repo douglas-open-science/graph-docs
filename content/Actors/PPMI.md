@@ -19,10 +19,16 @@ tags:
 # PPMI — Parkinson's Precision Medicine Initiative
 
 ## Overview
-PPMI is a longitudinal, multisite observational study designed to identify and validate biomarkers of Parkinson's disease onset and progression, and increasingly to support precision medicine stratification. Launched in 2010 by the Michael J. Fox Foundation as the Parkinson's Progression Markers Initiative, it was substantially expanded in 2020 to nearly triple enrolment and add online data capture, and renamed the Parkinson's Precision Medicine Initiative in 2026. It operates across approximately 50 clinical sites in 12 countries and has enrolled over 5,000 in-clinic participants contributing biological samples, with tens of thousands more participating online.
+PPMI is a longitudinal, multisite observational study designed to identify and validate biomarkers of Parkinson's disease onset and progression, and increasingly to support precision medicine stratification. Launched in 2010 by the Michael J. Fox Foundation as the Parkinson's Progression Markers Initiative, it was expanded in 2020, nearly tripling enrolment and adding online data capture, and renamed the Parkinson's Precision Medicine Initiative in 2026.
+
+## Scale (2024–2026)
+- Clinical sites: ~50 across 12 countries
+- In-clinic participants: 5,000+, contributing biological samples
+- Online-only participants: tens of thousands
+- Data downloads (as of 2024): 2.8 million+
 
 ## Data
-PPMI collects clinical assessments, dopamine transporter SPECT (DaTscan), MRI, CSF, blood, urine, saliva, genetic data, and wearable sensor data. It holds a large longitudinal Parkinson's biospecimen and data library, with data downloaded more than 2.8 million times as of 2024.
+PPMI collects clinical assessments, dopamine transporter SPECT (DaTscan), MRI, CSF, blood, urine, saliva, genetic data, and wearable sensor data, held in a longitudinal Parkinson's biospecimen and data library.
 
 ## Access
 Data are distributed through the [[LONI IDA|LONI Image and Data Archive]]. Access requires free registration and a data use agreement. Biospecimen requests are handled separately through the PPMI biorepository.

@@ -38,6 +38,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | African Brain Data Network | [[ABDN]] |
 | Agence du Numérique en Santé | [[ANS]] |
 | Agence Nationale de la Recherche | [[ANR Open Science Policy]] |
+| AIBL | [[AIBL\|Australian Imaging, Biomarkers and Lifestyle Study of Ageing]] |
+| Australian Imaging, Biomarkers and Lifestyle Study of Ageing | [[AIBL]] |
 | AIBS | [[Allen Institute for Brain Science]] |
 | All of Us | [[All of Us Research Program]] |
 | All of Us Research Program | [[All of Us Research Program]] |
@@ -151,6 +153,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | CIFTI | [[CIFTI\|Connectivity Informatics Technology Initiative File Format]] |
 | CIFTI-2 | [[CIFTI]] |
 | CIM-10 | [[ICD-10\|International Classification of Diseases, 10th Revision]] |
+| CIMBI | [[CIMBI\|Center for Integrated Molecular Brain Imaging]] |
+| Center for Integrated Molecular Brain Imaging | [[CIMBI]] |
 | CL | [[Cell Ontology]] |
 | Cell Ontology | [[Cell Ontology]] |
 | Classification Commune des Actes Médicaux | [[CCAM]] |
@@ -355,6 +359,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | French Open Science Monitor | [[Barometre Science Ouverte]] |
 | French Public Health Code | [[Code de la Sante Publique]] |
 | Friedman Brain Institute | [[Mount Sinai Neuroscience]] |
+| FTC | [[FTC\|Finnish Twin Cohort]] |
+| Finnish Twin Cohort | [[FTC]] |
 | G-Node | [[G-Node\|German Neuroinformatics Node]] |
 | GA4GH | [[GA4GH\|Global Alliance for Genomics and Health]] |
 | GA4GH Phenopackets | [[Phenopackets]] |
@@ -378,6 +384,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Global Alliance for Genomics and Health | [[GA4GH]] |
 | Global Federation of Reproducibility Networks | [[GFRN]] |
 | GO | [[GO\|Gene Ontology]] |
+| GTEx | [[GTEx\|Genotype-Tissue Expression]] |
+| Genotype-Tissue Expression | [[GTEx]] |
 | h5ad | [[AnnData\|Annotated Data (h5ad format)]] |
 | HAL | [[HAL\|Hyper Articles en Ligne]] |
 | HAL-CNRS | [[HAL]] |
@@ -593,6 +601,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | NITRC-R | [[NITRC]] |
 | NOT-OD-21-013 | [[NIH Open Science Policy]] |
 | NPOS | [[Open Science NL]] |
+| NTR | [[NTR\|Netherlands Twin Register]] |
+| Netherlands Twin Register | [[NTR]] |
+| Nederlands Tweelingen Register | [[NTR]] |
 | NWB | [[NWB\|Neurodata Without Borders]] |
 | NWB Governance | [[NWB Working Group]] |
 | NWB Working Group | [[NWB Working Group]] |
@@ -665,6 +676,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | PBI | [[Paris Brain Institute]] |
 | PEP | [[PEP\|Polymorphic Encryption and Pseudonymisation]] |
 | Personalized Parkinson Project | [[Personalized Parkinson Project]] |
+| PGC | [[PGC\|Psychiatric Genomics Consortium]] |
 | Phenopackets | [[Phenopackets\|GA4GH Phenopacket Schema]] |
 | PhysioBank | [[PhysioNet]] |
 | PhysioNet | [[PhysioNet]] |
@@ -680,6 +692,7 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | PROV-O | [[PROV-O\|W3C PROV Ontology]] |
 | Protocols.io | [[Protocols.io\|protocols.io]] |
 | Public-nEUro | [[Public-nEUro]] |
+| Psychiatric Genomics Consortium | [[PGC]] |
 | python-neo | [[Neo]] |
 | QUAREP-LiMi | [[QUAREP-LiMi\|Quality Assessment and Reproducibility for Instruments and Images in Light Microscopy]] |
 | Quality Assessment and Reproducibility for Instruments and Images in Light Microscopy | [[QUAREP-LiMi]] |
@@ -783,6 +796,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | TOP Guidelines | [[TOP Guidelines\|Transparency and Openness Promotion Guidelines]] |
 | Transparency and Openness Promotion Guidelines | [[TOP Guidelines]] |
 | TOP | [[TOP Guidelines]] |
+| TOPMed | [[TOPMed\|Trans-Omics for Precision Medicine]] |
+| Trans-Omics for Precision Medicine | [[TOPMed]] |
 | The Florey | [[The Florey]] |
 | The Neuro | [[MNI\|Montreal Neurological Institute-Hospital]] |
 | The Neuro Open Science | [[TOSI]] |

@@ -15,7 +15,7 @@ Australia's open neuroscience ecosystem is built around national research data i
 
 ## Key Institutes
 
-[[The Florey]] Institute of Neuroscience and Mental Health (Melbourne) is a dedicated neuroscience institute affiliated with the University of Melbourne and Austin Health. It participates in the [[ENIGMA Consortium]] and leads the Australian Epilepsy Project, a national FAIR-aligned multimodal neuroimaging platform funded by the MRFF. Other notable Australian neuroscience institutes include the Queensland Brain Institute (University of Queensland) and the Turner Institute for Brain and Mental Health (Monash University).
+[[The Florey]] Institute of Neuroscience and Mental Health (Melbourne) is a dedicated neuroscience institute affiliated with the University of Melbourne and Austin Health. It participates in the [[ENIGMA Consortium]] and leads the Australian Epilepsy Project, a national FAIR-aligned multimodal neuroimaging platform funded by the MRFF. Other notable Australian neuroscience institutes include the Queensland Brain Institute (University of Queensland) and the Turner Institute for Brain and Mental Health (Monash University). Complementing these institutes, [[AIBL]] is Australia's national longitudinal cohort for Alzheimer's disease research, funded by CSIRO and running since 2006 in parallel with the US [[ADNI]] study using matched MRI and PET protocols.
 
 ## International Engagement
 

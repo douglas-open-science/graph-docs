@@ -58,7 +58,7 @@ The Research Council of Finland (formerly Academy of Finland) operates an open a
 
 ### FinnGen
 
-[[FinnGen]] is Finland's flagship genomics programme, a public-private partnership coordinated by FIMM (Institute for Molecular Medicine Finland, University of Helsinki) with nine Finnish biobanks, major university hospitals, and thirteen pharmaceutical companies. With over 500,000 genotyped participants, FinnGen releases GWAS summary statistics for more than 2,400 disease endpoints openly after a twelve-month embargo. Neurological and psychiatric endpoints are extensively covered, and FinnGen summary statistics are among the most widely used open genomics resources globally for neurodegenerative disease genetics.
+[[FinnGen]] is Finland's national genomics programme, a public-private partnership coordinated by FIMM (Institute for Molecular Medicine Finland, University of Helsinki) with nine Finnish biobanks, major university hospitals, and thirteen pharmaceutical companies. With over 500,000 genotyped participants, FinnGen releases GWAS summary statistics for more than 2,400 disease endpoints openly after a twelve-month embargo. Neurological and psychiatric endpoints are extensively covered, and FinnGen summary statistics are used extensively in neurodegenerative disease genetics research. The [[FTC]] (Finnish Twin Cohort), also coordinated by FIMM, is a national twin registry and biobank whose samples were transferred to the THL Biobank in 2018 and subsequently combined into FinnGen.
 
 ### Data Protection
 
@@ -72,7 +72,7 @@ The Independent Research Fund Denmark (DFF) and the Novo Nordisk Foundation both
 
 ### Neuroscience Infrastructure
 
-The Neurobiology Research Unit (NRU) at Copenhagen University Hospital (Rigshospitalet) produced [[Public-nEUro]], the GDPR-compliant European neuroimaging repository hosted in Denmark, and leads the OpenNeuroPET initiative, which developed the PET extension to [[BIDS]] and the PET2BIDS converter. The NRU is the institutional origin of [[Public-nEUro]], Denmark's primary contribution to open brain imaging infrastructure.
+The Neurobiology Research Unit (NRU) at Copenhagen University Hospital (Rigshospitalet) produced [[Public-nEUro]], the GDPR-compliant European neuroimaging repository hosted in Denmark, and leads the OpenNeuroPET initiative, which developed the PET extension to [[BIDS]] and the PET2BIDS converter. NRU also co-runs [[CIMBI]] (Center for Integrated Molecular Brain Imaging), a combined brain-imaging database and biobank supporting serotonergic-system research since 2008. The NRU is the institutional origin of [[Public-nEUro]], Denmark's primary contribution to open brain imaging infrastructure.
 
 ## Iceland
 

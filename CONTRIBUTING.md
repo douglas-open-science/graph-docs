@@ -572,8 +572,11 @@ See `QUARTZ.md` for the underlying Quartz fixes that make multi-block and aliase
 - [ ] Every bullet item is a complete sentence
 - [ ] No `**Term** — explanation`, `**Term**: explanation`, or `Term: explanation` fragments
 - [ ] Exception: Connections and Resources sections
+- [ ] Exception: a `Label: figure` bullet list reporting parallel quantitative metrics (see below)
 
 Bullets are appropriate when items are parallel and independently meaningful (a list of tools, policy requirements, or outputs). Continuous prose is appropriate when items have logical flow or are better understood as a connected argument. Readability governs the choice — do not convert scannable parallel bullets into a single dense sentence, and do not fragment connected reasoning into isolated bullets.
+
+A further exception to the complete-sentence rule applies to a bullet list whose sole content is a set of parallel quantitative metrics, for example a "Scale" or "Cohort" section reporting participant counts, sample counts, or similar figures for a cohort or programme. There, `Label: figure` is preferable to a full sentence per bullet: the figure is what the reader is scanning for, and the label alone supplies the grammar a full sentence would only pad out. This differs from the Term: explanation fragment the rule otherwise bans, since a metrics bullet is not standing in for missing explanatory content; the figure is the entire content. Use this pattern only when every bullet in the list is a bare figure or count, not when some bullets carry explanation and others do not, and keep the list to one clearly quantitative section rather than letting it sprawl into a general-purpose fact dump. Give the section a dated heading (e.g. "## Scale (2026)") rather than repeating the same date in every bullet.
 
 **Body sections beyond the Overview**
 - [ ] Each additional H2 section does a job the Overview cannot: enumerates a set, disambiguates a boundary the reader would misjudge, or records something operationally load-bearing

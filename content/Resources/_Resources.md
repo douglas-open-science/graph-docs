@@ -47,6 +47,7 @@ Open repositories for brain imaging data across MRI, PET, EEG, MEG, and related 
 - [[ANC]] (Austrian NeuroCloud) is a FAIR-enabling open repository for neurocognitive research data, [[BIDS]]- and [[HED]]-compliant and a [[Neurobagel]] federated search node.
 - [[AfNiA]] (African Neuroimaging Archive) is a [[CAMERA]] initiative building an open archive of annotated brain MRI from across Africa.
 - [[C-BIG]] (Clinical Biospecimen Imaging and Genetic Repository) is the [[MNI]] open science repository for clinical, neuroimaging, genomic, and biospecimen data, built on [[LORIS]].
+- [[CIMBI]] (Center for Integrated Molecular Brain Imaging) is a Copenhagen multimodal PET, MRI, genetic, and biobank database for serotonergic system research, run with [[NRU Copenhagen]].
 - [[EBRAINS]] is the EU brain research infrastructure supporting [[BIDS]], [[NWB]], and [[openMINDS]], with brain atlas and simulation services.
 - [[INDI]] (International Neuroimaging Data-sharing Initiative) is a [[Child Mind Institute]] programme releasing open neuroimaging collections such as ABIDE, ADHD-200, and CoRR.
 - [[NEMAR]] (NeuroElectroMagnetic data Archive and tools Resource) is an open EEG, MEG, and iEEG portal mirroring datasets from [[OpenNeuro]] with added HPC processing.

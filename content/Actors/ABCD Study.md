@@ -19,7 +19,12 @@ tags:
 # ABCD — Adolescent Brain Cognitive Development Study
 
 ## Overview
-The ABCD Study is a longitudinal multisite study of brain development and child health in the United States, and as of 2024 the largest of its kind. Launched in 2015 and funded by the NIH across 17 institutes and offices including the NIH BRAIN Initiative, it recruited approximately 10,000 children aged 9–10 at 21 research sites and follows them into early adulthood. It is a widely used open resource for studying the biological, social, and environmental factors shaping brain development during adolescence.
+The ABCD Study is a longitudinal multisite study of brain development and child health in the United States. Launched in 2015, it recruits children at enrolment and follows them into early adulthood, tracking multimodal MRI, cognitive, and health data relevant to neuroscience research on adolescent brain development.
+
+## Scale
+- NIH institutes and offices funding the study: 17, including the NIH BRAIN Initiative
+- Participants: ~10,000 children aged 9–10 at enrolment
+- Research sites: 21
 
 ## Data
 Each annual visit includes multimodal MRI (structural T1/T2, resting-state fMRI, diffusion MRI), cognitive and behavioural assessments, mental health screening, substance use, physical activity, genetics, and wearable accelerometry. Imaging data are formatted in [[BIDS]]. Data are released annually with a one-year embargo.
