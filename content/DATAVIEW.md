@@ -94,14 +94,6 @@ To run a query for a specific directory, change `FROM ""` to `FROM "Platforms"` 
 
 ---
 
-## temp
-
-```dataview
-TABLE file.folder
-FROM "content/Actors" OR "content/Standards" OR "content/Resources" OR "content/Governance"
-WHERE econtains(file.lists.section, "Connections") = false AND type != "MOC"
-```
-
 ## Node count
 
 Run this query to get the current total of entity nodes before updating the number in `index.md`. It counts all files in the four entity directories and excludes MOC files (prefixed `_`), the node template, and any file tagged `type/MOC` or `type/perspective`.
