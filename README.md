@@ -10,6 +10,9 @@ Built as an [Obsidian](https://obsidian.md/) vault and shared on a [GitLab repos
 ## Contributing
 See [CONTRIBUTE.md](CONTRIBUTE.md) for naming conventions, writing style, node creation guidelines, and the pre-edit gate.
 
+## Accuracy
+This is a contributor-maintained resource, not an authoritative source. Legal, regulatory, and compliance content in particular should be checked against the issuing body's own current documentation before being relied on. See the [Accuracy section](https://openneuroscience.org/#accuracy) on the website for details.
+
 ## Citing
 Please cite this work as: Whitmarsh, S. (2026). Open Neuroscience Graph. Zenodo. https://doi.org/10.5281/zenodo.20181900
 
