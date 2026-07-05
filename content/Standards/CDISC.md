@@ -11,13 +11,13 @@ tags:
   - type/programme
   - domain/clinical
 verified: true
-last_reviewed: 2026-06-27
+last_reviewed: 2026-07-05
 ---
 
 # CDISC — Clinical Data Interchange Standards Consortium
 
 ## Overview
-CDISC is the global standards body for clinical research data, developing and maintaining the data standards required for regulatory submissions to the FDA and EMA. Its standards ensure that clinical trial data is structured, traceable, and reusable across studies and regulatory jurisdictions.
+CDISC is the global standards body for clinical research data. Its standards are required by the FDA (Food and Drug Administration) for regulatory submissions: new drug, biologics, and abbreviated new drug applications since 2016. The [[EMA|European Medicines Agency]] has not mandated CDISC, though it accepts and encourages its use. CDISC standards ensure that clinical trial data is structured, traceable, and reusable across studies and institutions.
 
 ## Key Standards
 - **SDTM** (Study Data Tabulation Model) defines the standard structure for submitting tabulated clinical trial data to regulators, coding adverse events using [[MedDRA]] terms.
