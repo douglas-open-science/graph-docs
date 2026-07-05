@@ -8,7 +8,7 @@ status: active
 founded: 2001
 parent_org: US National Library of Medicine (NLM)
 verified: true
-last_reviewed: 2026-06-27
+last_reviewed: 2026-07-05
 tags:
   - type/ontology
   - domain/clinical
@@ -31,9 +31,10 @@ RxNorm organises drug concepts from most general to most specific:
 - A **clinical or branded pack** represents a multi-drug combination product.
 
 ## Role in Clinical Data Standards
-[[OMOP CDM]] uses RxNorm as its standard drug vocabulary; all medication records are mapped to RxNorm concept IDs via the OMOP Vocabulary (browsable at https://athena.ohdsi.org), with [[ATC]] used alongside RxNorm for drug class grouping. [[HL7 FHIR]] uses RxNorm codes in Medication and MedicationRequest resources as the standard US drug terminology.
+[[OMOP CDM]] uses RxNorm as its standard drug vocabulary. All medication records are mapped to RxNorm concept IDs via the OMOP Vocabulary (browsable at https://athena.ohdsi.org), with [[ATC]] used alongside RxNorm for drug class grouping. RxNorm's scope covers only medications marketed in the United States, so OMOP CDM implementations outside the US supplement it with RxNorm Extension, a vocabulary of around 1.9 million concepts covering internationally used drugs and formulations, such as liquids and boxed packs, that RxNorm itself does not represent. [[HL7 FHIR]] uses RxNorm codes in Medication and MedicationRequest resources as the standard US drug terminology.
 
 ## Resources
 - https://www.nlm.nih.gov/research/umls/rxnorm/
 - https://mor.nlm.nih.gov/RxNav/ (RxNav browser)
 - https://athena.ohdsi.org (OMOP Vocabulary including RxNorm)
+- https://doi.org/10.1186/s12874-025-02669-0 (Austrian national drug terminology mapping study, confirming RxNorm's US-centred scope and describing RxNorm Extension)

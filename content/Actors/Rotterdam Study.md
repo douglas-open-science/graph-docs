@@ -24,12 +24,13 @@ The Rotterdam Study is a large prospective population cohort based in the Ommoor
 The neuroimaging sub-study has collected brain MRI (structural T1, FLAIR, diffusion, and where available functional MRI) alongside comprehensive cognitive assessments, enabling investigation of subcortical volumes, white matter lesions, cerebral microbleeds, silent brain infarcts, and cognitive trajectories. It has contributed to large-scale neuroimaging GWAS efforts through consortia including the [[ENIGMA Consortium]] and CHARGE.
 
 ## Access
-Data are available to external researchers through a formal application process via the Erasmus MC data access committee. Summary-level genetic data from Rotterdam Study GWAS are deposited in the [[EGA]]. The Rotterdam Study is registered with [[BBMRI-ERIC]] as a node in the European biobanking infrastructure.
+Data are available to external researchers through a formal application process via the Erasmus MC data access committee. Summary-level genetic data from Rotterdam Study GWAS are deposited in the [[EGA]]. The Rotterdam Study is registered with [[BBMRI-ERIC]] as a node in the European biobanking infrastructure. It was also one of five contributing biobanks to the [[Genome of the Netherlands]] whole-genome sequencing project.
 
 ## Connections
 - memberOf: [[BBMRI-ERIC]]
 - registeredIn: [[EGA]]
 - memberOf: [[ENIGMA Consortium]]
+- relatedTo: [[Genome of the Netherlands]] (one of five contributing biobanks)
 
 ## Resources
 - https://www.erasmusmc.nl/en/research/institutes/erasmus-mc-population-genomics/the-rotterdam-study

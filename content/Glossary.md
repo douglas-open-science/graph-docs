@@ -198,6 +198,9 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | CoreTrustSeal | [[CoreTrustSeal]] |
 | CTS | [[CoreTrustSeal]] |
 | CoSO | [[CoSO\|Comité pour la Science Ouverte]] |
+| CPT4 | [[CPT4\|Current Procedural Terminology]] |
+| CPT | [[CPT4]] |
+| Current Procedural Terminology | [[CPT4]] |
 | CRAM | [[SAM-BAM-CRAM\|Sequence Alignment Map / Binary Alignment Map / CRAM]] |
 | CSP | [[Code de la Sante Publique\|Code de la Santé Publique]] |
 | CTIS | [[CTIS\|Clinical Trials Information System]] |
@@ -374,6 +377,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Gene Ontology | [[GO\|Gene Ontology]] |
 | Genome of Europe | [[Genome of Europe]] |
 | GoE | [[Genome of Europe]] |
+| Genome of the Netherlands | [[Genome of the Netherlands]] |
+| GoNL | [[Genome of the Netherlands]] |
 | General Data Protection Regulation | [[GDPR]] |
 | GEO | [[NCBI GEO\|NCBI Gene Expression Omnibus]] |
 | German Centre for Neurodegenerative Diseases | [[DZNE]] |
@@ -394,6 +399,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | HBN | [[Child Mind Institute\|Healthy Brain Network]] |
 | Healthy Brain Network | [[Child Mind Institute\|Healthy Brain Network]] |
 | HCP | [[Human Connectome Project]] |
+| HCPCS | [[HCPCS\|Healthcare Common Procedure Coding System]] |
+| Healthcare Common Procedure Coding System | [[HCPCS]] |
 | HDH | [[Health Data Hub]] |
 | HealthDCAT-AP | [[DCAT\|DCAT (HealthDCAT-AP health-sector application profile)]] |
 | Health DCAT-AP | [[DCAT\|DCAT]] |

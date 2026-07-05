@@ -67,6 +67,7 @@ This index covers entities with institutional identity: research institutes, mul
 - [[EPINOV]] (Improving EPilepsy surgery management and progNOsis using Virtual brain technology) was a French national trial testing personalised Virtual Epileptic Patient simulation, built on [[Human Brain Project]] methodology.
 - [[foundingGIDE]] is an international project coordinated by [[Euro-BioImaging]], building the foundations for a Global Image Data Ecosystem.
 - [[Genome of Europe]] is a Horizon Europe programme building a pan-European reference genome cohort, coordinated through [[BBMRI-ERIC]] with data via [[EGA]].
+- [[Genome of the Netherlands]] is a Dutch trio-design whole genome sequencing project drawing on five biobanks including [[NTR]] and [[Rotterdam Study]], with data via [[EGA]].
 - [[GTEx]] (Genotype-Tissue Expression) is an NIH project mapping genetic effects on gene expression across human tissues, with deep sampling of distinct brain regions, via [[dbGaP]].
 - [[Human Connectome Project]] produced a landmark open MRI dataset and developed the [[CIFTI]] surface-volume format.
 - [[IBL]] (International Brain Laboratory) operates a fully open data and code model, with its Brain Wide Map dataset on [[DANDI Archive]] in [[NWB]] format.

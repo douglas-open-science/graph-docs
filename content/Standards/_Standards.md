@@ -80,6 +80,8 @@ Data models and exchange standards for structuring, querying, and sharing clinic
 Terminologies and classification systems for diagnoses, procedures, observations, and research data coding in clinical and health settings.
 
 - [[CCAM]] (Classification Commune des Actes Médicaux) is the French national procedure classification used in [[SNDS]] and [[AP-HP]] billing data.
+- [[CPT4]] (Current Procedural Terminology) is the AMA-copyrighted US code set for physician procedures, one of the Standard vocabularies for the [[OMOP CDM]] Procedure domain.
+- [[HCPCS]] (Healthcare Common Procedure Coding System) is the CMS-maintained US code set for supplies, equipment, and non-physician services, complementing [[CPT4]].
 - [[ICD-10]] (International Classification of Diseases, 10th Revision) is the WHO disease classification.
 - [[ICD-11]] (International Classification of Diseases, 11th Revision) is the updated WHO classification in force since 2022.
 - [[ICD-O-3]] (International Classification of Diseases for Oncology, 3rd Edition) is the WHO/IARC dual-axis tumour classification for cancer registries.

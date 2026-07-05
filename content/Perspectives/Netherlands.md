@@ -27,11 +27,11 @@ The [[Donders Institute]] for Brain, Cognition and Behaviour at Radboud Universi
 
 ## Population Cohorts and Biobanks
 
-[[Rotterdam Study]] is a prospective population cohort established in 1990 in the Ommoord district of Rotterdam, enrolling approximately 15,000 participants aged 45 and over as of 2024 across three cohort waves. It is a major resource for population neuroimaging genetics, with GWAS summary data deposited in the [[EGA]] and linkage to the [[ENIGMA Consortium]] working groups.
+[[Rotterdam Study]] is a prospective population cohort established in 1990 in the Ommoord district of Rotterdam, enrolling approximately 15,000 participants aged 45 and over as of 2024 across three cohort waves. It is a major resource for population neuroimaging genetics, with GWAS summary data deposited in the [[EGA]] and linkage to the [[ENIGMA Consortium]] working groups. It was also one of five contributing biobanks to the [[Genome of the Netherlands]] whole-genome sequencing project.
 
 [[Lifelines]] is a three-generation population cohort and biobank established in 2006 at the University Medical Centre Groningen, enrolling approximately 167,000 participants from the three northern provinces of the Netherlands. A founding partner of BBMRI-NL, it covers clinical, genomics, cognitive, and lifestyle data with biospecimen storage, and deposits genomics data at the [[EGA]].
 
-[[NTR]] (Netherlands Twin Register) is a national twin and twin-family registry run since 1986 by the Department of Biological Psychology at Vrije Universiteit Amsterdam, enrolling around 120,000 twins and a similar number of relatives. A dedicated NTR biobank, established in 2004, has collected DNA and other biomaterial from close to 10,000 participants, with samples contributed to the Genome of the Netherlands project and its resulting data deposited in the [[EGA]].
+[[NTR]] (Netherlands Twin Register) is a national twin and twin-family registry run since 1986 by the Department of Biological Psychology at Vrije Universiteit Amsterdam, enrolling around 120,000 twins and a similar number of relatives. A dedicated NTR biobank, established in 2004, has collected DNA and other biomaterial from close to 10,000 participants, with samples contributed to the [[Genome of the Netherlands]] project and its resulting data deposited in the [[EGA]].
 
 The [[Netherlands Brain Bank]] (NBB) is a postmortem brain tissue biobank established in 1985 at the NIN in Amsterdam, distributing tissue and neuropathological records to researchers worldwide under an open access policy. It operates three programmes covering psychiatric disorders (NBB-Psy), multiple sclerosis with post-mortem MRI (NBB-MS), and genomics (Netherlands Neurogenomics Database).
 
