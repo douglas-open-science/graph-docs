@@ -16,7 +16,7 @@ Clinical trials are interventional studies that test the effect of an interventi
 
 ## Trial registration
 
-Registration of clinical trials before first patient enrolment is a legal requirement in most jurisdictions. [[ClinicalTrials.gov]] is the primary global registry. The [[CTIS]] (EU Clinical Trials Information System) is the mandatory registration and results reporting platform for all trials conducted under EU clinical trials legislation.
+Registration of clinical trials before first patient enrolment is a legal requirement in most jurisdictions. [[ClinicalTrials.gov]] is the primary global registry. The [[CTIS]] (EU Clinical Trials Information System) is the mandatory registration and results reporting platform for interventional trials of medicinal products under EU clinical trials legislation. It does not cover medical device trials or purely observational studies, which fall under separate regulatory frameworks.
 
 ## Data sharing after completion
 

@@ -7,41 +7,80 @@ tags:
 
 # Europe
 
-European open neuroscience is shaped by a dense layer of interoperable research infrastructures, EU-level policy mandates, and a set of coordinated European Research Infrastructure Consortia (ERICs) covering genomics, imaging, clinical trials, and biobanking. Open science requirements are embedded directly into Horizon Europe funding conditions, and shared governance connects national nodes to pan-European bodies through formally structured pathways.
+The European Union funds and regulates open science through Horizon Europe grant conditions and dedicated regulations such as the [[EHDS]]. It also coordinates shared research infrastructure through European Research Infrastructure Consortia (ERICs), which let national facilities, genomics platforms, biobanks, and clinical trial networks operate under common EU-level governance and funding, distinct from each country's own national policies and institutions.
 
 ## Open science policy
 
-The principal open science mandates applicable to Horizon Europe-funded and European researchers are summarised below.
+### Mandates
+
+Horizon Europe-funded and European researchers must comply with several principal open science mandates.
 
 | Who | What is required | For whom | In force since |
 | --- | --- | --- | --- |
+| [[ECoC]] | Research integrity and data management per the European Code of Conduct | All Horizon Europe-funded researchers | 2018 (2023 revision) |
 | [[EC Open Science Policy]] | Data management plan from month 6, FAIR data deposit in trusted repository, immediate open access to publications | All Horizon Europe grantees | 2021 |
 | [[Plan S]] | Immediate open access under CC BY, no embargo | Researchers funded by any [[cOAlition S]] member funder | 2021 |
-| [[EHDS]] | FAIR health data with national secondary access points, [[HL7 FHIR]] for EHR exchange | EU healthcare providers and health data processors | 2025 |
-| [[ECoC]] | Research integrity and data management per the European Code of Conduct | All Horizon Europe-funded researchers | 2018 (2023 revision) |
+| [[EHDS]] | Regulation enters into force | EU institutions and Member States | March 2025 |
+| [[EHDS]] | EHR interoperability requirements apply, [[HL7 FHIR]] designated for exchange | EU healthcare providers | March 2027 |
+| [[EHDS]] | Secondary use rules apply for most data categories, [[OMOP CDM]] recommended | EU health data processors | March 2029 |
+| [[EHDS]] | Secondary use extends to clinical trial and human genetic data | EU health data processors | March 2031 |
 
-The [[EC Open Science Policy]] sets open access to publications and FAIR research data as mandatory requirements for all Horizon Europe-funded research since 2021. The [[EOSC]] (European Open Science Cloud) provides the federated technical infrastructure for data sharing and discovery across all European disciplines, with the [[FAIR Principles]] as the explicit normative foundation for its interoperability requirements. [[cOAlition S]] coordinates open access mandates across European funders through the [[Plan S]] framework, requiring immediate open access. [[Science Europe]], the Brussels-based association of major European research funding and performing organisations, co-founded [[cOAlition S]] and publishes the Practical Guide to the International Alignment of Research Data Management, widely adopted by European funders as a model DMP framework. The [[EHDS]] (European Health Data Space Regulation), in force since March 2025, is the EU regulatory framework for primary and secondary use of health data, designating [[HL7 FHIR]] for EHR exchange and recommending [[OMOP CDM]] for secondary analytical use. EU open science policy and EU health data policy are governed through separate legal instruments with no single overseeing body: [[Zenodo]] and [[EBRAINS]] operate within the [[EOSC]] umbrella, while [[GDI]] and the [[TEHDAS]] joint action operate within the EHDS's health-data framework, and the two tracks currently develop independently.
+### Open science track
+
+- [[EOSC]] (European Open Science Cloud) provides the federated technical infrastructure for data sharing and discovery across European disciplines, with the [[FAIR Principles]] as its normative foundation. [[Zenodo]] and [[EBRAINS]] operate within this umbrella.
+- [[cOAlition S]] coordinates the [[Plan S]] open access mandate across European funders.
+- [[Science Europe]], the Brussels-based association of major European research funders, co-founded cOAlition S and publishes the [Practical Guide to the International Alignment of Research Data Management](https://scienceeurope.org/our-resources/practical-guide-to-the-international-alignment-of-research-data-management/), widely adopted as a model DMP framework.
+
+### Health data track
+
+The [[EHDS]] is a full regulation covering patient access to their own health data, EHR interoperability, and cross-border secondary-use infrastructure, of which open science compliance is only one part. It gives EU citizens rights to access and share their own health records across borders. It also requires Member States to make health data available for research through national Health Data Access Bodies and the federated HealthData@EU infrastructure. It designates [[HL7 FHIR]] for EHR exchange and recommends [[OMOP CDM]] for secondary analytical use, with [[GDI]] and the [[TEHDAS]] joint action implementing its technical and policy groundwork. See [[EHDS]] directly for its full scope, and [[Health]] or [[Clinical Trials]] for how it applies to health and trial data specifically.
 
 ## Research norms and principles
 
-Alongside binding mandates, several voluntary frameworks set norms for research conduct, integrity, and assessment across European institutions. The [[ECoC]] (ALLEA European Code of Conduct for Research Integrity) is the EC-recognised primary standard for research integrity across all Horizon-funded projects and is increasingly adopted as the basis for national and institutional codes of conduct. [[DORA]] (San Francisco Declaration on Research Assessment) calls on funders, institutions, and publishers to end reliance on journal-level metrics in research evaluation, with over 25,000 individual and institutional signatories worldwide as of May 2024. [[CoARA]] (Coalition for Advancing Research Assessment) operationalises DORA principles across European institutions through a formal commitment mechanism, with over 700 signatory organisations as of 2024. The [[UNESCO Open Science Recommendation]] provides the global normative framework to which European policy explicitly aligns.
+Alongside binding mandates, several voluntary frameworks set norms for research conduct, integrity, and assessment across European institutions.
 
-## Research infrastructures
+- [[ECoC]] (ALLEA European Code of Conduct for Research Integrity) is the EC-recognised primary standard for research integrity across Horizon-funded projects, and is increasingly adopted as the basis for national and institutional codes of conduct.
+- [[DORA]] (San Francisco Declaration on Research Assessment) calls on funders, institutions, and publishers to end reliance on journal-level metrics in research evaluation, with over 25,000 individual and institutional signatories worldwide as of May 2024.
+- [[CoARA]] (Coalition for Advancing Research Assessment) operationalises DORA principles across European institutions through a formal commitment mechanism, with over 700 signatory organisations as of 2024.
+- [[EEG101]] (COST Action CA24148) is a COST-funded European network launched in 2025 to standardise EEG methodology and build open-science infrastructure for EEG research across Europe and beyond.
+- The [[UNESCO Open Science Recommendation]] provides the global normative framework to which European policy explicitly aligns.
 
-The core of European life sciences infrastructure is organised through the [[ESFRI]] Health and Food Research Infrastructure cluster, which developed the ERIC legal framework enabling pan-European research infrastructures with shared governance and funding. Five ERICs are directly relevant to open neuroscience. [[ELIXIR]] federates national bioinformatics nodes across 23 member countries as of 2024, with EMBL-EBI as the hub; the French node is [[IFB]], providing compute, training, and FAIR data services. [[Euro-BioImaging]] federates advanced microscopy and bioimage analysis facilities, with [[France BioImaging]] as the French national node. [[BBMRI-ERIC]] federates European biobanks and provides the Negotiator platform for cross-biobank data access, with Dutch BBMRI-NL member cohorts including [[Lifelines]] and [[Rotterdam Study]]. [[EATRIS]] federates translational research infrastructure for biomarker development and early clinical research, with [[NeurATRIS]] as the French neuroscience node. [[ECRIN]] supports the conduct of multinational academic clinical trials through its network of national partners, with [[F-CRIN]] as the French partner. The [[GDI]] project (European Genomic Data Infrastructure, 2022–2026) is deploying the technical infrastructure for federated cross-border access to genomic data across 21 EU countries, implementing the [[1+MG Framework]] and aligning with the [[EHDS]] secondary use framework.
+## European Research Infrastructure Consortia
+
+[[ESFRI]] (European Strategy Forum on Research Infrastructures) is the EU body that plans pan-European research infrastructure. Its main output is the ESFRI Roadmap, a periodic strategic prioritisation of infrastructures across six thematic domains, including Health and Food, tracked through Project and Landmark status. Only some Roadmap infrastructures go on to adopt the ERIC (European Research Infrastructure Consortium), a dedicated EU legal status ESFRI created that gives a pan-European infrastructure its own governance and funding structure across member states. Five ERICs from the Health and Food domain are directly relevant to open neuroscience.
+
+- [[ELIXIR]] federates national bioinformatics nodes across 23 member countries as of 2024, with EMBL-EBI as the hub.
+- [[Euro-BioImaging]] federates advanced microscopy and bioimage analysis facilities across member states.
+- [[BBMRI-ERIC]] federates European biobanks and provides the Negotiator platform for cross-biobank data access.
+- [[EATRIS]] federates translational research infrastructure for biomarker development and early clinical research.
+- [[ECRIN]] supports multinational academic clinical trials through a network of national partners.
 
 ## Data platforms
 
-[[EMBL]]-EBI operates several core European data archives: [[EGA]] for controlled-access human genomics and phenotype data, [[ENA]] for open-access nucleotide sequences, [[EVA]] for open-access genomic variant data, [[IDR]] for reference bioimaging datasets, [[BioImage Archive]] for general biological image data, and [[EMPIAR]] for raw electron microscopy image data. [[OpenAIRE]] aggregates open access publications and datasets from across the continent and operates [[Zenodo]], the general-purpose open research repository recommended for EU-funded projects. [[EBRAINS]] is the open neuroscience platform created by the [[Human Brain Project]], hosting brain atlases, computational models, and neuroimaging and neurophysiology datasets. [[Public-nEUro]] is a GDPR-compliant European repository for human brain imaging data in [[BIDS]] format, funded by the Novo Nordisk Foundation and hosted at the University of Copenhagen. [[ANC]] (Austrian NeuroCloud), hosted at the University of Salzburg, is a FAIR-enabling repository for neurocognitive research data integrating [[BIDS]], [[HED]], and [[Neurobagel]] federated search, and is the first official European Neurobagel node.
+### General-purpose archives
+
+[[EMBL|EMBL-EBI]] (European Bioinformatics Institute) operates several core, general-purpose European data archives.
+
+- [[EGA]] holds controlled-access human genomics and phenotype data.
+- [[ENA]] holds open-access nucleotide sequences.
+- [[EVA]] holds open-access genomic variant data.
+- [[IDR]] holds reference bioimaging datasets.
+- [[BioImage Archive]] holds general biological image data.
+- [[EMPIAR]] holds raw electron microscopy image data.
+
+[[OpenAIRE]] aggregates open access publications and datasets from across the continent, and operates [[Zenodo]], the general-purpose open research repository recommended for EU-funded projects.
+
+Genomic data infrastructure follows a separate, newer path outside these established archives. The [[GDI]] project (European Genomic Data Infrastructure, 2022–2026) is deploying technical infrastructure for federated cross-border access to genomic data across 21 EU countries, implementing the [[1+MG Framework]] and aligning with the [[EHDS]] secondary use framework.
+
+### Neuroscience-specific platforms
+
+- [[EBRAINS]] is the open neuroscience platform created by the [[Human Brain Project]], hosting brain atlases, computational models, and neuroimaging and neurophysiology datasets.
 
 ## Clinical research
 
-[[CTIS]] (Clinical Trials Information System) is the mandatory EU registration and results-reporting platform for all clinical trials under the Clinical Trials Regulation (EU 536/2014), replacing the EudraCT system. Clinical trial data generated under this regulation intersects with the [[EHDS]] secondary-use framework, creating a governance pathway from trial registration through to controlled analytical access for researchers.
+[[CTIS]] (Clinical Trials Information System) is the mandatory EU registration and results-reporting platform for interventional trials of medicinal products under the Clinical Trials Regulation (EU 536/2014), replacing the EudraCT system. It does not cover medical device trials or purely observational studies, which fall under separate regulatory frameworks. CTIS registration in turn links clinical trial data to the [[EHDS]] secondary-use framework, creating a pathway from trial registration to controlled analytical access for researchers.
 
 ## Pan-European alliances
 
-[[CURE-ND]] links [[Paris Brain Institute]], [[DZNE]], [[Mission Lucidity]], and [[UK DRI]] for joint neurodegenerative disease research. [[JPND]] coordinates EU Member States for transnational neurodegenerative disease research funding. [[EEG101]] (COST Action CA24148) is a COST-funded European network launched in 2025 to standardise EEG methodology and build open-science infrastructure for EEG research across Europe and beyond.
-
-For country-specific open science policy, infrastructure, and neuroscience actors, see the dedicated perspective pages: [[France]], [[Germany]], [[Netherlands]], [[United Kingdom]], [[Switzerland]], [[Belgium]], [[Sweden]], and [[Scandinavia]].
-
-For the interoperability standards connecting national health data platforms and clinical data warehouses across the EU, see [[Health]].
+- [[CURE-ND]] links [[Paris Brain Institute]], [[DZNE]], [[Mission Lucidity]], and [[UK DRI]] for joint neurodegenerative disease research.
+- [[JPND]] coordinates EU Member States for transnational neurodegenerative disease research funding.

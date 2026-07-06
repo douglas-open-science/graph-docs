@@ -9,7 +9,7 @@ status: active
 founded: 2023
 parent_org: European Medicines Agency (EMA) / European Commission
 verified: true
-last_reviewed: 2026-06-27
+last_reviewed: 2026-07-05
 tags:
   - type/tool
   - domain/clinical
@@ -19,7 +19,7 @@ tags:
 # CTIS — EU Clinical Trials Information System
 
 ## Overview
-The Clinical Trials Information System (CTIS) is the EU's centralised portal for the authorisation, supervision, and transparency of clinical trials conducted under EU Clinical Trials Regulation 536/2014. Operated by the European Medicines Agency (EMA), CTIS replaced the previous EudraCT system and became the mandatory registration and submission platform for all new clinical trials in the EU and EEA from 31 January 2023.
+The Clinical Trials Information System (CTIS) is the EU's centralised portal for clinical trial authorisation, supervision, and transparency under EU Clinical Trials Regulation 536/2014. The European Medicines Agency (EMA) operates it, replacing the previous EudraCT system. CTIS became the mandatory registration and submission platform for interventional trials of medicinal products in the EU and EEA from 31 January 2023. It does not cover medical device trials or purely observational studies, which fall under separate regulatory frameworks.
 
 ## What CTIS Provides
 
@@ -36,7 +36,7 @@ The Clinical Trials Information System (CTIS) is the EU's centralised portal for
 - Adverse event summaries and clinical study reports published for all trials
 
 ## Relationship to ClinicalTrials.gov
-CTIS and [[ClinicalTrials.gov]] serve the same conceptual role — public trial registry and results database — but are independent systems with different jurisdictions and data models. Academic trials at French and European sites typically register in both: CTIS (required under EU law) and [[ClinicalTrials.gov]] (required by ICMJE journals and increasingly by funders). The EMA (European Medicines Agency) has published a harmonisation roadmap aligning CTIS and ClinicalTrials.gov data models, though full interoperability is still in progress.
+CTIS and [[ClinicalTrials.gov]] serve the same conceptual role, a public trial registry and results database, but they are independent systems with different jurisdictions and data models. Academic trials at French and European sites typically register in both. CTIS registration is required under EU law, while ClinicalTrials.gov registration is required by ICMJE journals and increasingly by funders. EMA has published a harmonisation roadmap aligning the two systems' data models, though full interoperability is still in progress.
 
 ## Data Standards
 CTIS data is structured around the EU CTR protocol template, which is aligned with:
@@ -47,14 +47,14 @@ CTIS data is structured around the EU CTR protocol template, which is aligned wi
 - [[MeSH]] for condition and intervention terminology
 
 ## Connections
-- relatedTo: [[ClinicalTrials.gov]] (ClinicalTrials.gov is the US equivalent registry; academic European trials typically register in both)
+- relatedTo: [[ClinicalTrials.gov]] (the US equivalent registry, academic European trials typically register in both)
 - implements: [[CDISC]]
 - implements: [[MedDRA]]
 - implements: [[ICD-10]]
 - implements: [[HL7 FHIR]]
 
 ## Resources
-- https://euclinicaltrials.eu (CTIS public portal — trial search and results)
+- https://euclinicaltrials.eu (CTIS public portal, trial search and results)
 - https://www.ema.europa.eu/en/human-regulatory-overview/research-and-development/clinical-trials-human-medicines/clinical-trials-regulation (EMA CTIS overview)
 - https://www.ema.europa.eu/en/human-regulatory-overview/research-and-development/clinical-trials-human-medicines/clinical-trials-information-system-ctis-training-support (EMA CTIS training)
-- https://www.clinicaltrialsregister.eu (EudraCT legacy — now redirects to CTIS)
+- https://www.clinicaltrialsregister.eu (EudraCT legacy, now redirects to CTIS)

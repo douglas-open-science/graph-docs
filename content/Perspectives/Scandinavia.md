@@ -72,7 +72,7 @@ The Independent Research Fund Denmark (DFF) and the Novo Nordisk Foundation both
 
 ### Neuroscience Infrastructure
 
-The Neurobiology Research Unit (NRU) at Copenhagen University Hospital (Rigshospitalet) produced [[Public-nEUro]], the GDPR-compliant European neuroimaging repository hosted in Denmark, and leads the OpenNeuroPET initiative, which developed the PET extension to [[BIDS]] and the PET2BIDS converter. NRU also co-runs [[CIMBI]] (Center for Integrated Molecular Brain Imaging), a combined brain-imaging database and biobank supporting serotonergic-system research since 2008. The NRU is the institutional origin of [[Public-nEUro]], Denmark's primary contribution to open brain imaging infrastructure.
+The Neurobiology Research Unit (NRU) at Copenhagen University Hospital (Rigshospitalet) leads the OpenNeuroPET initiative, which developed the PET extension to [[BIDS]] and the PET2BIDS converter. The initiative also established a two-tier data sharing model: fully open data goes to [[OpenNeuro]] under a CC0 licence, while GDPR-restricted data instead goes to [[Public-nEUro]], the companion repository NRU operates under a Data User Agreement. NRU also co-runs [[CIMBI]] (Center for Integrated Molecular Brain Imaging), a combined brain-imaging database and biobank supporting serotonergic-system research since 2008.
 
 ## Iceland
 
