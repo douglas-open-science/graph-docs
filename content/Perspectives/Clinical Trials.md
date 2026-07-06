@@ -16,7 +16,7 @@ Clinical trials are interventional studies that test the effect of an interventi
 
 ## Trial registration
 
-Registration of clinical trials before first patient enrolment is a legal requirement in most jurisdictions. [[ClinicalTrials.gov]] is the primary global registry. The [[CTIS]] (EU Clinical Trials Information System) is the mandatory registration and results reporting platform for interventional trials of medicinal products under EU clinical trials legislation. It does not cover medical device trials or purely observational studies, which fall under separate regulatory frameworks.
+Registration of clinical trials before first patient enrolment is a legal requirement in most jurisdictions. [[ClinicalTrials.gov]] is the primary global registry. The [[CTIS]] (EU Clinical Trials Information System) is the mandatory registration and results reporting platform for interventional trials of medicinal products under EU clinical trials legislation. It does not cover medical device trials, governed separately under the EU Medical Device Regulation. Observational studies also fall outside CTIS. Unlike interventional trials, they have no equivalent EU-wide regulation and are instead governed by national law and ethics committees, which vary by country, alongside GDPR. The exception is Post-Authorisation Safety Studies mandated by a regulator as a condition of marketing authorisation, which register in the HMA-EMA Catalogues of real-world studies under EMA's pharmacovigilance oversight.
 
 ## Data sharing after completion
 

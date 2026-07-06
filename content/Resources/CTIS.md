@@ -19,7 +19,7 @@ tags:
 # CTIS — EU Clinical Trials Information System
 
 ## Overview
-The Clinical Trials Information System (CTIS) is the EU's centralised portal for clinical trial authorisation, supervision, and transparency under EU Clinical Trials Regulation 536/2014. The European Medicines Agency (EMA) operates it, replacing the previous EudraCT system. CTIS became the mandatory registration and submission platform for interventional trials of medicinal products in the EU and EEA from 31 January 2023. It does not cover medical device trials or purely observational studies, which fall under separate regulatory frameworks.
+The Clinical Trials Information System (CTIS) is the EU's centralised portal for clinical trial authorisation, supervision, and transparency under EU Clinical Trials Regulation 536/2014. The European Medicines Agency (EMA) operates it, replacing the previous EudraCT system. CTIS became the mandatory registration and submission platform for interventional trials of medicinal products in the EU and EEA from 31 January 2023. It does not cover medical device trials, governed separately under the EU Medical Device Regulation, or purely observational studies, which have no equivalent EU-wide regulation and are instead governed by national law and GDPR.
 
 ## What CTIS Provides
 

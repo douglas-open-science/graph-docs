@@ -78,7 +78,7 @@ Genomic data infrastructure follows a separate, newer path outside these establi
 
 ## Clinical research
 
-[[CTIS]] (Clinical Trials Information System) is the mandatory EU registration and results-reporting platform for interventional trials of medicinal products under the Clinical Trials Regulation (EU 536/2014), replacing the EudraCT system. It does not cover medical device trials or purely observational studies, which fall under separate regulatory frameworks. CTIS registration in turn links clinical trial data to the [[EHDS]] secondary-use framework, creating a pathway from trial registration to controlled analytical access for researchers.
+[[CTIS]] (Clinical Trials Information System) is the mandatory EU registration and results-reporting platform for interventional trials of medicinal products under the Clinical Trials Regulation (EU 536/2014), replacing the EudraCT system. It does not cover medical device trials or observational studies, which have no equivalent EU-wide regulation and are instead governed by national law and GDPR. See [[Clinical Trials]] for the exceptions. CTIS registration in turn links clinical trial data to the [[EHDS]] secondary-use framework, creating a pathway from trial registration to controlled analytical access for researchers.
 
 ## Pan-European alliances
 
