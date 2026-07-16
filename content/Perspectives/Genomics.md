@@ -63,7 +63,7 @@ graph LR
 ```
 ^genomics-deposit-routing
 
-*Deposit routing for genomic data by processing stage, access tier, and region of origin.*
+*Deposit routing for genomic data by processing stage, region, and access tier, where the controlled-access path (EGA, dbGaP) applies only to identifiable human data.*
 
 ## Data archives
 
