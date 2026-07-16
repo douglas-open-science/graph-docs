@@ -108,6 +108,7 @@ Tools and platforms for managing, harmonising, and federating neuroscience datas
 ## Genomics, single-cell, and multiomics
 Sequence archives, controlled-access repositories, expression databases, and single-cell portals.
 
+- [[BioSamples]] is the [[EMBL]]-EBI registry of biological sample metadata, assigning each sample a stable accession referenced across sequence and omics archives.
 - [[Brain-CODE]] is the [[Ontario Brain Institute]] neuroinformatics platform, federating data across [[LORIS]], [[XNAT]], and [[CONP]].
 - [[CELLxGENE]] is the Chan Zuckerberg Initiative portal for curated single-cell transcriptomics data, requiring [[Cell Ontology]] and [[AnnData]] format.
 - [[ClinVar]] is the NCBI database of clinical variant interpretations, curated by [[ClinGen]] expert panels.

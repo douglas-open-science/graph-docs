@@ -99,6 +99,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | BioImage Informatics Search Engine | [[BIII]] |
 | Biobanking and Biomolecular Resources Research Infrastructure | [[BBMRI-ERIC]] |
 | bioRxiv | [[bioRxiv]] |
+| BioSamples | [[BioSamples]] |
+| EBI BioSamples | [[BioSamples]] |
 | BNDMR | [[BNDMR\|Base Nationale de Données Maladies Rares]] |
 | BRAIN Initiative | [[NIH BRAIN Initiative]] |
 | BRAIN Initiative Cell Atlas Network | [[BICAN]] |
