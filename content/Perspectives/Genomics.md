@@ -14,13 +14,17 @@ Genomic sequencing produces data at successive stages (raw reads, aligned sequen
 
 The core sequence and variant formats ([[SAM-BAM-CRAM]], [[VCF]], [[VRS]], [[Phenopackets]]) are standardised by [[GA4GH]], which also provides data access and interoperability APIs adopted by controlled-access repositories including [[EGA]] and [[dbGaP]].
 
-## Deposit routing
+## Data archives
 
-Where genomic data is deposited follows three axes: the stage of processing (raw reads, aligned reads, variants, expression), the resulting access tier (open or controlled, depending on re-identification risk), and the region of origin.
+Genomic data deposits follow the processing pipeline, and a few conventions cover most cases. Raw reads in [[FASTQ]] format are deposited in the INSDC (International Nucleotide Sequence Database Collaboration) partner archives: [[ENA]] (Europe), [[SRA]] (USA), and [[DDBJ]] (Japan), which synchronise their holdings daily. Human raw reads that cannot be openly released, because of re-identification risk, usually go to a controlled-access archive instead, [[EGA]] (Europe) or [[dbGaP]] (USA). Aligned reads in [[SAM-BAM-CRAM]] follow the same open or controlled-access split as the raw reads they derive from. Processed variants in [[VCF]] can often be shared as anonymised summary statistics, commonly through [[EVA]] (Europe) or [[dbSNP]] (USA). Large structural variants, usually those over 50 bp, are often archived separately in [[dbVar]] (USA), the structural-variation counterpart to dbSNP. Clinical significance classifications are curated in [[ClinVar]], with expert panel assessments from [[ClinGen]]. Expression count matrices from bulk RNA-seq studies commonly go to [[NCBI GEO]] (open access) or, when human data needs controlled access, to [[dbGaP]] (USA) or [[EGA]] (Europe).
+
+## Depositing human data
+
+The choice between open and controlled deposit arises only for human data, where the risk of re-identifying a participant governs access. Non-human and non-identifying data always takes the open path. For human genomic data, deposit then follows three axes: the stage of processing (raw reads, aligned reads, variants, expression), the access tier (open or controlled), and the region of origin.
 
 ```mermaid
 graph LR
-  start([Genomic data])
+  start([Human genomic data])
   start --> eu([EU])
   start --> us([USA])
 
@@ -63,16 +67,27 @@ graph LR
 ```
 ^genomics-deposit-routing
 
-*Deposit routing for genomic data by processing stage, region, and access tier, where the controlled-access path (EGA, dbGaP) applies only to identifiable human data.*
-
-## Data archives
-
-Genomic data deposits follow the processing pipeline. Raw reads in [[FASTQ]] format go to the INSDC (International Nucleotide Sequence Database Collaboration) partner archives: [[ENA]] (Europe), [[SRA]] (USA), and [[DDBJ]] (Japan), which synchronise their holdings daily. Human raw reads that cannot be openly released due to re-identification risk are deposited in controlled-access archives instead: [[EGA]] (Europe) or [[dbGaP]] (USA). Aligned reads in [[SAM-BAM-CRAM]] follow the same open or controlled-access frameworks as the raw reads they derive from. Processed variants in [[VCF]] can often be shared as anonymised summary statistics, with open-access submissions going to [[EVA]] (Europe) or [[dbSNP]] (USA). Large structural variants over 50 bp are archived separately in [[dbVar]] (USA), the structural-variation counterpart to dbSNP. Clinical significance classifications are curated in [[ClinVar]], with expert panel assessments from [[ClinGen]]. Expression count matrices from bulk RNA-seq studies are deposited in [[NCBI GEO]] (open access) or, when human data requires controlled access, in [[dbGaP]] (USA) or [[EGA]] (Europe).
+*Typical deposit routing for human genomic data by processing stage, region, and access tier, where the controlled-access path (EGA, dbGaP) holds data that could re-identify a participant.*
 
 ## Non-human and non-identifying data
-Controlled access is driven by the risk of re-identifying human participants, so it does not apply to most non-human work. Sequence data from model organisms and other animal studies, and human data that is aggregated or consented for open release, can be shared openly, so that anyone can download it without applying for access. It goes to the INSDC archives: [[ENA]] in Europe, [[SRA]] in the USA, and [[DDBJ]] in Japan. This is the common case in preclinical and animal neuroscience, where re-identification does not arise (see [[Preclinical and animal research]]). [[EGA]] and [[dbGaP]] are reserved for individual-level human data that cannot be openly shared, where reuse is granted case by case by an access committee.
+Data from model organisms and other animal studies, together with human data that is aggregated or consented for open release, can be shared openly: anyone can download it from the INSDC archives ([[ENA]] in Europe, [[SRA]] in the USA, [[DDBJ]] in Japan) without applying for access. This is the common case in preclinical and animal neuroscience (see [[Preclinical and animal research]]). Only individual-level human data that could identify a participant goes to the controlled archives [[EGA]] and [[dbGaP]], where each reuse request is approved by an access committee.
 
-The description of a sample is stored separately from its sequence data. [[BioSamples]] is an [[EMBL]]-EBI database that gives each biological sample one record with a permanent identifier, known as an accession. The sequence, expression, and other omics archives all point back to that record, and every sample submitted to [[ENA]] is given a BioSamples accession automatically. A single animal, cell line, or tissue sample therefore keeps the same description across the separate archives that hold its genomic, transcriptomic, and other data, which is what links the parts of a multi-omics study that would otherwise sit in unconnected repositories.
+## Multi-omics
+A multi-omics study measures the same samples in several ways, and the resulting datasets are deposited in different archives: sequence in [[ENA]], variant calls in [[EVA]], and expression counts in [[NCBI GEO]]. [[BioSamples]] is what holds these together. It is the [[EMBL]]-EBI database that gives each biological sample one record with a permanent identifier, known as an accession, and every sample submitted to [[ENA]] receives one automatically. Because each archive records that accession, the variant calls and expression counts for one sample can be matched up and analysed together even though they live in separate repositories.
+
+```mermaid
+graph LR
+  sample([One sample<br/>SAMEA accession])
+  sample -->|DNA-seq| var([Variant calls<br/>EVA])
+  sample -->|RNA-seq| counts([Expression counts<br/>NCBI GEO])
+  sample -->|other assay| other([Other omics])
+  var -->|matched by SAMEA| join([Integrated<br/>multi-omics analysis])
+  counts -->|matched by SAMEA| join
+  other -->|matched by SAMEA| join
+```
+^genomics-multiomics-integration
+
+*One sample measured by several assays lands in different archives, then rejoined for multi-omics analysis through its shared BioSamples (SAMEA) accession.*
 
 ## Federated search and analysis
 
