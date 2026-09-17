@@ -623,6 +623,7 @@ A further exception to the complete-sentence rule applies to a bullet list whose
 
 ### Perspective
 
+- [ ] A geographic perspective's Open Science Policy section leads with the mandates table, with the fixed columns and no row restated in the prose below it (see [Geographic perspectives: the mandates table](#geographic-perspectives-the-mandates-table))
 - [ ] No sentence in a non-ICM node describes the entity in terms of its relevance to ICM or the Paris Brain Institute
 - [ ] ICM connections expressed only via `icm/uses` / `icm/participates` tags or a specific Connections line, not in prose
 
@@ -648,6 +649,19 @@ Too verbose: `[[SCORE]] (Standardized Computer-based Organized Reporting of EEG)
 Right: `[[SCORE]] (Standardized Computer-based Organized Reporting of EEG) is a clinical EEG reporting terminology encoded as a [[HED]] library schema.`
 
 The expansion stays, since it tells a scanner what SCORE is. The governing bodies (IFCN/ILAE) and the doubled description were the redundant parts, both one click away in the node.
+
+---
+
+## Geographic perspectives: the mandates table
+A geographic perspective opens its Open Science Policy section with a table of the mandates in force, so that a reader comparing two countries compares like with like. The columns are fixed:
+
+`| Who | What is required | For whom | In force since |`
+
+One row per instrument that binds or entitles researchers in that country, whatever its form: a funder mandate, a national strategy, a statutory right, and an [[EC Open Science Policy]] row wherever Horizon Europe applies. The **Who** column names the instrument or the body, wikilinked when it has a node and plain text when it does not. The **In force since** column gives the date the requirement started, with a parenthetical when parts of it started at different times, as in `2017 (data), 2020 (publications)`. A statutory right is a row like any other, described as a right rather than an obligation so the distinction survives the table.
+
+Prose follows the table and carries only what a table cannot: why a mandate takes the form it does, how two routes interact, or the national data protection authority. A row is never restated in the prose below it.
+
+A perspective with no sourced mandate does not get an empty table. Leave the section out and record the gap in `TODO.md`.
 
 ---
 

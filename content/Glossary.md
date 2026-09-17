@@ -8,7 +8,7 @@ tags:
 
 # Glossary
 
-This is a flat alphabetical index of every abbreviation, acronym, and significant alias used across the graph, linking to the canonical node where each is defined. It covers all entries in Actors, Standards, Resources, and Governance. Use it when you encounter an unfamiliar term in a perspective document or node. The definitions themselves live in the linked nodes, not here.
+This is a flat alphabetical index of every abbreviation, acronym, and significant alias used across the graph, linking to the canonical node where each is defined. It covers all entries in Actors, Standards, Resources, and Governance, along with a few cross-cutting terms whose canonical explanation sits in a perspective. Use it when you encounter an unfamiliar term in a perspective document or node. The definitions themselves live in the linked nodes, not here.
 
 ---
 
@@ -136,6 +136,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | Catalysing a United Response in Europe to Neurodegenerative Diseases | [[CURE-ND]] |
 | CATI | [[CATI\|Centre d'Acquisition et de Traitement des Images]] |
 | CATI Neuroimaging | [[CATI]] |
+| CC BY | [[Open access publishing\|Creative Commons Attribution licence]] |
+| Creative Commons Attribution | [[Open access publishing]] |
 | CCAM | [[CCAM\|Classification Commune des Actes Médicaux]] |
 | CDISC | [[CDISC\|Clinical Data Interchange Standards Consortium]] |
 | CEA | [[CEA\|Commissariat à l'énergie atomique et aux énergies alternatives]] |
@@ -758,6 +760,8 @@ This is a flat alphabetical index of every abbreviation, acronym, and significan
 | SPHN | [[SPHN\|Swiss Personalized Health Network]] |
 | Swiss Personalized Health Network | [[SPHN]] |
 | Swiss FEGA | [[SPHN\|Swiss Personalized Health Network]] |
+| SNCD | [[ANR Open Science Policy\|Stratégie de Non-Cession des Droits]] |
+| Stratégie de Non-Cession des Droits | [[ANR Open Science Policy]] |
 | SND | [[SND\|Swedish National Data Service]] |
 | Swedish National Data Service | [[SND]] |
 | SNSF | [[SNSF Open Science Policy\|Swiss National Science Foundation Open Science Policy]] |

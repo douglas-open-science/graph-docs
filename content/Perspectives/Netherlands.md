@@ -11,7 +11,18 @@ The Netherlands has made notable contributions to open science infrastructure, t
 
 ## Open Science Policy
 
-The Dutch Research Council (NWO, Nederlandse Organisatie voor Wetenschappelijk Onderzoek) has operated a national open access policy since 2015 and coordinates [[Open Science NL]], the national open science programme launched in 2023 as a task force (regieorgaan) within NWO with a mandate to establish open science as the norm in the Netherlands within ten years. NWO requires data management plans for funded projects and mandates deposit of research data in a trusted repository. Dutch universities and research institutes collectively operate under the National Plan Open Science. Dutch funders and institutions participated in the development of [[cOAlition S]] and its Plan S framework. The [[Netherlands Reproducibility Network]] (NLRN), launched in 2023, is the national peer-led consortium coordinating reproducibility and open-science initiatives across Dutch disciplines, working alongside [[Open Science NL]] and the Open Science Communities in the national open-science landscape.
+The Dutch Research Council (NWO, Nederlandse Organisatie voor Wetenschappelijk Onderzoek) coordinates [[Open Science NL]], the national open science programme launched in 2023 as a task force (regieorgaan) within NWO with a mandate to establish open science as the norm in the Netherlands within ten years. Dutch universities and research institutes collectively operate under the National Plan Open Science. The principal open science mandates applicable to Dutch researchers and institutions are summarised below.
+
+| Who | What is required | For whom | In force since |
+| --- | --- | --- | --- |
+| NWO and ZonMw | Immediate open access under CC BY 4.0, no embargo | Publications from projects funded from 2021 | 2021 |
+| NWO research data policy | Deposit of the data underlying a publication in a trusted repository meeting the [[Science Europe]] criteria | All NWO-funded projects | 2016 |
+| Article 25fa Auteurswet (Taverne Amendment) | A right rather than an obligation, letting authors make publicly funded short works public after a reasonable period | Authors of publicly funded short scientific works | 2015 |
+| [[EC Open Science Policy]] | DMP from month 6, FAIR deposit, open access to publications (see [[Europe]]) | Dutch institutions in Horizon Europe | 2021 |
+
+NWO and ZonMw, the health research funder, are [[cOAlition S]] members, which is what makes their mandate immediate and CC BY. The Taverne route runs alongside that mandate rather than replacing it, and the universities apply its reasonable period as six months through the You Share, We Take Care initiative.
+
+The [[Netherlands Reproducibility Network]] (NLRN), launched in 2023, is the national peer-led consortium coordinating reproducibility and open-science initiatives across Dutch disciplines, working alongside [[Open Science NL]] and the Open Science Communities in the national open-science landscape.
 
 ## Origin of the FAIR Principles
 

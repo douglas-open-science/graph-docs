@@ -35,6 +35,8 @@ Horizon Europe-funded and European researchers must comply with several principa
 
 The [[EHDS]] is a full regulation covering patient access to their own health data, EHR interoperability, and cross-border secondary-use infrastructure. Open science compliance is only one small part of it. It gives EU citizens rights to access and share their own health records across borders. It also requires Member States to make health data available for research through national Health Data Access Bodies and the federated HealthData@EU infrastructure. It designates [[HL7 FHIR]] for EHR exchange and recommends [[OMOP CDM]] for secondary analytical use. [[GDI]] and the [[TEHDAS]] joint action implement its technical and policy groundwork. See [[EHDS]] for its full scope, and [[Health]] or [[Clinical Trials]] for how it applies to health and trial data.
 
+Below this EU layer national policies remain divergent. A [2026 expert study for the Commission](https://doi.org/10.2777/8921907) comparing all 27 Member States found no convergent framework, with differences in instrument, legal bindingness, scope, embargoes, copyright mechanism, repository requirements, funding and monitoring. It reports higher and more consistent uptake where legislation, funder mandates and institutional support reinforce one another than under voluntary approaches alone.
+
 ## Research norms and principles
 
 Alongside binding mandates, several voluntary frameworks set norms for research conduct, integrity, and assessment across European institutions.

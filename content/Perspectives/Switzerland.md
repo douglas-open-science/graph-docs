@@ -7,11 +7,19 @@ tags:
 
 # Switzerland
 
-Switzerland participates in European open science infrastructure primarily through its ELIXIR membership, its substantial historical investment in simulation neuroscience through the Blue Brain Project, and a national health data network aligned with European Health Data Space standards. The Swiss National Science Foundation (SNSF) joined Plan S in 2018 and adopted a mandatory open access policy for publications effective from 2020, with an open research data policy following from 2017. Switzerland was re-associated with Horizon Europe in 2024 after a period of third-country status.
+Switzerland participates in European open science infrastructure primarily through its ELIXIR membership, its substantial historical investment in simulation neuroscience through the Blue Brain Project, and a national health data network aligned with European Health Data Space standards. The Swiss National Science Foundation (SNSF) joined Plan S in 2018 and has required open access to publications since 2020, with an open research data policy dating from 2017. Switzerland was re-associated with Horizon Europe in 2024 after a period of third-country status.
 
 ## Open Science Policy
 
-Switzerland's principal open science funder mandates are the [[SNSF Open Science Policy]] requirements. Since 2017 the SNSF requires data management plans for all funded projects and expects data to be made openly available where possible under a FAIR-aligned deposit. Open access to publications is mandatory from 2020. Swiss universities operate under the Swiss National Open Access Strategy adopted by swissuniversities in 2017. The [[FDPIC]] (Federal Data Protection and Information Commissioner) is the Swiss data protection authority, relevant to all Swiss institutions contributing data to EU-funded infrastructure including [[EBRAINS]] and the [[EGA]] federated network.
+The principal open science mandates applicable to Swiss researchers and institutions are summarised below.
+
+| Who | What is required | For whom | In force since |
+| --- | --- | --- | --- |
+| [[SNSF Open Science Policy]] | Data management plan and FAIR-aligned deposit, open access to publications, immediate and under CC BY for projects submitted from January 2023 | All SNSF-funded researchers | 2017 (data), 2020 (publications) |
+| Swiss National Open Access Strategy | Institutional open access policies, working towards full open access | Swiss higher education institutions | 2017 (revised 2024) |
+| [[EC Open Science Policy]] | DMP from month 6, FAIR deposit, open access to publications (see [[Europe]]) | Swiss institutions in Horizon Europe | 2024 (re-association) |
+
+The national strategy was revised in 2024 after its original target of full open access by 2024 was missed, and now runs to 2032. The [[FDPIC]] (Federal Data Protection and Information Commissioner) is the Swiss data protection authority, relevant to all Swiss institutions contributing data to EU-funded infrastructure including [[EBRAINS]] and the [[EGA]] federated network.
 
 ## Health Data Infrastructure
 

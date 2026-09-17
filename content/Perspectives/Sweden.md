@@ -13,11 +13,11 @@ Sweden's open neuroscience ecosystem is anchored by two nationally funded infras
 
 | Who | What is required | For whom | In force since |
 |---|---|---|---|
-| VR (Swedish Research Council) | Data management plan, FAIR-aligned data sharing, open access to publications | All VR-funded projects | 2019 (data), 2010 (OA publications) |
+| VR (Swedish Research Council) | Open access to publications, data management plan, and from 2026 FAIR data management and data availability | All VR-funded projects | 2010 (publications), 2019 (DMP), 2026 (data) |
 | [[EC Open Science Policy]] | DMP, FAIR deposit, open access | Swedish Horizon Europe-funded institutions | 2021 |
 | [[EHDS]] | FAIR health data, [[HL7 FHIR]] EHR exchange | Swedish healthcare providers and health data processors | 2025 |
 
-The Swedish Research Council joined [[cOAlition S]] and operates an open access policy fully compliant with Plan S. Sweden is an EU member state subject to [[EHDS]] as one of the most advanced national health data environments in Europe, with linkable population registries covering the full Swedish population.
+The Swedish Research Council joined [[cOAlition S]] and has required open access since 2010, removing embargoes altogether from October 2022. Sweden has no statutory secondary publication right and no rights retention strategy of the Plan S kind, so immediate access rests on the publisher agreements negotiated by the Bibsam Consortium and on parallel deposit. Bibsam will negotiate only for fully open access journals from 2026. Sweden is an EU member state subject to [[EHDS]] as one of the most advanced national health data environments in Europe, with linkable population registries covering the full Swedish population.
 
 ## National Life Science Infrastructure
 

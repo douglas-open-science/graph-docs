@@ -33,11 +33,11 @@ Datatilsynet (the Norwegian Data Protection Authority) is the supervisory author
 
 ### Open Science Policy
 
-The Swedish Research Council (VR, Vetenskapsrådet) has required open access to research publications since 2010 and expanded its mandate to include research data in 2019, requiring FAIR-aligned data management for all funded projects. The [[IMY]] (Integritetsskyddsmyndigheten) is Sweden's data protection authority and an [[EDPB]] member. Sweden is an EU member state fully subject to [[EC Open Science Policy]] and [[EHDS]] requirements.
+The Swedish Research Council (VR, Vetenskapsrådet) has required open access to research publications since 2010 and data management plans since 2019. From 2026 it also requires FAIR-aligned data management and that funded research data be made available on the principle of as open as possible, as restricted as necessary. The [[IMY]] (Integritetsskyddsmyndigheten) is Sweden's data protection authority and an [[EDPB]] member. Sweden is an EU member state fully subject to [[EC Open Science Policy]] and [[EHDS]] requirements.
 
 | Who | What is required | For whom | In force since |
 |---|---|---|---|
-| VR | Data management plan, FAIR data sharing, open access to publications | All VR-funded projects | 2019 (data), 2010 (publications) |
+| VR | Open access to publications, data management plan, and from 2026 FAIR data management and data availability | All VR-funded projects | 2010 (publications), 2019 (DMP), 2026 (data) |
 | [[EC Open Science Policy]] | DMP, FAIR deposit, open access | Swedish institutions in Horizon Europe | 2021 |
 
 ### Infrastructure
@@ -54,7 +54,7 @@ The [[IMY]] (Integritetsskyddsmyndigheten) is the Swedish Data Protection Author
 
 ### Open Science Policy
 
-The Research Council of Finland (formerly Academy of Finland) operates an open access and open data mandate aligned with European standards, requiring data management plans and open access to publications for funded projects. CSC (IT Center for Science), the national HPC and research data infrastructure provider, operates Fairdata services for Finnish researchers including Qvain (metadata and dataset publication), Etsin (dataset discovery), and IDA (research data storage).
+The Research Council of Finland (formerly Academy of Finland) is a [[cOAlition S]] member, and Plan S compliance is mandatory for calls opened from January 2021. It declined the cOAlition S rights retention strategy in 2022 and tolerates embargoes of six or twelve months where a publisher refuses immediate self-archiving. Finland has no statutory secondary publication right, and the universities are adopting a rights retention model of their own instead. CSC (IT Center for Science), the national HPC and research data infrastructure provider, operates Fairdata services for Finnish researchers including Qvain (metadata and dataset publication), Etsin (dataset discovery), and IDA (research data storage).
 
 ### FinnGen
 
@@ -68,7 +68,7 @@ The Finnish Data Protection Ombudsman is Finland's supervisory authority for the
 
 ### Open Science Policy
 
-The Independent Research Fund Denmark (DFF) and the Novo Nordisk Foundation both require open access and data management for funded projects. The Danish Data Protection Agency (Datatilsynet) is Denmark's GDPR supervisory authority.
+A joint open access policy adopted in April 2019 by the three public funders, the Independent Research Fund Denmark (DFF), the Danish National Research Foundation (DNRF) and Innovation Fund Denmark (IFD), binds their grant holders to parallel deposit of the accepted manuscript where the publisher permits, with embargoes of at most six or twelve months by discipline. Denmark has no open access legislation and no statutory secondary publication right. Research data follows a FAIR-oriented national strategy from the Danish e-Infrastructure Consortium, which runs DeiC Dataverse as the national repository. The Danish Data Protection Agency (Datatilsynet) is Denmark's GDPR supervisory authority.
 
 ### Neuroscience Infrastructure
 

@@ -8,7 +8,7 @@ status: active
 founded: 2023
 parent_org: National Institutes of Health
 verified: true
-last_reviewed: 2026-06-27
+last_reviewed: 2026-09-17
 tags:
   - type/policy
 
@@ -28,7 +28,7 @@ The NIH Data Management and Sharing (DMS) Policy (NOT-OD-21-013) took effect on 
 - Proprietary or sensitive data may be shared under controlled access with appropriate justification.
 
 ## NIH Public Access Policy
-Alongside the DMS Policy, the NIH Public Access Policy (2008, strengthened 2023) requires deposit of all NIH-funded peer-reviewed manuscripts in PubMed Central (PMC) upon acceptance, with open access no later than 12 months after publication. From December 31, 2025, the embargo is eliminated and immediate open access is required for all new awards, aligning with the White House OSTP memo of August 2022.
+Alongside the DMS Policy, the NIH Public Access Policy requires deposit of all NIH-funded peer-reviewed manuscripts in PubMed Central (PMC) on acceptance. Adopted in 2008 and revised in 2024 to implement the White House OSTP memorandum of August 2022, it removes the twelve-month embargo for any manuscript accepted from 1 July 2025, including those from awards made earlier.
 
 ## Domain-Specific Implementation
 Several NIH institutes have domain-specific data repositories that implement the DMS Policy. The National Cancer Institute (NCI) uses the Genomic Data Commons. The National Heart, Lung, and Blood Institute (NHLBI) uses BioData Catalyst. NIMH funds the NIMH Data Archive and [[OpenNeuro]] as neuroimaging repositories.
@@ -42,3 +42,5 @@ Several NIH institutes have domain-specific data repositories that implement the
 - https://sharing.nih.gov/sites/default/files/flmngr/NIH-DMS-Guidance.pdf (DMS Policy guidance)
 - https://sharing.nih.gov/data-management-and-sharing-policy/planning-and-budgeting-DMS/writing-a-data-management-and-sharing-plan (DMSP guidance)
 - https://publicaccess.nih.gov (NIH Public Access Policy)
+- https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-047.html (2024 Public Access Policy, effective 1 July 2025)
+- https://doi.org/10.2777/8921907 (European Commission, Open Access policies in EU Member States and beyond, United States chapter, August 2026)

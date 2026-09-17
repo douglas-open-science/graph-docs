@@ -10,13 +10,18 @@ parent_org: "Swiss National Science Foundation (SNSF)"
 tags:
   - type/policy
 verified: true
-last_reviewed: 2026-06-06
+last_reviewed: 2026-09-17
 ---
 
 # SNSF Open Science Policy
 
 ## Overview
-The Swiss National Science Foundation Open Science Policy is the set of open access and open data mandates applied by the SNSF, Switzerland's primary public research funder, to all research it funds. The SNSF adopted an open research data policy in 2017, requiring data management plans for all funded projects and expecting that data be made openly available where possible under a FAIR-aligned deposit. Its open access to publications policy took effect in 2020, requiring immediate open access under a Creative Commons Attribution licence (CC BY) with no embargo. The SNSF joined cOAlition S as a Plan S signatory. Researchers are expected to deposit to established open repositories aligned with Swiss data protection requirements.
+The SNSF is Switzerland's primary public research funder, and its open access and open data mandates apply to all research it funds as a contractual condition of accepting a grant. Publications must be openly available under a Creative Commons Attribution licence (CC BY), and data deposited in established open repositories aligned with Swiss data protection requirements. The SNSF joined cOAlition S as a Plan S signatory.
+
+## How the mandates took effect
+- In 2017 the open research data policy introduced a data management plan requirement for every funded project, with data to be made openly available where possible under a FAIR-aligned deposit.
+- In 2020 open access to publications became a condition of grant acceptance.
+- From 1 January 2023 journal articles must be open immediately, with no embargo, where the project was submitted on or after that date. Projects submitted earlier may use a transitional embargo of up to six months.
 
 ## Connections
 - memberOf: [[cOAlition S]] (SNSF is a Plan S signatory; open access mandate is Plan S compliant)
@@ -28,3 +33,4 @@ The Swiss National Science Foundation Open Science Policy is the set of open acc
 - https://www.snf.ch/en/dMILj9t4LNk8NwyR/topic/open-science
 - https://www.snf.ch/en/snf-and-open-science/open-access
 - https://www.snf.ch/en/snf-and-open-science/open-research-data
+- https://doi.org/10.2777/8921907 (European Commission, Open Access policies in EU Member States and beyond, Switzerland chapter, August 2026)
