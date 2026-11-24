@@ -22,7 +22,7 @@
 
 ### Placement
 
-- **Directory:** `Actors` / `Standards` / `Resources` / `Governance` *(delete the others)*
+- **Directory:** `Definitions` / `Actors` / `Standards` / `Resources` / `Governance` *(delete the others)*
 - **Primary `type/` tag:**
 - **`domain/` tag(s):**
 - **Filename:** `content/<Directory>/<Entity Name>.md`
