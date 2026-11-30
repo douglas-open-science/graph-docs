@@ -15,7 +15,7 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null, // Matomo cookieless analytics added directly in Head.tsx
     locale: "en-US",
-    baseUrl: "openneuroscience.org",
+    baseUrl: "https://douglas-open-science.github.io/graph-docs",
     ignorePatterns: ["private", "_templates", ".obsidian", "README.md", "LICENSE.md", "CONTRIBUTE.md", "TODO.md", "DATAVIEW.md", "DASHBOARD.md", "QUARTZ.md", "publish-notice.md", "publish.js"],
     defaultDateType: "modified",
     theme: {
