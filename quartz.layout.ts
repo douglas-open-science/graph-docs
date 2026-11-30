@@ -22,7 +22,7 @@ const explorerConfig = {
   // any outer-scope variable (e.g. a const above) is undefined at runtime.
   // Node properties: use displayName (not name) and isFolder (not !file).
   sortFn: (a: any, b: any) => {
-    const order = ["Actors", "Standards", "Resources", "Governance", "Perspectives"]
+    const order = ["Definitions","Actors", "Standards", "Resources", "Governance", "Perspectives"]
     const aIdx = order.indexOf(a.displayName)
     const bIdx = order.indexOf(b.displayName)
     if (aIdx !== -1 && bIdx !== -1) return aIdx - bIdx       // both known dirs: use list position
@@ -39,7 +39,7 @@ export const sharedPageComponents: SharedLayout = {
   header: [],
   afterBody: [SchemaOrg()],
   footer: Component.CustomFooter({
-    copyright: "Stephen Whitmarsh",
+    copyright: "Douglas Open Science Program",
     licenseUrl: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md",
     links: {
       Contribute: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTE.md",

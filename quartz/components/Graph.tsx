@@ -102,6 +102,7 @@ export default ((opts?: Partial<GraphOptions>) => {
             </svg>
           </button>
         </div>
+        {/*
         <div class="graph-legend">
           <span>
             <svg class="node-shape" viewBox="0 0 8 8" aria-hidden="true">
@@ -128,6 +129,7 @@ export default ((opts?: Partial<GraphOptions>) => {
             Governance
           </span>
         </div>
+        */}
         <div class="global-graph-outer">
           <div class="global-graph-container" data-cfg={JSON.stringify(expandedGraph)}></div>
         </div>
