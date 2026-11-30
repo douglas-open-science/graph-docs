@@ -6,8 +6,8 @@ const LogoTitle: QuartzComponent = ({ cfg, displayClass }: QuartzComponentProps)
   return (
     <h1 class={classNames(displayClass, "logo-title")}>
       <a href="/">
-        <img src="/logo.png" alt="Logo" class="logo-light" />
-        <img src="/logo-dark.png" alt="Logo" class="logo-dark" />
+        <img src="/os_logo_no_bg.PNG" alt="Logo" class="logo-light" />
+        <img src="/os_logo_no_bg_dark.PNG" alt="Logo" class="logo-dark" />
         {/* <span>{title}</span> */}
       </a>
     </h1>
