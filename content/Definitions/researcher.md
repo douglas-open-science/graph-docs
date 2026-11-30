@@ -1,13 +1,19 @@
 ---
 title: Researcher
-draft: false
+verified: true
 tags:
   - definition
   - type:node
-  - type/programme
 ---
- 
-A researcher MUST have an ORCID id.
 
-## Connections
-* SupportedBy: [[Grant]]
+The *Researcher* node represents individuals taking on an authorship role in the production of a [[ResearchOutput]].
+ 
+## Required metadata
+- ORCID
+
+## Optional metadata
+- Affiliation: [[Organization]]
+- ResearcherTitle
+
+## Allowable connections
+* SupportedBy: [[FundingSource]]
