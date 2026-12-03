@@ -31,7 +31,7 @@ The Open Douglas Graph maps the research landscape at the [[Douglas Mental Healt
 </div>
 -->
 
-## Overview
+## How to use this website
 
 A set of widgets helps you explore the graph as you click on various nodes and pages:
 
@@ -45,12 +45,14 @@ A set of widgets helps you explore the graph as you click on various nodes and p
 
 ## Where to start
 
-- [[type:edge]] is a presentation-ready explanation of the reason and design of this website.
+- To see the main categories of nodes in the graph, check out the tag [type:node](/tags/type:node).
+<!--
 - [[Glossary]] is an A-Z index of every entry, acronym, and alias.
 - [[Vocabulary]] lists all entity types, domains, and relationship (edge) labels.
+-->
 
 ## Contributing
-Brief overview with sublinks to pages such as [[Contributing]].
+You can find out how to add nodes or other contributions to the Open Douglas Graph by taking a look at our [[CONTRIBUTING|contribution guidelines]], as well as find out more about how contributions are [[recognized]].
 
 ### Inclusion
 To maintain institutional relevance, all nodes must be connected to a [[Researcher]] at the [[Douglas Mental Health University Institute]] by a shortest path length of at most three edges. 
