@@ -42,8 +42,7 @@ export const sharedPageComponents: SharedLayout = {
     copyright: "Douglas Open Science Program",
     licenseUrl: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md",
     links: {
-      Contribute: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTE.md",
-      Privacy: "/Privacy",
+      Contribute: "https://douglas-open-science.github.io/graph-docs/CONTRIBUTING#contributing-to-the-open-douglas-graph",
     },
   }),
 }
