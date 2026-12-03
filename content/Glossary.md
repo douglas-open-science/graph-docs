@@ -1,6 +1,7 @@
 ---
 title: Glossary
 hideInGraph: true
+draft: true
 last_reviewed: 2026-06-27
 tags:
   - type/MOC

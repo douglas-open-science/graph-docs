@@ -6,6 +6,7 @@ description: "Explanation of rationale and design of Open Neuroscience Graph"
 tags:
   - type/MOC
 hideInGraph: true
+draft: true
 ---
 
 ## The Open Neuroscience landscape

@@ -1,6 +1,7 @@
 ---
 title: Vocabulary
 hideInGraph: true
+draft: true
 tags:
   - type/MOC
 ---
