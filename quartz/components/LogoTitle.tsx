@@ -3,9 +3,18 @@ import { classNames } from "../util/lang"
 
 const LogoTitle: QuartzComponent = ({ cfg, displayClass }: QuartzComponentProps) => {
   const title = cfg?.pageTitle ?? "Untitled"
+// Detects `npx quartz build --serve` at build time
+  const isLocalServe = process.argv.includes("--serve")
+
+  // Extracts "/project-repo/" from cfg.baseUrl for production
+  const basePath = cfg.baseUrl?.includes("/")
+    ? "/" + cfg.baseUrl.split("/").slice(1).join("/") + "/"
+    : "/"
+
+  const homeUrl = isLocalServe ? "/" : basePath
   return (
     <h1 class={classNames(displayClass, "logo-title")}>
-      <a href="/">
+      <a href={homeUrl}>
         <img src="/os_logo_no_bg.PNG" alt="Logo" class="logo-light" />
         <img src="/os_logo_no_bg_dark.PNG" alt="Logo" class="logo-dark" />
         {/* <span>{title}</span> */}
