@@ -1,0 +1,102 @@
+---
+title: Contributing
+aliases:
+  - contributing
+description: "Explanation of how to contribute to this project"
+tags:
+  - type/MOC
+hideInGraph: true
+---
+
+# Contributing to the Open Douglas Graph
+
+This page contains all the information you will need to contribute to our project. You may also be interested in knowing how your contributions will be [[recognized]]!
+
+## Getting started
+
+### What you will need
+1. A [GitHub](https://github.com/) account
+
+2. Your preferred coding environment
+
+To contribute content to this project, you will need to be able to create and interact with [Markdown](https://www.markdownguide.org/) files in a folder tracked by Git. There are many ways to do this! You can use GitHub to create files in your web browser, use your favourite text editor and a local installation of Git (either through the command line or an application such as GitHub Desktop), or use GitHub extensions integrated with your favourite code editor (such as Visual Studio Code). 
+
+> [!idea] Try a set-up that works for you 
+> Contributing to this project at Douglas BrainHack is designed to help you learn how to use GitHub in your own projects, so consider setting up this project in the environment that you usually use for coding - or one you want to learn how to use!
+
+If you want to be able to preview a locally-rendered version of the project website and the nodes you create, you will need to be able to install a JavaScript runtime environment named [Node.js](https://nodejs.org/en). This is important if you want to contribute any new functionality to this project (e.g. adding summary statistics or visual representations of graph data).
+
+3. Your unique [ORCID iD](https://orcid.org/)
+
+When you contribute to this project through GitHub, your contribution will automatically be [[recognized]] using information from your GitHub profile. For this to work, it is important to link your ORCID iD to your GitHub profile! You will also need an ORCID iD to create your own [[Researcher]] node in the Open Douglas Graph. If you do not already have an ORCID iD, you can create yours [here](https://orcid.org/) and learn about how to use one [here](https://douglas-open-science.github.io/douglas-open-science/guide/Persistent_Identifiers/orcid).
+
+4. A COMTL account
+
+We strongly recommend setting up your own Wi-Fi access before this event using your COMTL account.
+
+5. Access to our Discord server
+
+Details on how to access our Discord server will be added here closer to the event!
+
+### How to find help
+If you find that you are stuck for any reason - perhaps you can't figure out how to implement a term used in these guidelines, encounter an unexpected error, or are failing our [CI tests](#passing-tests) and not sure why - please ask for help! You can do this in the `#help` channel on our Discord or visiting our hackathon help station.
+
+## Set-up your local repository
+
+#### Step 1: Fork the project repository
+You can find the Open Douglas Graph repository on GitHub [here](https://github.com/douglas-open-science/open-douglas-graph). Go ahead and fork it, creating a copy of the repository which is owned by your personal GitHub account.
+
+> [!warning]- Make sure you are forking the right repository 
+> Our documentation repository, which hosts these contribution guidelines, is different than the project repository! If you want to add content to the project, make sure you are forking the [Open Douglas Graph repository](https://github.com/douglas-open-science/open-douglas-graph) and not our [documentation repository](https://github.com/douglas-open-science/graph-docs). If you want to contribute to this documentation, you are welcome to - but we're still developing guidelines for that kind of contribution, so bear with us.
+
+#### Step 2: Clone a local copy
+
+#### Step 3: Installing Node.js
+
+If Node.js is not already installed, you should download an installer. Visit the official [Node.js](https://nodejs.org/en) website and download the LTS (Long Term Support) version for your operating system. A package manager, `npm`, is bundled with Node.js.
+
+After installing Node.js, you may need to re-load your coding environment to ensure that updated `PATH` entries take effect.
+
+In your terminal, you can check your installation is complete by running the following commands:
+```
+node -v
+npm -v
+```
+
+> [!tip]- Install packages into a local environment 
+> You can use [Visual Studio Code](https://code.visualstudio.com/) to manage your local development environment or another tool, like [Conda](https://anaconda.org/anaconda/conda). For example, you could set-up a local environment using the following commands:
+> ``` 
+> conda create -y -n node-env -c conda-forge nodejs=22 
+> conda activate node-env
+> npm ci
+>```
+
+Next, you will need to install the dependencies of the [Quartz](https://quartz.jzhao.xyz/) tool which generates the Douglas Open Graph website from the Markdown files in this repository. These are specified in the `package-lock.json` file, so navigate to this repository's folder, which contains this file and run
+
+```
+npm ci
+```
+
+#### Step 4: Test your installation
+You should now be able to build and host your own local development version of this site! In the development version, you will be able to see changes you make to files in your web browser in real-time. Run `npx quartz build --serve` and wait for a command which tells you that your terminal has started a Quartz server at a local web address. You can then access this address in your browser.
+
+## Create an issue
+
+## Make your changes
+
+### Add a node
+
+### Modify an existing node
+
+### Other changes
+
+## Submit a pull request
+
+### Using branches
+
+### Submitting checklist
+
+## Passing tests
+
+## Review a pull request
+### Reviewing checklist
