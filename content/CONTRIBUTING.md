@@ -41,21 +41,19 @@ Details on how to access our Discord server will be added here closer to the eve
 ### How to find help
 If you find that you are stuck for any reason - perhaps you can't figure out how to implement a term used in these guidelines, encounter an unexpected error, or are failing our [CI tests](#passing-tests) and not sure why - please ask for help! You can do this in the `#help` channel on our Discord or visiting our hackathon help station.
 
-## Set-up your local repository
+## Set up your local repository
 
 #### Step 1: Fork the project repository
-You can find the Open Douglas Graph repository on GitHub [here](https://github.com/douglas-open-science/open-douglas-graph). Go ahead and fork it, creating a copy of the repository which is owned by your personal GitHub account.
+You can find the Open Douglas Graph repository on GitHub [here](https://github.com/douglas-open-science/open-douglas-graph). Go ahead and [fork](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo) it, creating a copy of the repository which is owned by your personal GitHub account.
 
 > [!warning]- Make sure you are forking the right repository 
 > Our documentation repository, which hosts these contribution guidelines, is different than the project repository! If you want to add content to the project, make sure you are forking the [Open Douglas Graph repository](https://github.com/douglas-open-science/open-douglas-graph) and not our [documentation repository](https://github.com/douglas-open-science/graph-docs). If you want to contribute to this documentation, you are welcome to - but we're still developing guidelines for that kind of contribution, so bear with us.
 
 #### Step 2: Clone a local copy
+If you plan to edit files in your local coding environment, you will need to [clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your GitHub repository.
 
 #### Step 3: Installing Node.js
-
-If Node.js is not already installed, you should download an installer. Visit the official [Node.js](https://nodejs.org/en) website and download the LTS (Long Term Support) version for your operating system. A package manager, `npm`, is bundled with Node.js.
-
-After installing Node.js, you may need to re-load your coding environment to ensure that updated `PATH` entries take effect.
+If Node.js is not already installed in your local coding environment (you can check using the instructions below), you should download an installer. Visit the official [Node.js](https://nodejs.org/en) website and download the LTS (Long Term Support) version for your operating system. A package manager, `npm`, is bundled with Node.js.
 
 In your terminal, you can check your installation is complete by running the following commands:
 ```
@@ -63,8 +61,11 @@ node -v
 npm -v
 ```
 
+> [!warning]- Trouble with your installation? 
+> After installing Node.js, you may need to re-load your coding environment to ensure that updated `PATH` entries take effect.
+
 > [!tip]- Install packages into a local environment 
-> You can use [Visual Studio Code](https://code.visualstudio.com/) to manage your local development environment or another tool, like [Conda](https://anaconda.org/anaconda/conda). For example, you could set-up a local environment using the following commands:
+> You can use [Visual Studio Code](https://code.visualstudio.com/) to manage your local development environment or another tool, like [Conda](https://anaconda.org/anaconda/conda). For example, you could set up a local environment using the following commands:
 > ``` 
 > conda create -y -n node-env -c conda-forge nodejs=22 
 > conda activate node-env
@@ -81,18 +82,48 @@ npm ci
 You should now be able to build and host your own local development version of this site! In the development version, you will be able to see changes you make to files in your web browser in real-time. Run `npx quartz build --serve` and wait for a command which tells you that your terminal has started a Quartz server at a local web address. You can then access this address in your browser.
 
 ## Create an issue
+It is good practice to indicate what you would like to contribute with a GitHub issue, before starting to develop new content. This is helpful for several reasons:
+1. It gives you the opportunity to organize your contribution into its constitutent nodes. Creating an issue is the first step in breaking down a project into components which can be added to the Open Douglas Graph as separate nodes.
+2. The nodes you intend to add are more visible to other contributors, making sure that work is not duplicated.
+3. Project maintainers may have useful feedback at this stage of development.
+
+### Using the right template
+GitHub issue templates are coming soon - stay tuned!
 
 ## Make your changes
 
-### Add a node
+### Creating branches
+Before you begin making changes, [create a new branch](https://docs.github.com/en/pull-requests/how-tos/commit-changes/managing-branches-within-your-repository#creating-a-branch) in your GitHub repository. This will help you keep your changes organized! Switch to that branch to make and [commit](#commit-your-changes) your changes.
 
-### Modify an existing node
+### Adding nodes
+You will find a template for each [node type](/tags/type:node) in the [_templates folder](https://github.com/douglas-open-science/open-douglas-graph/tree/main/content/_templates). Copy this template into the appropriate folder for its type:
+```text
+open-douglas-graph/
+├── content/
+│   ├── _templates/
+│   │   ├── FundingSource-template.md
+│   │   ├── Organization-template.md
+│   │   ├── Researcher-template.md
+│   │   ├── ResearchObject-template.md
+│   │   └── ResearchResource-template.md
+│   ├── FundingSources/
+│   ├── Organizations/
+│   ├── Researchers/
+│   ├── ResearchObjects/
+│   └── ResearchResources/
+```  
+You can then go ahead and modify the template file to create your node. Use the naming conventions, type, and metadata specifications available in this documentation to guide you in creating your [node type](/tags/type:node).
 
-### Other changes
+### Modifying existing nodes
+It is possible that a node relevant to your contribution already exists! If this is the case (e.g. you are adding a [[ResearchObject]] which is [[AuthoredBy]] an existing [[Researcher]] node), simply open the existing node and add the relevant connection. You should verify that metadata in this node is relevant to your use case, but do not remove any already-existing metadata. If you think metadata in this node is incorrect for your use case, open a dedicated [Correction](#using-the-right-template) issue.
+
+### Commit your changes
+
+### Push your commits
 
 ## Submit a pull request
 
-### Using branches
+### Merging branches
 
 ### Submitting checklist
 
