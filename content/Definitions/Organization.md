@@ -6,17 +6,15 @@ tags:
   - type:node
 ---
 
-## Types
-- Institution
-- Research group
-- Community group
-- Funding organization
+The *Organization* node represents an entity with a joint identity, grouping [[Researchers]], [[ResearchResources]], or [[FundingSources]] by shared affiliation. The template for this node type can be found [here]().
  
 ## Required metadata
-- OrganizationTitle
+- [[OrganizationType]]
 
 ## Optional metadata
-- ROR
-- Link
+- [[ROR]]
+- [[Website]]
 
 ## Allowable connections
+* SupportedBy: [[FundingSource]]
+* SupportedBy: [[Organization]]
