@@ -1,5 +1,5 @@
 ---
-title: Open Douglas Graph
+title: Documentation for the Open Douglas Graph
 description: "Knowledge graph of research at the Douglas"
 hideInGraph: true
 aliases:
