@@ -7,12 +7,12 @@ tags:
 ---
  
 ## Required metadata
-- ResourceTitle
+- ResearchResourceName
 - ResourceDescription
 
 ## Optional metadata
-- RRID
-- Link
+- [[RRID]]
+- [[Website]]
 
 ## Allowable connections
 * SupportedBy: [[FundingSource]]
