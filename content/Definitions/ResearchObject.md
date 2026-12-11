@@ -10,6 +10,7 @@ The *ResearchObject* node represents various research outputs, which may include
 - Pre-registration
 - Preprint
 - Journal publication
+- Postprint
 - Dataset
 - Software
 - Poster
@@ -18,10 +19,9 @@ The *ResearchObject* node represents various research outputs, which may include
 - Multimedia object
 
 ## Naming conventions
-If the *ResearchObject* node has a [[DOI]], the node file should be named using the DOI's alphanumeric characters, replacing all punctuation with a standard keyboard hyphen, `prefix-suffix.md`.
+If the *ResearchObject* node has a [[DOI]], the node file should be named using the DOI's alphanumeric characters, replacing all punctuation with a standard keyboard hyphen, i.e. `10.123/prefix.suffix` would become `10-123-prefix-suffix.md`.
  
 ## Required metadata
-- [[ResearchObjectTitle]]
 - [[ResearchObjectType]]
 - [[Date]]
 
@@ -31,9 +31,13 @@ If the *ResearchObject* node has a [[DOI]], the node file should be named using 
 - [[Access]]
 - [[License]]
 
+## Node content
+- [[Title]]
+- [[Description]]
+
 ## Allowable connections
 * SupportedBy: [[FundingSource]]
 * SupportedBy: [[Organization]]
 * AuthoredBy: [[Researcher]]
-* Uses: [[ResearchOutput]]
+* Uses: [[ResearchObject]]
 * Uses: [[ResearchResource]]
