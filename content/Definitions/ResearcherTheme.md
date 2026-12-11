@@ -25,6 +25,7 @@ tags:
 | __SADS__ | Stress, anxiety, depression, & suicide. |
 | __SBR__ | Sleep & biological rhythms. |
 | __YMHEI__ | Youth mental health & early intervention. |
+| __OS__ | Open science. |
 
 ## Notes
 This metadata type is [[PRINCIPLES|additive]], meaning that a [[Researcher]] whose work encompasses several of the above areas may have multiple *ResearcherTheme* tags defined to denote historical and present themes.

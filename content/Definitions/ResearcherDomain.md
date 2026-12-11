@@ -24,6 +24,7 @@ tags:
 | __clinical__ | Clinical research. |
 | __human-neuro__ | Human neuroscience. |
 | __MH-society__ | Mental health & society. |
+| __other__ | Other. |
 
 ## Notes
 This metadata type is [[PRINCIPLES|additive]], meaning that a [[Researcher]] whose work encompasses several of the above areas may have multiple *ResearcherDomain* tags defined to denote historical and present approaches.
