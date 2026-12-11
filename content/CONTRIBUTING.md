@@ -88,12 +88,17 @@ It is good practice to indicate what you would like to contribute with a GitHub 
 3. Project maintainers may have useful feedback at this stage of development.
 
 ### Using the right template
-GitHub issue templates are coming soon - stay tuned!
+When you [open an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue) in the project repository, you will find several issue templates to guide you in providing information which is relevant for adding or developing new content. For example, to add new content to the Open Douglas Graph, select the *Add node(s) to graph* option when you create your issue. 
+
+The issue template you select will appear as a Markdown file - you can switch to the *Preview* tab to see what the issue will look like when it has been created. The most important thing to add to the template at this stage is your issue title. You can continue to add or modify information in the issue template, as well as fill out checklists, after the issue has been created.
+
+> [!warning]- Adding a title
+> When you add your title, replace the entire `< instructions >` field with the title of your choice, but don't replace the descriptive `[prefix]:`, which helps to keep issues organized.
 
 ## Make your changes
 
 ### Creating branches
-Before you begin making changes, [create a new branch](https://docs.github.com/en/pull-requests/how-tos/commit-changes/managing-branches-within-your-repository#creating-a-branch) in your GitHub repository. This will help you keep your changes organized! Switch to that branch to make and [commit](#commit-your-changes) your changes.
+Before you begin making changes, [create a new branch](https://docs.github.com/en/pull-requests/how-tos/commit-changes/managing-branches-within-your-repository#creating-a-branch) in your GitHub repository. It's up to you what to name your branch, but give it a descriptive name - this will help you keep your changes organized! Switch to that branch to make and [commit](#commit-your-changes) your changes.
 
 ### Adding nodes
 You will find a template for each [node type](/tags/type:node) in the [_templates folder](https://github.com/douglas-open-science/open-douglas-graph/tree/main/content/_templates). Copy this template into the appropriate folder for its type:
