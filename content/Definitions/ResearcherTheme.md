@@ -8,7 +8,7 @@ tags:
 ---
 
 ## Definition
-*ResearcherTheme* reflects the alignment of a [[Researcher]]'s interests and expertise to one of the Douglas's [key research areas](https://douglas.research.mcgill.ca/key-research-areas-douglas/).
+*ResearcherTheme* reflects the alignment of a [[Researcher]]'s interests and expertise to one of the Douglas's [key research areas](https://douglas.research.mcgill.ca/key-research-areas-douglas/) (or to the additional theme of open science).
 
 ## Use
 The *ResearcherTheme* metadata tag may be specified in the header of a [[Researcher]] node: <!-- would be good to link to template here -->
