@@ -95,6 +95,21 @@ The issue template you select will appear as a Markdown file - you can switch to
 > [!warning]- Adding a title
 > When you add your title, replace the entire `< instructions >` field with the title of your choice, but don't replace the descriptive `[prefix]:`, which helps to keep issues organized.
 
+### Adding nodes through issues and sub-issues
+When you are adding nodes to the Open Douglas Graph, each node should first be represented as its own issue. Creating an issue for a node indicates that *all* relevant connections should be added for this node. For example, if an issue is created for `Node_1`, this issue should only be marked as completed when all other nodes connected to `Node_1` are also added to the graph with the appropriate edge relationships. In most cases, adding a node to the graph will also mean adding several related nodes. For example, if `Node_1` is a [[ResearchObject]] it may be *AuthoredBy* a [[Researcher]] node, which we will call `Node_2`. If `Node_2` does not already exist in the graph, a separate issue should be opened to add it to the graph.
+
+When opening an issue for `Node_2`, there are two options. First, create a new issue for `Node_2` in the same way as `Node_1`, indicating that *all* relevant connections should be added for `Node_2`. However, `Node_2` may also be added as a sub-issue of `Node_1`, indicating that only the connection between `Node_1` and `Node_2` must be added to the graph along with `Node_2` (without requiring any additional connections to be mapped for `Node_2`).
+
+To [create a sub-issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues), navigate to the bottom of the desired parent issue and either click "Create sub-issue" or click "Add-existing issue" to convert a pre-existing issue to a sub-issue.
+
+To summarize:
+
+ISSUE: represents one node (`Node_1`) and indicates intention to create all other nodes connected to that node
+SUB-ISSUE: represents a node (`Node_2`) connected to a parent issue node (`Node_1`), without intention to continue mapping additional nodes connected to `Node_2`
+
+> [!warning]- Adding edges
+> You do not need to open an `[ADD]` issue to create an edge relationship - edges are created incidentally from nodes (they don't exist without their endpoints). Instead, either open an `[ADD]` issue to add nodes, thereby creating edges, or open a `[CORRECTION]` issue to add a new relationship between two existing nodes.
+
 ## Make your changes
 
 ### Creating branches
