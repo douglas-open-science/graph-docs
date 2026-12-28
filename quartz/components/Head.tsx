@@ -81,7 +81,7 @@ export default (() => {
           </>
         )}
 
-        <link rel="icon" type="image/png" sizes="any" href="/static/icon.png" />
+        <link rel="icon" type="image/png" sizes="any" href="/static/odg_icon.png" />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
 
