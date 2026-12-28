@@ -14,7 +14,7 @@ const LogoTitle: QuartzComponent = ({ fileData, cfg, displayClass }: QuartzCompo
 
   // Extracts the logo image file path
   const logoPath_light = pathToRoot(fileData.slug!) + "/static/odg_docs_logo_no_bg.PNG"
-  const logoPath_dark = pathToRoot(fileData.slug!) + "/static/odg_docs_logo_no_bg_dark.png"
+  const logoPath_dark = pathToRoot(fileData.slug!) + "/static/odg_docs_logo_no_bg_dark.PNG"
   const homeUrl = isLocalServe ? "/" : basePath
   return (
     <h1 class={classNames(displayClass, "logo-title")}>

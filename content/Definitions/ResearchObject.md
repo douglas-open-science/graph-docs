@@ -28,7 +28,7 @@ If the *ResearchObject* node has a [[DOI]], the node file should be named using 
 ## Optional metadata
 - [[DOI]]
 - [[Link]]
-- [[Access]]
+- [[Access]] <!-- Restricted or open -->
 - [[License]]
 
 ## Node content
