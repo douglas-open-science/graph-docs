@@ -34,6 +34,7 @@ export default (() => {
       (e) => e.name === CustomOgImagesEmitterName,
     )
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
+    const iconHref = joinSegments(baseDir, "static/odg_icon.png")
 
     return (
       <head>
@@ -81,7 +82,7 @@ export default (() => {
           </>
         )}
 
-        <link rel="icon" type="image/png" sizes="any" href="/static/odg_icon.png" />
+        <link rel="icon" type="image/png" sizes="any" href={iconHref} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
 
